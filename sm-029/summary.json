@@ -2,15 +2,19 @@
  "as_of": "2026-11-22",
  "rows": 599,
  "excluded": {
-  "withdrawn": 11,
+  "withdrawn": 26,
   "resolution date approximate": 7
  },
- "resolved": 472,
+ "partial_withdrawals_kept": [
+  "Alon Bakersfield Crude Oil Flexibility Project",
+  "Luke Paper Company"
+ ],
+ "resolved": 457,
  "resolved_within_60": 13,
  "resolved_within_63": 13,
- "median_days": 387.0,
- "over_1_year": 258,
- "over_3_years": 59,
+ "median_days": 380,
+ "over_1_year": 244,
+ "over_3_years": 51,
  "longest_days": 5464,
  "corrections_not_found": [],
  "corrections": [
@@ -37,22 +41,6 @@
    "field": "petition_date",
    "value": "2025-04-14",
    "source": "order of 8 Dec 2025: 'The first petition, dated April 14, 2025, (the \"Latham Petition\")', exhibits/orders/rocky-mountain-midstream-order_12-8-2025.pdf"
-  },
-  {
-   "petitioner": "Environmental Integrity Project",
-   "facility": "Southwestern Electric Power Company - Welsh",
-   "petition_date": "2016-11-08",
-   "field": "withdrawn",
-   "value": true,
-   "source": "withdrawal letter of 25 Oct 2022, exhibits/orders/withdrawal_welsh_cc_east_shell_deer_park_10-25-22.pdf; the table links it only on the Shell Deer Park row"
-  },
-  {
-   "petitioner": "Environmental Integrity Project",
-   "facility": "Flint Hills Resources - Corpus Christi East",
-   "petition_date": "2016-11-29",
-   "field": "withdrawn",
-   "value": true,
-   "source": "same letter, exhibits/orders/withdrawal_welsh_cc_east_shell_deer_park_10-25-22.pdf"
   }
  ],
  "on_time_unripe_dismissals": 11,
@@ -70,19 +58,19 @@
    "median": 328.5
   },
   "2005-2009": {
-   "resolved": 65,
+   "resolved": 56,
    "on_time": 0,
-   "median": 470
+   "median": 423.0
   },
   "2010-2014": {
-   "resolved": 69,
+   "resolved": 65,
    "on_time": 0,
-   "median": 604
+   "median": 598
   },
   "2015-2019": {
-   "resolved": 66,
+   "resolved": 64,
    "on_time": 0,
-   "median": 703.5
+   "median": 623.0
   },
   "2020-2024": {
    "resolved": 87,
@@ -271,13 +259,13 @@
   "03": {
    "resolved": 36,
    "on_time": 0,
-   "median": 358.5,
+   "median": 367.5,
    "pending": 6
   },
   "04": {
-   "resolved": 63,
+   "resolved": 62,
    "on_time": 0,
-   "median": 441,
+   "median": 424.5,
    "pending": 22
   },
   "05": {
@@ -287,33 +275,33 @@
    "pending": 27
   },
   "06": {
-   "resolved": 99,
+   "resolved": 88,
    "on_time": 1,
-   "median": 510,
+   "median": 471.0,
    "pending": 8
   },
   "07": {
-   "resolved": 4,
+   "resolved": 2,
    "on_time": 0,
-   "median": 1771.5,
+   "median": 434.0,
    "pending": 2
   },
   "08": {
-   "resolved": 58,
+   "resolved": 57,
    "on_time": 0,
-   "median": 245.5,
+   "median": 245,
    "pending": 12
   },
   "09": {
-   "resolved": 50,
+   "resolved": 51,
    "on_time": 12,
-   "median": 139.5,
+   "median": 142,
    "pending": 19
   },
   "10": {
-   "resolved": 15,
+   "resolved": 14,
    "on_time": 0,
-   "median": 403,
+   "median": 399.0,
    "pending": 5
   },
   "blank": {

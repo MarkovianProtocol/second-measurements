@@ -9,16 +9,21 @@ for tr in re.findall(r"<tr.*?</tr>", tb, re.S)[1:]:
     txt = [html.unescape(re.sub(r"<[^>]+>", "", c)).strip() for c in cells]
     links = [re.findall(r'href="([^"]+)"', c) for c in cells]
     if len(txt) < 9: continue
+    # Resolution documents can sit in either resolution column (EPA links many withdrawal letters from the date cell).
+    # Pair the k-th document with the k-th date in the date cell when the counts match.
+    docs = [u for u in links[7] + links[8] if "/themes/" not in u];   # drop the file-icon sprite
+    dates = re.findall(r"\d{4}-\d{1,2}-\d{1,2}", txt[8])
+    wd = [("withdr" in u.lower()) for u in docs]
     rows.append(dict(petitioner=txt[0], facility=txt[1], region=txt[2], state=txt[3], petition_link=(links[5] or [""])[0],
-                     petition_date=txt[6], resolution_link=(links[7] or [""])[0], resolution_text=txt[7], resolution_date=txt[8]))
+                     petition_date=txt[6], resolution_link=(links[7] or [""])[0], resolution_text=txt[7], resolution_date=txt[8],
+                     resolution_docs=docs, all_withdrawal=bool(docs) and all(wd),
+                     decision_dates=" ".join(x for x, w in zip(dates, wd) if not w) if any(wd) and not all(wd) and len(docs) == len(dates) else None))
 # Corrections to EPA's table, each backed by a document in exhibits/ (found by review gate pass 1, 10 Nov 2026).
 CORRECT = [
   # (petitioner startswith, facility startswith, petition_date, field, new value, source)
   ("Linda Dela Cruz", "Kawaihae Cogeneration", "1996-12-24", "resolution_date", "1997-03-10", "order signed MAR 10 1997, exhibits/orders/kawaihae_decision1996.pdf p.5; table says 1997-02-01"),
   ("Air Alliance Houston", "TPC Houston", "2025-02-17", "resolution_date", "2026-05-06", "order exhibits/orders/tpc-houston-order_5-6-26.pdf (file name 5-6-26; cites an order of 18 July 2025); the other row for the same order says 2026-05-06; table says 2025-05-06"),
   ("Center for Biological Diversity", "RM Midstream Latham", "2025-04-24", "petition_date", "2025-04-14", "order of 8 Dec 2025: 'The first petition, dated April 14, 2025, (the \"Latham Petition\")', exhibits/orders/rocky-mountain-midstream-order_12-8-2025.pdf"),
-  ("Environmental Integrity Project", "Southwestern Electric Power Company - Welsh", "2016-11-08", "withdrawn", True, "withdrawal letter of 25 Oct 2022, exhibits/orders/withdrawal_welsh_cc_east_shell_deer_park_10-25-22.pdf; the table links it only on the Shell Deer Park row"),
-  ("Environmental Integrity Project", "Flint Hills Resources - Corpus Christi East", "2016-11-29", "withdrawn", True, "same letter, exhibits/orders/withdrawal_welsh_cc_east_shell_deer_park_10-25-22.pdf"),
 ]
 applied = []
 for r in rows:
@@ -35,15 +40,19 @@ def d(s):
     # one date, a non-padded date (2019-1-15), or several order dates run together (partial orders): take the EARLIEST, which favours EPA
     ds = [dt.date(int(a), int(b), int(c)) for a, b, c in re.findall(r"(\d{4})-(\d{1,2})-(\d{1,2})", s)]
     return min(ds) if ds else None
-out = collections.Counter(); res = []; pend = []; skipped = []
+out = collections.Counter(); res = []; pend = []; skipped = []; out_mixed = []
 seen = set()
 for r in rows:
     key = (r["petitioner"].lower(), r["facility"].lower(), r["petition_date"], r["resolution_date"])
     if key in seen: out["duplicate row"] += 1; continue
     seen.add(key)
     p = d(r["petition_date"])
-    withdrawn = r.get("withdrawn") or "withdr" in (r["resolution_text"] + r["resolution_link"]).lower()
+    # Withdrawn = every linked resolution document is a withdrawal (or a documented correction). A row with a withdrawal AND an EPA
+    # order (partial withdrawal: Alon Bakersfield, Luke Paper) stays in, dated by the orders only. Ario's recompute found this, 29 Nov 2026.
+    withdrawn = r.get("withdrawn") or r["all_withdrawal"] or (not r["resolution_docs"] and "withdr" in r["resolution_text"].lower())
     if withdrawn: out["withdrawn"] += 1; continue
+    if r["decision_dates"]: r["resolution_date_table"] = r["resolution_date"]; r["resolution_date"] = r["decision_dates"]; out_mixed.append(r["facility"])
+    elif r["resolution_docs"] and any("withdr" in u.lower() for u in r["resolution_docs"]): sys.exit(f"mixed withdrawal row, dates unpaired: {r['facility']}")
     if not p: out["petition date unparseable"] += 1; skipped.append(r); continue
     if r["resolution_date"].lower().startswith("pending"):
         pend.append((p, r)); continue
@@ -51,7 +60,7 @@ for r in rows:
     if not q: out["resolution date approximate"] += 1; skipped.append(r); continue
     r["outcome"] = "dismissed as unripe" if r["resolution_date"] == UNRIPE_DATE and r["state"] == "CA" else "decided"
     res.append(((q - p).days, p, q, r))
-print("rows", len(rows), dict(out))
+print("rows", len(rows), dict(out)); print("partial withdrawals kept, dated by EPA orders:", out_mixed)
 days = [x[0] for x in res]
 print("corrections applied", len(applied))
 print("resolved", len(res), "within 60 days", sum(x <= 60 for x in days), "within 63", sum(x <= 63 for x in days), "median days", st.median(days))
@@ -73,7 +82,7 @@ def bucket(a):
     for lim, lab in ((60, "within 60 days"), (365, "61 days to 1 year"), (5*365, "1 to 5 years"), (10*365, "5 to 10 years"), (20*365, "10 to 20 years")):
         if a <= lim: return lab
     return "more than 20 years"
-S = {"as_of": str(ASOF), "rows": len(rows), "excluded": dict(out), "resolved": len(res), "resolved_within_60": sum(x <= 60 for x in days),
+S = {"as_of": str(ASOF), "rows": len(rows), "excluded": dict(out), "partial_withdrawals_kept": out_mixed, "resolved": len(res), "resolved_within_60": sum(x <= 60 for x in days),
      "resolved_within_63": sum(x <= 63 for x in days), "median_days": st.median(days),
      "over_1_year": sum(x > 365 for x in days), "over_3_years": sum(x > 3*365 for x in days), "longest_days": max(days),
      "corrections_not_found": [list(c) for c in corrections_not_found],
