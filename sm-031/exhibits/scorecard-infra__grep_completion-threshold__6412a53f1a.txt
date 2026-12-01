@@ -1,0 +1,19 @@
+# git grep at ossf/scorecard-infra 6412a53f1a233d8799970e7328ec1b8513fbe30d, 2026-11-25T01:33:02Z
+$ git grep -n -E "GetCompletionThreshold|completion-threshold|completionThreshold|IsCompleted\("
+cron/config/config.go:49:	completionThreshold     string = "SCORECARD_COMPLETION_THRESHOLD"
+cron/config/config.go:89:	CompletionThreshold     float32                      `yaml:"completion-threshold"`
+cron/config/config.go:266:// GetCompletionThreshold returns fraction of shards to be populated before transferring cron job results.
+cron/config/config.go:267:func GetCompletionThreshold() (float64, error) {
+cron/config/config.go:268:	return getFloat64ConfigValue(completionThreshold, configYAML, "CompletionThreshold", "completion-threshold")
+cron/config/config.yaml:20:completion-threshold: 0.99
+cron/data/summary.go:41:func (s *ShardSummary) IsCompleted(completionThreshold float64) bool {
+cron/data/summary.go:43:	return s.shardsExpected > 0 && completedPercentage >= completionThreshold
+cron/data/summary.go:48:// indicates that a transfer should occur if IsCompleted() also returns true.
+cron/data/summary_test.go:27:func TestIsCompleted(t *testing.T) {
+cron/data/summary_test.go:65:			completed := shards.IsCompleted(testcase.completedThreshold)
+cron/internal/bq/main.go:32:	bucketURL, projectID, datasetName, tableName string, completionThreshold float64, webhookURL string,
+cron/internal/bq/main.go:36:		if shards.IsTransferred() || !shards.IsCompleted(completionThreshold) {
+cron/internal/bq/main.go:104:	completionThreshold, err := config.GetCompletionThreshold()
+cron/internal/bq/main.go:115:		bucketURL, projectID, datasetName, tableName, completionThreshold, webhookURL,
+cron/internal/emulator/config.yaml:20:completion-threshold: 0.99
+deploy/cron/config-aws.yaml:53:completion-threshold: 0.99

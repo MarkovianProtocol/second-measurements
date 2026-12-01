@@ -1,0 +1,149 @@
+# Copyright 2021 OpenSSF Scorecard Authors
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#      http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# One ServiceAccount per workload: EKS Pod Identity binds a single IAM role to
+# a ServiceAccount, so the four associations in deploy/cron/modules/cluster
+# cannot all hang off "default".
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: scorecard-batch-controller
+---
+
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: scorecard-batch-controller
+rules:
+  - apiGroups: ["apps", "extensions"]
+    resources: ["deployments"]
+    resourceNames: ["scorecard-batch-worker"]
+    verbs: ["get", "patch"]
+---
+
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: scorecard-batch-controller
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: scorecard-batch-controller
+subjects:
+  # Repointed off "default" with the ServiceAccount above: the rollout restart
+  # below runs in this CronJob's pod, so the grant has to follow the identity
+  # that pod actually runs as.
+  - kind: ServiceAccount
+    name: scorecard-batch-controller
+---
+
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: scorecard-batch-controller
+spec:
+  # At 02:00UTC on Monday.
+  schedule: "0 2 * * 1"
+  concurrencyPolicy: "Forbid"
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          restartPolicy: Never
+          serviceAccountName: scorecard-batch-controller
+          # Both containers here resolve to numeric non-root users in their
+          # image config -- 65532 for distroless:nonroot, 1001 for
+          # bitnami/kubectl -- so runAsNonRoot gives the kubelet a UID it can
+          # verify rather than a username it would refuse to start on.
+          securityContext:
+            runAsNonRoot: true
+            seccompProfile:
+              type: RuntimeDefault
+          # System pool: this bursts to one pod a week and wants 1Gi, so it has
+          # no business competing with the scanning workers for a node.
+          nodeSelector:
+            scorecard.dev/pool: system
+          containers:
+            - name: controller
+              image: ghcr.io/ossf/scorecard-batch-controller:main
+              args: [
+                "--config=/etc/scorecard/config.yaml",
+                "cron/internal/data/projects.csv",
+                "cron/internal/data/gitlab-projects.csv",
+              ]
+              imagePullPolicy: Always
+              securityContext:
+                allowPrivilegeEscalation: false
+                readOnlyRootFilesystem: true
+                capabilities:
+                  drop: [ALL]
+              env:
+                - name: GOMEMLIMIT
+                  value: "950MiB"
+                # Supplied at deploy time -- the queue URL embeds the AWS
+                # account ID. See this directory's README.
+                - name: SCORECARD_REQUEST_TOPIC_URL
+                  valueFrom:
+                    configMapKeyRef:
+                      name: scorecard-queue
+                      key: request-topic-url
+              resources:
+                limits:
+                  memory: 1Gi
+                requests:
+                  # Memory was already bounded; the CPU request was not, which
+                  # left the scheduler guessing for a pod that wants a whole
+                  # gigabyte. Sharding a project list is I/O-bound, so this is
+                  # a floor for scheduling rather than a throughput target.
+                  cpu: 200m
+                  memory: 1Gi
+              volumeMounts:
+                - name: config-volume
+                  mountPath: /etc/scorecard
+                  readOnly: true
+                - name: tmp
+                  mountPath: /tmp
+            - name: worker-update
+              image: bitnami/kubectl@sha256:44468c0f5b348e6dcf5e11feb6fdcc969c874bba2856150fe50eb1aacb3bdfee
+              command:
+                - "kubectl"
+                - "rollout"
+                - "restart"
+                - "deployment/scorecard-batch-worker"
+              securityContext:
+                allowPrivilegeEscalation: false
+                readOnlyRootFilesystem: true
+                capabilities:
+                  drop: [ALL]
+              env:
+                # kubectl writes its discovery cache under $HOME/.kube; with a
+                # read-only root that has to point somewhere writable or the
+                # rollout fails on a cache write rather than on anything real.
+                - name: HOME
+                  value: /tmp
+              resources:
+                requests:
+                  cpu: 50m
+                  memory: 64Mi
+                limits:
+                  memory: 128Mi
+              volumeMounts:
+                - name: tmp
+                  mountPath: /tmp
+          volumes:
+            - name: config-volume
+              configMap:
+                name: scorecard-config
+            - name: tmp
+              emptyDir: {}

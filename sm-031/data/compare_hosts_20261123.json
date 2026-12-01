@@ -1,0 +1,1102 @@
+[
+{
+"repo": "github.com/briandowns/jail",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/softprops/cargo-thanks",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/davidje13/websocket-express",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/tsndr/cloudflare-worker-router",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/drei01/node-twitter-rss",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/Hestabit/node-api-doc-generator",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/kzielonka/adyen_hpp_hmac_calculator",
+"securityscorecards.dev": [
+200,
+"2026-11-02"
+],
+"scorecard.dev": [
+200,
+"2026-11-02"
+]
+},
+{
+"repo": "github.com/mosendo/gasless.js",
+"securityscorecards.dev": [
+200,
+"2026-11-02"
+],
+"scorecard.dev": [
+200,
+"2026-11-02"
+]
+},
+{
+"repo": "github.com/lkarlon/test_task",
+"securityscorecards.dev": [
+200,
+"2026-11-02"
+],
+"scorecard.dev": [
+200,
+"2026-11-02"
+]
+},
+{
+"repo": "github.com/volkovasystems/x10cv",
+"securityscorecards.dev": [
+200,
+"2026-10-26"
+],
+"scorecard.dev": [
+200,
+"2026-10-26"
+]
+},
+{
+"repo": "github.com/scriptrock/dbus",
+"securityscorecards.dev": [
+200,
+"2026-05-11"
+],
+"scorecard.dev": [
+200,
+"2026-05-11"
+]
+},
+{
+"repo": "github.com/allanchau/node-eslint-config-allanchau",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/jakewarren/tldomains",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/imbcmdth/hls-fetcher",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/scrabsha/lisbeth",
+"securityscorecards.dev": [
+200,
+"2026-11-02"
+],
+"scorecard.dev": [
+200,
+"2026-11-02"
+]
+},
+{
+"repo": "github.com/alin23/babel-plugin-reduxsauce-reducer",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/Dorumin/assertmin",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/kuyoonjo/cReady",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/philloooo/pyttest",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/WezomAgency/wezom-standard-tabs",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/wttw/pgcopy2insert",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/adamfisk/littleshoot-p2p",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/editdata/app.editdata.org",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/drondev/dron-abp-ng2-module",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/rvflash/awql-parser",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/umbocv/enmime",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/Player363/babel-plugin-jsx-directive",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/hile/stellator",
+"securityscorecards.dev": [
+200,
+"2026-03-23"
+],
+"scorecard.dev": [
+200,
+"2026-03-23"
+]
+},
+{
+"repo": "github.com/redhatinsights/insights-results-types",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/constantince/generator-hcb-create-activity",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/samuelweckstrom/react-css-marquee",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/laggingreflex/remove-extra-modules",
+"securityscorecards.dev": [
+200,
+"2026-10-26"
+],
+"scorecard.dev": [
+200,
+"2026-10-26"
+]
+},
+{
+"repo": "github.com/kentcdodds/react-performance",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/prestodb/presto-go-client",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/developit/progress-spinner",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/TomokiMiyauci/equal",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/trollfist20/zippyshare-downloader",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/youzan/fast-uglifyjs-plugin",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/bryanfree66/golang-ms",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/doronnahum/feathers-mongoose-casl",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/willmendesneto/ngx-page-click",
+"securityscorecards.dev": [
+200,
+"2026-11-09"
+],
+"scorecard.dev": [
+200,
+"2026-11-09"
+]
+},
+{
+"repo": "github.com/webcodesk/install-webcodesk",
+"securityscorecards.dev": [
+200,
+"2026-11-02"
+],
+"scorecard.dev": [
+200,
+"2026-11-02"
+]
+},
+{
+"repo": "github.com/danka74/SnomedCTParser",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/maple-leaf/vue-dS",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/GoogleCloudPlatform/wordpress-plugins",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/hdnpt/geartrack",
+"securityscorecards.dev": [
+200,
+"2026-10-19"
+],
+"scorecard.dev": [
+200,
+"2026-10-19"
+]
+},
+{
+"repo": "github.com/aspectron/flow-grpc-web",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/SoyounChoi/test",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/leoflalv/school-management",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/zshipko/llama",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/kunder-lab/com.borismus.webintent",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/michsindlinger/michaelsindlinger-microfrontend-demo-app",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/eerimoq/asn1tools",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/SusonJohn/redis-ssh2",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/jagcesar/pushme-gem",
+"securityscorecards.dev": [
+200,
+"2026-11-09"
+],
+"scorecard.dev": [
+200,
+"2026-11-09"
+]
+},
+{
+"repo": "github.com/zvs001/js-is-iframe",
+"securityscorecards.dev": [
+200,
+"2026-10-19"
+],
+"scorecard.dev": [
+200,
+"2026-10-19"
+]
+},
+{
+"repo": "github.com/vvanholl/smsgateway-gammu",
+"securityscorecards.dev": [
+200,
+"2025-11-10"
+],
+"scorecard.dev": [
+200,
+"2025-11-10"
+]
+},
+{
+"repo": "github.com/mjeanroy/rollup-plugin-license",
+"securityscorecards.dev": [
+200,
+"2026-11-02"
+],
+"scorecard.dev": [
+200,
+"2026-11-02"
+]
+},
+{
+"repo": "github.com/alexisfcote/offline_slides",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/Relrin/sanic-pw",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/dmotz/statmap",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/zakariaharti/realert",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/openshift/assisted-installer-agent",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/SchoofsKelvin/vscode-sshfs",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/vidiun/pakhshkit-js-ima",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/restpose/restpose-py",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/takezoe/blocking-slick",
+"securityscorecards.dev": [
+200,
+"2026-10-26"
+],
+"scorecard.dev": [
+200,
+"2026-10-26"
+]
+},
+{
+"repo": "github.com/tgreyuk/json-schemify",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/discursive-image/dic",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/Henning-K/cargo-authors",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/kolbma/node-n4v-app-error",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/Cristian006/frameless-titlebar",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/SubstraFoundation/substra-tools",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/fracpete/minify-meka",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/reportfy/tester",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/AhmedIbrahim336/FileDB",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/h-enk/bench-cli",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/ambar/es-jest",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/simologos/bs-create-web-doc",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/dictybase/go-grpc-http-generator",
+"securityscorecards.dev": [
+200,
+"2026-05-11"
+],
+"scorecard.dev": [
+200,
+"2026-05-11"
+]
+},
+{
+"repo": "github.com/tormath1/sectl",
+"securityscorecards.dev": [
+200,
+"2026-11-09"
+],
+"scorecard.dev": [
+200,
+"2026-11-09"
+]
+},
+{
+"repo": "github.com/gotomicro/ekit",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/mmdevries/eiows",
+"securityscorecards.dev": [
+200,
+"2026-10-26"
+],
+"scorecard.dev": [
+200,
+"2026-10-26"
+]
+},
+{
+"repo": "github.com/wearefractal/benji",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/OpenZeppelin/zeppelin-solidity",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/rachit6/code-wars",
+"securityscorecards.dev": [
+200,
+"2022-11-28"
+],
+"scorecard.dev": [
+200,
+"2022-11-28"
+]
+},
+{
+"repo": "github.com/cagey-framework/cagey-logger",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/hwaly/handlebars-webpack-plugin",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/a675740900/VictopFrontCrossOver",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/gofx8za7e898cabc/myproject",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/sanity-io/block-content-to-react",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/Unibeautify/beautifier-eslint",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/zdychacek/astw",
+"securityscorecards.dev": [
+200,
+"2026-10-19"
+],
+"scorecard.dev": [
+200,
+"2026-10-19"
+]
+},
+{
+"repo": "github.com/LaasriNadia/radiuswizard",
+"securityscorecards.dev": [
+200,
+"2026-11-23"
+],
+"scorecard.dev": [
+200,
+"2026-11-23"
+]
+},
+{
+"repo": "github.com/tonyd256/irc-sender",
+"securityscorecards.dev": [
+200,
+"2026-11-02"
+],
+"scorecard.dev": [
+200,
+"2026-11-02"
+]
+},
+{
+"repo": "github.com/jasontconnell/logger",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/mshogin/trading",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/dccuchile/wefe",
+"securityscorecards.dev": [
+200,
+"2026-11-16"
+],
+"scorecard.dev": [
+200,
+"2026-11-16"
+]
+},
+{
+"repo": "github.com/senavs/aprenda-go",
+"securityscorecards.dev": [
+404,
+null
+],
+"scorecard.dev": [
+404,
+null
+]
+},
+{
+"repo": "github.com/maxwellium/b-c-routeparams-from-url",
+"securityscorecards.dev": [
+200,
+"2026-10-19"
+],
+"scorecard.dev": [
+200,
+"2026-10-19"
+]
+}
+]

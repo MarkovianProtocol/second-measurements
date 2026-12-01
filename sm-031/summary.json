@@ -1,0 +1,90 @@
+{
+ "inventory": 1310432,
+ "read": 1310432,
+ "latest": "2026-11-16",
+ "previous": "2026-11-09",
+ "all": {
+  "latest run": 659657,
+  "older": 61213,
+  "no result": 284480,
+  "2-4 weeks old": 154313,
+  "run before": 149371,
+  "Scorecard Action (timestamped)": 1380,
+  "name can't be requested": 18,
+  "n": 1310432
+ },
+ "by_dependents": {
+  "0 dependents": {
+   "latest run": 414136,
+   "older": 45035,
+   "no result": 199865,
+   "2-4 weeks old": 100363,
+   "run before": 97521,
+   "Scorecard Action (timestamped)": 379,
+   "n": 857299
+  },
+  "1-99": {
+   "latest run": 40934,
+   "no result": 14284,
+   "older": 2218,
+   "Scorecard Action (timestamped)": 113,
+   "2-4 weeks old": 9697,
+   "run before": 9239,
+   "n": 76485
+  },
+  "100-9,999": {
+   "no result": 1885,
+   "latest run": 11442,
+   "older": 286,
+   "Scorecard Action (timestamped)": 97,
+   "2-4 weeks old": 2645,
+   "run before": 2460,
+   "n": 18815
+  },
+  "10,000+": {
+   "latest run": 1797,
+   "2-4 weeks old": 441,
+   "run before": 462,
+   "Scorecard Action (timestamped)": 70,
+   "no result": 168,
+   "older": 42,
+   "n": 2980
+  },
+  "no dependents count": {
+   "latest run": 191348,
+   "older": 13632,
+   "no result": 68278,
+   "run before": 39689,
+   "2-4 weeks old": 41167,
+   "Scorecard Action (timestamped)": 721,
+   "name can't be requested": 18,
+   "n": 354853
+  }
+ },
+ "critical": {
+  "latest run": 25350,
+  "run before": 5213,
+  "no result": 3163,
+  "Scorecard Action (timestamped)": 427,
+  "older": 443,
+  "2-4 weeks old": 5404,
+  "n": 40000
+ },
+ "date_hist": {
+  "2026-11-16": 659657,
+  "2026-11-09": 149371,
+  "2026-11-02": 73300,
+  "2026-10-26": 42440,
+  "2026-10-19": 38573,
+  "2022-11-28": 4304,
+  "2026-10-05": 690,
+  "2025-08-25": 673,
+  "2026-08-24": 666,
+  "2026-09-28": 616,
+  "2025-09-01": 547,
+  "2022-09-05": 539,
+  "2022-09-12": 539,
+  "2022-10-10": 489,
+  "2026-10-12": 484
+ }
+}
