@@ -1,0 +1,24 @@
+{
+ "note": "Hand corrections the parser cannot make, each checked against the notice text (review gate pass 1, 17 Nov 2026).",
+ "add": [
+  {
+   "notice": "2020-16868",
+   "committee": "Pennsylvania",
+   "date": "2020-08-18",
+   "why": "DATES reads 'on Tuesday, 18, 2020' (month missing); published 4 Aug 2020 and filed 3 Aug, so the first Tuesday the 18th after publication, 18 Aug 2020"
+  },
+  {
+   "notice": "2024-02687",
+   "committee": "U.S. Virgin Islands",
+   "date": "2024-02-29",
+   "why": "date misspelled 'Febraury 29, 2024'"
+  },
+  {
+   "notice": "2023-09926",
+   "committee": "West Virginia",
+   "date": "2023-05-04",
+   "session": "Panel Briefing II, 2-4 p.m.",
+   "why": "a second meeting the same day as a 3 p.m. planning meeting already noticed in 2023-06965; the committee+date key would merge them"
+  }
+ ]
+}

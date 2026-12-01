@@ -1,0 +1,20 @@
+advisory-committee notices: 1655; text missing 0 []; no meeting date parsed 44
+follow-up notices (corrections/revisions/moves, not counted as first notice): 82; meetings dropped as cancelled: 45, as moved: 5 (from 51 cancelled and 5 moved-from dates named in follow-ups); meetings (committee + date): 1909
+
+ year  mtgs |  <15d     % | <15d no reason     % | <7d no reason | after mtg
+ 2020   338 |   135   40% |            114   34% |            28 |         7
+ 2021   277 |    73   26% |             62   22% |            15 |         2
+ 2022   343 |    90   26% |             69   20% |            11 |         1
+ 2023   314 |    94   30% |             56   18% |             5 |        10
+ 2024   248 |    62   25% |             46   19% |             9 |         5
+ 2025   218 |    49   22% |             32   15% |             1 |         2
+ 2026   171 |    50   29% |             49   29% |            15 |         1
+
+since GSA's 7-day rule (meetings from 2025-12-16): 175 meetings; under 15 days 52; under 15 with no reason 51; under 7 with no reason 15
+short, no reason, with a filing time: 428; already under 15 days when filed: 337
+short-notice meetings whose first notice mentions rescheduling: 1
+
+2020-2026: 1909 meetings; under 15 days, no reason: 428 = 428 first notices + 0 moved meetings
+  of the 428 first notices: exactly 14 days (one day short) 91; 7-13 days 253; 0-6 days 73; after the meeting 11
+  short notices that state a reason: 125
+per notice: 420 of 1477 first notices announce at least one meeting under 15 days with no reason
