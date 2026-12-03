@@ -6,7 +6,7 @@
    "name": "Brian Krebs",
    "venue": "KrebsOnSecurity",
    "cadence": "monthly, Patch Tuesday",
-   "next": "10 Nov",
+   "next": "8 Dec",
    "cycles": [
     {
      "date": "2026-10-27",
@@ -21,6 +21,20 @@
      "verdict": "holds",
      "verdict_note": "every count in the post",
      "note": "notes/msrc-patch-counts-2026-10-27.md"
+    },
+    {
+     "date": "2026-11-10",
+     "claim": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+     "quoted": false,
+     "claim_date": "10 Nov",
+     "source": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+     "theirs": "1,093",
+     "theirs_sub": "November fixes",
+     "ours": "1,093",
+     "ours_sub": "Microsoft CVEs on Patch Tuesday, from Microsoft's own update data",
+     "verdict": "holds",
+     "verdict_note": "every count but one: 48 of the 63 critical flaws are remote code execution, not nearly half",
+     "note": "notes/msrc-patch-counts-2026-11-10.md"
     }
    ]
   },
@@ -29,7 +43,7 @@
    "name": "Jerry Gamblin",
    "venue": "CVE.icu",
    "cadence": "monthly",
-   "next": "the December update",
+   "next": "the January update",
    "cycles": [
     {
      "date": "2026-10-30",
@@ -58,6 +72,20 @@
      "verdict": "holds",
      "verdict_note": "within one; October is the largest month on record",
      "note": "notes/cve-volume-2026-11-04.md"
+    },
+    {
+     "date": "2026-12-03",
+     "claim": "CVEs published in 2026 through 2 December",
+     "quoted": false,
+     "claim_date": "monthlyCVEStats, 2 Dec",
+     "source": "https://github.com/jgamblin/monthlyCVEStats",
+     "theirs": "107,744",
+     "theirs_sub": "year to date at 07:38 UTC 2 Dec, from NVD",
+     "ours": "107,745",
+     "ours_sub": "from NVD; 107,835 from the CVE List, a second source",
+     "verdict": "holds",
+     "verdict_note": "within one; November (17,225) is the largest month on record",
+     "note": "notes/cve-volume-2026-12-03.md"
     }
    ]
   },
@@ -104,6 +132,52 @@
      "verdict": "holds",
      "verdict_note": "the CVSS gap in the post holds too",
      "note": "notes/curl-cvss-2026-10-26.md"
+    }
+   ]
+  },
+  {
+   "id": "kobeissi",
+   "name": "The Kobeissi Letter",
+   "venue": "X (@KobeissiLetter)",
+   "cadence": "monthly, CPI release",
+   "next": "10 Dec",
+   "cycles": [
+    {
+     "date": "2026-11-12",
+     "claim": "Core CPI 3-month annualized +3.75%; supercore +5.45%",
+     "quoted": false,
+     "claim_date": "12 Nov",
+     "source": "https://x.com/KobeissiLetter",
+     "theirs": "3.75% / 5.45%",
+     "theirs_sub": "core / supercore, 3-month annualized, October",
+     "ours": "3.75% / 4.67%",
+     "ours_sub": "from BLS's seasonally adjusted indexes and weights",
+     "verdict": "differs",
+     "verdict_note": "core holds to the hundredth (3.75%); supercore from BLS’s published pieces is 4.67%, not 5.45%",
+     "note": "notes/kobeissi-cpi-2026-11-12.md"
+    }
+   ]
+  },
+  {
+   "id": "crfb",
+   "name": "Maya MacGuineas (CRFB)",
+   "venue": "Committee for a Responsible Federal Budget",
+   "cadence": "monthly, CBO review and Treasury statement",
+   "next": "8 Dec",
+   "cycles": [
+    {
+     "date": "2026-11-12",
+     "claim": "\"we have already borrowed $409 billion\"; debt $40T; interest exceeding defense",
+     "quoted": true,
+     "claim_date": "9 Nov",
+     "source": "https://www.crfb.org/press-releases/cbo-estimates-409-billion-deficit-first-month-fiscal-year-2027",
+     "theirs": "$409B",
+     "theirs_sub": "October deficit, CBO estimate",
+     "ours": "$404.1B",
+     "ours_sub": "Treasury's actual, Monthly Treasury Statement",
+     "verdict": "holds",
+     "verdict_note": "every number in the statement; debt vs GDP depends on the GDP measure",
+     "note": "notes/crfb-2026-11-12.md"
     }
    ]
   }
