@@ -1,5 +1,7 @@
 # Elon Musk's 2026 midterm money, from the FEC record: recompute, 9 Nov 2026
 
+Update, 4 Dec 2026: the post-general reports filed 3 December put Musk's federal total at $486.9 million through 23 November, so Reich's "more than $483 million" now holds. Recount: [musk-midterm-money-2026-12-04.md](musk-midterm-money-2026-12-04.md).
+
 This supports Robert Reich's Texas number and settles where the widely quoted totals come from. Musk's $168 million in the Texas Senate race holds, traced filing by filing: he gave the Senate Leadership Fund $75 million on 9 September and $83 million on 23 September. The fund passed exactly those amounts to a new super PAC called Texas PAC the next day each time, and Texas PAC spent it for Ken Paxton and against James Talarico. With $10 million to Lone Star Liberty PAC, that is $168 million. Paxton's own campaign raised $22.3 million.
 
 The totals: Musk's federal giving on the FEC record, 1 January 2025 to 14 October 2026, is $445.7 million. That is AP's and the Guardian's "at least $445 million". The New York Times' $474 million adds about $16 million of state money and $12 million we can't find in federal filings. Reich's "more than $483 million" is $37 million above everything filed so far.
