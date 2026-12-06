@@ -1,0 +1,7 @@
+1. 'a 45 percent increase in one year'
+   White House text: 44%. Table S-3, defense function 050 incl. mandatory: 1058.2 -> 1503.5 = +42.1%
+   Base discretionary only (S-2): 903 -> 1154 = +27.8%; proposed new mandatory 2027: 350
+2. 'grew by more than 48 percent over the first 25 years of this century, when adjusted for inflation'
+   BEA national defense consumption + investment, $B: 2000 392.6, 2025 1124.9 (nominal x2.866)
+   real, defense price index: +52.7%; real, GDP deflator: +61.7%
+3. 'today's $40.7 trillion' (1 Dec): Debt to the Penny 1 Dec $40.850T; range 24 Nov-3 Dec $40.771T-$40.906T
