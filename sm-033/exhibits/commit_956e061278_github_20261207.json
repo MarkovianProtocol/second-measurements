@@ -1,0 +1,129 @@
+{
+  "sha": "956e061278b4c024449f1318c889f64bcfed5ac3",
+  "node_id": "C_kwDOByyPPdoAKDk1NmUwNjEyNzhiNGMwMjQ0NDlmMTMxOGM4ODlmNjRiY2ZlZDVhYzM",
+  "commit": {
+    "author": {
+      "name": "Alex Gough",
+      "email": "ajgo@chromium.org",
+      "date": "2026-09-03T15:47:43Z"
+    },
+    "committer": {
+      "name": "Chromium LUCI CQ",
+      "email": "chromium-scoped@luci-project-accounts.iam.gserviceaccount.com",
+      "date": "2026-09-03T15:47:43Z"
+    },
+    "message": "Update docs about faster disclosure of security issues\n\nBug: b:545725831\nChange-Id: I2080602d363007235b71c09d01c2ee880a52c705\nReviewed-on: https://chromium-review.googlesource.com/c/chromium/src/+/8342173\nCommit-Queue: Alex Gough <ajgo@chromium.org>\nReviewed-by: Elly <ellyjones@chromium.org>\nAuto-Submit: Alex Gough <ajgo@chromium.org>\nCr-Commit-Position: refs/heads/main@{#1691634}",
+    "tree": {
+      "sha": "eab3025978fd8080c8a7c347f72aff20af6130ea",
+      "url": "https://api.github.com/repos/chromium/chromium/git/trees/eab3025978fd8080c8a7c347f72aff20af6130ea"
+    },
+    "url": "https://api.github.com/repos/chromium/chromium/git/commits/956e061278b4c024449f1318c889f64bcfed5ac3",
+    "comment_count": 0,
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "url": "https://api.github.com/repos/chromium/chromium/commits/956e061278b4c024449f1318c889f64bcfed5ac3",
+  "html_url": "https://github.com/chromium/chromium/commit/956e061278b4c024449f1318c889f64bcfed5ac3",
+  "comments_url": "https://api.github.com/repos/chromium/chromium/commits/956e061278b4c024449f1318c889f64bcfed5ac3/comments",
+  "author": {
+    "login": "quidity",
+    "id": 778168,
+    "node_id": "MDQ6VXNlcjc3ODE2OA==",
+    "avatar_url": "https://avatars.githubusercontent.com/u/778168?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/quidity",
+    "html_url": "https://github.com/quidity",
+    "followers_url": "https://api.github.com/users/quidity/followers",
+    "following_url": "https://api.github.com/users/quidity/following{/other_user}",
+    "gists_url": "https://api.github.com/users/quidity/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/quidity/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/quidity/subscriptions",
+    "organizations_url": "https://api.github.com/users/quidity/orgs",
+    "repos_url": "https://api.github.com/users/quidity/repos",
+    "events_url": "https://api.github.com/users/quidity/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/quidity/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": null,
+  "parents": [
+    {
+      "sha": "e40ce4a0e76f7455a5380595d878d2225073959a",
+      "url": "https://api.github.com/repos/chromium/chromium/commits/e40ce4a0e76f7455a5380595d878d2225073959a",
+      "html_url": "https://github.com/chromium/chromium/commit/e40ce4a0e76f7455a5380595d878d2225073959a"
+    }
+  ],
+  "stats": {
+    "total": 19,
+    "additions": 10,
+    "deletions": 9
+  },
+  "files": [
+    {
+      "sha": "760266261fee3c11841de8477e393b5bd1868826",
+      "filename": "docs/security/ai-generated-security-bugs-faq.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/chromium/chromium/blob/956e061278b4c024449f1318c889f64bcfed5ac3/docs%2Fsecurity%2Fai-generated-security-bugs-faq.md",
+      "raw_url": "https://github.com/chromium/chromium/raw/956e061278b4c024449f1318c889f64bcfed5ac3/docs%2Fsecurity%2Fai-generated-security-bugs-faq.md",
+      "contents_url": "https://api.github.com/repos/chromium/chromium/contents/docs%2Fsecurity%2Fai-generated-security-bugs-faq.md?ref=956e061278b4c024449f1318c889f64bcfed5ac3",
+      "patch": "@@ -104,7 +104,7 @@ can't patch around the vulnerability as a temporary fix, mark the bug with the\n ## Do AI-generated security bugs have special requirements around being made public?\n \n No, we should treat these in the same way and with the same care as\n-human-reported vulnerabilities. They will be made public 14 weeks after being\n+human-reported vulnerabilities. They will be made public 30 days after being\n fixed. It is OK to make a bug public if it's determined that it's not a\n vulnerability (i.e., the report describes a functional bug instead).\n "
+    },
+    {
+      "sha": "e3cae0a92561a9590c6c5fef9e096c8e8ed6f2d3",
+      "filename": "docs/security/faq.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/chromium/chromium/blob/956e061278b4c024449f1318c889f64bcfed5ac3/docs%2Fsecurity%2Ffaq.md",
+      "raw_url": "https://github.com/chromium/chromium/raw/956e061278b4c024449f1318c889f64bcfed5ac3/docs%2Fsecurity%2Ffaq.md",
+      "contents_url": "https://api.github.com/repos/chromium/chromium/contents/docs%2Fsecurity%2Ffaq.md?ref=956e061278b4c024449f1318c889f64bcfed5ac3",
+      "patch": "@@ -35,7 +35,7 @@ affect products besides Chromium, and we don’t want to put users of those\n products unnecessarily at risk by opening the bug before fixes for the other\n affected products have shipped.\n \n-Therefore, we make all security bugs public within approximately 14 weeks of the\n+Therefore, we make all security bugs public within approximately 30 days of the\n fix landing in the Chromium repository. The exception to this is in the event of\n the bug reporter or some other responsible party explicitly requesting anonymity\n or protection against disclosing other particularly sensitive data included in"
+    },
+    {
+      "sha": "374e80fbb5c13b2cc26a7d12d90ed601bd9afe7d",
+      "filename": "docs/security/life-of-a-security-issue.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/chromium/chromium/blob/956e061278b4c024449f1318c889f64bcfed5ac3/docs%2Fsecurity%2Flife-of-a-security-issue.md",
+      "raw_url": "https://github.com/chromium/chromium/raw/956e061278b4c024449f1318c889f64bcfed5ac3/docs%2Fsecurity%2Flife-of-a-security-issue.md",
+      "contents_url": "https://api.github.com/repos/chromium/chromium/contents/docs%2Fsecurity%2Flife-of-a-security-issue.md?ref=956e061278b4c024449f1318c889f64bcfed5ac3",
+      "patch": "@@ -176,7 +176,7 @@ acknowledging the reporter as requested (if they have consented to such).\n \n ## 12. Publicly disclose\n \n-Except in rare circumstances where the bug report has been embargoed, 14 weeks\n+Except in rare circumstances where the bug report has been embargoed, 30 days\n after the issue is marked *Fixed*, security automation opens the bug for public\n disclosure. At that time, the reporter can consider their obligations under\n coordinated disclosure to be fulfilled."
+    },
+    {
+      "sha": "0f0aad40aa1b0dcd89faa9de0ea58400355141e9",
+      "filename": "docs/security/security-labels.md",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 5,
+      "changes": 11,
+      "blob_url": "https://github.com/chromium/chromium/blob/956e061278b4c024449f1318c889f64bcfed5ac3/docs%2Fsecurity%2Fsecurity-labels.md",
+      "raw_url": "https://github.com/chromium/chromium/raw/956e061278b4c024449f1318c889f64bcfed5ac3/docs%2Fsecurity%2Fsecurity-labels.md",
+      "contents_url": "https://api.github.com/repos/chromium/chromium/contents/docs%2Fsecurity%2Fsecurity-labels.md?ref=956e061278b4c024449f1318c889f64bcfed5ac3",
+      "patch": "@@ -260,10 +260,11 @@ be used.\n Remove **security@chromium.org, **security-notify@chromium.org** and\n **security-notify@webrtc.org** from **Collaborator Groups** and Update **Issue\n Access level to Default Visibility** for security bugs that have been closed\n-(Fixed, Verified, Duplicate, WontFix,Invalid) more than 14 weeks ago, making\n-them publicly accessible. The idea here is that by 14 weeks, important security\n-fixes will have shipped in a Stable channel update and allowing users time to\n-update.\n+(Fixed, Verified, Duplicate) more than 30 days ago, making them publicly\n+accessible. The idea here is that by 30 days, important security fixes will have\n+shipped in a Stable channel update and allowing users time to update. Issues we\n+do not accept (WontFix,Invalid) will be made public after 14 weeks to allow time\n+for resubmission.\n \n ### Set **security-notify@chromium.org as Collaborator** On Fixed Bugs\n \n@@ -344,7 +345,7 @@ and verifies the security fixes being shipped in that Stable channel update and\n applies the appropriate **#-M121** tag in the **Release** field. Since the bug\n was externally reported, it will also be issued a CVE ID, and the **CVE** field\n is updated with the appropriate CVE for that issue: **2024-####**.\n-7. 14 weeks after the bug is marked **Fixed**, Blintz updates the **Visibility**\n+7. 30 days after the bug is marked **Fixed**, Blintz updates the **Visibility**\n from **Issue access level -- Limited Visibility** to **Default Visibility** and\n removes security-notify@chromium.org from Collaborators, making the issue\n publicly visible. There is one crucial exception -- Blintz will not update the"
+    },
+    {
+      "sha": "5a3b597895dbcd19d9f6fe6ed6000b72b805ee53",
+      "filename": "docs/security/vrp-faq.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/chromium/chromium/blob/956e061278b4c024449f1318c889f64bcfed5ac3/docs%2Fsecurity%2Fvrp-faq.md",
+      "raw_url": "https://github.com/chromium/chromium/raw/956e061278b4c024449f1318c889f64bcfed5ac3/docs%2Fsecurity%2Fvrp-faq.md",
+      "contents_url": "https://api.github.com/repos/chromium/chromium/contents/docs%2Fsecurity%2Fvrp-faq.md?ref=956e061278b4c024449f1318c889f64bcfed5ac3",
+      "patch": "@@ -421,7 +421,7 @@ security problem, and adding necessary pocs and traces as attachments.\n \n #### When will the bug I reported be publicly disclosed?\n \n-* Most security bugs are automatically opened for public access 14 weeks after\n+* Most security bugs are automatically opened for public access 30 days after\n   the bug is closed as Fixed, meaning the fix commit is landed on Chromium main.\n * Our automation removes the view restrictions, opening the report for public\n   visibility at that time."
+    }
+  ]
+}

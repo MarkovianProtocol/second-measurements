@@ -1,0 +1,973 @@
+[
+{
+"bug": "514072495",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-26T13:21:53.000-07:00",
+"sha": "4581e656cb",
+"title": "Update TabDialogManager web contents observation on discard"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "511808800",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-21T03:39:58.000-07:00",
+"sha": "fdb4fcf969",
+"title": "[iOS][ReaderMode] Default link forwarding to ReferrerPolicyStrictOriginWhenCrossOrigin"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "514015836",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-21T10:00:51.000-07:00",
+"sha": "b5bc8ec2d0",
+"title": "[ios] Account for port changes in GetVisibleWebViewOriginURL cache"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "513918431",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-21T21:54:26.000-07:00",
+"sha": "7917cdbcd5",
+"title": "Roll ANGLE from a82644efc269 to 9ce3268f4c4b (1 revision)"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "520002854",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-08-25",
+"commits": [
+{
+"date": "2026-09-28T18:49:17.000-07:00",
+"sha": "760f7be32d",
+"title": "media: Prevent DCHECK on MediaFoundationRendererExtension disconnect"
+},
+{
+"date": "2026-07-06T17:02:04.000-07:00",
+"sha": "9a158bed51",
+"title": "media: Fix AudibilityBypassTracker authorization spoofing vulnerability"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "514038302",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-08-25",
+"commits": [
+{
+"date": "2026-07-13T06:16:29.000-07:00",
+"sha": "c3968d605c",
+"title": "[Autofill] Hide popup in RenderFrameHostStateChanged()"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "500484520",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-08-25",
+"commits": [
+{
+"date": "2026-07-13T09:57:17.000-07:00",
+"sha": "ee79c0611f",
+"title": "Prevent macOS WebBluetooth GATT identifiers from leaking heap pointers"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "501810874",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-14T18:36:55.000-07:00",
+"sha": "a48f5f1f76",
+"title": "[FSA] Revoke descendant grants in NotifyEntryRemoved"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "497604407",
+"severity": "Medium",
+"reporter": "Google",
+"first_post": "2026-06-02",
+"commits": [
+{
+"date": "2026-04-15T14:24:42.000-07:00",
+"sha": "0906aba512",
+"title": "glic: check tab profile before returning data"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "501708647",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-19T01:50:09.000-07:00",
+"sha": "08456f5083",
+"title": "Ignore grouped affiliations for proactive password recovery."
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "517540292",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-08-25",
+"commits": [
+{
+"date": "2026-07-17T09:09:47.000-07:00",
+"sha": "fe69272845",
+"title": "Use browser-side origin for checks in ShouldLoadWithStorageAccess()."
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "514020982",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-06-01T10:56:39.000-07:00",
+"sha": "83acaeae80",
+"title": "Ignore unframed display override in install job when the flag is disabled"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "517383492",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-07-29",
+"commits": [
+{
+"date": "2026-06-03T06:33:08.000-07:00",
+"sha": "7071428f83",
+"title": "Block WebSocket and WebTransport connections in MHTML documents"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "495783187",
+"severity": "Medium",
+"reporter": "Google",
+"first_post": "2026-05-05",
+"commits": [
+{
+"date": "2026-03-27T06:30:24.000-07:00",
+"sha": "6fa3337536",
+"title": "[CodeCache] Disable the code cache for PDF and sandboxed iframes"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "513714124",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-07-29",
+"commits": [
+{
+"date": "2026-06-01T18:35:17.000-07:00",
+"sha": "b23c7e608f",
+"title": "net: Fix potential teardown crash in HostResolverManager"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "532933816",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-09-08",
+"commits": [
+{
+"date": "2026-08-05T15:35:33.000-07:00",
+"sha": "0e84db2359",
+"title": "Re-check clipboard sequence number before reading OS clipboard"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "513714849",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-09-22",
+"commits": [
+{
+"date": "2026-08-26T08:07:22.000-07:00",
+"sha": "7ad22ffdfb",
+"title": "Fix potential integer overflow in FieldTrialList::GetParamsFromSharedMemory"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "513465245",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-21T19:52:09.000-07:00",
+"sha": "619f5c7946",
+"title": "client_cert_matcher: fix break from nested loop"
+},
+{
+"date": "2026-05-21T13:01:00.000-07:00",
+"sha": "e138433e88",
+"title": "ExtractIssuerAndSubjectFromDERCert: set out param only on success"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "513864014",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-07-29",
+"commits": [
+{
+"date": "2026-06-11T07:46:59.000-07:00",
+"sha": "974eeae802",
+"title": "Roll DevTools Frontend from e685ee2386e2 to 1aeb989758b3 (3 revisions)"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "513762372",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-07-29",
+"commits": [
+{
+"date": "2026-06-15T12:01:20.000-07:00",
+"sha": "92a7afe698",
+"title": "Invalidate paste event when clipboard content changes"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "518812295",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-07-29",
+"commits": [
+{
+"date": "2026-06-10T06:59:23.000-07:00",
+"sha": "fe8d5b3cdc",
+"title": "[Autofill] Remove render_frame() checks in PasswordGenerationAgent"
+},
+{
+"date": "2026-06-08T07:05:59.000-07:00",
+"sha": "c21c318be3",
+"title": "[Passwords] Prevent crashes on detached frame in the GenerationAgent"
+},
+{
+"date": "2026-06-10T07:10:48.000-07:00",
+"sha": "cb6bb05a7a",
+"title": "[Autofill] Fix reentrancy in PasswordGenerationAgent"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "520389619",
+"severity": "Medium",
+"reporter": "Google",
+"first_post": "2026-09-08",
+"commits": [
+{
+"date": "2026-10-13T22:43:47.000-07:00",
+"sha": "8fcb5e9da1",
+"title": "enterprise_auth: Remove kCloudApAuthDataQueueing"
+},
+{
+"date": "2026-10-14T01:10:42.000-07:00",
+"sha": "60c04f4a8e",
+"title": "enterprise_auth: Clean up headers and tests in CloudApProviderWin"
+},
+{
+"date": "2026-07-28T22:40:25.000-07:00",
+"sha": "5ecc573cd0",
+"title": "Improve CloudApProviderWin to manage requests in a queue"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "523750306",
+"severity": "Medium",
+"reporter": "Google",
+"first_post": "2026-10-06",
+"commits": [
+{
+"date": "2026-09-15T14:42:09.000-07:00",
+"sha": "d58cbd80f4",
+"title": "[contextual_tasks] Drop renderer-supplied URL from PageHandler::OpenUrl"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "513122002",
+"severity": "Low",
+"reporter": "Project Fortify",
+"first_post": "2026-10-06",
+"commits": [
+{
+"date": "2026-09-01T06:35:55.000-07:00",
+"sha": "384629dd89",
+"title": "Clear selection state on PrimaryPageChanged"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "522280805",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-07-29",
+"commits": [
+{
+"date": "2026-06-25T14:04:21.000-07:00",
+"sha": "3691a4c775",
+"title": "Enforce Permissions-Policy for SODA in the browser process"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "517926950",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-09-08",
+"commits": [
+{
+"date": "2026-07-30T10:14:52.000-07:00",
+"sha": "8b011e55ac",
+"title": "[mac] UDIF: handle zlib/bzip2 chunks larger than uInt"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "513484193",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-20T18:21:12.000-07:00",
+"sha": "75d339759c",
+"title": "[PWA] Enforce custom icon hash validations during admin-installs if provided"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "532904047",
+"severity": "High",
+"reporter": "Google",
+"first_post": "2026-08-25",
+"commits": [
+{
+"date": "2026-08-18T16:21:41.000-07:00",
+"sha": "584ed97cc8",
+"title": "[HiC] Privacy protection for pseudo elements"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "518035396",
+"severity": "Medium",
+"reporter": "Google",
+"first_post": "2026-08-25",
+"commits": [
+{
+"date": "2026-07-10T16:29:04.000-07:00",
+"sha": "ec8e14090e",
+"title": "[IOv2] Hit test table parts and rows for occlusion"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "519988071",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-07-29",
+"commits": [
+{
+"date": "2026-06-25T05:36:33.000-07:00",
+"sha": "4ae79680fd",
+"title": "[agy][content] Block PDF NotificationService"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "513183855",
+"severity": "Medium",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-21T03:13:06.000-07:00",
+"sha": "e30c633e08",
+"title": "SiteSettings: Include separators when checking protocol prefixes"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "503617508",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-20T07:32:14.000-07:00",
+"sha": "e19bd0f485",
+"title": "PageInfo: Properly set initiator origin"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "513030698",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-18T12:48:35.000-07:00",
+"sha": "ef2211f692",
+"title": "Disable DOM.getFileInfo when file access not allowed."
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "501675996",
+"severity": "Medium",
+"reporter": "Google",
+"first_post": "2026-07-29",
+"commits": [
+{
+"date": "2026-06-25T09:01:12.000-07:00",
+"sha": "6c393f613a",
+"title": "[DOM] Skip in-use DOMNodeIds when the id counter wraps"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "511743480",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-14T08:58:32.000-07:00",
+"sha": "1c9475051b",
+"title": "[iOS] Prevent potential cross-origin timing oracle in PasskeyTabHelper"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "501606085",
+"severity": "Medium",
+"reporter": "Google",
+"first_post": "2026-06-02",
+"commits": [
+{
+"date": "2026-04-27T16:11:19.000-07:00",
+"sha": "3cfdad305e",
+"title": "[html-in-canvas] Do not paint cross-origin feImages"
+},
+{
+"date": "2026-04-24T14:15:14.000-07:00",
+"sha": "06a08a18aa",
+"title": "[html-in-canvas] Expand non-comp backdrop-filter chunk bounds"
+},
+{
+"date": "2026-04-24T17:27:13.000-07:00",
+"sha": "27dafe4c23",
+"title": "[html-in-canvas] Support backdrop-filter images"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "515438256",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-07-29",
+"commits": [
+{
+"date": "2026-06-09T08:17:40.000-07:00",
+"sha": "2d7f3c0fb0",
+"title": "[WebSocket/H3] Handle QUIC stream close during write"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "498850269",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-09-01",
+"commits": [
+{
+"date": "2026-08-12T18:01:36.000-07:00",
+"sha": "d377f5e4fb",
+"title": "Hardening WinHTTP Defaults by Explicitly setting WINHTTP_OPTION_AUTOLOGON_POLICY to WINHTTP_AUTOLOGON_SECURITY_LEVEL_HIGH"
+},
+{
+"date": "2026-06-18T10:17:08.000-07:00",
+"sha": "5a2545311a",
+"title": "GCPW: Add validation to picture URL"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "513376037",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [],
+"reverts_or_relands": []
+},
+{
+"bug": "553274076",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-10-06",
+"commits": [
+{
+"date": "2026-09-09T14:02:28.000-07:00",
+"sha": "7fc5516d7a",
+"title": "[WebUI Toolbar] Block renderer-originated file drops and reset stale drag state"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "497487462",
+"severity": "Medium",
+"reporter": "Google",
+"first_post": "2026-05-05",
+"commits": [
+{
+"date": "2026-04-03T17:47:23.000-07:00",
+"sha": "53245ff272",
+"title": "Prevent UAF by storing ImageModel rather than raw_ptr"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "532952073",
+"severity": "Medium",
+"reporter": "Google",
+"first_post": "2026-09-08",
+"commits": [
+{
+"date": "2026-07-30T13:52:47.000-07:00",
+"sha": "98b5e8f99f",
+"title": "[HiC] An origin-tainted filter should taint its subtree"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "513395384",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-09-08",
+"commits": [],
+"reverts_or_relands": []
+},
+{
+"bug": "361375787",
+"severity": "Low",
+"reporter": "Sven Dysthe (@svn-dys)",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-13T06:12:54.000-07:00",
+"sha": "b867f0ed3d",
+"title": "[sync] Reset observation in OnSyncConfirmationUIClosed"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "517684077",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-29T15:58:36.000-07:00",
+"sha": "d36b6780eb",
+"title": "Ensure ZSS page data does not mix BFCache pages"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "501747804",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-11T12:05:48.000-07:00",
+"sha": "f7b517d8c2",
+"title": "gamepad: Fix potential stack data leak in shared memory"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "553256068",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-10-06",
+"commits": [
+{
+"date": "2026-09-13T03:12:02.000-07:00",
+"sha": "286508da44",
+"title": "Prevent IWA deep-link bypass via extension chrome.history and UI"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "519458746",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-10-06",
+"commits": [
+{
+"date": "2026-09-16T02:12:47.000-07:00",
+"sha": "ea54f4b92b",
+"title": "Reland \"Reland \"Fix trailing dot normalization bypasses.\"\""
+},
+{
+"date": "2026-09-14T07:19:35.000-07:00",
+"sha": "c71bfcc01a",
+"title": "Revert \"Reland \"Fix trailing dot normalization bypasses.\"\""
+},
+{
+"date": "2026-09-11T04:22:37.000-07:00",
+"sha": "bd5707e4b5",
+"title": "Reland \"Fix trailing dot normalization bypasses.\""
+},
+{
+"date": "2026-09-10T04:04:28.000-07:00",
+"sha": "1a015be3b2",
+"title": "Revert \"Fix trailing dot normalization bypasses.\""
+},
+{
+"date": "2026-09-09T06:19:09.000-07:00",
+"sha": "5ee694c112",
+"title": "Fix trailing dot normalization bypasses."
+}
+],
+"reverts_or_relands": [
+{
+"date": "2026-09-16T02:12:47.000-07:00",
+"sha": "ea54f4b92b",
+"title": "Reland \"Reland \"Fix trailing dot normalization bypasses.\"\""
+},
+{
+"date": "2026-09-14T07:19:35.000-07:00",
+"sha": "c71bfcc01a",
+"title": "Revert \"Reland \"Fix trailing dot normalization bypasses.\"\""
+},
+{
+"date": "2026-09-11T04:22:37.000-07:00",
+"sha": "bd5707e4b5",
+"title": "Reland \"Fix trailing dot normalization bypasses.\""
+},
+{
+"date": "2026-09-10T04:04:28.000-07:00",
+"sha": "1a015be3b2",
+"title": "Revert \"Fix trailing dot normalization bypasses.\""
+}
+]
+},
+{
+"bug": "497277880",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-07-29",
+"commits": [
+{
+"date": "2026-06-22T13:01:44.000-07:00",
+"sha": "92b0be0992",
+"title": "devtools: Enforce allowlist in CastDevToolsManagerDelegate attach"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "478296121",
+"severity": "Medium",
+"reporter": "Ayato Shitomi",
+"first_post": "2026-03-10",
+"commits": [
+{
+"date": "2026-02-06T13:32:39.000-08:00",
+"sha": "2265687230",
+"title": "Restrict PDF re-downloads to safe schemes and preserve initiator"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "517718241",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-08-25",
+"commits": [
+{
+"date": "2026-07-13T13:28:21.000-07:00",
+"sha": "f48c7cde5c",
+"title": "Enable SelectWebViewUntrustedEventRemoval by default"
+},
+{
+"date": "2026-06-01T13:10:13.000-07:00",
+"sha": "1918c92684",
+"title": "Move <select> WebView untrusted click fix behind flag"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "513518289",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-10-06",
+"commits": [
+{
+"date": "2026-09-08T01:28:10.000-07:00",
+"sha": "344021ca38",
+"title": "OOR-CORS: Avoid CorsURLLoader restart on redirect"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "518249083",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-08-25",
+"commits": [
+{
+"date": "2026-07-30T04:39:12.000-07:00",
+"sha": "831a446cd4",
+"title": "Reland \"[macOS] Preserve untrusted launch status for direct launch URLs\""
+},
+{
+"date": "2026-07-29T15:28:19.000-07:00",
+"sha": "bfd1702519",
+"title": "Revert \"[macOS] Preserve untrusted launch status for direct launch URLs\""
+},
+{
+"date": "2026-07-29T15:01:04.000-07:00",
+"sha": "e964c0794f",
+"title": "[macOS] Preserve untrusted launch status for direct launch URLs"
+}
+],
+"reverts_or_relands": [
+{
+"date": "2026-07-30T04:39:12.000-07:00",
+"sha": "831a446cd4",
+"title": "Reland \"[macOS] Preserve untrusted launch status for direct launch URLs\""
+},
+{
+"date": "2026-07-29T15:28:19.000-07:00",
+"sha": "bfd1702519",
+"title": "Revert \"[macOS] Preserve untrusted launch status for direct launch URLs\""
+}
+]
+},
+{
+"bug": "497203958",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-09-08",
+"commits": [
+{
+"date": "2026-08-24T19:22:56.000-07:00",
+"sha": "a8597aa126",
+"title": "Revert \"Reject Windows reserved device names in Storage Service StrictRelativePath\""
+},
+{
+"date": "2026-09-29T10:50:49.000-07:00",
+"sha": "5993bcc590",
+"title": "Revert \"Reland \"Reject Windows reserved device names in Storage Service\"\""
+},
+{
+"date": "2026-08-10T21:59:21.000-07:00",
+"sha": "edcbb5b03c",
+"title": "Reject Windows reserved device names in Storage Service StrictRelativePath"
+},
+{
+"date": "2026-08-26T15:45:48.000-07:00",
+"sha": "27bb7c8fa5",
+"title": "Reland \"Reject Windows reserved device names in Storage Service\""
+}
+],
+"reverts_or_relands": [
+{
+"date": "2026-08-24T19:22:56.000-07:00",
+"sha": "a8597aa126",
+"title": "Revert \"Reject Windows reserved device names in Storage Service StrictRelativePath\""
+},
+{
+"date": "2026-09-29T10:50:49.000-07:00",
+"sha": "5993bcc590",
+"title": "Revert \"Reland \"Reject Windows reserved device names in Storage Service\"\""
+},
+{
+"date": "2026-08-26T15:45:48.000-07:00",
+"sha": "27bb7c8fa5",
+"title": "Reland \"Reject Windows reserved device names in Storage Service\""
+}
+]
+},
+{
+"bug": "514039492",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-26T15:16:57.000-07:00",
+"sha": "a40a093991",
+"title": "WebXR: Setup DOM overlay fullscreen state only on session success"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "502363986",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-07T11:02:15.000-07:00",
+"sha": "b718cffa85",
+"title": "[RWS] Fix failure to clear rsaFor permissions"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "513735096",
+"severity": "Medium",
+"reporter": "Google",
+"first_post": "2026-06-30",
+"commits": [
+{
+"date": "2026-05-27T10:42:47.000-07:00",
+"sha": "781fa2325b",
+"title": "Block prerendering of disallowed sites in WebView"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "520506316",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-07-29",
+"commits": [
+{
+"date": "2026-06-16T22:07:30.000-07:00",
+"sha": "749a157453",
+"title": "Roll Skia from 5e976cb2f034 to f4bfdaade51e (3 revisions)"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "519455164",
+"severity": "Low",
+"reporter": "Google",
+"first_post": "2026-07-29",
+"commits": [
+{
+"date": "2026-06-12T13:03:19.000-07:00",
+"sha": "b2d2df8dfd",
+"title": "[Extensions] Fix ExtensionSettings bypass with multiple trailing dots"
+}
+],
+"reverts_or_relands": []
+},
+{
+"bug": "520781436",
+"severity": "Low",
+"reporter": "Michal Andryskowski, Imperial College London",
+"first_post": "2026-08-25",
+"commits": [
+{
+"date": "2026-06-30T19:40:57.000-07:00",
+"sha": "04b6fe5db4",
+"title": "Roll Dawn from 91b1d3ff310e to 2de4c5673a7e (5 revisions)"
+}
+],
+"reverts_or_relands": []
+}
+]
