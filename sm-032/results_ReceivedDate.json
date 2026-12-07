@@ -1,0 +1,101 @@
+{
+ "all": {
+  "entries": 3113,
+  "late": 416,
+  "late_pct": 13.4,
+  "mps_late": 196,
+  "mps": 464,
+  "median_days_over": 13
+ },
+ "cat 1.1": {
+  "entries": 1091,
+  "late": 108,
+  "late_pct": 9.9,
+  "mps_late": 40,
+  "mps": 122,
+  "median_days_over": 20
+ },
+ "cat 2": {
+  "entries": 759,
+  "late": 94,
+  "late_pct": 12.4,
+  "mps_late": 51,
+  "mps": 169,
+  "median_days_over": 14
+ },
+ "cat 3": {
+  "entries": 1228,
+  "late": 208,
+  "late_pct": 16.9,
+  "mps_late": 127,
+  "mps": 377,
+  "median_days_over": 11
+ },
+ "cat 5": {
+  "entries": 35,
+  "late": 6,
+  "late_pct": 17.1,
+  "mps_late": 6,
+  "mps": 29,
+  "median_days_over": 10
+ },
+ "single items over threshold (no aggregation)": {
+  "entries": 2710,
+  "late": 369,
+  "late_pct": 13.6,
+  "mps_late": 188,
+  "mps": 460,
+  "median_days_over": 12
+ },
+ "duplicates_dropped": 22,
+ "last_register": "2026-11-23",
+ "date_field": "ReceivedDate",
+ "clock": "start",
+ "source": "data/items.json",
+ "window_start": "2024-08-05",
+ "late_by_party": {
+  "null": 416
+ },
+ "top_members_late": [
+  [
+   "Charlie Maynard",
+   20
+  ],
+  [
+   "Sarah Gibson",
+   17
+  ],
+  [
+   "Nigel Farage",
+   16
+  ],
+  [
+   "Ayoub Khan",
+   13
+  ],
+  [
+   "Liz Saville Roberts",
+   10
+  ],
+  [
+   "Mrs Kemi Badenoch",
+   9
+  ],
+  [
+   "Monica Harding",
+   7
+  ],
+  [
+   "Sir James Cleverly",
+   7
+  ],
+  [
+   "Sam Carling",
+   7
+  ],
+  [
+   "Dame Chi Onwurah",
+   6
+  ]
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "over 28 days": {
+  "late": 353,
+  "mps": 180,
+  "annotated": 58,
+  "mps_3plus": 30,
+  "mps_3plus_none_annotated": 25,
+  "table": [
+   [
+    "Sarah Gibson",
+    17,
+    15,
+    386
+   ],
+   [
+    "Nigel Farage",
+    16,
+    15,
+    120
+   ],
+   [
+    "Ayoub Khan",
+    13,
+    13,
+    404
+   ],
+   [
+    "Mrs Kemi Badenoch",
+    9,
+    0,
+    496
+   ],
+   [
+    "Sam Carling",
+    7,
+    0,
+    52
+   ],
+   [
+    "Monica Harding",
+    6,
+    0,
+    15
+   ],
+   [
+    "Mike Reader",
+    6,
+    0,
+    34
+   ],
+   [
+    "Alison Hume",
+    6,
+    0,
+    14
+   ],
+   [
+    "Gregory Stafford",
+    6,
+    0,
+    57
+   ],
+   [
+    "Dame Chi Onwurah",
+    5,
+    2,
+    257
+   ],
+   [
+    "Tom Tugendhat",
+    5,
+    0,
+    73
+   ],
+   [
+    "Josh Simons",
+    5,
+    0,
+    32
+   ],
+   [
+    "Sir James Cleverly",
+    5,
+    0,
+    38
+   ],
+   [
+    "Liz Saville Roberts",
+    5,
+    5,
+    15
+   ],
+   [
+    "Yuan Yang",
+    4,
+    0,
+    10
+   ],
+   [
+    "Jake Richards",
+    4,
+    0,
+    8
+   ],
+   [
+    "Max Wilkinson",
+    4,
+    0,
+    201
+   ],
+   [
+    "Tony Vaughan",
+    4,
+    0,
+    21
+   ],
+   [
+    "Nick Timothy",
+    4,
+    0,
+    126
+   ],
+   [
+    "Dame Caroline Dinenage",
+    4,
+    0,
+    23
+   ],
+   [
+    "Rosie Wrighting",
+    4,
+    0,
+    31
+   ],
+   [
+    "Alex Sobel",
+    3,
+    0,
+    8
+   ],
+   [
+    "Rachel Taylor",
+    3,
+    0,
+    37
+   ],
+   [
+    "Dr Ellie Chowns",
+    3,
+    0,
+    38
+   ],
+   [
+    "Bobby Dean",
+    3,
+    0,
+    85
+   ],
+   [
+    "Aphra Brandreth",
+    3,
+    0,
+    6
+   ],
+   [
+    "Lee Anderson",
+    3,
+    0,
+    7
+   ],
+   [
+    "Pete Wishart",
+    3,
+    0,
+    42
+   ],
+   [
+    "Esther McVey",
+    3,
+    0,
+    23
+   ],
+   [
+    "Alex Burghart",
+    3,
+    0,
+    96
+   ]
+  ]
+ },
+ "more than 7 days past the deadline": {
+  "late": 215,
+  "mps": 126,
+  "annotated": 47,
+  "mps_3plus": 16,
+  "mps_3plus_none_annotated": 11,
+  "table": [
+   [
+    "Sarah Gibson",
+    16,
+    14,
+    386
+   ],
+   [
+    "Ayoub Khan",
+    13,
+    13,
+    404
+   ],
+   [
+    "Nigel Farage",
+    7,
+    7,
+    120
+   ],
+   [
+    "Gregory Stafford",
+    6,
+    0,
+    57
+   ],
+   [
+    "Mike Reader",
+    5,
+    0,
+    34
+   ],
+   [
+    "Liz Saville Roberts",
+    5,
+    5,
+    15
+   ],
+   [
+    "Max Wilkinson",
+    4,
+    0,
+    201
+   ],
+   [
+    "Yuan Yang",
+    3,
+    0,
+    10
+   ],
+   [
+    "Dame Chi Onwurah",
+    3,
+    2,
+    257
+   ],
+   [
+    "Bobby Dean",
+    3,
+    0,
+    85
+   ],
+   [
+    "Dame Caroline Dinenage",
+    3,
+    0,
+    23
+   ],
+   [
+    "Esther McVey",
+    3,
+    0,
+    23
+   ],
+   [
+    "Nick Timothy",
+    3,
+    0,
+    126
+   ],
+   [
+    "Josh Simons",
+    3,
+    0,
+    32
+   ],
+   [
+    "Sir James Cleverly",
+    3,
+    0,
+    38
+   ],
+   [
+    "Monica Harding",
+    3,
+    0,
+    15
+   ]
+  ]
+ },
+ "annotated_in_window": 81,
+ "annotated_not_in_late_set": [
+  [
+   11169,
+   "Jess Phillips",
+   "3",
+   "Lloyds Banking Group - \u00a3310.00",
+   "2024-05-20"
+  ],
+  [
+   11431,
+   "Sir Jeremy Wright",
+   "2",
+   "Nicola Bell - \u00a32,000.00",
+   null
+  ],
+  [
+   11432,
+   "Sir Jeremy Wright",
+   "2",
+   "Andrew Arkwright - \u00a32,000.00",
+   null
+  ],
+  [
+   11433,
+   "Sir Jeremy Wright",
+   "2",
+   "Arabella Arkwright - \u00a32,000.00",
+   null
+  ],
+  [
+   11434,
+   "Sir Jeremy Wright",
+   "2",
+   "Clive Stone - \u00a310,000.00",
+   null
+  ],
+  [
+   12107,
+   "Rachel Reeves",
+   "3",
+   "National Theatre - \u00a3265.69",
+   "2024-03-15"
+  ],
+  [
+   13486,
+   "Sarah Gibson",
+   "1.1",
+   "Payment received on 25 July 2024 - \u00a33,914.50",
+   "2024-07-25"
+  ],
+  [
+   13533,
+   "Tim Farron",
+   "2",
+   "Faith in Public Ltd - \u00a37,982.03",
+   "2025-09-29"
+  ],
+  [
+   13694,
+   "Ayoub Khan",
+   "1.1",
+   "Payment received on 26 July 2024 - \u00a31,573.00",
+   "2024-07-26"
+  ],
+  [
+   13701,
+   "Ayoub Khan",
+   "1.1",
+   "Payment received on 28 February 2024 - \u00a31,573.00",
+   "2024-02-28"
+  ],
+  [
+   13849,
+   "Liz Saville Roberts",
+   "2",
+   "Public and Commercial Services Union - \u00a35,670.00",
+   "2025-10-01"
+  ],
+  [
+   13850,
+   "Liz Saville Roberts",
+   "2",
+   "The Prison Officers Association - \u00a35,670.00",
+   "2025-10-01"
+  ],
+  [
+   13851,
+   "Liz Saville Roberts",
+   "2",
+   "The Police Federation - \u00a35,670.00",
+   "2025-10-01"
+  ],
+  [
+   13852,
+   "Liz Saville Roberts",
+   "2",
+   "NAPO - the Probation and Family Courts Union - \u00a35,",
+   "2025-10-01"
+  ],
+  [
+   13853,
+   "Liz Saville Roberts",
+   "2",
+   "University and College Union (UCU) - \u00a35,670.00",
+   "2025-10-01"
+  ],
+  [
+   14104,
+   "Stephen Morgan",
+   "2",
+   "Mr Abdul Sattar Shere-Mohammod (known as Shere M S",
+   null
+  ],
+  [
+   14105,
+   "Stephen Morgan",
+   "2",
+   "Mr Adbul Sattar Shere-Mohammod (known as Shere M S",
+   null
+  ],
+  [
+   14670,
+   "Tim Farron",
+   "2",
+   "Faith in Public Ltd - \u00a315,264.00",
+   "2026-03-01"
+  ],
+  [
+   15052,
+   "Tim Farron",
+   "2",
+   "Faith in Public Ltd - \u00a330,141.62",
+   "2026-04-01"
+  ],
+  [
+   15277,
+   "Tim Farron",
+   "2",
+   "Refugee, Asylum & Migration Policy Project (RAMP) ",
+   "2026-02-01"
+  ],
+  [
+   16861,
+   "Dr Simon Opher",
+   "2",
+   "Unison - \u00a33,000.00",
+   null
+  ],
+  [
+   16862,
+   "Dr Simon Opher",
+   "2",
+   "Unison - \u00a34,500.00",
+   null
+  ],
+  [
+   16863,
+   "Dr Simon Opher",
+   "2",
+   "Labour Together Limited - \u00a35,000.00",
+   null
+  ]
+ ]
+}

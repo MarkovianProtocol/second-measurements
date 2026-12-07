@@ -1,0 +1,5546 @@
+[
+{
+"id": 39,
+"name": "Sir John Whittingdale",
+"party": "Conservative",
+"house": 1,
+"start": "1992-04-09T00:00:00",
+"end": null,
+"constituency": "Maldon"
+},
+{
+"id": 40,
+"name": "Sir Bernard Jenkin",
+"party": "Conservative",
+"house": 1,
+"start": "1992-04-09T00:00:00",
+"end": null,
+"constituency": "Harwich and North Essex"
+},
+{
+"id": 54,
+"name": "Sir Julian Lewis",
+"party": "Conservative",
+"house": 1,
+"start": "1997-05-01T00:00:00",
+"end": null,
+"constituency": "New Forest East"
+},
+{
+"id": 55,
+"name": "Sir Desmond Swayne",
+"party": "Conservative",
+"house": 1,
+"start": "1997-05-01T00:00:00",
+"end": null,
+"constituency": "New Forest West"
+},
+{
+"id": 146,
+"name": "Barry Gardiner",
+"party": "Labour",
+"house": 1,
+"start": "1997-05-01T00:00:00",
+"end": null,
+"constituency": "Brent West"
+},
+{
+"id": 152,
+"name": "Sir Iain Duncan Smith",
+"party": "Conservative",
+"house": 1,
+"start": "1992-04-09T00:00:00",
+"end": null,
+"constituency": "Chingford and Woodford Green"
+},
+{
+"id": 163,
+"name": "Sir Stephen Timms",
+"party": "Labour",
+"house": 1,
+"start": "1994-06-09T00:00:00",
+"end": null,
+"constituency": "East Ham"
+},
+{
+"id": 165,
+"name": "Clive Efford",
+"party": "Labour",
+"house": 1,
+"start": "1997-05-01T00:00:00",
+"end": null,
+"constituency": "Eltham and Chislehurst"
+},
+{
+"id": 172,
+"name": "Ms Diane Abbott",
+"party": "Labour",
+"house": 1,
+"start": "1987-06-11T00:00:00",
+"end": null,
+"constituency": "Hackney North and Stoke Newington"
+},
+{
+"id": 177,
+"name": "Gareth Thomas",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "1997-05-01T00:00:00",
+"end": null,
+"constituency": "Harrow West"
+},
+{
+"id": 178,
+"name": "John McDonnell",
+"party": "Labour",
+"house": 1,
+"start": "1997-05-01T00:00:00",
+"end": null,
+"constituency": "Hayes and Harlington"
+},
+{
+"id": 185,
+"name": "Jeremy Corbyn",
+"party": "Your Party",
+"house": 1,
+"start": "1983-06-09T00:00:00",
+"end": null,
+"constituency": "Islington North"
+},
+{
+"id": 188,
+"name": "Ed Davey",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Kingston and Surbiton"
+},
+{
+"id": 193,
+"name": "Dame Siobhain McDonagh",
+"party": "Labour",
+"house": 1,
+"start": "1997-05-01T00:00:00",
+"end": null,
+"constituency": "Mitcham and Morden"
+},
+{
+"id": 206,
+"name": "Mr David Lammy",
+"party": "Labour",
+"house": 1,
+"start": "2000-06-22T00:00:00",
+"end": null,
+"constituency": "Tottenham"
+},
+{
+"id": 221,
+"name": "Dan Norris",
+"party": "Independent",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North East Somerset and Hanham"
+},
+{
+"id": 227,
+"name": "Andrew George",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "St Ives"
+},
+{
+"id": 242,
+"name": "Sir Christopher Chope",
+"party": "Conservative",
+"house": 1,
+"start": "1997-05-01T00:00:00",
+"end": null,
+"constituency": "Christchurch"
+},
+{
+"id": 249,
+"name": "Sir Geoffrey Clifton-Brown",
+"party": "Conservative",
+"house": 1,
+"start": "1992-04-09T00:00:00",
+"end": null,
+"constituency": "North Cotswolds"
+},
+{
+"id": 350,
+"name": "Sir John Hayes",
+"party": "Conservative",
+"house": 1,
+"start": "1997-05-01T00:00:00",
+"end": null,
+"constituency": "South Holland and The Deepings"
+},
+{
+"id": 373,
+"name": "David Davis",
+"party": "Conservative",
+"house": 1,
+"start": "2008-07-10T00:00:00",
+"end": null,
+"constituency": "Goole and Pocklington"
+},
+{
+"id": 394,
+"name": "Mr Clive Betts",
+"party": "Labour",
+"house": 1,
+"start": "1992-04-09T00:00:00",
+"end": null,
+"constituency": "Sheffield South East"
+},
+{
+"id": 400,
+"name": "John Healey",
+"party": "Labour",
+"house": 1,
+"start": "1997-05-01T00:00:00",
+"end": null,
+"constituency": "Rawmarsh and Conisbrough"
+},
+{
+"id": 410,
+"name": "Jon Trickett",
+"party": "Labour",
+"house": 1,
+"start": "1996-02-01T00:00:00",
+"end": null,
+"constituency": "Normanton and Hemsworth"
+},
+{
+"id": 413,
+"name": "Hilary Benn",
+"party": "Labour",
+"house": 1,
+"start": "1999-06-10T00:00:00",
+"end": null,
+"constituency": "Leeds South"
+},
+{
+"id": 420,
+"name": "Yvette Cooper",
+"party": "Labour",
+"house": 1,
+"start": "1997-05-01T00:00:00",
+"end": null,
+"constituency": "Pontefract, Castleford and Knottingley"
+},
+{
+"id": 429,
+"name": "Derek Twigg",
+"party": "Labour",
+"house": 1,
+"start": "1997-05-01T00:00:00",
+"end": null,
+"constituency": "Widnes and Halewood"
+},
+{
+"id": 467,
+"name": "Sir Lindsay Hoyle",
+"party": "Speaker",
+"house": 1,
+"start": "1997-05-01T00:00:00",
+"end": null,
+"constituency": "Chorley"
+},
+{
+"id": 473,
+"name": "Sir Mark Hendrick",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2000-11-23T00:00:00",
+"end": null,
+"constituency": "Preston"
+},
+{
+"id": 483,
+"name": "Maria Eagle",
+"party": "Labour",
+"house": 1,
+"start": "1997-05-01T00:00:00",
+"end": null,
+"constituency": "Liverpool Garston"
+},
+{
+"id": 632,
+"name": "Mr Douglas Alexander",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Lothian East"
+},
+{
+"id": 1171,
+"name": "Liam Byrne",
+"party": "Labour",
+"house": 1,
+"start": "2004-07-15T00:00:00",
+"end": null,
+"constituency": "Birmingham Hodge Hill and Solihull North"
+},
+{
+"id": 1211,
+"name": "Sir Andrew Mitchell",
+"party": "Conservative",
+"house": 1,
+"start": "2001-06-07T00:00:00",
+"end": null,
+"constituency": "Sutton Coldfield"
+},
+{
+"id": 1383,
+"name": "Sir Mark Tami",
+"party": "Labour",
+"house": 1,
+"start": "2001-06-07T00:00:00",
+"end": null,
+"constituency": "Alyn and Deeside"
+},
+{
+"id": 1409,
+"name": "Mr Gregory Campbell",
+"party": "Democratic Unionist Party",
+"house": 1,
+"start": "2001-06-07T00:00:00",
+"end": null,
+"constituency": "East Londonderry"
+},
+{
+"id": 1427,
+"name": "Andy Burnham",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2026-06-18T00:00:00",
+"end": null,
+"constituency": "Makerfield"
+},
+{
+"id": 1440,
+"name": "Pete Wishart",
+"party": "Scottish National Party",
+"house": 1,
+"start": "2001-06-07T00:00:00",
+"end": null,
+"constituency": "Perth and Kinross-shire"
+},
+{
+"id": 1442,
+"name": "Mr Alistair Carmichael",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2001-06-07T00:00:00",
+"end": null,
+"constituency": "Orkney and Shetland"
+},
+{
+"id": 1444,
+"name": "Mr Mark Francois",
+"party": "Conservative",
+"house": 1,
+"start": "2001-06-07T00:00:00",
+"end": null,
+"constituency": "Rayleigh and Wickford"
+},
+{
+"id": 1446,
+"name": "Chris Bryant",
+"party": "Labour",
+"house": 1,
+"start": "2001-06-07T00:00:00",
+"end": null,
+"constituency": "Rhondda and Ogmore"
+},
+{
+"id": 1447,
+"name": "Andrew Rosindell",
+"party": "Reform UK",
+"house": 1,
+"start": "2001-06-07T00:00:00",
+"end": null,
+"constituency": "Romford"
+},
+{
+"id": 1466,
+"name": "Dr Andrew Murrison",
+"party": "Conservative",
+"house": 1,
+"start": "2001-06-07T00:00:00",
+"end": null,
+"constituency": "South West Wiltshire"
+},
+{
+"id": 1482,
+"name": "Graham Stuart",
+"party": "Conservative",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "Beverley and Holderness"
+},
+{
+"id": 1489,
+"name": "Dawn Butler",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Brent East"
+},
+{
+"id": 1491,
+"name": "Kerry McCarthy",
+"party": "Labour",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "Bristol East"
+},
+{
+"id": 1506,
+"name": "Andrew Gwynne",
+"party": "Independent",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": "2026-01-23T00:00:00",
+"constituency": "Gorton and Denton"
+},
+{
+"id": 1508,
+"name": "Sir Geoffrey Cox",
+"party": "Conservative",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "Torridge and Tavistock"
+},
+{
+"id": 1510,
+"name": "Ed Miliband",
+"party": "Labour",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "Doncaster North"
+},
+{
+"id": 1512,
+"name": "David Mundell",
+"party": "Conservative",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "Dumfriesshire, Clydesdale and Tweeddale"
+},
+{
+"id": 1521,
+"name": "Mrs Sharon Hodgson",
+"party": "Labour",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "Washington and Gateshead South"
+},
+{
+"id": 1524,
+"name": "Dame Meg Hillier",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "Hackney South and Shoreditch"
+},
+{
+"id": 1536,
+"name": "Emily Thornberry",
+"party": "Labour",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "Islington South and Finsbury"
+},
+{
+"id": 1541,
+"name": "Dame Nia Griffith",
+"party": "Labour",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "Llanelli"
+},
+{
+"id": 1548,
+"name": "Jessica Morden",
+"party": "Labour",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "Newport East"
+},
+{
+"id": 1560,
+"name": "Sir Jeremy Wright",
+"party": "Conservative",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "Kenilworth and Southam"
+},
+{
+"id": 1572,
+"name": "Sir Jeremy Hunt",
+"party": "Conservative",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "Godalming and Ash"
+},
+{
+"id": 1576,
+"name": "Mark Pritchard",
+"party": "Conservative",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "The Wrekin"
+},
+{
+"id": 1579,
+"name": "Mary Creagh",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Coventry East"
+},
+{
+"id": 1587,
+"name": "Pat McFadden",
+"party": "Labour",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "Wolverhampton South East"
+},
+{
+"id": 1591,
+"name": "Tim Farron",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "Westmorland and Lonsdale"
+},
+{
+"id": 1593,
+"name": "Sammy Wilson",
+"party": "Democratic Unionist Party",
+"house": 1,
+"start": "2005-05-05T00:00:00",
+"end": null,
+"constituency": "East Antrim"
+},
+{
+"id": 3909,
+"name": "Pamela Nash",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Motherwell, Wishaw and Carluke"
+},
+{
+"id": 3912,
+"name": "Richard Fuller",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "North Bedfordshire"
+},
+{
+"id": 3914,
+"name": "Shabana Mahmood",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Birmingham Ladywood"
+},
+{
+"id": 3924,
+"name": "Yasmin Qureshi",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Bolton South and Walkden"
+},
+{
+"id": 3928,
+"name": "Nick Smith",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Blaenau Gwent and Rhymney"
+},
+{
+"id": 3935,
+"name": "Sir Mel Stride",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Central Devon"
+},
+{
+"id": 3948,
+"name": "Rebecca Harris",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Castle Point"
+},
+{
+"id": 3952,
+"name": "Mr Toby Perkins",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Chesterfield"
+},
+{
+"id": 3957,
+"name": "Martin Vickers",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Brigg and Immingham"
+},
+{
+"id": 3966,
+"name": "Ian Murray",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Edinburgh South"
+},
+{
+"id": 3969,
+"name": "Damian Hinds",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "East Hampshire"
+},
+{
+"id": 3973,
+"name": "Grahame Morris",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Easington"
+},
+{
+"id": 3991,
+"name": "Jesse Norman",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Hereford and South Herefordshire"
+},
+{
+"id": 3997,
+"name": "Sir Alec Shelbrooke",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Wetherby and Easingwold"
+},
+{
+"id": 4005,
+"name": "Bob Blackman",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Harrow East"
+},
+{
+"id": 4008,
+"name": "Dame Caroline Dinenage",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Gosport"
+},
+{
+"id": 4018,
+"name": "Helen Grant",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Maidstone and Malling"
+},
+{
+"id": 4020,
+"name": "George Freeman",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Mid Norfolk"
+},
+{
+"id": 4021,
+"name": "Chris Skidmore",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": "2024-01-08T00:00:00",
+"constituency": "Kingswood"
+},
+{
+"id": 4026,
+"name": "Liz Kendall",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Leicester West"
+},
+{
+"id": 4029,
+"name": "Lilian Greenwood",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Nottingham South"
+},
+{
+"id": 4030,
+"name": "Karl Turner",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Kingston upon Hull East"
+},
+{
+"id": 4031,
+"name": "Rachel Reeves",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Leeds West and Pudsey"
+},
+{
+"id": 4032,
+"name": "Stuart Andrew",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Daventry"
+},
+{
+"id": 4038,
+"name": "Heidi Alexander",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Swindon South"
+},
+{
+"id": 4040,
+"name": "Chris Evans",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Caerphilly"
+},
+{
+"id": 4046,
+"name": "Bridget Phillipson",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Houghton and Sunderland South"
+},
+{
+"id": 4048,
+"name": "Caroline Nokes",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Romsey and Southampton North"
+},
+{
+"id": 4051,
+"name": "John Glen",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Salisbury"
+},
+{
+"id": 4056,
+"name": "Sir Nicholas Dakin",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Scunthorpe"
+},
+{
+"id": 4061,
+"name": "Bill Esterson",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Sefton Central"
+},
+{
+"id": 4066,
+"name": "Priti Patel",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Witham"
+},
+{
+"id": 4074,
+"name": "Mark Garnier",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Wyre Forest"
+},
+{
+"id": 4076,
+"name": "Valerie Vaz",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Walsall and Bloxwich"
+},
+{
+"id": 4077,
+"name": "Emma Reynolds",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Wycombe"
+},
+{
+"id": 4082,
+"name": "Lisa Nandy",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Wigan"
+},
+{
+"id": 4083,
+"name": "Alison McGovern",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Birkenhead"
+},
+{
+"id": 4084,
+"name": "Esther McVey",
+"party": "Conservative",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Tatton"
+},
+{
+"id": 4088,
+"name": "Ms Stella Creasy",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Walthamstow"
+},
+{
+"id": 4089,
+"name": "Tessa Munt",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Wells and Mendip Hills"
+},
+{
+"id": 4095,
+"name": "Steve Barclay",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "North East Cambridgeshire"
+},
+{
+"id": 4107,
+"name": "Dame Harriett Baldwin",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "West Worcestershire"
+},
+{
+"id": 4108,
+"name": "Sir Gavin Williamson",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Stone, Great Wyrley and Penkridge"
+},
+{
+"id": 4110,
+"name": "Dame Karen Bradley",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Staffordshire Moorlands"
+},
+{
+"id": 4118,
+"name": "Sir Julian Smith",
+"party": "Conservative",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Skipton and Ripon"
+},
+{
+"id": 4119,
+"name": "Jonathan Reynolds",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Stalybridge and Hyde"
+},
+{
+"id": 4124,
+"name": "Dame Chi Onwurah",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Newcastle upon Tyne Central and West"
+},
+{
+"id": 4125,
+"name": "Catherine McKinnell",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Newcastle upon Tyne North"
+},
+{
+"id": 4126,
+"name": "Mary Glindon",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Newcastle upon Tyne East and Wallsend"
+},
+{
+"id": 4139,
+"name": "Ian Lavery",
+"party": "Labour",
+"house": 1,
+"start": "2010-05-06T00:00:00",
+"end": null,
+"constituency": "Blyth and Ashington"
+},
+{
+"id": 4212,
+"name": "Debbie Abrahams",
+"party": "Labour",
+"house": 1,
+"start": "2011-01-13T00:00:00",
+"end": null,
+"constituency": "Oldham East and Saddleworth"
+},
+{
+"id": 4243,
+"name": "Dan Jarvis",
+"party": "Labour",
+"house": 1,
+"start": "2011-03-03T00:00:00",
+"end": null,
+"constituency": "Barnsley North"
+},
+{
+"id": 4253,
+"name": "Seema Malhotra",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2011-12-15T00:00:00",
+"end": null,
+"constituency": "Feltham and Heston"
+},
+{
+"id": 4263,
+"name": "Lucy Powell",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2012-11-15T00:00:00",
+"end": null,
+"constituency": "Manchester Central"
+},
+{
+"id": 4264,
+"name": "Stephen Doughty",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2012-11-15T00:00:00",
+"end": null,
+"constituency": "Cardiff South and Penarth"
+},
+{
+"id": 4267,
+"name": "Sarah Champion",
+"party": "Labour",
+"house": 1,
+"start": "2012-11-29T00:00:00",
+"end": null,
+"constituency": "Rotherham"
+},
+{
+"id": 4268,
+"name": "Steve Reed",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2012-11-29T00:00:00",
+"end": null,
+"constituency": "Streatham and Croydon North"
+},
+{
+"id": 4269,
+"name": "Andy McDonald",
+"party": "Labour",
+"house": 1,
+"start": "2012-11-29T00:00:00",
+"end": null,
+"constituency": "Middlesbrough and Thornaby East"
+},
+{
+"id": 4277,
+"name": "Emma Lewell",
+"party": "Labour",
+"house": 1,
+"start": "2013-05-02T00:00:00",
+"end": null,
+"constituency": "South Shields"
+},
+{
+"id": 4320,
+"name": "Robert Jenrick",
+"party": "Reform UK",
+"house": 1,
+"start": "2014-06-05T00:00:00",
+"end": null,
+"constituency": "Newark"
+},
+{
+"id": 4356,
+"name": "Angela Rayner",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Ashton-under-Lyne"
+},
+{
+"id": 4358,
+"name": "Wendy Morton",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Aldridge-Brownhills"
+},
+{
+"id": 4359,
+"name": "Stephen Kinnock",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Aberafan Maesteg"
+},
+{
+"id": 4360,
+"name": "Gavin Robinson",
+"party": "Democratic Unionist Party",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Belfast East"
+},
+{
+"id": 4362,
+"name": "Edward Argar",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Melton and Syston"
+},
+{
+"id": 4366,
+"name": "Sir James Cleverly",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Braintree"
+},
+{
+"id": 4368,
+"name": "Neil Coyle",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Bermondsey and Old Southwark"
+},
+{
+"id": 4370,
+"name": "Jess Phillips",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Birmingham Yardley"
+},
+{
+"id": 4371,
+"name": "Brendan O'Hara",
+"party": "Scottish National Party",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Argyll, Bute and South Lochaber"
+},
+{
+"id": 4384,
+"name": "Mike Wood",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Kingswinford and South Staffordshire"
+},
+{
+"id": 4389,
+"name": "Ruth Cadbury",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Brentford and Isleworth"
+},
+{
+"id": 4394,
+"name": "Imran Hussain",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Bradford East"
+},
+{
+"id": 4396,
+"name": "Rebecca Long Bailey",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Salford"
+},
+{
+"id": 4399,
+"name": "Victoria Atkins",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Louth and Horncastle"
+},
+{
+"id": 4403,
+"name": "Chris Law",
+"party": "Scottish National Party",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Dundee Central"
+},
+{
+"id": 4407,
+"name": "Nigel Huddleston",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Droitwich and Evesham"
+},
+{
+"id": 4409,
+"name": "Naz Shah",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Bradford West"
+},
+{
+"id": 4418,
+"name": "Justin Madders",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Ellesmere Port and Bromborough"
+},
+{
+"id": 4425,
+"name": "Jo Stevens",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Cardiff East"
+},
+{
+"id": 4434,
+"name": "Stephen Gethins",
+"party": "Scottish National Party",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": "2026-05-14T00:00:00",
+"constituency": "Arbroath and Broughty Ferry"
+},
+{
+"id": 4436,
+"name": "Cat Smith",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Lancaster and Wyre"
+},
+{
+"id": 4439,
+"name": "Alberto Costa",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "South Leicestershire"
+},
+{
+"id": 4441,
+"name": "Sir Oliver Dowden",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Hertsmere"
+},
+{
+"id": 4444,
+"name": "Karin Smyth",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Bristol South"
+},
+{
+"id": 4449,
+"name": "Anna Turley",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Redcar"
+},
+{
+"id": 4456,
+"name": "Jeff Smith",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Manchester Withington"
+},
+{
+"id": 4460,
+"name": "Ms Nusrat Ghani",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Sussex Weald"
+},
+{
+"id": 4462,
+"name": "Tom Tugendhat",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Tonbridge"
+},
+{
+"id": 4464,
+"name": "Melanie Onn",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Great Grimsby and Cleethorpes"
+},
+{
+"id": 4471,
+"name": "Rachael Maskell",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "York Central"
+},
+{
+"id": 4473,
+"name": "Louise Haigh",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Sheffield Heeley"
+},
+{
+"id": 4474,
+"name": "Kevin Hollinrake",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Thirsk and Malton"
+},
+{
+"id": 4475,
+"name": "Suella Braverman",
+"party": "Reform UK",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Fareham and Waterlooville"
+},
+{
+"id": 4479,
+"name": "Nick Thomas-Symonds",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Torfaen"
+},
+{
+"id": 4480,
+"name": "Carolyn Harris",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Neath and Swansea East"
+},
+{
+"id": 4483,
+"name": "Rishi Sunak",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Richmond and Northallerton"
+},
+{
+"id": 4484,
+"name": "Alan Mak",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Havant"
+},
+{
+"id": 4491,
+"name": "Vicky Foxcroft",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Lewisham North"
+},
+{
+"id": 4493,
+"name": "Richard Burgon",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Leeds East"
+},
+{
+"id": 4494,
+"name": "Simon Hoare",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "North Dorset"
+},
+{
+"id": 4495,
+"name": "Kit Malthouse",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "North West Hampshire"
+},
+{
+"id": 4500,
+"name": "Clive Lewis",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Norwich South"
+},
+{
+"id": 4501,
+"name": "Gerald Jones",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Merthyr Tydfil and Aberdare"
+},
+{
+"id": 4503,
+"name": "Chris Philp",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Croydon South"
+},
+{
+"id": 4504,
+"name": "Wes Streeting",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Ilford North"
+},
+{
+"id": 4505,
+"name": "Peter Kyle",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Hove and Portslade"
+},
+{
+"id": 4510,
+"name": "Helen Hayes",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Dulwich and West Norwood"
+},
+{
+"id": 4511,
+"name": "Dr Rupa Huq",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Ealing Central and Acton"
+},
+{
+"id": 4513,
+"name": "Mims Davies",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "East Grinstead and Uckfield"
+},
+{
+"id": 4514,
+"name": "Sir Keir Starmer",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": "2026-09-01T00:00:00",
+"constituency": "Holborn and St Pancras"
+},
+{
+"id": 4515,
+"name": "Kate Osamor",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Edmonton and Winchmore Hill"
+},
+{
+"id": 4518,
+"name": "Tulip Siddiq",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Hampstead and Highgate"
+},
+{
+"id": 4519,
+"name": "James Cartlidge",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "South Suffolk"
+},
+{
+"id": 4520,
+"name": "Matthew Pennycook",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Greenwich and Woolwich"
+},
+{
+"id": 4521,
+"name": "Liz Saville Roberts",
+"party": "Plaid Cymru",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Dwyfor Meirionnydd"
+},
+{
+"id": 4523,
+"name": "Catherine West",
+"party": "Labour",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Hornsey and Friern Barnet"
+},
+{
+"id": 4527,
+"name": "Helen Whately",
+"party": "Conservative",
+"house": 1,
+"start": "2015-05-07T00:00:00",
+"end": null,
+"constituency": "Faversham and Mid Kent"
+},
+{
+"id": 4569,
+"name": "Jim McMahon",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2015-12-03T00:00:00",
+"end": null,
+"constituency": "Oldham West, Chadderton and Royton"
+},
+{
+"id": 4572,
+"name": "Chris Elmore",
+"party": "Labour",
+"house": 1,
+"start": "2016-05-05T00:00:00",
+"end": null,
+"constituency": "Bridgend"
+},
+{
+"id": 4573,
+"name": "Dr Rosena Allin-Khan",
+"party": "Labour",
+"house": 1,
+"start": "2016-06-16T00:00:00",
+"end": null,
+"constituency": "Tooting"
+},
+{
+"id": 4591,
+"name": "Sarah Olney",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Richmond Park"
+},
+{
+"id": 4592,
+"name": "Dr Caroline Johnson",
+"party": "Conservative",
+"house": 1,
+"start": "2016-12-08T00:00:00",
+"end": null,
+"constituency": "Sleaford and North Hykeham"
+},
+{
+"id": 4595,
+"name": "Gareth Snell",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Stoke-on-Trent Central"
+},
+{
+"id": 4597,
+"name": "Mrs Kemi Badenoch",
+"party": "Conservative",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "North West Essex"
+},
+{
+"id": 4598,
+"name": "Mohammad Yasin",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Bedford"
+},
+{
+"id": 4601,
+"name": "Andrew Bowie",
+"party": "Conservative",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "West Aberdeenshire and Kincardine"
+},
+{
+"id": 4602,
+"name": "Wera Hobhouse",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Bath"
+},
+{
+"id": 4603,
+"name": "Preet Kaur Gill",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Birmingham Edgbaston"
+},
+{
+"id": 4607,
+"name": "Stephanie Peacock",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Barnsley South"
+},
+{
+"id": 4608,
+"name": "John Lamont",
+"party": "Conservative",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Berwickshire, Roxburgh and Selkirk"
+},
+{
+"id": 4610,
+"name": "Bambos Charalambous",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Southgate and Wood Green"
+},
+{
+"id": 4613,
+"name": "Alex Burghart",
+"party": "Conservative",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Brentwood and Ongar"
+},
+{
+"id": 4616,
+"name": "Rosie Duffield",
+"party": "Independent",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Canterbury"
+},
+{
+"id": 4618,
+"name": "Liz Twist",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Blaydon and Consett"
+},
+{
+"id": 4620,
+"name": "Ellie Reeves",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Lewisham West and East Dulwich"
+},
+{
+"id": 4621,
+"name": "Darren Jones",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Bristol North West"
+},
+{
+"id": 4623,
+"name": "Tonia Antoniazzi",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Gower"
+},
+{
+"id": 4631,
+"name": "Sarah Jones",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Croydon West"
+},
+{
+"id": 4632,
+"name": "Anna McMorrin",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Cardiff North"
+},
+{
+"id": 4634,
+"name": "Christine Jardine",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Edinburgh West"
+},
+{
+"id": 4637,
+"name": "Mr James Frith",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bury North"
+},
+{
+"id": 4638,
+"name": "Mr Tanmanjeet Singh Dhesi",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Slough"
+},
+{
+"id": 4641,
+"name": "Alex Norris",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Nottingham North and Kimberley"
+},
+{
+"id": 4645,
+"name": "Emma Hardy",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Kingston upon Hull West and Haltemprice"
+},
+{
+"id": 4647,
+"name": "Julia Lopez",
+"party": "Conservative",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Hornchurch and Upminster"
+},
+{
+"id": 4651,
+"name": "Dan Carden",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Liverpool Walton"
+},
+{
+"id": 4653,
+"name": "Stephen Morgan",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Portsmouth South"
+},
+{
+"id": 4654,
+"name": "Matt Rodda",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Reading Central"
+},
+{
+"id": 4656,
+"name": "Layla Moran",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Oxford West and Abingdon"
+},
+{
+"id": 4657,
+"name": "Anneliese Dodds",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Oxford East"
+},
+{
+"id": 4658,
+"name": "Alex Sobel",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Leeds Central and Headingley"
+},
+{
+"id": 4667,
+"name": "Mike Amesbury",
+"party": "Independent",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": "2025-03-17T00:00:00",
+"constituency": "Runcorn and Helsby"
+},
+{
+"id": 4671,
+"name": "Afzal Khan",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Manchester Rusholme"
+},
+{
+"id": 4673,
+"name": "Jo Platt",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Leigh and Atherton"
+},
+{
+"id": 4676,
+"name": "Marsha De Cordova",
+"party": "Labour",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Battersea"
+},
+{
+"id": 4679,
+"name": "Neil O'Brien",
+"party": "Conservative",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Harborough, Oadby and Wigston"
+},
+{
+"id": 4682,
+"name": "Luke Pollard",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2017-06-08T00:00:00",
+"end": null,
+"constituency": "Plymouth Sutton and Devonport"
+},
+{
+"id": 4716,
+"name": "Ruth Jones",
+"party": "Labour",
+"house": 1,
+"start": "2019-04-04T00:00:00",
+"end": null,
+"constituency": "Newport West and Islwyn"
+},
+{
+"id": 4735,
+"name": "Stephen Flynn",
+"party": "Scottish National Party",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": "2026-05-14T00:00:00",
+"constituency": "Aberdeen South"
+},
+{
+"id": 4736,
+"name": "Dave Doogan",
+"party": "Scottish National Party",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Angus and Perthshire Glens"
+},
+{
+"id": 4742,
+"name": "Stuart Anderson",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "South Shropshire"
+},
+{
+"id": 4743,
+"name": "Lee Anderson",
+"party": "Reform UK",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Ashfield"
+},
+{
+"id": 4747,
+"name": "Tahir Ali",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Birmingham Hall Green and Moseley"
+},
+{
+"id": 4753,
+"name": "Mary Kelly Foy",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "City of Durham"
+},
+{
+"id": 4759,
+"name": "Joy Morrissey",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Beaconsfield"
+},
+{
+"id": 4764,
+"name": "Bell Ribeiro-Addy",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Clapham and Brixton Hill"
+},
+{
+"id": 4765,
+"name": "Wendy Chamberlain",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "North East Fife"
+},
+{
+"id": 4769,
+"name": "Daisy Cooper",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "St Albans"
+},
+{
+"id": 4776,
+"name": "Munira Wilson",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Twickenham"
+},
+{
+"id": 4777,
+"name": "Sarah Owen",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Luton North"
+},
+{
+"id": 4778,
+"name": "Greg Smith",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Mid Buckinghamshire"
+},
+{
+"id": 4779,
+"name": "Taiwo Owatemi",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Coventry North West"
+},
+{
+"id": 4780,
+"name": "Laura Trott",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Sevenoaks"
+},
+{
+"id": 4781,
+"name": "Dr Luke Evans",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Hinckley and Bosworth"
+},
+{
+"id": 4783,
+"name": "Kate Osborne",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Jarrow and Gateshead East"
+},
+{
+"id": 4785,
+"name": "Dr Ben Spencer",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Runnymede and Weybridge"
+},
+{
+"id": 4786,
+"name": "Zarah Sultana",
+"party": "Your Party",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Coventry South"
+},
+{
+"id": 4787,
+"name": "James Wild",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "North West Norfolk"
+},
+{
+"id": 4788,
+"name": "Fleur Anderson",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Putney"
+},
+{
+"id": 4790,
+"name": "Apsana Begum",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Poplar and Limehouse"
+},
+{
+"id": 4793,
+"name": "Scott Benton",
+"party": "Independent",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": "2024-03-25T00:00:00",
+"constituency": "Blackpool South"
+},
+{
+"id": 4797,
+"name": "James Murray",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Ealing North"
+},
+{
+"id": 4798,
+"name": "Gareth Bacon",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Orpington"
+},
+{
+"id": 4799,
+"name": "Charlotte Nichols",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Warrington North"
+},
+{
+"id": 4803,
+"name": "Paul Holmes",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Hamble Valley"
+},
+{
+"id": 4804,
+"name": "Mr Gagan Mohindra",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "South West Hertfordshire"
+},
+{
+"id": 4805,
+"name": "Alicia Kearns",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Rutland and Stamford"
+},
+{
+"id": 4806,
+"name": "Claire Coutinho",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "East Surrey"
+},
+{
+"id": 4811,
+"name": "Navendu Mishra",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Stockport"
+},
+{
+"id": 4813,
+"name": "Mr Richard Holden",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Basildon and Billericay"
+},
+{
+"id": 4818,
+"name": "Saqib Bhatti",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Meriden and Solihull East"
+},
+{
+"id": 4820,
+"name": "Ms Abena Oppong-Asare",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Erith and Thamesmead"
+},
+{
+"id": 4822,
+"name": "Feryal Clark",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Enfield North"
+},
+{
+"id": 4823,
+"name": "John Finucane",
+"party": "Sinn F\u00e9in",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Belfast North"
+},
+{
+"id": 4824,
+"name": "Kim Johnson",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Liverpool Riverside"
+},
+{
+"id": 4828,
+"name": "Paula Barker",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Liverpool Wavertree"
+},
+{
+"id": 4831,
+"name": "Ian Byrne",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Liverpool West Derby"
+},
+{
+"id": 4844,
+"name": "Matt Vickers",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Stockton West"
+},
+{
+"id": 4846,
+"name": "Colum Eastwood",
+"party": "Social Democratic & Labour Party",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Foyle"
+},
+{
+"id": 4849,
+"name": "Alex Davies-Jones",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Pontypridd"
+},
+{
+"id": 4850,
+"name": "Gareth Davies",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Grantham and Bourne"
+},
+{
+"id": 4858,
+"name": "Danny Kruger",
+"party": "Reform UK",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "East Wiltshire"
+},
+{
+"id": 4860,
+"name": "Dr Kieran Mullan",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Bexhill and Battle"
+},
+{
+"id": 4861,
+"name": "Robbie Moore",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Keighley and Ilkley"
+},
+{
+"id": 4864,
+"name": "Olivia Blake",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Sheffield Hallam"
+},
+{
+"id": 4869,
+"name": "Nadia Whittome",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Nottingham East"
+},
+{
+"id": 4870,
+"name": "Florence Eshalomi",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Vauxhall and Camberwell Green"
+},
+{
+"id": 4872,
+"name": "David Simmonds",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Ruislip, Northwood and Pinner"
+},
+{
+"id": 4873,
+"name": "Rachel Hopkins",
+"party": "Labour",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Luton South and South Bedfordshire"
+},
+{
+"id": 4874,
+"name": "Andrew Griffith",
+"party": "Conservative",
+"house": 1,
+"start": "2019-12-12T00:00:00",
+"end": null,
+"constituency": "Arundel and South Downs"
+},
+{
+"id": 4918,
+"name": "Sarah Green",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2021-06-17T00:00:00",
+"end": null,
+"constituency": "Chesham and Amersham"
+},
+{
+"id": 4923,
+"name": "Kim Leadbeater",
+"party": "Labour",
+"house": 1,
+"start": "2021-07-01T00:00:00",
+"end": null,
+"constituency": "Spen Valley"
+},
+{
+"id": 4932,
+"name": "Mr Louie French",
+"party": "Conservative",
+"house": 1,
+"start": "2021-12-02T00:00:00",
+"end": null,
+"constituency": "Old Bexley and Sidcup"
+},
+{
+"id": 4934,
+"name": "Helen Morgan",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2021-12-16T00:00:00",
+"end": null,
+"constituency": "North Shropshire"
+},
+{
+"id": 4938,
+"name": "Paulette Hamilton",
+"party": "Labour",
+"house": 1,
+"start": "2022-03-03T00:00:00",
+"end": null,
+"constituency": "Birmingham Erdington"
+},
+{
+"id": 4942,
+"name": "Richard Foord",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2022-06-23T00:00:00",
+"end": null,
+"constituency": "Honiton and Sidmouth"
+},
+{
+"id": 4943,
+"name": "Simon Lightwood",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2022-06-23T00:00:00",
+"end": null,
+"constituency": "Wakefield and Rothwell"
+},
+{
+"id": 4979,
+"name": "Andrew Western",
+"party": "Labour",
+"house": 1,
+"start": "2022-12-15T00:00:00",
+"end": null,
+"constituency": "Stretford and Urmston"
+},
+{
+"id": 4993,
+"name": "Keir Mather",
+"party": "Labour",
+"house": 1,
+"start": "2023-07-20T00:00:00",
+"end": null,
+"constituency": "Selby"
+},
+{
+"id": 4995,
+"name": "Sarah Dyke",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2023-07-20T00:00:00",
+"end": null,
+"constituency": "Glastonbury and Somerton"
+},
+{
+"id": 4998,
+"name": "Michael Shanks",
+"party": "Labour",
+"house": 1,
+"start": "2023-10-05T00:00:00",
+"end": null,
+"constituency": "Rutherglen"
+},
+{
+"id": 5000,
+"name": "Alistair Strathern",
+"party": "Labour",
+"house": 1,
+"start": "2023-10-19T00:00:00",
+"end": null,
+"constituency": "Hitchin"
+},
+{
+"id": 5001,
+"name": "Sarah Edwards",
+"party": "Labour",
+"house": 1,
+"start": "2023-10-19T00:00:00",
+"end": null,
+"constituency": "Tamworth"
+},
+{
+"id": 5010,
+"name": "Damien Egan",
+"party": "Labour",
+"house": 1,
+"start": "2024-02-15T00:00:00",
+"end": null,
+"constituency": "Bristol North East"
+},
+{
+"id": 5011,
+"name": "Gen Kitchen",
+"party": "Labour",
+"house": 1,
+"start": "2024-02-15T00:00:00",
+"end": null,
+"constituency": "Wellingborough and Rushden"
+},
+{
+"id": 5025,
+"name": "Chris Webb",
+"party": "Labour",
+"house": 1,
+"start": "2024-05-02T00:00:00",
+"end": null,
+"constituency": "Blackpool South"
+},
+{
+"id": 5029,
+"name": "Emma Foody",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Cramlington and Killingworth"
+},
+{
+"id": 5030,
+"name": "Dr Simon Opher",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Stroud"
+},
+{
+"id": 5031,
+"name": "Mark Ferguson",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Gateshead Central and Whickham"
+},
+{
+"id": 5032,
+"name": "Tom Gordon",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Harrogate and Knaresborough"
+},
+{
+"id": 5033,
+"name": "Josh MacAlister",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Whitehaven and Workington"
+},
+{
+"id": 5034,
+"name": "Josh Newbury",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Cannock Chase"
+},
+{
+"id": 5035,
+"name": "Will Stone",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Swindon North"
+},
+{
+"id": 5036,
+"name": "Jodie Gosling",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Nuneaton"
+},
+{
+"id": 5037,
+"name": "Lola McEvoy",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Darlington"
+},
+{
+"id": 5038,
+"name": "Anneliese Midgley",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Knowsley"
+},
+{
+"id": 5039,
+"name": "Kanishka Narayan",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Vale of Glamorgan"
+},
+{
+"id": 5040,
+"name": "Liz Jarvis",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Eastleigh"
+},
+{
+"id": 5041,
+"name": "Shaun Davies",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Telford"
+},
+{
+"id": 5042,
+"name": "Pam Cox",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Colchester"
+},
+{
+"id": 5043,
+"name": "Lillian Jones",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Kilmarnock and Loudoun"
+},
+{
+"id": 5044,
+"name": "Adam Thompson",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Erewash"
+},
+{
+"id": 5045,
+"name": "Mr Jonathan Brash",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Hartlepool"
+},
+{
+"id": 5046,
+"name": "Andrew Ranger",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Wrexham"
+},
+{
+"id": 5047,
+"name": "James Naish",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Rushcliffe"
+},
+{
+"id": 5048,
+"name": "Antonia Bance",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Tipton and Wednesbury"
+},
+{
+"id": 5049,
+"name": "Michelle Scrogham",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Barrow and Furness"
+},
+{
+"id": 5050,
+"name": "Lewis Cocking",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Broxbourne"
+},
+{
+"id": 5051,
+"name": "Kevin Bonavia",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Stevenage"
+},
+{
+"id": 5052,
+"name": "Patrick Hurley",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Southport"
+},
+{
+"id": 5053,
+"name": "Natalie Fleet",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bolsover"
+},
+{
+"id": 5054,
+"name": "Mr Calvin Bailey",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Leyton and Wanstead"
+},
+{
+"id": 5055,
+"name": "Max Wilkinson",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Cheltenham"
+},
+{
+"id": 5056,
+"name": "Jen Craft",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Thurrock"
+},
+{
+"id": 5057,
+"name": "Douglas McAllister",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "West Dunbartonshire"
+},
+{
+"id": 5058,
+"name": "Juliet Campbell",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Broxtowe"
+},
+{
+"id": 5060,
+"name": "Josh Simons",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": "2026-05-18T00:00:00",
+"constituency": "Makerfield"
+},
+{
+"id": 5061,
+"name": "Andrew Lewin",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Welwyn Hatfield"
+},
+{
+"id": 5062,
+"name": "Nick Timothy",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "West Suffolk"
+},
+{
+"id": 5063,
+"name": "Johanna Baxter",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Paisley and Renfrewshire South"
+},
+{
+"id": 5064,
+"name": "Steve Race",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Exeter"
+},
+{
+"id": 5065,
+"name": "Rachel Taylor",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North Warwickshire and Bedworth"
+},
+{
+"id": 5066,
+"name": "Steve Darling",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Torbay"
+},
+{
+"id": 5067,
+"name": "Tony Vaughan",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Folkestone and Hythe"
+},
+{
+"id": 5068,
+"name": "Shivani Raja",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Leicester East"
+},
+{
+"id": 5069,
+"name": "Torsten Bell",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Swansea West"
+},
+{
+"id": 5070,
+"name": "Lisa Smart",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Hazel Grove"
+},
+{
+"id": 5071,
+"name": "Paul Waugh",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Rochdale"
+},
+{
+"id": 5072,
+"name": "Mr Andrew Snowden",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Fylde"
+},
+{
+"id": 5073,
+"name": "Marie Goldman",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Chelmsford"
+},
+{
+"id": 5074,
+"name": "Mr Paul Foster",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "South Ribble"
+},
+{
+"id": 5075,
+"name": "Deirdre Costigan",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Ealing Southall"
+},
+{
+"id": 5076,
+"name": "Blair McDougall",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "East Renfrewshire"
+},
+{
+"id": 5077,
+"name": "Jacob Collier",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Burton and Uttoxeter"
+},
+{
+"id": 5078,
+"name": "Pippa Heylings",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "South Cambridgeshire"
+},
+{
+"id": 5079,
+"name": "Joani Reid",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "East Kilbride and Strathaven"
+},
+{
+"id": 5080,
+"name": "Alan Strickland",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Newton Aycliffe and Spennymoor"
+},
+{
+"id": 5081,
+"name": "Joe Morris",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Hexham"
+},
+{
+"id": 5082,
+"name": "Jake Richards",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Rother Valley"
+},
+{
+"id": 5083,
+"name": "Bobby Dean",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Carshalton and Wallington"
+},
+{
+"id": 5084,
+"name": "Mrs Elsie Blundell",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Heywood and Middleton North"
+},
+{
+"id": 5085,
+"name": "Llinos Medi",
+"party": "Plaid Cymru",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Ynys M\u00f4n"
+},
+{
+"id": 5086,
+"name": "Josh Babarinde",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Eastbourne"
+},
+{
+"id": 5087,
+"name": "Tom Collins",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Worcester"
+},
+{
+"id": 5088,
+"name": "Sarah Coombes",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "West Bromwich"
+},
+{
+"id": 5089,
+"name": "Ben Obese-Jecty",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Huntingdon"
+},
+{
+"id": 5090,
+"name": "Tom Morrison",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Cheadle"
+},
+{
+"id": 5091,
+"name": "Nigel Farage",
+"party": "Reform UK",
+"house": 1,
+"start": "2026-08-13T00:00:00",
+"end": null,
+"constituency": "Clacton"
+},
+{
+"id": 5092,
+"name": "David Baines",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "St Helens North"
+},
+{
+"id": 5093,
+"name": "Alison Taylor",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Paisley and Renfrewshire North"
+},
+{
+"id": 5094,
+"name": "Ms Julie Minns",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Carlisle"
+},
+{
+"id": 5095,
+"name": "Kirith Entwistle",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bolton North East"
+},
+{
+"id": 5096,
+"name": "Ian Sollom",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "St Neots and Mid Cambridgeshire"
+},
+{
+"id": 5097,
+"name": "Mr Bayo Alaba",
+"party": "Independent",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Southend East and Rochford"
+},
+{
+"id": 5098,
+"name": "Dr Marie Tidball",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Penistone and Stocksbridge"
+},
+{
+"id": 5099,
+"name": "Miatta Fahnbulleh",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Peckham"
+},
+{
+"id": 5100,
+"name": "Blake Stephenson",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Mid Bedfordshire"
+},
+{
+"id": 5101,
+"name": "Sir Ashley Fox",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bridgwater"
+},
+{
+"id": 5102,
+"name": "Carla Denyer",
+"party": "Green Party",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bristol Central"
+},
+{
+"id": 5103,
+"name": "Luke Taylor",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Sutton and Cheam"
+},
+{
+"id": 5104,
+"name": "Gill German",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Clwyd North"
+},
+{
+"id": 5105,
+"name": "Jo White",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bassetlaw"
+},
+{
+"id": 5106,
+"name": "David Burton-Sampson",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Southend West and Leigh"
+},
+{
+"id": 5107,
+"name": "Linsey Farnsworth",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Amber Valley"
+},
+{
+"id": 5108,
+"name": "Dr Sam Rushworth",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bishop Auckland"
+},
+{
+"id": 5109,
+"name": "Chris Bloore",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Redditch"
+},
+{
+"id": 5110,
+"name": "Euan Stainbank",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Falkirk"
+},
+{
+"id": 5111,
+"name": "Martin Wrigley",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Newton Abbot"
+},
+{
+"id": 5112,
+"name": "Luke Akehurst",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North Durham"
+},
+{
+"id": 5113,
+"name": "Claire Hughes",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bangor Aberconwy"
+},
+{
+"id": 5114,
+"name": "Kirsty McNeill",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Midlothian"
+},
+{
+"id": 5115,
+"name": "Jon Pearce",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "High Peak"
+},
+{
+"id": 5116,
+"name": "Chris McDonald",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Stockton North"
+},
+{
+"id": 5117,
+"name": "Sarah Smith",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Hyndburn"
+},
+{
+"id": 5118,
+"name": "Chris Curtis",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Milton Keynes North"
+},
+{
+"id": 5119,
+"name": "Natasha Irons",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Croydon East"
+},
+{
+"id": 5120,
+"name": "Shockat Adam",
+"party": "Independent",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Leicester South"
+},
+{
+"id": 5121,
+"name": "Henry Tufnell",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Mid and South Pembrokeshire"
+},
+{
+"id": 5122,
+"name": "Manuela Perteghella",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Stratford-on-Avon"
+},
+{
+"id": 5123,
+"name": "Ms Polly Billington",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "East Thanet"
+},
+{
+"id": 5124,
+"name": "Markus Campbell-Savours",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Penrith and Solway"
+},
+{
+"id": 5126,
+"name": "Dave Robertson",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Lichfield"
+},
+{
+"id": 5127,
+"name": "John Slinger",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Rugby"
+},
+{
+"id": 5128,
+"name": "Phil Brickell",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bolton West"
+},
+{
+"id": 5129,
+"name": "Martin McCluskey",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Inverclyde and Renfrewshire West"
+},
+{
+"id": 5130,
+"name": "Matt Turmaine",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Watford"
+},
+{
+"id": 5131,
+"name": "Jack Abbott",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Ipswich"
+},
+{
+"id": 5132,
+"name": "Liam Conlon",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Beckenham and Penge"
+},
+{
+"id": 5133,
+"name": "Alice Macdonald",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Norwich North"
+},
+{
+"id": 5134,
+"name": "Andy MacNae",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Rossendale and Darwen"
+},
+{
+"id": 5135,
+"name": "Oliver Ryan",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Burnley"
+},
+{
+"id": 5136,
+"name": "Imogen Walker",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Hamilton and Clyde Valley"
+},
+{
+"id": 5137,
+"name": "Maureen Burke",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Glasgow North East"
+},
+{
+"id": 5138,
+"name": "Ian Roome",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North Devon"
+},
+{
+"id": 5139,
+"name": "Emily Darlington",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Milton Keynes Central"
+},
+{
+"id": 5140,
+"name": "Claire Young",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Thornbury and Yate"
+},
+{
+"id": 5141,
+"name": "Alex Mayer",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Dunstable and Leighton Buzzard"
+},
+{
+"id": 5142,
+"name": "Abtisam Mohamed",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Sheffield Central"
+},
+{
+"id": 5143,
+"name": "Catherine Atkinson",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Derby North"
+},
+{
+"id": 5144,
+"name": "Richard Quigley",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Isle of Wight West"
+},
+{
+"id": 5145,
+"name": "Irene Campbell",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North Ayrshire and Arran"
+},
+{
+"id": 5146,
+"name": "Michael Payne",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Gedling"
+},
+{
+"id": 5147,
+"name": "Luke Myer",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Middlesbrough South and East Cleveland"
+},
+{
+"id": 5148,
+"name": "Mr Hamish Falconer",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Lincoln"
+},
+{
+"id": 5149,
+"name": "Amanda Hack",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North West Leicestershire"
+},
+{
+"id": 5150,
+"name": "Samantha Niblett",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "South Derbyshire"
+},
+{
+"id": 5151,
+"name": "David Williams",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Stoke-on-Trent North"
+},
+{
+"id": 5152,
+"name": "Sureena Brackenridge",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Wolverhampton North East"
+},
+{
+"id": 5154,
+"name": "Sarah Hall",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Warrington South"
+},
+{
+"id": 5155,
+"name": "Chris Kane",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Stirling and Strathallan"
+},
+{
+"id": 5156,
+"name": "Jess Asato",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Lowestoft"
+},
+{
+"id": 5157,
+"name": "Susan Murray",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Mid Dunbartonshire"
+},
+{
+"id": 5158,
+"name": "Rupert Lowe",
+"party": "Restore Britain",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Great Yarmouth"
+},
+{
+"id": 5159,
+"name": "Mr Connor Rand",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Altrincham and Sale West"
+},
+{
+"id": 5160,
+"name": "Jenny Riddell-Carpenter",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Suffolk Coastal"
+},
+{
+"id": 5161,
+"name": "Richard Tice",
+"party": "Reform UK",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Boston and Skegness"
+},
+{
+"id": 5162,
+"name": "Matthew Patrick",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Wirral West"
+},
+{
+"id": 5163,
+"name": "Dr Peter Prinsley",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bury St Edmunds and Stowmarket"
+},
+{
+"id": 5164,
+"name": "Steff Aquarone",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North Norfolk"
+},
+{
+"id": 5165,
+"name": "Peter Swallow",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bracknell"
+},
+{
+"id": 5166,
+"name": "Mark Sewards",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Leeds South West and Morley"
+},
+{
+"id": 5167,
+"name": "Gregor Poynton",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Livingston"
+},
+{
+"id": 5168,
+"name": "Adam Jogee",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Newcastle-under-Lyme"
+},
+{
+"id": 5169,
+"name": "Charlie Dewhirst",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bridlington and The Wolds"
+},
+{
+"id": 5170,
+"name": "John Grady",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Glasgow East"
+},
+{
+"id": 5171,
+"name": "Julia Buckley",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Shrewsbury"
+},
+{
+"id": 5172,
+"name": "Dan Aldridge",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Weston-super-Mare"
+},
+{
+"id": 5173,
+"name": "Alex Baker",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Aldershot"
+},
+{
+"id": 5174,
+"name": "Fred Thomas",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Plymouth Moor View"
+},
+{
+"id": 5175,
+"name": "Mr Alex Barros-Curtis",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Cardiff West"
+},
+{
+"id": 5176,
+"name": "Baggy Shanker",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Derby South"
+},
+{
+"id": 5177,
+"name": "Ann Davies",
+"party": "Plaid Cymru",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Caerfyrddin"
+},
+{
+"id": 5178,
+"name": "Sally Jameson",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Doncaster Central"
+},
+{
+"id": 5179,
+"name": "Kirsteen Sullivan",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bathgate and Linlithgow"
+},
+{
+"id": 5180,
+"name": "Nesil Caliskan",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Barking"
+},
+{
+"id": 5181,
+"name": "Becky Gittins",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Clwyd East"
+},
+{
+"id": 5182,
+"name": "Charlotte Cane",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Ely and East Cambridgeshire"
+},
+{
+"id": 5183,
+"name": "Frank McNally",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Coatbridge and Bellshill"
+},
+{
+"id": 5185,
+"name": "Alan Gemmell",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Central Ayrshire"
+},
+{
+"id": 5186,
+"name": "Bradley Thomas",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bromsgrove"
+},
+{
+"id": 5188,
+"name": "Tracy Gilbert",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Edinburgh North and Leith"
+},
+{
+"id": 5189,
+"name": "Gordon McKee",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Glasgow South"
+},
+{
+"id": 5190,
+"name": "Patricia Ferguson",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Glasgow West"
+},
+{
+"id": 5191,
+"name": "Adam Dance",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Yeovil"
+},
+{
+"id": 5192,
+"name": "Helena Dollimore",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Hastings and Rye"
+},
+{
+"id": 5193,
+"name": "Callum Anderson",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Buckingham and Bletchley"
+},
+{
+"id": 5194,
+"name": "Steve Yemm",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Mansfield"
+},
+{
+"id": 5195,
+"name": "Andrew Cooper",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Mid Cheshire"
+},
+{
+"id": 5196,
+"name": "Brian Leishman",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Alloa and Grangemouth"
+},
+{
+"id": 5197,
+"name": "Dr Neil Shastri-Hurst",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Solihull West and Shirley"
+},
+{
+"id": 5198,
+"name": "Chris Coghlan",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Dorking and Horley"
+},
+{
+"id": 5199,
+"name": "Mr Luke Charters",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "York Outer"
+},
+{
+"id": 5200,
+"name": "Kenneth Stevenson",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Airdrie and Shotts"
+},
+{
+"id": 5201,
+"name": "Victoria Collins",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Harpenden and Berkhamsted"
+},
+{
+"id": 5202,
+"name": "Jessica Toale",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bournemouth West"
+},
+{
+"id": 5203,
+"name": "Alison Griffiths",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bognor Regis and Littlehampton"
+},
+{
+"id": 5204,
+"name": "Sarah Sackman",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Finchley and Golders Green"
+},
+{
+"id": 5205,
+"name": "Ben Goldsborough",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "South Norfolk"
+},
+{
+"id": 5206,
+"name": "Elaine Stewart",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Ayr, Carrick and Cumnock"
+},
+{
+"id": 5207,
+"name": "Clive Jones",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Wokingham"
+},
+{
+"id": 5208,
+"name": "Perran Moon",
+"party": "Independent",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Camborne and Redruth"
+},
+{
+"id": 5209,
+"name": "Peter Fortune",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bromley and Biggin Hill"
+},
+{
+"id": 5210,
+"name": "Tom Hayes",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bournemouth East"
+},
+{
+"id": 5211,
+"name": "James Asser",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "West Ham and Beckton"
+},
+{
+"id": 5212,
+"name": "Dr Scott Arthur",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Edinburgh South West"
+},
+{
+"id": 5213,
+"name": "Dr Zubir Ahmed",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Glasgow South West"
+},
+{
+"id": 5214,
+"name": "Brian Mathew",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Melksham and Devizes"
+},
+{
+"id": 5215,
+"name": "Naushabah Khan",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Gillingham and Rainham"
+},
+{
+"id": 5216,
+"name": "Caroline Voaden",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "South Devon"
+},
+{
+"id": 5217,
+"name": "Lloyd Hatton",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "South Dorset"
+},
+{
+"id": 5218,
+"name": "David Smith",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North Northumberland"
+},
+{
+"id": 5219,
+"name": "Mike Martin",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Tunbridge Wells"
+},
+{
+"id": 5220,
+"name": "Tristan Osborne",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Chatham and Aylesford"
+},
+{
+"id": 5221,
+"name": "Steve Witherden",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Montgomeryshire and Glynd\u0175r"
+},
+{
+"id": 5222,
+"name": "Tom Rutland",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "East Worthing and Shoreham"
+},
+{
+"id": 5223,
+"name": "Jim Dickson",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Dartford"
+},
+{
+"id": 5224,
+"name": "Kate Dearden",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Halifax"
+},
+{
+"id": 5225,
+"name": "Lizzi Collinge",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Morecambe and Lunesdale"
+},
+{
+"id": 5226,
+"name": "Michelle Welsh",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Sherwood Forest"
+},
+{
+"id": 5227,
+"name": "Jas Athwal",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Ilford South"
+},
+{
+"id": 5228,
+"name": "Maya Ellis",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Ribble Valley"
+},
+{
+"id": 5229,
+"name": "Joe Powell",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Kensington and Bayswater"
+},
+{
+"id": 5230,
+"name": "Warinder Juss",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Wolverhampton West"
+},
+{
+"id": 5231,
+"name": "Mr Adnan Hussain",
+"party": "Independent",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Blackburn"
+},
+{
+"id": 5232,
+"name": "Lorraine Beavers",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Blackpool North and Fleetwood"
+},
+{
+"id": 5233,
+"name": "Lee Pitcher",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Doncaster East and the Isle of Axholme"
+},
+{
+"id": 5234,
+"name": "Laurence Turner",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Birmingham Northfield"
+},
+{
+"id": 5235,
+"name": "Al Carns",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Birmingham Selly Oak"
+},
+{
+"id": 5236,
+"name": "Jade Botterill",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Ossett and Denby Dale"
+},
+{
+"id": 5237,
+"name": "Chris Vince",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Harlow"
+},
+{
+"id": 5238,
+"name": "Alex Ballinger",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Halesowen"
+},
+{
+"id": 5239,
+"name": "Sarah Gibson",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Chippenham"
+},
+{
+"id": 5240,
+"name": "Melanie Ward",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Cowdenbeath and Kirkcaldy"
+},
+{
+"id": 5241,
+"name": "Aphra Brandreth",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Chester South and Eddisbury"
+},
+{
+"id": 5242,
+"name": "Michael Wheeler",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Worsley and Eccles"
+},
+{
+"id": 5243,
+"name": "Andrew Pakes",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Peterborough"
+},
+{
+"id": 5244,
+"name": "Chris Hinchliff",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North East Hertfordshire"
+},
+{
+"id": 5245,
+"name": "Chris Murray",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Edinburgh East and Musselburgh"
+},
+{
+"id": 5246,
+"name": "Torcuil Crichton",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Na h-Eileanan an Iar"
+},
+{
+"id": 5247,
+"name": "Sojan Joseph",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Ashford"
+},
+{
+"id": 5248,
+"name": "Luke Murphy",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Basingstoke"
+},
+{
+"id": 5249,
+"name": "Dr Ellie Chowns",
+"party": "Green Party",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North Herefordshire"
+},
+{
+"id": 5250,
+"name": "Gideon Amos",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Taunton and Wellington"
+},
+{
+"id": 5251,
+"name": "Martin Rhodes",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Glasgow North"
+},
+{
+"id": 5252,
+"name": "Rachel Gilmour",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Tiverton and Minehead"
+},
+{
+"id": 5253,
+"name": "Richard Baker",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Glenrothes and Mid Fife"
+},
+{
+"id": 5254,
+"name": "Alison Hume",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Scarborough and Whitby"
+},
+{
+"id": 5255,
+"name": "Joe Robertson",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Isle of Wight East"
+},
+{
+"id": 5256,
+"name": "Jonathan Davies",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Mid Derbyshire"
+},
+{
+"id": 5257,
+"name": "Rachel Blake",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Cities of London and Westminster"
+},
+{
+"id": 5258,
+"name": "Louise Sandher-Jones",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North East Derbyshire"
+},
+{
+"id": 5259,
+"name": "Dr Jeevun Sandher",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Loughborough"
+},
+{
+"id": 5260,
+"name": "Katie White",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Leeds North West"
+},
+{
+"id": 5263,
+"name": "Alex Brewer",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North East Hampshire"
+},
+{
+"id": 5264,
+"name": "Jonathan Hinder",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Pendle and Clitheroe"
+},
+{
+"id": 5265,
+"name": "James MacCleary",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Lewes"
+},
+{
+"id": 5266,
+"name": "Mike Tapp",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Dover and Deal"
+},
+{
+"id": 5267,
+"name": "Yuan Yang",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Earley and Woodley"
+},
+{
+"id": 5268,
+"name": "Iqbal Mohamed",
+"party": "Independent",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Dewsbury and Batley"
+},
+{
+"id": 5269,
+"name": "Dr Lauren Sullivan",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Gravesham"
+},
+{
+"id": 5270,
+"name": "Darren Paffey",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Southampton Itchen"
+},
+{
+"id": 5271,
+"name": "Satvir Kaur",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Southampton Test"
+},
+{
+"id": 5272,
+"name": "Margaret Mullane",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Dagenham and Rainham"
+},
+{
+"id": 5273,
+"name": "Connor Naismith",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Crewe and Nantwich"
+},
+{
+"id": 5274,
+"name": "Sonia Kumar",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Dudley"
+},
+{
+"id": 5275,
+"name": "Graeme Downie",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Dunfermline and Dollar"
+},
+{
+"id": 5276,
+"name": "Chris Ward",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Brighton Kemptown and Peacehaven"
+},
+{
+"id": 5277,
+"name": "Graham Leadbitter",
+"party": "Scottish National Party",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Moray West, Nairn and Strathspey"
+},
+{
+"id": 5278,
+"name": "Uma Kumaran",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Stratford and Bow"
+},
+{
+"id": 5279,
+"name": "Jayne Kirkham",
+"party": "Labour (Co-op)",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Truro and Falmouth"
+},
+{
+"id": 5280,
+"name": "Seamus Logan",
+"party": "Scottish National Party",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Aberdeenshire North and Moray East"
+},
+{
+"id": 5281,
+"name": "Anna Dixon",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Shipley"
+},
+{
+"id": 5282,
+"name": "Dan Tomlinson",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Chipping Barnet"
+},
+{
+"id": 5283,
+"name": "Alison Bennett",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Mid Sussex"
+},
+{
+"id": 5284,
+"name": "David Chadwick",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Brecon, Radnor and Cwm Tawe"
+},
+{
+"id": 5285,
+"name": "Katie Lam",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Weald of Kent"
+},
+{
+"id": 5286,
+"name": "Anna Sabine",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Frome and East Somerset"
+},
+{
+"id": 5287,
+"name": "Tim Roca",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Macclesfield"
+},
+{
+"id": 5288,
+"name": "Dr Al Pinkerton",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Surrey Heath"
+},
+{
+"id": 5289,
+"name": "Harpreet Uppal",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Huddersfield"
+},
+{
+"id": 5290,
+"name": "Leigh Ingham",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Stafford"
+},
+{
+"id": 5291,
+"name": "Catherine Fookes",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Monmouthshire"
+},
+{
+"id": 5293,
+"name": "Cat Eccles",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Stourbridge"
+},
+{
+"id": 5294,
+"name": "Amanda Martin",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Portsmouth North"
+},
+{
+"id": 5295,
+"name": "Josh Fenton-Glynn",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Calder Valley"
+},
+{
+"id": 5296,
+"name": "Freddie van Mierlo",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Henley and Thame"
+},
+{
+"id": 5297,
+"name": "Rebecca Paul",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Reigate"
+},
+{
+"id": 5298,
+"name": "Lauren Edwards",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Rochester and Strood"
+},
+{
+"id": 5299,
+"name": "Monica Harding",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Esher and Walton"
+},
+{
+"id": 5300,
+"name": "Kevin McKenna",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Sittingbourne and Sheppey"
+},
+{
+"id": 5301,
+"name": "Rebecca Smith",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "South West Devon"
+},
+{
+"id": 5302,
+"name": "Noah Law",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "St Austell and Newquay"
+},
+{
+"id": 5303,
+"name": "Patrick Spencer",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Central Suffolk and North Ipswich"
+},
+{
+"id": 5304,
+"name": "Dr Danny Chambers",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Winchester"
+},
+{
+"id": 5305,
+"name": "Georgia Gould",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Queen's Park and Maida Vale"
+},
+{
+"id": 5306,
+"name": "Claire Hazelgrove",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Filton and Bradley Stoke"
+},
+{
+"id": 5307,
+"name": "Dr Beccy Cooper",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Worthing West"
+},
+{
+"id": 5308,
+"name": "Sam Carling",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North West Cambridgeshire"
+},
+{
+"id": 5309,
+"name": "Katrina Murray",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Cumbernauld and Kirkintilloch"
+},
+{
+"id": 5310,
+"name": "Mr Lee Dillon",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Newbury"
+},
+{
+"id": 5311,
+"name": "Harriet Cross",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Gordon and Buchan"
+},
+{
+"id": 5312,
+"name": "Sadik Al-Hassan",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North Somerset"
+},
+{
+"id": 5313,
+"name": "Z\u00f6e Franklin",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Guildford"
+},
+{
+"id": 5314,
+"name": "Si\u00e2n Berry",
+"party": "Green Party",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Brighton Pavilion"
+},
+{
+"id": 5315,
+"name": "Lee Barron",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Corby and East Northamptonshire"
+},
+{
+"id": 5316,
+"name": "Mike Reader",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Northampton South"
+},
+{
+"id": 5317,
+"name": "Paul Davies",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Colne Valley"
+},
+{
+"id": 5318,
+"name": "Olly Glover",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Didcot and Wantage"
+},
+{
+"id": 5319,
+"name": "Robin Swann",
+"party": "Ulster Unionist Party",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "South Antrim"
+},
+{
+"id": 5320,
+"name": "Adrian Ramsay",
+"party": "Green Party",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Waveney Valley"
+},
+{
+"id": 5321,
+"name": "Mr Paul Kohler",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Wimbledon"
+},
+{
+"id": 5322,
+"name": "Mr Will Forster",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Woking"
+},
+{
+"id": 5323,
+"name": "Matt Bishop",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Forest of Dean"
+},
+{
+"id": 5324,
+"name": "Sarah Russell",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Congleton"
+},
+{
+"id": 5325,
+"name": "Charlie Maynard",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Witney"
+},
+{
+"id": 5326,
+"name": "Edward Morello",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "West Dorset"
+},
+{
+"id": 5327,
+"name": "Vikki Slade",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Mid Dorset and North Poole"
+},
+{
+"id": 5328,
+"name": "Sean Woodcock",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Banbury"
+},
+{
+"id": 5329,
+"name": "John Milne",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Horsham"
+},
+{
+"id": 5330,
+"name": "Mr Peter Bedford",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Mid Leicestershire"
+},
+{
+"id": 5331,
+"name": "Rosie Wrighting",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Kettering"
+},
+{
+"id": 5332,
+"name": "Lincoln Jopp",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Spelthorne"
+},
+{
+"id": 5333,
+"name": "Lucy Rigby",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Northampton North"
+},
+{
+"id": 5334,
+"name": "Dr Allison Gardner",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Stoke-on-Trent South"
+},
+{
+"id": 5335,
+"name": "Jess Brown-Fuller",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Chichester"
+},
+{
+"id": 5336,
+"name": "Helen Maguire",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Epsom and Ewell"
+},
+{
+"id": 5337,
+"name": "Olivia Bailey",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Reading West and Mid Berkshire"
+},
+{
+"id": 5338,
+"name": "Terry Jermy",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "South West Norfolk"
+},
+{
+"id": 5339,
+"name": "Danny Beales",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Uxbridge and South Ruislip"
+},
+{
+"id": 5340,
+"name": "Jack Rankin",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Windsor"
+},
+{
+"id": 5341,
+"name": "Laura Kyrke-Smith",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Aylesbury"
+},
+{
+"id": 5342,
+"name": "John Whitby",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Derbyshire Dales"
+},
+{
+"id": 5343,
+"name": "Mr Joshua Reynolds",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Maidenhead"
+},
+{
+"id": 5344,
+"name": "Ben Coleman",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Chelsea and Fulham"
+},
+{
+"id": 5345,
+"name": "Peter Lamb",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Crawley"
+},
+{
+"id": 5346,
+"name": "Calum Miller",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Bicester and Woodstock"
+},
+{
+"id": 5347,
+"name": "David Reed",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Exmouth and Exeter East"
+},
+{
+"id": 5348,
+"name": "David Taylor",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Hemel Hempstead"
+},
+{
+"id": 5349,
+"name": "Alex McIntyre",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Gloucester"
+},
+{
+"id": 5350,
+"name": "Ben Maguire",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North Cornwall"
+},
+{
+"id": 5351,
+"name": "Gregory Stafford",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Farnham and Bordon"
+},
+{
+"id": 5352,
+"name": "Dr Roz Savage",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "South Cotswolds"
+},
+{
+"id": 5353,
+"name": "Anna Gelderd",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "South East Cornwall"
+},
+{
+"id": 5354,
+"name": "Cameron Thomas",
+"party": "Independent",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Tewkesbury"
+},
+{
+"id": 5355,
+"name": "Sarah Bool",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "South Northamptonshire"
+},
+{
+"id": 5356,
+"name": "Jim Allister",
+"party": "Traditional Unionist Voice",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "North Antrim"
+},
+{
+"id": 5357,
+"name": "Ayoub Khan",
+"party": "Independent",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Birmingham Perry Barr"
+},
+{
+"id": 5358,
+"name": "John Cooper",
+"party": "Conservative",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Dumfries and Galloway"
+},
+{
+"id": 5359,
+"name": "Neil Duncan-Jordan",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Poole"
+},
+{
+"id": 5360,
+"name": "David Pinto-Duschinsky",
+"party": "Labour",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Hendon"
+},
+{
+"id": 5361,
+"name": "James McMurdock",
+"party": "Independent",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "South Basildon and East Thurrock"
+},
+{
+"id": 5362,
+"name": "Mr Angus MacDonald",
+"party": "Liberal Democrat",
+"house": 1,
+"start": "2024-07-04T00:00:00",
+"end": null,
+"constituency": "Inverness, Skye and West Ross-shire"
+},
+{
+"id": 5403,
+"name": "Sarah Pochin",
+"party": "Reform UK",
+"house": 1,
+"start": "2025-05-01T00:00:00",
+"end": null,
+"constituency": "Runcorn and Helsby"
+},
+{
+"id": 5447,
+"name": "Hannah Spencer",
+"party": "Green Party",
+"house": 1,
+"start": "2026-02-26T00:00:00",
+"end": null,
+"constituency": "Gorton and Denton"
+},
+{
+"id": 5484,
+"name": "Sagal Abdi-Wali",
+"party": "Labour",
+"house": 1,
+"start": "2026-10-08T00:00:00",
+"end": null,
+"constituency": "Holborn and St Pancras"
+}
+]

@@ -1,0 +1,1482 @@
+[
+ {
+  "id": 829,
+  "publishedDate": "2026-11-23",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/829",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=829",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/829/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/829/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 827,
+  "publishedDate": "2026-11-09",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/827",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=827",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/827/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/827/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 825,
+  "publishedDate": "2026-10-26",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/825",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=825",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/825/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/825/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 822,
+  "publishedDate": "2026-10-12",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/822",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=822",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/822/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/822/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 821,
+  "publishedDate": "2026-09-21",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/821",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=821",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/821/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/821/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 820,
+  "publishedDate": "2026-09-07",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/820",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=820",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/820/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/820/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 812,
+  "publishedDate": "2026-08-17",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/812",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=812",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/812/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/812/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 804,
+  "publishedDate": "2026-07-13",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/804",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=804",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/804/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/804/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 803,
+  "publishedDate": "2026-06-29",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/803",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=803",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/803/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/803/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 801,
+  "publishedDate": "2026-06-15",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/801",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=801",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/801/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/801/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 800,
+  "publishedDate": "2026-06-01",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/800",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=800",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/800/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/800/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 799,
+  "publishedDate": "2026-05-18",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/799",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=799",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/799/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/799/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 798,
+  "publishedDate": "2026-04-27",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/798",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=798",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/798/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/798/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 797,
+  "publishedDate": "2026-04-13",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/797",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=797",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/797/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/797/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 796,
+  "publishedDate": "2026-03-23",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/796",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=796",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/796/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/796/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 795,
+  "publishedDate": "2026-03-09",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/795",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=795",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/795/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/795/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 794,
+  "publishedDate": "2026-02-23",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/794",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=794",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/794/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/794/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 793,
+  "publishedDate": "2026-02-02",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/793",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=793",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/793/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/793/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 790,
+  "publishedDate": "2026-01-19",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/790",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=790",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/790/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/790/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 789,
+  "publishedDate": "2026-01-05",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/789",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=789",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/789/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/789/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 788,
+  "publishedDate": "2025-12-15",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/788",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=788",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/788/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/788/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 786,
+  "publishedDate": "2025-12-01",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/786",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=786",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/786/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/786/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 785,
+  "publishedDate": "2025-11-17",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/785",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=785",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/785/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/785/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 784,
+  "publishedDate": "2025-11-03",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/784",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=784",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/784/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/784/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 783,
+  "publishedDate": "2025-10-20",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/783",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=783",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/783/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/783/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 782,
+  "publishedDate": "2025-10-06",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/782",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=782",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/782/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/782/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 778,
+  "publishedDate": "2025-09-15",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/778",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=778",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/778/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/778/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 777,
+  "publishedDate": "2025-09-01",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/777",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=777",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/777/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/777/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 775,
+  "publishedDate": "2025-08-04",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/775",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=775",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/775/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/775/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 773,
+  "publishedDate": "2025-07-14",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/773",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=773",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/773/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/773/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 772,
+  "publishedDate": "2025-06-30",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/772",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=772",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/772/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/772/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 771,
+  "publishedDate": "2025-06-16",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/771",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=771",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/771/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/771/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 770,
+  "publishedDate": "2025-06-02",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/770",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=770",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/770/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/770/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 769,
+  "publishedDate": "2025-05-12",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/769",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=769",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/769/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/769/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 766,
+  "publishedDate": "2025-04-28",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/766",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=766",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/766/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/766/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 765,
+  "publishedDate": "2025-04-07",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/765",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=765",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/765/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/765/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 764,
+  "publishedDate": "2025-03-24",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/764",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=764",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/764/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/764/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 763,
+  "publishedDate": "2025-03-10",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/763",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=763",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/763/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/763/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 761,
+  "publishedDate": "2025-02-24",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/761",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=761",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/761/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/761/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 760,
+  "publishedDate": "2025-02-03",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/760",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=760",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/760/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/760/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 759,
+  "publishedDate": "2025-01-20",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/759",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=759",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/759/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/759/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 758,
+  "publishedDate": "2025-01-06",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/758",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=758",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/758/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/758/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 757,
+  "publishedDate": "2024-12-09",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/757",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=757",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/757/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/757/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 754,
+  "publishedDate": "2024-11-25",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/754",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=754",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/754/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/754/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 752,
+  "publishedDate": "2024-11-11",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/752",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=752",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/752/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/752/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 746,
+  "publishedDate": "2024-10-28",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/746",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=746",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/746/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/746/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 741,
+  "publishedDate": "2024-10-14",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/741",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=741",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/741/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/741/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 739,
+  "publishedDate": "2024-09-30",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/739",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=739",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/739/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/739/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 734,
+  "publishedDate": "2024-09-02",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/734",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=734",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/734/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/734/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 729,
+  "publishedDate": "2024-08-04",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/729",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=729",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/729/document",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 683,
+  "publishedDate": "2024-05-28",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/683",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=683",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/683/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/683/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 623,
+  "publishedDate": "2024-05-13",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/623",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=623",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/623/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/623/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 569,
+  "publishedDate": "2024-04-29",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/569",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=569",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/569/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/569/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 517,
+  "publishedDate": "2024-04-15",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/517",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=517",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/517/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/517/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ },
+ {
+  "id": 511,
+  "publishedDate": "2024-03-18",
+  "type": "Commons",
+  "links": [
+   {
+    "rel": "self",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/511",
+    "method": "GET"
+   },
+   {
+    "rel": "csv",
+    "href": "https://interests-api.parliament.uk/api/v1/Interests/csv?registerId=511",
+    "method": "GET"
+   },
+   {
+    "rel": "registerDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/511/document",
+    "method": "GET"
+   },
+   {
+    "rel": "registerUpdatesDocument",
+    "href": "https://interests-api.parliament.uk/api/v1/Registers/511/document?type=Updated",
+    "method": "GET"
+   }
+  ]
+ }
+]

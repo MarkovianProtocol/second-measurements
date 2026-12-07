@@ -1,0 +1,481 @@
+{
+ "over 28 days": {
+  "late": 416,
+  "mps": 196,
+  "annotated": 67,
+  "mps_3plus": 38,
+  "mps_3plus_none_annotated": 32,
+  "table": [
+   [
+    "Charlie Maynard",
+    20,
+    0,
+    103
+   ],
+   [
+    "Sarah Gibson",
+    17,
+    15,
+    386
+   ],
+   [
+    "Nigel Farage",
+    16,
+    15,
+    120
+   ],
+   [
+    "Ayoub Khan",
+    13,
+    13,
+    404
+   ],
+   [
+    "Liz Saville Roberts",
+    10,
+    10,
+    287
+   ],
+   [
+    "Mrs Kemi Badenoch",
+    9,
+    0,
+    496
+   ],
+   [
+    "Monica Harding",
+    7,
+    0,
+    106
+   ],
+   [
+    "Sir James Cleverly",
+    7,
+    0,
+    38
+   ],
+   [
+    "Sam Carling",
+    7,
+    0,
+    52
+   ],
+   [
+    "Dame Chi Onwurah",
+    6,
+    2,
+    257
+   ],
+   [
+    "Mike Reader",
+    6,
+    0,
+    35
+   ],
+   [
+    "Alison Hume",
+    6,
+    0,
+    14
+   ],
+   [
+    "Gregory Stafford",
+    6,
+    0,
+    57
+   ],
+   [
+    "Tony Vaughan",
+    5,
+    0,
+    286
+   ],
+   [
+    "Tom Tugendhat",
+    5,
+    0,
+    73
+   ],
+   [
+    "Josh Simons",
+    5,
+    0,
+    32
+   ],
+   [
+    "Yuan Yang",
+    4,
+    0,
+    10
+   ],
+   [
+    "Jake Richards",
+    4,
+    0,
+    8
+   ],
+   [
+    "Max Wilkinson",
+    4,
+    0,
+    201
+   ],
+   [
+    "Nick Timothy",
+    4,
+    0,
+    126
+   ],
+   [
+    "Josh MacAlister",
+    4,
+    0,
+    71
+   ],
+   [
+    "Dame Caroline Dinenage",
+    4,
+    0,
+    23
+   ],
+   [
+    "Rosie Wrighting",
+    4,
+    0,
+    31
+   ],
+   [
+    "Tim Farron",
+    4,
+    4,
+    148
+   ],
+   [
+    "Priti Patel",
+    3,
+    0,
+    18
+   ],
+   [
+    "Alex Sobel",
+    3,
+    0,
+    8
+   ],
+   [
+    "Rachel Taylor",
+    3,
+    0,
+    37
+   ],
+   [
+    "Natalie Fleet",
+    3,
+    0,
+    48
+   ],
+   [
+    "Dr Ellie Chowns",
+    3,
+    0,
+    38
+   ],
+   [
+    "Bobby Dean",
+    3,
+    0,
+    85
+   ],
+   [
+    "Aphra Brandreth",
+    3,
+    0,
+    6
+   ],
+   [
+    "Lee Anderson",
+    3,
+    0,
+    7
+   ],
+   [
+    "Chris Curtis",
+    3,
+    0,
+    30
+   ],
+   [
+    "Pete Wishart",
+    3,
+    0,
+    42
+   ],
+   [
+    "Esther McVey",
+    3,
+    0,
+    23
+   ],
+   [
+    "Alex Burghart",
+    3,
+    0,
+    96
+   ],
+   [
+    "Angela Rayner",
+    3,
+    0,
+    16
+   ],
+   [
+    "Fleur Anderson",
+    3,
+    0,
+    85
+   ]
+  ]
+ },
+ "more than 7 days past the deadline": {
+  "late": 258,
+  "mps": 138,
+  "annotated": 56,
+  "mps_3plus": 22,
+  "mps_3plus_none_annotated": 16,
+  "table": [
+   [
+    "Sarah Gibson",
+    16,
+    14,
+    386
+   ],
+   [
+    "Ayoub Khan",
+    13,
+    13,
+    404
+   ],
+   [
+    "Liz Saville Roberts",
+    10,
+    10,
+    287
+   ],
+   [
+    "Charlie Maynard",
+    9,
+    0,
+    103
+   ],
+   [
+    "Nigel Farage",
+    7,
+    7,
+    120
+   ],
+   [
+    "Gregory Stafford",
+    6,
+    0,
+    57
+   ],
+   [
+    "Mike Reader",
+    5,
+    0,
+    35
+   ],
+   [
+    "Max Wilkinson",
+    4,
+    0,
+    201
+   ],
+   [
+    "Dame Chi Onwurah",
+    4,
+    2,
+    257
+   ],
+   [
+    "Josh MacAlister",
+    4,
+    0,
+    71
+   ],
+   [
+    "Sir James Cleverly",
+    4,
+    0,
+    38
+   ],
+   [
+    "Tim Farron",
+    4,
+    4,
+    148
+   ],
+   [
+    "Monica Harding",
+    4,
+    0,
+    106
+   ],
+   [
+    "Yuan Yang",
+    3,
+    0,
+    10
+   ],
+   [
+    "Tony Vaughan",
+    3,
+    0,
+    286
+   ],
+   [
+    "Natalie Fleet",
+    3,
+    0,
+    48
+   ],
+   [
+    "Bobby Dean",
+    3,
+    0,
+    85
+   ],
+   [
+    "Chris Curtis",
+    3,
+    0,
+    30
+   ],
+   [
+    "Dame Caroline Dinenage",
+    3,
+    0,
+    23
+   ],
+   [
+    "Esther McVey",
+    3,
+    0,
+    23
+   ],
+   [
+    "Nick Timothy",
+    3,
+    0,
+    126
+   ],
+   [
+    "Josh Simons",
+    3,
+    0,
+    32
+   ]
+  ]
+ },
+ "annotated_in_window": 81,
+ "annotated_not_in_late_set": [
+  [
+   11169,
+   "Jess Phillips",
+   "3",
+   "Lloyds Banking Group - \u00a3310.00",
+   "2024-05-20"
+  ],
+  [
+   11431,
+   "Sir Jeremy Wright",
+   "2",
+   "Nicola Bell - \u00a32,000.00",
+   null
+  ],
+  [
+   11432,
+   "Sir Jeremy Wright",
+   "2",
+   "Andrew Arkwright - \u00a32,000.00",
+   null
+  ],
+  [
+   11433,
+   "Sir Jeremy Wright",
+   "2",
+   "Arabella Arkwright - \u00a32,000.00",
+   null
+  ],
+  [
+   11434,
+   "Sir Jeremy Wright",
+   "2",
+   "Clive Stone - \u00a310,000.00",
+   null
+  ],
+  [
+   12107,
+   "Rachel Reeves",
+   "3",
+   "National Theatre - \u00a3265.69",
+   "2024-03-15"
+  ],
+  [
+   13486,
+   "Sarah Gibson",
+   "1.1",
+   "Payment received on 25 July 2024 - \u00a33,914.50",
+   "2024-07-25"
+  ],
+  [
+   13694,
+   "Ayoub Khan",
+   "1.1",
+   "Payment received on 26 July 2024 - \u00a31,573.00",
+   "2024-07-26"
+  ],
+  [
+   13701,
+   "Ayoub Khan",
+   "1.1",
+   "Payment received on 28 February 2024 - \u00a31,573.00",
+   "2024-02-28"
+  ],
+  [
+   14104,
+   "Stephen Morgan",
+   "2",
+   "Mr Abdul Sattar Shere-Mohammod (known as Shere M S",
+   null
+  ],
+  [
+   14105,
+   "Stephen Morgan",
+   "2",
+   "Mr Adbul Sattar Shere-Mohammod (known as Shere M S",
+   null
+  ],
+  [
+   16861,
+   "Dr Simon Opher",
+   "2",
+   "Unison - \u00a33,000.00",
+   null
+  ],
+  [
+   16862,
+   "Dr Simon Opher",
+   "2",
+   "Unison - \u00a34,500.00",
+   null
+  ],
+  [
+   16863,
+   "Dr Simon Opher",
+   "2",
+   "Labour Together Limited - \u00a35,000.00",
+   null
+  ]
+ ]
+}

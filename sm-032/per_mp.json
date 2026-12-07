@@ -1,0 +1,121 @@
+{
+ "cutoff": "2026-08-23",
+ "mps_3plus_dates": 13,
+ "with_no_note": 10,
+ "mps_3plus_dates_end_reading": 8,
+ "with_no_note_end_reading": 5,
+ "columns": [
+  "MP",
+  "late registration dates",
+  "entries",
+  "dates with a note",
+  "dates still late if the clock starts at the end of a date range",
+  "most days past"
+ ],
+ "table": [
+  [
+   "Sarah Gibson",
+   4,
+   15,
+   3,
+   4,
+   386
+  ],
+  [
+   "Charlie Maynard",
+   4,
+   9,
+   0,
+   1,
+   103
+  ],
+  [
+   "Dame Chi Onwurah",
+   4,
+   4,
+   2,
+   3,
+   257
+  ],
+  [
+   "Josh MacAlister",
+   4,
+   4,
+   0,
+   1,
+   71
+  ],
+  [
+   "Nigel Farage",
+   3,
+   7,
+   3,
+   3,
+   120
+  ],
+  [
+   "Mike Reader",
+   3,
+   4,
+   0,
+   3,
+   25
+  ],
+  [
+   "Yuan Yang",
+   3,
+   3,
+   0,
+   3,
+   10
+  ],
+  [
+   "Max Wilkinson",
+   3,
+   3,
+   0,
+   3,
+   201
+  ],
+  [
+   "Tony Vaughan",
+   3,
+   3,
+   0,
+   2,
+   286
+  ],
+  [
+   "Natalie Fleet",
+   3,
+   3,
+   0,
+   1,
+   48
+  ],
+  [
+   "Chris Curtis",
+   3,
+   3,
+   0,
+   2,
+   30
+  ],
+  [
+   "Dame Caroline Dinenage",
+   3,
+   3,
+   0,
+   3,
+   23
+  ],
+  [
+   "Nick Timothy",
+   3,
+   3,
+   0,
+   3,
+   126
+  ]
+ ]
+}
