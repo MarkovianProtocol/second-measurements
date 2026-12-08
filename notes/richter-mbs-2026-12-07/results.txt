@@ -1,0 +1,34 @@
+release-page check Mortgage-backed securities: release 1,869,590 vs DDP 1,869,590 -> match
+release-page check Total assets: release 6,737,773 vs DDP 6,737,773 -> match
+release-page check U.S. Treasury securities: release 4,596,870 vs DDP 4,596,870 -> match
+release-page check Bills: release 589,439 vs DDP 589,439 -> match
+
+[1] Total assets, Wed 2026-12-02: $6.7378T  (claim $6.738T)
+[2] Change vs 2026-11-04 (6.7481T): -10.4B  (claim: down about $10B)
+[2] Change vs 2026-08-05 (6.7486T): -10.8B  (claim: down about $10B)
+[3] 2026 weekly high: 2026-08-12 $6.7600T  (claim: Aug 12 at $6.789T; gap +29.0B)
+    Aug 12 to now: -22.2B
+[4] MBS held outright (current face value), Wed 2026-12-02: $1.8696T  (claim $1.87T)
+    MBS change 2026-11-04 -> 2026-12-02: -13.9B  (claim: -$15B in November)
+    MBS change 2026-10-28 -> 2026-11-25: -13.9B  (claim: -$15B in November)
+[5] All-time MBS weekly peak: 2022-04-13 $2.7402T
+    Shed since peak: $870.6B  (claim $871B);  share of peak: 31.77%  (claim about 31.8%)
+    Check: 870.6 / (1869.6 + 870.6) = 31.77%  -> 31.8% is decline as a share of the peak
+[6] Treasury securities: $4.5969T (claim $4.597T); bills $589.4B (claim $589B)
+    Bills change 2026-11-04 -> 2026-12-02: +16.1B  (claim +$16B)
+    Bills change 2026-10-28 -> 2026-11-25: +14.4B  (claim +$16B)
+[7] Bills share 2025-11-05: 2.97%  (claim 3.0%)
+[7] Bills share 2025-11-12: 2.97%  (claim 3.0%)
+[7] Bills share 2025-11-19: 2.98%  (claim 3.0%)
+[7] Bills share 2025-11-26: 2.98%  (claim 3.0%)
+    Bills share 2026-12-02: 8.748%  (claim 8.7%); ratio to 26 Nov 2025: 2.93x (claim 'nearly tripled')
+[8] 2025-12-10 -> 2026-08-12: bills +338.0B, MBS -122.8B, bills net of MBS replacement +215.2B, total assets +220.7B  (claim: about $200B)
+[9] Primary credit 2026-12-02: 9.1B; 2026-11-04: 9.2B  (claim $9B, unchanged)
+[10] SRF accepted 2026-11-27: $23.15B
+[10] SRF accepted 2026-11-30: $41.67B
+[10] SRF accepted 2026-12-01: $34.01B
+[10] SRF accepted 2026-12-02: $2.60B
+[10] SRF accepted 2026-12-03: $1.01B
+     (claims: $23B Nov 27, $42B Nov 30, $1B on 3 Dec; H.4.1 Wednesday 2 Dec repo = $2.6B)
+[11] Unamortized premiums on all securities held outright 2026-12-02: $205.5B (not split between Treasuries and MBS in H.4.1)
+     MBS at 2022 peak week 2022-04-13: premiums on all securities that week $343.6B
