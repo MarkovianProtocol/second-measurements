@@ -5,7 +5,7 @@ Public claims about logs and datasets, recomputed by a different path than the o
 
 ## Rerun our checks yourself
 
-    pip install "git+https://github.com/MarkovianProtocol/second-measurements"
+    pip install https://github.com/MarkovianProtocol/second-measurements/releases/download/smcheck-v0.1.0/smcheck-0.1.0-py3-none-any.whl
     smcheck list
     smcheck run SM-015
 
