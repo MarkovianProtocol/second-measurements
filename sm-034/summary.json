@@ -1,0 +1,413 @@
+{
+ "2025": {
+  "deadline": "2026-03-02",
+  "next_business_day_date": "2026-03-02",
+  "window_end": "2026-08-31",
+  "rows_in_file": 400288,
+  "duplicate_rows_dropped": 3195,
+  "required": 245417,
+  "rule": {
+   "cutoff": "2026-03-02",
+   "id_boundary": {
+    "series_low": 3240370,
+    "series_high": 1003267288
+   },
+   "late": 25570,
+   "late_share": 10.42,
+   "over_7d": 13222,
+   "over_30d": 5648,
+   "median_days_late": 8,
+   "dated_late_but_created_by_deadline": 1872,
+   "by_tier": {
+    "250+": {
+     "required": 35327,
+     "late": 5792
+    },
+    "20-249 App A": {
+     "required": 210090,
+     "late": 19778
+    }
+   },
+   "named": {
+    "Walmart (incl. Sam's Club)": {
+     "required": 5535,
+     "late": 5534,
+     "dated_late_created_on_time": 0,
+     "late_dates": {
+      "2026-03-06": 5534
+     }
+    },
+    "H-E-B": {
+     "required": 434,
+     "late": 434,
+     "dated_late_created_on_time": 0,
+     "late_dates": {
+      "2026-03-26": 428,
+      "2026-04-01": 6
+     }
+    }
+   },
+   "late_without_named": 19602,
+   "required_without_named": 239448,
+   "share_without_named": 8.19,
+   "top_late_companies": [
+    [
+     "WAL-MART STORES EAST, LP",
+     2744
+    ],
+    [
+     "WALMART INC.",
+     1661
+    ],
+    [
+     "WAL-MART STORES TEXAS, LLC",
+     508
+    ],
+    [
+     "BUILDERS FIRSTSOURCE",
+     505
+    ],
+    [
+     "SAMS EAST, INC.",
+     445
+    ],
+    [
+     "H-E-B LP",
+     434
+    ],
+    [
+     "FIRST STUDENT",
+     405
+    ],
+    [
+     "BROAD RIVER REHABILITATION, LLC",
+     246
+    ]
+   ]
+  }
+ },
+ "2024": {
+  "deadline": "2025-03-02",
+  "next_business_day_date": "2025-03-03",
+  "window_end": "2025-08-31",
+  "rows_in_file": 398620,
+  "duplicate_rows_dropped": 4184,
+  "required": 260263,
+  "rule": {
+   "cutoff": "2025-03-02",
+   "id_boundary": {
+    "series_low": 2842762,
+    "series_high": 1002868284
+   },
+   "late": 33229,
+   "late_share": 12.77,
+   "over_7d": 17152,
+   "over_30d": 6545,
+   "median_days_late": 8,
+   "dated_late_but_created_by_deadline": 1988,
+   "by_tier": {
+    "20-249 App A": {
+     "required": 225120,
+     "late": 26380
+    },
+    "250+": {
+     "required": 35143,
+     "late": 6849
+    }
+   },
+   "named": {
+    "Walmart (incl. Sam's Club)": {
+     "required": 5416,
+     "late": 5415,
+     "dated_late_created_on_time": 0,
+     "late_dates": {
+      "2025-03-03": 5415
+     }
+    },
+    "H-E-B": {
+     "required": 412,
+     "late": 412,
+     "dated_late_created_on_time": 0,
+     "late_dates": {
+      "2025-03-18": 412
+     }
+    }
+   },
+   "late_without_named": 27402,
+   "required_without_named": 254435,
+   "share_without_named": 10.77,
+   "top_late_companies": [
+    [
+     "TARGET",
+     2052
+    ],
+    [
+     "WALMART STORES EAST LP",
+     1966
+    ],
+    [
+     "WALMART INC",
+     1020
+    ],
+    [
+     "TRACTOR SUPPLY COMPANY",
+     973
+    ],
+    [
+     "WAL-MART STORES EAST, LP",
+     730
+    ],
+    [
+     "PENNEY OPCO LLC",
+     656
+    ],
+    [
+     "WALMART INC.",
+     587
+    ],
+    [
+     "BUILDERS FIRSTSOURCE",
+     507
+    ]
+   ]
+  },
+  "next_business_day": {
+   "cutoff": "2025-03-03",
+   "id_boundary": {
+    "series_low": 2856884,
+    "series_high": 1002883786
+   },
+   "late": 22274,
+   "late_share": 8.56,
+   "over_7d": 14040,
+   "over_30d": 6360,
+   "median_days_late": 15,
+   "dated_late_but_created_by_deadline": 1687,
+   "by_tier": {
+    "20-249 App A": {
+     "required": 225120,
+     "late": 19490
+    },
+    "250+": {
+     "required": 35143,
+     "late": 2784
+    }
+   },
+   "named": {
+    "Walmart (incl. Sam's Club)": {
+     "required": 5416,
+     "late": 0,
+     "dated_late_created_on_time": 0,
+     "late_dates": {}
+    },
+    "H-E-B": {
+     "required": 412,
+     "late": 412,
+     "dated_late_created_on_time": 0,
+     "late_dates": {
+      "2025-03-18": 412
+     }
+    }
+   },
+   "late_without_named": 21862,
+   "required_without_named": 254435,
+   "share_without_named": 8.59,
+   "top_late_companies": [
+    [
+     "TARGET",
+     2052
+    ],
+    [
+     "TRACTOR SUPPLY COMPANY",
+     973
+    ],
+    [
+     "PENNEY OPCO LLC",
+     656
+    ],
+    [
+     "H-E-B LP",
+     412
+    ],
+    [
+     "HOSPITAL HOUSEKEEPING SYSTEMS",
+     299
+    ],
+    [
+     "CLEAN HARBORS",
+     249
+    ],
+    [
+     "LINEAGE LOGISTICS",
+     199
+    ],
+    [
+     "IRON MOUNTAIN",
+     187
+    ]
+   ]
+  }
+ },
+ "2023": {
+  "deadline": "2024-03-02",
+  "next_business_day_date": "2024-03-04",
+  "window_end": "2024-08-31",
+  "rows_in_file": 394234,
+  "duplicate_rows_dropped": 2966,
+  "required": 256488,
+  "rule": {
+   "cutoff": "2024-03-02",
+   "id_boundary": {
+    "series_low": 2457762,
+    "series_high": -1
+   },
+   "late": 19105,
+   "late_share": 7.45,
+   "over_7d": 10698,
+   "over_30d": 7327,
+   "median_days_late": 11,
+   "dated_late_but_created_by_deadline": 6488,
+   "by_tier": {
+    "20-249 App A": {
+     "required": 221262,
+     "late": 17028
+    },
+    "250+": {
+     "required": 35226,
+     "late": 2077
+    }
+   },
+   "named": {
+    "Walmart (incl. Sam's Club)": {
+     "required": 5532,
+     "late": 258,
+     "dated_late_created_on_time": 5273,
+     "late_dates": {
+      "2024-03-08": 257,
+      "2024-03-06": 1
+     }
+    },
+    "H-E-B": {
+     "required": 0,
+     "late": 0,
+     "dated_late_created_on_time": 0,
+     "late_dates": {}
+    }
+   },
+   "late_without_named": 18847,
+   "required_without_named": 250956,
+   "share_without_named": 7.51,
+   "top_late_companies": [
+    [
+     "TRACTOR SUPPLY COMPANY",
+     1252
+    ],
+    [
+     "FOODLION",
+     1109
+    ],
+    [
+     "FEDEX EXPRESS",
+     433
+    ],
+    [
+     "SPROUTS_FARMERS_MARKET",
+     414
+    ],
+    [
+     "STOP & SHOP",
+     406
+    ],
+    [
+     "EXTENDEDSTAYAMERICA",
+     395
+    ],
+    [
+     "HOSPITAL HOUSEKEEPING SYSTEMS",
+     290
+    ],
+    [
+     "WAL-MART STORES EAST, LP",
+     204
+    ]
+   ]
+  },
+  "next_business_day": {
+   "cutoff": "2024-03-04",
+   "id_boundary": {
+    "series_low": 2465234,
+    "series_high": -1
+   },
+   "late": 14522,
+   "late_share": 5.66,
+   "over_7d": 10294,
+   "over_30d": 7036,
+   "median_days_late": 29,
+   "dated_late_but_created_by_deadline": 6338,
+   "by_tier": {
+    "20-249 App A": {
+     "required": 221262,
+     "late": 12899
+    },
+    "250+": {
+     "required": 35226,
+     "late": 1623
+    }
+   },
+   "named": {
+    "Walmart (incl. Sam's Club)": {
+     "required": 5532,
+     "late": 258,
+     "dated_late_created_on_time": 5273,
+     "late_dates": {
+      "2024-03-08": 257,
+      "2024-03-06": 1
+     }
+    },
+    "H-E-B": {
+     "required": 0,
+     "late": 0,
+     "dated_late_created_on_time": 0,
+     "late_dates": {}
+    }
+   },
+   "late_without_named": 14264,
+   "required_without_named": 250956,
+   "share_without_named": 5.68,
+   "top_late_companies": [
+    [
+     "FOODLION",
+     1109
+    ],
+    [
+     "FEDEX EXPRESS",
+     433
+    ],
+    [
+     "SPROUTS_FARMERS_MARKET",
+     414
+    ],
+    [
+     "STOP & SHOP",
+     406
+    ],
+    [
+     "HOSPITAL HOUSEKEEPING SYSTEMS",
+     290
+    ],
+    [
+     "WAL-MART STORES EAST, LP",
+     204
+    ],
+    [
+     "GIANT COMPANY",
+     200
+    ],
+    [
+     "THE QUIKRETE COMPANIES",
+     188
+    ]
+   ]
+  }
+ }
+}
