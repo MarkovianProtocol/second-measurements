@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smcheck"
+version = "0.1.0"
+description = "Rerun Second Measurements rechecks: published claims checked against the organisation's own public data"
+readme = "smcheck/README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+urls = {Homepage = "https://markovianprotocol.com/measurements/", Source = "https://github.com/MarkovianProtocol/second-measurements"}
+
+[project.scripts]
+smcheck = "smcheck.cli:main"
+
+[tool.setuptools]
+packages = ["smcheck", "smcheck.checks"]
+package-dir = {"smcheck" = "smcheck", "smcheck.checks" = "rechecks"}
+
+[tool.setuptools.package-data]
+"smcheck.checks" = ["sm*.py"]
