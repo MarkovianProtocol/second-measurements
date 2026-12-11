@@ -1,0 +1,11 @@
+{
+  "leaf_index": 15698,
+  "tree_size": 15699,
+  "leaf": "public-note:v1 sha256:c4e11b4ae7f528448de6e9fddadceec31e4484a5cebd6333c6267927f17d6459 2026-12-11T18:32:11Z",
+  "inclusion_proof": "https://log.markovianprotocol.com/inclusion?leaf=15698&size=15699",
+  "leaf_bytes": "https://log.markovianprotocol.com/leaf/15698",
+  "witnessed_checkpoint": "https://log.markovianprotocol.com/checkpoint",
+  "receipt_page": "https://markovianprotocol.com/r/15698",
+  "scitt_receipt": "https://log.markovianprotocol.com/receipt/scitt/15698",
+  "note": "your leaf is in the tree now; it is covered by witness cosignatures and the Bitcoin anchor once /checkpoint reports a size greater than 15698 (next witness round, within the hour). The log stores only this hash -- keep your file to prove what it was."
+}

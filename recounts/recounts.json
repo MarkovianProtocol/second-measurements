@@ -140,7 +140,7 @@
    "name": "The Kobeissi Letter",
    "venue": "X (@KobeissiLetter)",
    "cadence": "monthly, CPI release",
-   "next": "10 Dec",
+   "next": "mid Jan",
    "cycles": [
     {
      "date": "2026-11-12",
@@ -155,6 +155,20 @@
      "verdict": "differs",
      "verdict_note": "core holds to the hundredth (3.75%); supercore from BLS’s published pieces is 4.67%, not 5.45%",
      "note": "notes/kobeissi-cpi-2026-11-12.md"
+    },
+    {
+     "date": "2026-12-11",
+     "claim": "November CPI 3.7%, matching its highest since May; core 2.9%, its highest since May",
+     "quoted": true,
+     "claim_date": "10 Dec",
+     "source": "https://x.com/KobeissiLetter/status/2131019519267123374",
+     "theirs": "3.7% / 2.9%",
+     "theirs_sub": "CPI / core, 12-month, November",
+     "ours": "3.68% / 2.89%",
+     "ours_sub": "BLS not seasonally adjusted indexes",
+     "verdict": "holds",
+     "verdict_note": "both hold at one decimal; unrounded, core is the highest since September 2025, not just since May",
+     "note": "notes/kobeissi-cpi-2026-12-10.md"
     }
    ]
   },
@@ -163,7 +177,7 @@
    "name": "Maya MacGuineas (CRFB)",
    "venue": "Committee for a Responsible Federal Budget",
    "cadence": "monthly, CBO review and Treasury statement",
-   "next": "8 Dec",
+   "next": "mid Jan",
    "cycles": [
     {
      "date": "2026-11-12",
@@ -178,6 +192,20 @@
      "verdict": "holds",
      "verdict_note": "every number in the statement; debt vs GDP depends on the GDP measure",
      "note": "notes/crfb-2026-11-12.md"
+    },
+    {
+     "date": "2026-12-11",
+     "claim": "\"borrowed a total of $587 billion in the first two months\"; $2.1T over 12 months; interest beyond defense",
+     "quoted": true,
+     "claim_date": "10 Dec",
+     "source": "https://www.crfb.org/press-releases/treasury-confirms-587-billion-deficit-first-two-months-fiscal-year-2027",
+     "theirs": "$587B",
+     "theirs_sub": "deficit, October–November 2026",
+     "ours": "$586.6B",
+     "ours_sub": "Treasury's Monthly Treasury Statement",
+     "verdict": "holds",
+     "verdict_note": "every number in the 10 Dec statement; interest tops defense by $4.6B, down from $13.3B a year earlier",
+     "note": "notes/crfb-2026-12-10.md"
     }
    ]
   }

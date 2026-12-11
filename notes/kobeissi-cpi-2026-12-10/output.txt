@@ -1,0 +1,9 @@
+All items: November 2026 3.68% (published to one decimal: 3.7%)
+  2026 by month: 01 2.39, 02 2.41, 03 3.26, 04 3.81, 05 4.25, 06 3.53, 07 3.36, 08 3.40, 09 3.74, 10 n/a, 11 3.68
+  one decimal: last month higher = 2026-05 (4.2%); months between that tie it: ['2026-09']
+  unrounded: last month higher = 2026-09 (3.74%)
+Core (less food and energy): November 2026 2.89% (published to one decimal: 2.9%)
+  2026 by month: 01 2.50, 02 2.46, 03 2.60, 04 2.75, 05 2.85, 06 2.59, 07 2.48, 08 2.45, 09 2.56, 10 n/a, 11 2.89
+  one decimal: last month higher = 2025-09 (3.0%); months between that tie it: ['2026-05']
+  unrounded: last month higher = 2025-09 (3.02%)
+October 2025 has no index (no data collected in the shutdown), so October 2026 has no 12-month change.
