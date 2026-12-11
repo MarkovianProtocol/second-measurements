@@ -1,0 +1,26 @@
+window ending Nov 2026 | all items SA annualized | core SA annualized
+ 1 months (from 2026-10) | -0.99% |  2.98%
+ 2 months (from 2026-09) |  1.61% |  3.29%
+ 3 months (from 2026-08) |  3.72% |  3.56%
+ 4 months (from 2026-07) |  4.00% |  3.55%
+ 5 months (from 2026-06) |  3.37% |  3.37%
+ 6 months (from 2026-05) |  1.94% |  2.76%
+ 7 months (from 2026-04) |  2.48% |  2.73%
+ 8 months (from 2026-03) |  3.15% |  2.96%
+ 9 months (from 2026-02) |  3.98% |  2.90%
+10 months (from 2026-01) |  3.91% |  2.87%
+11 months (from 2025-12) |  3.74% |  2.94%
+12 months (from 2025-11) |  3.73% |  2.93%
+12-month change, not seasonally adjusted: 3.68%
+6-month window by end month (all items SA, annualized):
+  ending 2026-11: 1.94%
+  ending 2026-10: 3.07%
+  ending 2026-09: 3.67%
+  ending 2026-08: 4.12%
+  ending 2026-07: 3.85%
+  ending 2026-06: 4.05%
+  ending 2026-05: 5.56%
+  ending 2026-04: n/a (start month missing)
+  ending 2026-03: 3.77%
+  ending 2026-02: 2.60%
+  ending 2026-01: 2.76%
