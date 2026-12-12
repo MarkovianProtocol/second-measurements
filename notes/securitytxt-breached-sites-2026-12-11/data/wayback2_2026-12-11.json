@@ -1,0 +1,421 @@
+{
+ "1win.com": {
+  "first_text_plain_200": "20250802075001",
+  "last_absent_before_that": [
+   "20250516044115",
+   "404",
+   "text/html",
+   "www.1win.com/.well-known/security.txt"
+  ],
+  "n_captures": 44
+ },
+ "adobe.com": {
+  "first_text_plain_200": "20220427195320",
+  "last_absent_before_that": null,
+  "n_captures": 100
+ },
+ "ancestry.com": {
+  "first_text_plain_200": "20230601003002",
+  "last_absent_before_that": null,
+  "n_captures": 76
+ },
+ "archive.org": {
+  "first_text_plain_200": "20230629012926",
+  "last_absent_before_that": null,
+  "n_captures": 94
+ },
+ "autocentrum.pl": {
+  "first_text_plain_200": "20231010010134",
+  "last_absent_before_that": [
+   "20230705103213",
+   "404",
+   "text/plain",
+   "holding.wp.pl/.well-known/security.txt"
+  ],
+  "n_captures": 735
+ },
+ "badoo.com": {
+  "first_text_plain_200": "20230531171124",
+  "last_absent_before_that": null,
+  "n_captures": 82
+ },
+ "bitly.com": {
+  "first_text_plain_200": "20230531152327",
+  "last_absent_before_that": null,
+  "n_captures": 74
+ },
+ "bouyguestelecom.fr": {
+  "first_text_plain_200": "20240304141006",
+  "last_absent_before_that": [
+   "20240201184228",
+   "404",
+   "text/html",
+   "www.bouyguestelecom.fr/.well-known/security.txt"
+  ],
+  "n_captures": 72
+ },
+ "canva.com": {
+  "first_text_plain_200": "20230531231113",
+  "last_absent_before_that": null,
+  "n_captures": 86
+ },
+ "cdprojektred.com": {
+  "first_text_plain_200": "20241102084910",
+  "last_absent_before_that": [
+   "20230711002511",
+   "404",
+   "unk",
+   "www.cdprojektred.com/.well-known/security.txt"
+  ],
+  "n_captures": 10
+ },
+ "chess.com": {
+  "first_text_plain_200": "20230531125210",
+  "last_absent_before_that": null,
+  "n_captures": 72
+ },
+ "crunchbase.com": {
+  "first_text_plain_200": "20230601010918",
+  "last_absent_before_that": null,
+  "n_captures": 58
+ },
+ "dailymotion.com": {
+  "first_text_plain_200": "20230601000735",
+  "last_absent_before_that": null,
+  "n_captures": 84
+ },
+ "decathlon.fr": {
+  "first_text_plain_200": "20230531134055",
+  "last_absent_before_that": null,
+  "n_captures": 42
+ },
+ "deezer.com": {
+  "first_text_plain_200": "20230531172349",
+  "last_absent_before_that": null,
+  "n_captures": 14
+ },
+ "elance.com": {
+  "first_text_plain_200": null,
+  "last_absent_before_that": [
+   "20230702204223",
+   "404",
+   "text/html",
+   "www.upwork.com/.well-known/security.txt"
+  ],
+  "n_captures": 12
+ },
+ "epicgames.com": {
+  "first_text_plain_200": "20261014184708",
+  "last_absent_before_that": null,
+  "n_captures": 12
+ },
+ "ethereum.org": {
+  "first_text_plain_200": "20220816011139",
+  "last_absent_before_that": null,
+  "n_captures": 56
+ },
+ "facebook.com": {
+  "first_text_plain_200": "20180209222128",
+  "last_absent_before_that": null,
+  "n_captures": 514
+ },
+ "free.fr": {
+  "first_text_plain_200": "20221007090500",
+  "last_absent_before_that": null,
+  "n_captures": 26
+ },
+ "gemini.com": {
+  "first_text_plain_200": "20230601044948",
+  "last_absent_before_that": null,
+  "n_captures": 46
+ },
+ "hautelook.com": {
+  "first_text_plain_200": null,
+  "last_absent_before_that": [
+   "20260501085503",
+   "404",
+   "text/html",
+   "www.nordstromrack.com/.well-known/security.txt"
+  ],
+  "n_captures": 34
+ },
+ "jobandtalent.com": {
+  "first_text_plain_200": "20230601192909",
+  "last_absent_before_that": null,
+  "n_captures": 44
+ },
+ "jukinmedia.com": {
+  "first_text_plain_200": null,
+  "last_absent_before_that": null,
+  "n_captures": 4
+ },
+ "kitchenpalapp.com": {
+  "first_text_plain_200": null,
+  "last_absent_before_that": [
+   "20260118141443",
+   "404",
+   "text/html",
+   "www.kitchenpalapp.com/.well-known/security.txt"
+  ],
+  "n_captures": 8
+ },
+ "knuddels.de": {
+  "first_text_plain_200": "20230531173825",
+  "last_absent_before_that": null,
+  "n_captures": 60
+ },
+ "locally.com": {
+  "first_text_plain_200": "20250113082239",
+  "last_absent_before_that": [
+   "20241004163353",
+   "404",
+   "text/html",
+   "www.locally.com/.well-known/security.txt"
+  ],
+  "n_captures": 70
+ },
+ "malwarebytes.org": {
+  "first_text_plain_200": null,
+  "last_absent_before_that": null,
+  "n_captures": 6
+ },
+ "mckesson.com": {
+  "first_text_plain_200": "20250608174357",
+  "last_absent_before_that": [
+   "20250604111806",
+   "404",
+   "text/html",
+   "www.mckesson.com/.well-known/security.txt"
+  ],
+  "n_captures": 192
+ },
+ "multiplayer.it": {
+  "first_text_plain_200": null,
+  "last_absent_before_that": [
+   "20260501004637",
+   "404",
+   "text/html",
+   "www.multiplayer.it/.well-known/security.txt"
+  ],
+  "n_captures": 76
+ },
+ "myfitnesspal.com": {
+  "first_text_plain_200": "20260101193416",
+  "last_absent_before_that": [
+   "20231203121940",
+   "404",
+   "text/html",
+   "www.myfitnesspal.com/.well-known/security.txt"
+  ],
+  "n_captures": 28
+ },
+ "nius.de": {
+  "first_text_plain_200": "20260401003959",
+  "last_absent_before_that": [
+   "20260301032126",
+   "200",
+   "text/html",
+   "www.nius.de/.well-known/security.txt"
+  ],
+  "n_captures": 56
+ },
+ "odido.nl": {
+  "first_text_plain_200": "20241107130617",
+  "last_absent_before_that": [
+   "20241003140058",
+   "404",
+   "text/html",
+   "www.odido.nl/.well-known/security.txt"
+  ],
+  "n_captures": 58
+ },
+ "ovh.com": {
+  "first_text_plain_200": "20210620170406",
+  "last_absent_before_that": null,
+  "n_captures": 18
+ },
+ "paidwork.com": {
+  "first_text_plain_200": "20251123000506",
+  "last_absent_before_that": [
+   "20230812070939",
+   "404",
+   "text/html",
+   "www.paidwork.com/.well-known/security.txt"
+  ],
+  "n_captures": 12
+ },
+ "patreon.com": {
+  "first_text_plain_200": "20221225200849",
+  "last_absent_before_that": null,
+  "n_captures": 76
+ },
+ "peatix.com": {
+  "first_text_plain_200": "20241107023341",
+  "last_absent_before_that": null,
+  "n_captures": 32
+ },
+ "plex.tv": {
+  "first_text_plain_200": "20230601091929",
+  "last_absent_before_that": null,
+  "n_captures": 62
+ },
+ "promofarma.com": {
+  "first_text_plain_200": "20230601005845",
+  "last_absent_before_that": null,
+  "n_captures": 46
+ },
+ "questionpro.com": {
+  "first_text_plain_200": "20251209131653",
+  "last_absent_before_that": [
+   "20251206004650",
+   "404",
+   "text/html",
+   "www.questionpro.com/.well-known/security.txt"
+  ],
+  "n_captures": 1232
+ },
+ "reborngaming.net": {
+  "first_text_plain_200": "20260504053402",
+  "last_absent_before_that": null,
+  "n_captures": 2
+ },
+ "robinhood.com": {
+  "first_text_plain_200": "20230531175551",
+  "last_absent_before_that": null,
+  "n_captures": 12
+ },
+ "roblox.com": {
+  "first_text_plain_200": "20211001082511",
+  "last_absent_before_that": null,
+  "n_captures": 76
+ },
+ "sitepoint.com": {
+  "first_text_plain_200": "20230531120020",
+  "last_absent_before_that": null,
+  "n_captures": 74
+ },
+ "snapchat.com": {
+  "first_text_plain_200": "20251206060808",
+  "last_absent_before_that": [
+   "20251107082527",
+   "404",
+   "text/html",
+   "www.snapchat.com/.well-known/security.txt"
+  ],
+  "n_captures": 78
+ },
+ "songtrivia2.io": {
+  "errors": [
+   "songtrivia2.io/.well-known/security.txt",
+   "www.songtrivia2.io/.well-known/security.txt"
+  ],
+  "first_text_plain_200": null,
+  "last_absent_before_that": null,
+  "n_captures": 0
+ },
+ "soundcloud.com": {
+  "first_text_plain_200": "20260401020213",
+  "last_absent_before_that": [
+   "20260301000143",
+   "404",
+   "unk",
+   "www.soundcloud.com/.well-known/security.txt"
+  ],
+  "n_captures": 80
+ },
+ "stripchat.com": {
+  "first_text_plain_200": "20260321063622",
+  "last_absent_before_that": null,
+  "n_captures": 12
+ },
+ "terravision.eu": {
+  "first_text_plain_200": "20230703220441",
+  "last_absent_before_that": [
+   "20230603035748",
+   "404",
+   "text/html",
+   "www.terravision.eu/.well-known/security.txt"
+  ],
+  "n_captures": 66
+ },
+ "traceup.com": {
+  "first_text_plain_200": null,
+  "last_absent_before_that": [
+   "20261005134533",
+   "404",
+   "text/html",
+   "www.traceup.com/.well-known/security.txt"
+  ],
+  "n_captures": 48
+ },
+ "trello.com": {
+  "first_text_plain_200": "20221208063048",
+  "last_absent_before_that": null,
+  "n_captures": 76
+ },
+ "troyhunt.com": {
+  "first_text_plain_200": "20211108112248",
+  "last_absent_before_that": null,
+  "n_captures": 116
+ },
+ "truckersmp.com": {
+  "first_text_plain_200": "20220912212437",
+  "last_absent_before_that": null,
+  "n_captures": 64
+ },
+ "tumblr.com": {
+  "first_text_plain_200": "20180209153639",
+  "last_absent_before_that": null,
+  "n_captures": 112
+ },
+ "twitter.com": {
+  "first_text_plain_200": "20230605021627",
+  "last_absent_before_that": [
+   "20230210074530",
+   "200",
+   "text/html",
+   "www.twitter.com/.well-known/security.txt"
+  ],
+  "n_captures": 68
+ },
+ "unrealengine.com": {
+  "first_text_plain_200": null,
+  "last_absent_before_that": [
+   "20260502023330",
+   "404",
+   "text/html",
+   "www.unrealengine.com/.well-known/security.txt"
+  ],
+  "n_captures": 14
+ },
+ "vimeo.com": {
+  "first_text_plain_200": "20220825154147",
+  "last_absent_before_that": null,
+  "n_captures": 110
+ },
+ "whmcs.com": {
+  "first_text_plain_200": "20250215111253",
+  "last_absent_before_that": [
+   "20250118034650",
+   "404",
+   "text/html",
+   "www.whmcs.com/.well-known/security.txt"
+  ],
+  "n_captures": 96
+ },
+ "yahoo.com": {
+  "first_text_plain_200": "20221222092503",
+  "last_absent_before_that": [
+   "20211213182656",
+   "200",
+   "text/html",
+   "yahoo.com/.well-known/security.txt"
+  ],
+  "n_captures": 158
+ },
+ "zomato.com": {
+  "first_text_plain_200": "20230531165139",
+  "last_absent_before_that": null,
+  "n_captures": 54
+ }
+}

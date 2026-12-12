@@ -1,0 +1,362 @@
+{
+ "1win.com": {
+  "hibp_added": "20250203",
+  "first_archived": "20250802",
+  "last_absent": "20250516",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "adobe.com": {
+  "hibp_added": "20131204",
+  "first_archived": "20220427",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "ancestry.com": {
+  "hibp_added": "20171224",
+  "first_archived": "20230109",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "archive.org": {
+  "hibp_added": "20241009",
+  "first_archived": "20230629",
+  "last_absent": null,
+  "class": "archived before HIBP loaded the breach"
+ },
+ "autocentrum.pl": {
+  "hibp_added": "20180209",
+  "first_archived": "20231010",
+  "last_absent": "20230705",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "badoo.com": {
+  "hibp_added": "20160706",
+  "first_archived": "20220918",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "bitly.com": {
+  "hibp_added": "20171006",
+  "first_archived": "20230531",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "bouyguestelecom.fr": {
+  "hibp_added": "20250924",
+  "first_archived": "20240304",
+  "last_absent": "20240201",
+  "class": "archived before HIBP loaded the breach"
+ },
+ "canva.com": {
+  "hibp_added": "20190809",
+  "first_archived": "20230531",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "cdprojektred.com": {
+  "hibp_added": "20170131",
+  "first_archived": "20241102",
+  "last_absent": "20230711",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "chess.com": {
+  "hibp_added": "20231110",
+  "first_archived": "20230531",
+  "last_absent": null,
+  "class": "archived before HIBP loaded the breach"
+ },
+ "crunchbase.com": {
+  "hibp_added": "20261014",
+  "first_archived": "20230601",
+  "last_absent": null,
+  "class": "archived before HIBP loaded the breach"
+ },
+ "dailymotion.com": {
+  "hibp_added": "20170807",
+  "first_archived": "20230301",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "decathlon.fr": {
+  "hibp_added": "20261129",
+  "first_archived": "20230531",
+  "last_absent": null,
+  "class": "archived before HIBP loaded the breach"
+ },
+ "deezer.com": {
+  "hibp_added": "20230102",
+  "first_archived": "20230531",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "elance.com": {
+  "hibp_added": "20170218",
+  "first_archived": null,
+  "last_absent": "20230702",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "epicgames.com": {
+  "hibp_added": "20161107",
+  "first_archived": "20261014",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "ethereum.org": {
+  "hibp_added": "20161220",
+  "first_archived": "20220816",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "facebook.com": {
+  "hibp_added": "20210404",
+  "first_archived": "20180209",
+  "last_absent": null,
+  "class": "archived before HIBP loaded the breach"
+ },
+ "free.fr": {
+  "hibp_added": "20250527",
+  "first_archived": "20221007",
+  "last_absent": null,
+  "class": "archived before HIBP loaded the breach"
+ },
+ "gemini.com": {
+  "hibp_added": "20221216",
+  "first_archived": "20230601",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "hautelook.com": {
+  "hibp_added": "20190321",
+  "first_archived": null,
+  "last_absent": "20260501",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "jobandtalent.com": {
+  "hibp_added": "20210117",
+  "first_archived": "20230601",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "jukinmedia.com": {
+  "hibp_added": "20220717",
+  "first_archived": null,
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "kitchenpalapp.com": {
+  "hibp_added": "20231124",
+  "first_archived": null,
+  "last_absent": "20260118",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "knuddels.de": {
+  "hibp_added": "20190408",
+  "first_archived": "20230531",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "locally.com": {
+  "hibp_added": "20230710",
+  "first_archived": "20250113",
+  "last_absent": "20241004",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "malwarebytes.org": {
+  "hibp_added": "20160309",
+  "first_archived": null,
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "mckesson.com": {
+  "hibp_added": "20260910",
+  "first_archived": "20250608",
+  "last_absent": "20250604",
+  "class": "archived before HIBP loaded the breach"
+ },
+ "multiplayer.it": {
+  "hibp_added": "20240801",
+  "first_archived": null,
+  "last_absent": "20260501",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "myfitnesspal.com": {
+  "hibp_added": "20190221",
+  "first_archived": "20260101",
+  "last_absent": "20231203",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "nius.de": {
+  "hibp_added": "20260823",
+  "first_archived": "20260401",
+  "last_absent": "20260301",
+  "class": "archived before HIBP loaded the breach"
+ },
+ "odido.nl": {
+  "hibp_added": "20260226",
+  "first_archived": "20241107",
+  "last_absent": "20241003",
+  "class": "archived before HIBP loaded the breach"
+ },
+ "ovh.com": {
+  "hibp_added": "20161227",
+  "first_archived": "20210620",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "paidwork.com": {
+  "hibp_added": "20260719",
+  "first_archived": "20251123",
+  "last_absent": "20230812",
+  "class": "archived before HIBP loaded the breach"
+ },
+ "patreon.com": {
+  "hibp_added": "20151002",
+  "first_archived": "20221225",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "peatix.com": {
+  "hibp_added": "20201206",
+  "first_archived": "20241107",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "plex.tv": {
+  "hibp_added": "20160208",
+  "first_archived": "20230601",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "promofarma.com": {
+  "hibp_added": "20201101",
+  "first_archived": "20230601",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "questionpro.com": {
+  "hibp_added": "20220805",
+  "first_archived": "20251208",
+  "last_absent": "20251206",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "reborngaming.net": {
+  "hibp_added": "20260504",
+  "first_archived": "20260504",
+  "last_absent": null,
+  "class": "archived before HIBP loaded the breach"
+ },
+ "robinhood.com": {
+  "hibp_added": "20220303",
+  "first_archived": "20230531",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "roblox.com": {
+  "hibp_added": "20230723",
+  "first_archived": "20211001",
+  "last_absent": null,
+  "class": "archived before HIBP loaded the breach"
+ },
+ "sitepoint.com": {
+  "hibp_added": "20220817",
+  "first_archived": "20220822",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "snapchat.com": {
+  "hibp_added": "20140102",
+  "first_archived": "20251206",
+  "last_absent": "20251107",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "songtrivia2.io": {
+  "hibp_added": "20260404",
+  "first_archived": null,
+  "last_absent": null,
+  "class": "not in the archive (Wayback returned 403)"
+ },
+ "soundcloud.com": {
+  "hibp_added": "20260127",
+  "first_archived": "20260401",
+  "last_absent": "20260301",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "stripchat.com": {
+  "hibp_added": "20220831",
+  "first_archived": "20260321",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "terravision.eu": {
+  "hibp_added": "20230423",
+  "first_archived": "20230703",
+  "last_absent": "20230603",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "traceup.com": {
+  "hibp_added": "20241017",
+  "first_archived": null,
+  "last_absent": "20261005",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "trello.com": {
+  "hibp_added": "20240122",
+  "first_archived": "20221208",
+  "last_absent": null,
+  "class": "archived before HIBP loaded the breach"
+ },
+ "troyhunt.com": {
+  "hibp_added": "20250325",
+  "first_archived": "20211108",
+  "last_absent": null,
+  "class": "archived before HIBP loaded the breach"
+ },
+ "truckersmp.com": {
+  "hibp_added": "20160424",
+  "first_archived": "20220912",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "tumblr.com": {
+  "hibp_added": "20160529",
+  "first_archived": "20180209",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ },
+ "twitter.com": {
+  "hibp_added": "20220813",
+  "first_archived": "20230531",
+  "last_absent": "20230210",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "unrealengine.com": {
+  "hibp_added": "20161107",
+  "first_archived": null,
+  "last_absent": "20260502",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "vimeo.com": {
+  "hibp_added": "20260505",
+  "first_archived": "20220825",
+  "last_absent": null,
+  "class": "archived before HIBP loaded the breach"
+ },
+ "whmcs.com": {
+  "hibp_added": "20160628",
+  "first_archived": "20250215",
+  "last_absent": "20250118",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "yahoo.com": {
+  "hibp_added": "20131204",
+  "first_archived": "20221222",
+  "last_absent": "20211213",
+  "class": "absent after the breach was loaded, published later"
+ },
+ "zomato.com": {
+  "hibp_added": "20170904",
+  "first_archived": "20230531",
+  "last_absent": null,
+  "class": "can't tell (first archived copy is after the breach; no earlier capture showing no file)"
+ }
+}

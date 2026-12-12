@@ -1,0 +1,48 @@
+
+Scott Helme's 641 domains (2023: 11 relaxed, 6 strict): 641 domains
+  Helme's rule, relaxed (first response 200, text/plain): 17 (2.7%)
+  Helme's rule, strict (+ charset=utf-8): 11 (1.7%)
+  Redirects followed, text/plain, Contact field: 40 (6.2%)
+  Redirects followed, strict, Contact field: 25 (3.9%)
+  first response: {'301': 230, '404': 134, 'error': 107, '200': 58, '403': 52, '302': 35, '308': 8, '502': 3}
+
+Every domain in HIBP's breach list, 11 Dec 2026: 979 domains
+  Helme's rule, relaxed (first response 200, text/plain): 29 (3.0%)
+  Helme's rule, strict (+ charset=utf-8): 16 (1.6%)
+  Redirects followed, text/plain, Contact field: 60 (6.1%)
+  Redirects followed, strict, Contact field: 34 (3.5%)
+  first response: {'301': 369, '404': 202, 'error': 146, '200': 92, '403': 79, '302': 53, '308': 14, '307': 5}
+
+Helme's 2023 relaxed passes: ['8fit.com', 'badoo.com', 'bitly.com', 'ethereum.org', 'jobandtalent.com', 'knuddels.de', 'mangadex.org', 'plex.tv', 'robinhood.com', 'truckersmp.com', 'twitter.com']
+  still pass (redirects followed, Contact): ['badoo.com', 'bitly.com', 'ethereum.org', 'jobandtalent.com', 'knuddels.de', 'plex.tv', 'robinhood.com', 'truckersmp.com', 'twitter.com']
+  no longer pass: ['8fit.com', 'mangadex.org']
+
+Timing, the 60 HIBP domains that serve security.txt today (redirects followed, Contact field):
+   25  can't tell (first archived copy is after the breach; no earlier capture showing no file)
+   18  absent after the breach was loaded, published later
+   16  archived before HIBP loaded the breach
+    1  not in the archive (Wayback returned 403)
+    1win.com: HIBP added 20250203, no file seen 20250516, first file 20250802
+    autocentrum.pl: HIBP added 20180209, no file seen 20230705, first file 20231010
+    cdprojektred.com: HIBP added 20170131, no file seen 20230711, first file 20241102
+    elance.com: HIBP added 20170218, no file seen 20230702, first file None
+    hautelook.com: HIBP added 20190321, no file seen 20260501, first file None
+    kitchenpalapp.com: HIBP added 20231124, no file seen 20260118, first file None
+    locally.com: HIBP added 20230710, no file seen 20241004, first file 20250113
+    multiplayer.it: HIBP added 20240801, no file seen 20260501, first file None
+    myfitnesspal.com: HIBP added 20190221, no file seen 20231203, first file 20260101
+    questionpro.com: HIBP added 20220805, no file seen 20251206, first file 20251208
+    snapchat.com: HIBP added 20140102, no file seen 20251107, first file 20251206
+    soundcloud.com: HIBP added 20260127, no file seen 20260301, first file 20260401
+    terravision.eu: HIBP added 20230423, no file seen 20230603, first file 20230703
+    traceup.com: HIBP added 20241017, no file seen 20261005, first file None
+    twitter.com: HIBP added 20220813, no file seen 20230210, first file 20230531
+    unrealengine.com: HIBP added 20161107, no file seen 20260502, first file None
+    whmcs.com: HIBP added 20160628, no file seen 20250118, first file 20250215
+    yahoo.com: HIBP added 20131204, no file seen 20211213, first file 20221222
+
+HIBP domains: first response a redirect: 441 ; no HTTPS answer: 146 ; answered: 833 ; 60 of answered = 7.2%
+
+Helme 2023: strict list records 200 text/plain (pass, or fail only on charset) for 83 domains; of those, his relaxed list records a redirect for 28 (e.g. adobe.com, dropbox.com, facebook.com)
+
+The 18 'absent after' cases: {'404/410 capture': 16, "no archived file at all (today's live file only)": 6, 'HTML page captured (soft 404)': 2}
