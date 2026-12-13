@@ -1,0 +1,96 @@
+{
+ "skipped": {
+  "no vendor contact date": 3,
+  "retraction notice (corrects an earlier note)": 3
+ },
+ "by_year": {
+  "2024": {
+   "notes": 19,
+   "over_45": 18,
+   "over_45_pct": 94.7,
+   "over_90": 12,
+   "over_180": 3,
+   "median_days": 124.0,
+   "max_days": 468.9,
+   "late_single_vendor": 3,
+   "late_with_cve_public_first": 6,
+   "late_first_public_word": 12,
+   "buckets": {
+    "<=45": 1,
+    "46-60": 3,
+    "61-90": 3,
+    "91-180": 9,
+    ">180": 3
+   }
+  },
+  "2025": {
+   "notes": 47,
+   "over_45": 38,
+   "over_45_pct": 80.9,
+   "over_90": 22,
+   "over_180": 7,
+   "median_days": 87.0,
+   "max_days": 904.0,
+   "late_single_vendor": 16,
+   "late_with_cve_public_first": 7,
+   "late_first_public_word": 31,
+   "buckets": {
+    "<=45": 9,
+    "46-60": 6,
+    "61-90": 10,
+    "91-180": 15,
+    ">180": 7
+   }
+  },
+  "2026": {
+   "notes": 112,
+   "over_45": 82,
+   "over_45_pct": 73.2,
+   "over_90": 26,
+   "over_180": 3,
+   "median_days": 60.4,
+   "max_days": 223.7,
+   "late_single_vendor": 61,
+   "late_with_cve_public_first": 13,
+   "late_first_public_word": 69,
+   "buckets": {
+    "<=45": 30,
+    "46-60": 26,
+    "61-90": 30,
+    "91-180": 23,
+    ">180": 3
+   }
+  },
+  "all": {
+   "notes": 178,
+   "over_45": 138,
+   "over_45_pct": 77.5,
+   "over_90": 60,
+   "over_180": 13,
+   "median_days": 67.4,
+   "max_days": 904.0,
+   "late_single_vendor": 80,
+   "late_with_cve_public_first": 26,
+   "late_first_public_word": 112,
+   "buckets": {
+    "<=45": 40,
+    "46-60": 35,
+    "61-90": 43,
+    "91-180": 47,
+    ">180": 13
+   }
+  }
+ }
+}
+  904.0  VU#722229  vendors=1  cve_first=False  Radware Cloud Web Application Firewall Vulnerable to Filter Bypass
+  468.9  VU#163057  vendors=29  cve_first=True  BMC software fails to validate IPMI session.
+  358.0  VU#252619  vendors=1  cve_first=False  Multiple deserialization vulnerabilities in PyTorch Lightning 2.4.0 an
+  234.0  VU#199397  vendors=240  cve_first=True  Insecure Implementation of Tunneling Protocols  (GRE/IPIP/4in6/6in4)
+  223.7  VU#361400  vendors=3  cve_first=False  BeeS Software Solutions BeeS Examination Tool (BET) portal contains SQ
+  213.9  VU#604762  vendors=15  cve_first=True  Multiple vendors vulnerable to Unicode Normalization Collision on macO
+  204.7  VU#726882  vendors=2  cve_first=False  Paragon Software Hard Disk Manager product line contains five memory v
+  203.2  VU#772695  vendors=1  cve_first=False  A flawed TLS handshake implementation affects Viber Proxy in multiple 
+  200.9  VU#538470  vendors=25  cve_first=False  Clevo UEFI firmware embedded BootGuard keys compromising Clevo's imple
+  195.8  VU#138043  vendors=1  cve_first=True  A stack-based overflow vulnerability exists in the Microchip Advanced 
+  195.2  VU#123336  vendors=3  cve_first=False  Vulnerable WiFi Alliance example code found in Arcadyan FMIMG51AX000J
+  187.0  VU#651499  vendors=1  cve_first=True  Siemens Gridscale X Prepay username enumeration and account lock bypas

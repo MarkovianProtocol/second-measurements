@@ -1,0 +1,2906 @@
+{
+ "summary": {
+  "skipped": {
+   "no vendor contact date": 3,
+   "retraction notice (corrects an earlier note)": 3
+  },
+  "by_year": {
+   "2024": {
+    "notes": 19,
+    "over_45": 18,
+    "over_45_pct": 94.7,
+    "over_90": 12,
+    "over_180": 3,
+    "median_days": 124.0,
+    "max_days": 468.9,
+    "late_single_vendor": 3,
+    "late_with_cve_public_first": 6,
+    "late_first_public_word": 12,
+    "buckets": {
+     "<=45": 1,
+     "46-60": 3,
+     "61-90": 3,
+     "91-180": 9,
+     ">180": 3
+    }
+   },
+   "2025": {
+    "notes": 47,
+    "over_45": 38,
+    "over_45_pct": 80.9,
+    "over_90": 22,
+    "over_180": 7,
+    "median_days": 87.0,
+    "max_days": 904.0,
+    "late_single_vendor": 16,
+    "late_with_cve_public_first": 7,
+    "late_first_public_word": 31,
+    "buckets": {
+     "<=45": 9,
+     "46-60": 6,
+     "61-90": 10,
+     "91-180": 15,
+     ">180": 7
+    }
+   },
+   "2026": {
+    "notes": 112,
+    "over_45": 82,
+    "over_45_pct": 73.2,
+    "over_90": 26,
+    "over_180": 3,
+    "median_days": 60.4,
+    "max_days": 223.7,
+    "late_single_vendor": 61,
+    "late_with_cve_public_first": 13,
+    "late_first_public_word": 69,
+    "buckets": {
+     "<=45": 30,
+     "46-60": 26,
+     "61-90": 30,
+     "91-180": 23,
+     ">180": 3
+    }
+   },
+   "all": {
+    "notes": 178,
+    "over_45": 138,
+    "over_45_pct": 77.5,
+    "over_90": 60,
+    "over_180": 13,
+    "median_days": 67.4,
+    "max_days": 904.0,
+    "late_single_vendor": 80,
+    "late_with_cve_public_first": 26,
+    "late_first_public_word": 112,
+    "buckets": {
+     "<=45": 40,
+     "46-60": 35,
+     "61-90": 43,
+     "91-180": 47,
+     ">180": 13
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "132380",
+   "year": "2024",
+   "name": "Vulnerabilities in EDK2 NetworkPkg IP stack implementation.",
+   "published": "2024-01-16T14:26:59.071069+00:00",
+   "first_contact": "2023-08-03T21:44:07.744271+00:00",
+   "days": 165.69642739349536,
+   "vendors": 23,
+   "vendors_contacted": 23,
+   "cves": [
+    "CVE-2024-20659",
+    "CVE-2023-45232",
+    "CVE-2023-45237",
+    "CVE-2023-45236",
+    "CVE-2023-45235",
+    "CVE-2023-45234",
+    "CVE-2023-45233",
+    "CVE-2023-45231",
+    "CVE-2023-45230",
+    "CVE-2023-45229"
+   ],
+   "first_cve_published": "2024-01-16T16:07:31.826000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "302671",
+   "year": "2024",
+   "name": "SMTP end-of-data uncertainty can be abused to spoof emails and bypass policies",
+   "published": "2024-01-16T15:53:57.114750+00:00",
+   "first_contact": "2023-09-14T15:30:51.271531+00:00",
+   "days": 124.01603985207177,
+   "vendors": 45,
+   "vendors_contacted": 45,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "446598",
+   "year": "2024",
+   "name": "GPU kernel implementations susceptible to memory leak",
+   "published": "2024-01-16T16:59:24.294805+00:00",
+   "first_contact": "2023-09-08T18:58:01.387078+00:00",
+   "days": 129.91762624684026,
+   "vendors": 31,
+   "vendors_contacted": 31,
+   "cves": [
+    "CVE-2023-4969"
+   ],
+   "first_cve_published": "2024-01-16T17:01:29.598000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "949046",
+   "year": "2024",
+   "name": "Sceiner firmware locks and associated devices are vulnerable to encryption downgrade and arbitrary file upload attacks",
+   "published": "2024-03-07T14:49:15.807869+00:00",
+   "first_contact": "2023-11-02T18:25:35.962867+00:00",
+   "days": 125.84976672456018,
+   "vendors": 3,
+   "vendors_contacted": 3,
+   "cves": [
+    "CVE-2023-7017",
+    "CVE-2023-7009",
+    "CVE-2023-7004",
+    "CVE-2023-7005",
+    "CVE-2023-7006",
+    "CVE-2023-7007",
+    "CVE-2023-7003",
+    "CVE-2023-6960"
+   ],
+   "first_cve_published": "2024-03-15T17:07:28.081000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "488902",
+   "year": "2024",
+   "name": "CPU hardware utilizing speculative execution may be vulnerable to speculative race conditions",
+   "published": "2024-03-14T15:22:28.382418+00:00",
+   "first_contact": "2024-01-17T15:18:05.343410+00:00",
+   "days": 57.00304443296296,
+   "vendors": 11,
+   "vendors_contacted": 11,
+   "cves": [
+    "CVE-2024-2193"
+   ],
+   "first_cve_published": "2024-03-15T18:03:32.844000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "417980",
+   "year": "2024",
+   "name": "Implementations of UDP-based application protocols are vulnerable to network loops",
+   "published": "2024-03-19T19:49:45.063322+00:00",
+   "first_contact": "2024-01-17T15:29:40.191756+00:00",
+   "days": 62.180611939421304,
+   "vendors": 20,
+   "vendors_contacted": 20,
+   "cves": [
+    "CVE-2024-2169",
+    "CVE-2009-3563",
+    "CVE-2024-1309"
+   ],
+   "first_cve_published": "2009-12-09T00:00:00+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "456537",
+   "year": "2024",
+   "name": "RADIUS protocol susceptible to forgery attacks.",
+   "published": "2024-07-09T12:04:48.855144+00:00",
+   "first_contact": "2024-02-05T16:42:25.150978+00:00",
+   "days": 154.8072187982176,
+   "vendors": 160,
+   "vendors_contacted": 159,
+   "cves": [
+    "CVE-2024-3596"
+   ],
+   "first_cve_published": "2024-07-09T12:02:53.001000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "238194",
+   "year": "2024",
+   "name": "R Programming Language implementations are vulnerable to arbitrary code execution during deserialization of .rds and .rdx files",
+   "published": "2024-04-29T20:07:02.219261+00:00",
+   "first_contact": "2024-04-08T17:24:04.532627+00:00",
+   "days": 21.113167669375,
+   "vendors": 8,
+   "vendors_contacted": 8,
+   "cves": [
+    "CVE-2024-27322"
+   ],
+   "first_cve_published": "2024-04-29T13:02:37.062000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "312260",
+   "year": "2024",
+   "name": "Use-after-free vulnerability in lighttpd version 1.4.50 and earlier",
+   "published": "2024-07-09T14:48:45.288460+00:00",
+   "first_contact": "2024-04-17T11:50:29.792497+00:00",
+   "days": 83.12379046253471,
+   "vendors": 5,
+   "vendors_contacted": 5,
+   "cves": [
+    "CVE-2018-25103"
+   ],
+   "first_cve_published": "2024-06-17T18:02:57.162000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "163057",
+   "year": "2024",
+   "name": "BMC software fails to validate IPMI session.",
+   "published": "2024-04-30T18:39:06.048441+00:00",
+   "first_contact": "2023-01-17T20:54:33.693007+00:00",
+   "days": 468.9059300397454,
+   "vendors": 29,
+   "vendors_contacted": 29,
+   "cves": [
+    "CVE-2024-3411",
+    "CVE-2023-28863"
+   ],
+   "first_cve_published": "2023-04-18T00:00:00+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "155143",
+   "year": "2024",
+   "name": "Linux kernel on Intel systems is susceptible to Spectre v2 attacks",
+   "published": "2024-04-09T14:44:39.941965+00:00",
+   "first_contact": "2023-11-14T20:23:03.412757+00:00",
+   "days": 146.7650061250926,
+   "vendors": 32,
+   "vendors_contacted": 32,
+   "cves": [
+    "CVE-2022-0001",
+    "CVE-2024-2201"
+   ],
+   "first_cve_published": "2022-03-11T00:00:00+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "123335",
+   "year": "2024",
+   "name": "Multiple programming languages fail to escape arguments properly in Microsoft Windows",
+   "published": "2024-04-10T15:13:48.856313+00:00",
+   "first_contact": "2024-02-22T18:13:07.850614+00:00",
+   "days": 47.875474602997684,
+   "vendors": 20,
+   "vendors_contacted": 20,
+   "cves": [
+    "CVE-2024-3566",
+    "CVE-2024-22423",
+    "CVE-2024-24576",
+    "CVE-2024-1874"
+   ],
+   "first_cve_published": "2024-04-09T17:22:58.751000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "421644",
+   "year": "2024",
+   "name": "HTTP/2 CONTINUATION frames can be utilized for DoS attacks",
+   "published": "2024-04-03T17:15:19.844659+00:00",
+   "first_contact": "2024-02-14T17:46:50.390216+00:00",
+   "days": 48.97811868568287,
+   "vendors": 123,
+   "vendors_contacted": 122,
+   "cves": [
+    "CVE-2024-27268",
+    "CVE-2024-27983",
+    "CVE-2024-27316",
+    "CVE-2024-30255",
+    "CVE-2024-31309",
+    "CVE-2024-27919",
+    "CVE-2024-2758",
+    "CVE-2024-2653",
+    "CVE-2023-45288",
+    "CVE-2024-28182"
+   ],
+   "first_cve_published": "2024-04-03T17:17:56.307000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "253266",
+   "year": "2024",
+   "name": "Keras 2 Lambda Layers Allow Arbitrary Code Injection in TensorFlow Models",
+   "published": "2024-04-16T20:16:27.223993+00:00",
+   "first_contact": "2024-01-10T20:54:12.547108+00:00",
+   "days": 96.97378098246529,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2024-3660"
+   ],
+   "first_cve_published": "2024-04-16T20:09:26.220000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "244112",
+   "year": "2024",
+   "name": "Multiple SMTP services are susceptible to spoofing attacks due to insufficient enforcement",
+   "published": "2024-07-30T16:33:38.100514+00:00",
+   "first_contact": "2024-05-28T20:20:52.416968+00:00",
+   "days": 62.842195411412035,
+   "vendors": 53,
+   "vendors_contacted": 53,
+   "cves": [
+    "CVE-2024-7208",
+    "CVE-2024-7209"
+   ],
+   "first_cve_published": "2024-07-30T17:01:05.273000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "455367",
+   "year": "2024",
+   "name": "Insecure Platform Key (PK) used in UEFI system firmware signature",
+   "published": "2024-08-30T13:58:10.894976+00:00",
+   "first_contact": "2024-05-23T03:53:49.532215+00:00",
+   "days": 99.41969169862269,
+   "vendors": 15,
+   "vendors_contacted": 15,
+   "cves": [
+    "CVE-2024-8105"
+   ],
+   "first_cve_published": "2024-08-26T19:15:11.237000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "138043",
+   "year": "2024",
+   "name": "A stack-based overflow vulnerability exists in the Microchip Advanced Software Framework (ASF) implementation of the tinydhcp server",
+   "published": "2024-09-19T11:47:14.298152+00:00",
+   "first_contact": "2024-03-07T16:38:25.732451+00:00",
+   "days": 195.79778432524307,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2024-7490"
+   ],
+   "first_cve_published": "2024-08-08T15:01:09.055000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "123336",
+   "year": "2024",
+   "name": "Vulnerable WiFi Alliance example code found in Arcadyan FMIMG51AX000J",
+   "published": "2024-10-23T17:28:33.491200+00:00",
+   "first_contact": "2024-04-11T12:33:05.508838+00:00",
+   "days": 195.20518498104164,
+   "vendors": 3,
+   "vendors_contacted": 3,
+   "cves": [
+    "CVE-2024-41992"
+   ],
+   "first_cve_published": "2024-11-11T00:00:00+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "164934",
+   "year": "2024",
+   "name": "PDQ Deploy allows reuse of deleted credentials that can compromise a device and facilitate lateral movement",
+   "published": "2024-12-11T14:42:21.575102+00:00",
+   "first_contact": "2024-07-24T17:04:05.603424+00:00",
+   "days": 139.90157374627316,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "360686",
+   "year": "2025",
+   "name": "Digigram PYKO-OUT audio-over-IP (AoIP) does not require a password by default",
+   "published": "2025-05-02T14:37:04.487931+00:00",
+   "first_contact": "2025-01-06T15:32:19.358127+00:00",
+   "days": 115.96163344680556,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-3927"
+   ],
+   "first_cve_published": "2025-05-02T14:36:49.042000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "760160",
+   "year": "2025",
+   "name": "libexpat library is vulnerable to DoS attacks through stack overflow",
+   "published": "2025-05-09T10:49:20.354609+00:00",
+   "first_contact": "2025-03-25T16:40:20.291510+00:00",
+   "days": 44.7562507303125,
+   "vendors": 93,
+   "vendors_contacted": 93,
+   "cves": [
+    "CVE-2024-8176"
+   ],
+   "first_cve_published": "2025-03-14T08:19:48.962000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "553375",
+   "year": "2025",
+   "name": "Unprotected temporary directories in Wolfram Cloud version 14.2 may result in privilege escalation",
+   "published": "2025-11-11T22:09:31.175260+00:00",
+   "first_contact": "2025-06-20T17:39:51.413346+00:00",
+   "days": 144.18726576289353,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-11919"
+   ],
+   "first_cve_published": "2026-06-26T15:39:41.353000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "268029",
+   "year": "2025",
+   "name": "Tenda N300 Wi-Fi 4G LTE Router 4G03 Pro impacted by vulnerabilities",
+   "published": "2025-11-20T17:02:10.766199+00:00",
+   "first_contact": "2025-07-09T13:02:59.082097+00:00",
+   "days": 134.16610745488427,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2024-24481",
+    "CVE-2025-13207"
+   ],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "461364",
+   "year": "2025",
+   "name": "Hiawatha open-source web server has multiple vulnerabilities",
+   "published": "2025-09-09T02:57:47.158937+00:00",
+   "first_contact": "2025-07-09T16:29:52.806574+00:00",
+   "days": 61.43604574494213,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-57783",
+    "CVE-2025-57785",
+    "CVE-2025-57784"
+   ],
+   "first_cve_published": "2026-01-26T17:45:36.947000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "282450",
+   "year": "2025",
+   "name": "Out-of-Bounds read vulnerability in TCG TPM2.0 reference implementation",
+   "published": "2025-06-10T17:19:27.933710+00:00",
+   "first_contact": "2025-01-29T20:53:43.038577+00:00",
+   "days": 131.85121406403934,
+   "vendors": 92,
+   "vendors_contacted": 92,
+   "cves": [
+    "CVE-2025-49133",
+    "CVE-2025-2884"
+   ],
+   "first_cve_published": "2025-06-10T17:29:19.463000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "806555",
+   "year": "2025",
+   "name": "A Vulnerability in UEFI Applications allows for secure boot bypass via misused NVRAM variable",
+   "published": "2025-06-10T19:18:46.102877+00:00",
+   "first_contact": "2025-02-26T16:47:47.432914+00:00",
+   "days": 104.10484571716435,
+   "vendors": 22,
+   "vendors_contacted": 22,
+   "cves": [
+    "CVE-2025-3052"
+   ],
+   "first_cve_published": "2025-06-10T19:19:54.775000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "211341",
+   "year": "2025",
+   "name": "A vulnerability in Insyde H2O UEFI application allows for digital certificate injection via NVRAM variable",
+   "published": "2025-06-10T14:01:50.047536+00:00",
+   "first_contact": "2025-03-06T16:18:01.732725+00:00",
+   "days": 95.9054203103125,
+   "vendors": 20,
+   "vendors_contacted": 20,
+   "cves": [
+    "CVE-2025-4275"
+   ],
+   "first_cve_published": "2025-06-11T00:25:17.737000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "722229",
+   "year": "2025",
+   "name": "Radware Cloud Web Application Firewall Vulnerable to Filter Bypass",
+   "published": "2025-05-07T20:16:39.767763+00:00",
+   "first_contact": "2022-11-15T19:42:39.687143+00:00",
+   "days": 904.023612044213,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2024-56523",
+    "CVE-2024-56524"
+   ],
+   "first_cve_published": "2025-05-12T00:00:00+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "761751",
+   "year": "2025",
+   "name": "Fluent Bit contains five vulnerabilities, including stack buffer overflow, auth bypass, and path traversal",
+   "published": "2025-11-24T14:39:40.445259+00:00",
+   "first_contact": "2025-10-22T16:01:31.033370+00:00",
+   "days": 32.94316448945602,
+   "vendors": 2,
+   "vendors_contacted": 2,
+   "cves": [
+    "CVE-2025-12970",
+    "CVE-2025-12969",
+    "CVE-2025-12977",
+    "CVE-2025-12972",
+    "CVE-2025-12978"
+   ],
+   "first_cve_published": "2025-11-24T14:39:52.569000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "521113",
+   "year": "2025",
+   "name": "Forge JavaScript library impacted by a vulnerability in signature verification.",
+   "published": "2025-11-25T19:03:15.114760+00:00",
+   "first_contact": "2025-10-13T17:31:15.954886+00:00",
+   "days": 43.063879165208334,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-12816"
+   ],
+   "first_cve_published": "2025-11-25T19:15:50.243000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "633103",
+   "year": "2025",
+   "name": "Insufficient Session Cookie Invalidation in nopCommerce ASP.NET Core eCommerce Platform",
+   "published": "2025-12-01T15:17:38.542859+00:00",
+   "first_contact": "2025-09-15T23:53:05.691078+00:00",
+   "days": 76.64204689561343,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-11699"
+   ],
+   "first_cve_published": "2025-12-01T15:17:57.842000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "746790",
+   "year": "2025",
+   "name": "SMM callout vulnerabilities identified in Gigabyte UEFI firmware modules",
+   "published": "2025-07-11T15:40:19.253741+00:00",
+   "first_contact": "2025-04-23T15:28:37.525381+00:00",
+   "days": 79.00812185601852,
+   "vendors": 23,
+   "vendors_contacted": 23,
+   "cves": [
+    "CVE-2025-7029",
+    "CVE-2025-7027",
+    "CVE-2025-7028",
+    "CVE-2025-7026"
+   ],
+   "first_cve_published": "2025-07-11T15:22:12.577000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "613753",
+   "year": "2025",
+   "name": "RUCKUS Virtual SmartZone (vSZ) and RUCKUS Network Director (RND) contain multiple vulnerabilities",
+   "published": "2025-07-08T19:41:02.660190+00:00",
+   "first_contact": "2025-04-15T15:24:32.546634+00:00",
+   "days": 84.17812631430556,
+   "vendors": 2,
+   "vendors_contacted": 2,
+   "cves": [
+    "CVE-2025-44960",
+    "CVE-2025-44962",
+    "CVE-2025-44958",
+    "CVE-2025-44957",
+    "CVE-2025-44955",
+    "CVE-2025-6243",
+    "CVE-2025-44963",
+    "CVE-2025-44961"
+   ],
+   "first_cve_published": "2025-08-04T00:00:00+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "335798",
+   "year": "2025",
+   "name": "SysTrack LsiAgent.exe contains an improper DLL search order, allowing an attacker to execute arbitrary code and priv esc",
+   "published": "2025-07-27T00:44:03.820962+00:00",
+   "first_contact": "2025-06-11T12:49:20.314928+00:00",
+   "days": 45.49633687539352,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-6241"
+   ],
+   "first_cve_published": "2025-07-27T00:46:41.118000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "649739",
+   "year": "2025",
+   "name": "Lack of Sufficient Guardrails Lead to Excessive Agency (LLM08) in Some LLM Applications",
+   "published": "2025-11-24T14:19:56.663422+00:00",
+   "first_contact": "2025-08-29T13:20:24.518765+00:00",
+   "days": 87.04134426686342,
+   "vendors": 5,
+   "vendors_contacted": 5,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "441887",
+   "year": "2025",
+   "name": "Duc contains a stack buffer overflow vulnerability in the buffer_get function, allowing for out-of-bounds memory read",
+   "published": "2025-12-05T12:41:58.742596+00:00",
+   "first_contact": "2025-11-03T16:05:08.899231+00:00",
+   "days": 31.858910224131947,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-13654"
+   ],
+   "first_cve_published": "2025-12-05T12:42:21.027000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "404544",
+   "year": "2025",
+   "name": "Vulnerabilities identified in PCIe  Integrity and Data Encryption (IDE) protocol specification",
+   "published": "2025-12-09T18:09:16.969321+00:00",
+   "first_contact": "2025-09-02T14:40:47.616879+00:00",
+   "days": 98.1447841717824,
+   "vendors": 25,
+   "vendors_contacted": 25,
+   "cves": [
+    "CVE-2025-9612",
+    "CVE-2025-9614",
+    "CVE-2025-9613"
+   ],
+   "first_cve_published": "2025-12-09T18:44:59.620000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "317469",
+   "year": "2025",
+   "name": "Partner Software/Partner Web does not sanitize Report files and Note content, allowing for XSS and RCE",
+   "published": "2025-08-02T02:16:05.817267+00:00",
+   "first_contact": "2025-05-01T17:26:41.400038+00:00",
+   "days": 92.36764371792823,
+   "vendors": 2,
+   "vendors_contacted": 2,
+   "cves": [
+    "CVE-2025-6077",
+    "CVE-2025-6078",
+    "CVE-2025-6076"
+   ],
+   "first_cve_published": "2025-08-02T02:15:31.536000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "199397",
+   "year": "2025",
+   "name": "Insecure Implementation of Tunneling Protocols  (GRE/IPIP/4in6/6in4)",
+   "published": "2025-01-17T20:38:34.973814+00:00",
+   "first_contact": "2024-05-28T21:17:46.900739+00:00",
+   "days": 233.97277862355324,
+   "vendors": 240,
+   "vendors_contacted": 238,
+   "cves": [
+    "CVE-2024-7595",
+    "CVE-2025-23018",
+    "CVE-2025-23019",
+    "CVE-2024-7596",
+    "CVE-2020-10136"
+   ],
+   "first_cve_published": "2020-06-02T08:35:12.921000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "952657",
+   "year": "2025",
+   "name": "Rsync contains six vulnerabilities",
+   "published": "2025-01-14T15:06:54.249833+00:00",
+   "first_contact": "2024-11-25T16:27:38.358996+00:00",
+   "days": 49.943933921724536,
+   "vendors": 79,
+   "vendors_contacted": 79,
+   "cves": [
+    "CVE-2024-12747",
+    "CVE-2024-12088",
+    "CVE-2024-12087",
+    "CVE-2024-12086",
+    "CVE-2024-12085",
+    "CVE-2024-12084"
+   ],
+   "first_cve_published": "2025-01-14T17:37:16.036000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "529659",
+   "year": "2025",
+   "name": "Howyar Reloader UEFI bootloader vulnerable to unsigned software execution",
+   "published": "2025-01-14T13:30:18.892941+00:00",
+   "first_contact": "2024-07-23T18:47:09.992601+00:00",
+   "days": 174.77996412430556,
+   "vendors": 25,
+   "vendors_contacted": 23,
+   "cves": [
+    "CVE-2024-7344"
+   ],
+   "first_cve_published": "2025-01-14T13:29:56.915000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "733789",
+   "year": "2025",
+   "name": "ChatGPT-4o contains security bypass vulnerability through time and search functions called \"Time Bandit\"",
+   "published": "2025-01-30T14:43:35.291636+00:00",
+   "first_contact": "2024-12-16T16:00:56.313946+00:00",
+   "days": 44.946284464004634,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "148244",
+   "year": "2025",
+   "name": "PandasAI interactive prompt function can be exploited to run arbitrary Python code through prompt injection, which can lead to remote code execution (RCE)",
+   "published": "2025-02-11T12:41:49.258734+00:00",
+   "first_contact": "2024-10-22T16:57:28.100405+00:00",
+   "days": 111.82246711028937,
+   "vendors": 2,
+   "vendors_contacted": 2,
+   "cves": [
+    "CVE-2024-12366"
+   ],
+   "first_cve_published": "2025-02-11T12:42:11.882000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "726882",
+   "year": "2025",
+   "name": "Paragon Software Hard Disk Manager product line contains five memory vulnerabilities within its BioNTdrv.sys driver that allow for privilege escalation and denial-of-service (DoS) attacks",
+   "published": "2025-02-28T12:34:44.018080+00:00",
+   "first_contact": "2024-08-07T18:50:44.570885+00:00",
+   "days": 204.73888249068287,
+   "vendors": 2,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-0288",
+    "CVE-2025-0287",
+    "CVE-2025-0286",
+    "CVE-2025-0289",
+    "CVE-2025-0285"
+   ],
+   "first_cve_published": "2025-03-03T16:24:38.134000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "554637",
+   "year": "2025",
+   "name": "TP-Link Archer C50 router is vulnerable to configuration-file decryption",
+   "published": "2025-07-29T17:43:01.705244+00:00",
+   "first_contact": "2025-03-13T18:16:40.189775+00:00",
+   "days": 137.97663791052082,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-6982"
+   ],
+   "first_cve_published": "2025-07-16T20:01:41.382000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "667211",
+   "year": "2025",
+   "name": "Various GPT services are vulnerable to two systemic jailbreaks, allows for bypass of safety guardrails",
+   "published": "2025-04-25T13:48:21.532333+00:00",
+   "first_contact": "2025-03-06T13:04:28.598858+00:00",
+   "days": 50.030473767071754,
+   "vendors": 7,
+   "vendors_contacted": 7,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "252619",
+   "year": "2025",
+   "name": "Multiple deserialization vulnerabilities in PyTorch Lightning 2.4.0 and earlier versions",
+   "published": "2025-04-03T21:08:09.115413+00:00",
+   "first_contact": "2024-04-10T20:21:05.661453+00:00",
+   "days": 358.0326788652778,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "706118",
+   "year": "2025",
+   "name": "Workhorse Software Services, Inc. software prior to version 1.9.4.48019, default deployment is vulnerable to multiple issues.",
+   "published": "2025-08-19T16:44:10.276448+00:00",
+   "first_contact": "2025-06-11T12:24:43.401310+00:00",
+   "days": 69.18017216594907,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-9040",
+    "CVE-2025-9037"
+   ],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "821724",
+   "year": "2025",
+   "name": "TOTOLINK's X5000R's (AX1800 router) lacks authentication for telnet",
+   "published": "2025-12-09T19:27:16.912996+00:00",
+   "first_contact": "2025-10-17T13:36:38.961724+00:00",
+   "days": 53.24349480638888,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-13184"
+   ],
+   "first_cve_published": "2025-12-10T12:34:54.590000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "209095",
+   "year": "2025",
+   "name": "SMM Memory Corruption Vulnerability in the AMI Aptio's SMM Module Across Multiple Devices",
+   "published": "2025-08-15T15:16:37.131545+00:00",
+   "first_contact": "2025-04-14T18:11:40.541939+00:00",
+   "days": 122.87843275006945,
+   "vendors": 5,
+   "vendors_contacted": 5,
+   "cves": [
+    "CVE-2025-33043"
+   ],
+   "first_cve_published": "2025-05-29T14:00:09.944000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "651499",
+   "year": "2025",
+   "name": "Siemens Gridscale X Prepay username enumeration and account lock bypass vulnerability",
+   "published": "2025-12-16T18:46:49.172829+00:00",
+   "first_contact": "2025-06-12T18:29:16.679341+00:00",
+   "days": 187.0121816375926,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-40806",
+    "CVE-2025-40807"
+   ],
+   "first_cve_published": "2025-12-09T10:44:25.884000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "767506",
+   "year": "2025",
+   "name": "HTTP/2 implementations are vulnerable to \"MadeYouReset\" DoS attack through HTTP/2 control frames",
+   "published": "2025-08-13T12:00:51.408938+00:00",
+   "first_contact": "2025-05-28T15:08:18.370999+00:00",
+   "days": 76.86982682799768,
+   "vendors": 119,
+   "vendors_contacted": 119,
+   "cves": [
+    "CVE-2025-55163",
+    "CVE-2025-5115",
+    "CVE-2025-9784",
+    "CVE-2025-48989",
+    "CVE-2025-8671",
+    "CVE-2025-36047",
+    "CVE-2025-54500"
+   ],
+   "first_cve_published": "2025-08-13T12:03:37.167000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "382314",
+   "year": "2025",
+   "name": "Vulnerability in UEFI firmware modules prevents IOMMU initialization on some UEFI-based motherboards",
+   "published": "2025-12-17T15:47:39.015462+00:00",
+   "first_contact": "2025-08-14T21:32:58.535656+00:00",
+   "days": 124.76019073849537,
+   "vendors": 24,
+   "vendors_contacted": 24,
+   "cves": [
+    "CVE-2025-14303",
+    "CVE-2025-11901",
+    "CVE-2025-14302",
+    "CVE-2025-14304"
+   ],
+   "first_cve_published": "2025-12-17T03:07:21.976000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "763183",
+   "year": "2025",
+   "name": "Amp'ed RF BT-AP 111 Bluetooth access point lacks an authentication mechanism",
+   "published": "2025-09-09T12:59:42.818531+00:00",
+   "first_contact": "2025-04-16T15:18:20.322934+00:00",
+   "days": 145.90373258792823,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-9994"
+   ],
+   "first_cve_published": "2025-09-09T13:01:05.384000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "974249",
+   "year": "2025",
+   "name": "Elevated Privileges and Arbitrary Code Execution issues in Sunshine for Windows v2025.122.141614",
+   "published": "2025-09-10T18:20:17.604275+00:00",
+   "first_contact": "2025-06-13T21:25:11.012689+00:00",
+   "days": 88.87160406928241,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-10199",
+    "CVE-2025-10198"
+   ],
+   "first_cve_published": "2025-09-09T17:28:14.696000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "949137",
+   "year": "2025",
+   "name": "Langchaingo supports jinja2 and gonja for syntax parsing, allowing for arbitrary file read",
+   "published": "2025-09-12T13:44:57.185630+00:00",
+   "first_contact": "2025-06-23T14:52:13.495826+00:00",
+   "days": 80.95328344680556,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-9556"
+   ],
+   "first_cve_published": "2025-09-12T13:45:14.684000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "780141",
+   "year": "2025",
+   "name": "Cross-site scripting vulnerability in Lectora course navigation",
+   "published": "2025-09-22T14:44:03.309107+00:00",
+   "first_contact": "2025-07-15T18:29:54.154532+00:00",
+   "days": 68.84316151128472,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-9125"
+   ],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "534320",
+   "year": "2025",
+   "name": "NPM supply chain compromise exposes challenges to securing the ecosystem from credential theft and self-propagation",
+   "published": "2025-09-29T14:09:14.731869+00:00",
+   "first_contact": "2025-09-24T13:31:33.464478+00:00",
+   "days": 5.026172076284722,
+   "vendors": 3,
+   "vendors_contacted": 2,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "294418",
+   "year": "2025",
+   "name": "Vigor routers running DrayOS are vulnerable to RCE via EasyVPN and LAN web administration interface",
+   "published": "2025-10-03T11:35:31.247121+00:00",
+   "first_contact": "2025-09-15T19:03:33.664345+00:00",
+   "days": 17.68886091175926,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-10547"
+   ],
+   "first_cve_published": "2025-10-03T11:35:43.752000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "887923",
+   "year": "2025",
+   "name": "Kiwire Captive Portal contains 3 web vulnerabilities",
+   "published": "2025-10-10T11:02:35.725765+00:00",
+   "first_contact": "2025-08-27T12:23:42.113214+00:00",
+   "days": 43.94367607119213,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-11190",
+    "CVE-2025-11189",
+    "CVE-2025-11188"
+   ],
+   "first_cve_published": "2025-10-10T11:02:46.192000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "538470",
+   "year": "2025",
+   "name": "Clevo UEFI firmware embedded BootGuard keys compromising Clevo's implementation of BootGuard",
+   "published": "2025-10-13T15:32:09.413471+00:00",
+   "first_contact": "2025-03-26T18:31:59.129919+00:00",
+   "days": 200.87511902259257,
+   "vendors": 25,
+   "vendors_contacted": 25,
+   "cves": [
+    "CVE-2025-11577"
+   ],
+   "first_cve_published": "2025-10-14T15:34:09.651000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "652514",
+   "year": "2025",
+   "name": "DNS Rebinding and Manipulating CORS Headers Enables Exfiltration of Information",
+   "published": "2025-10-17T11:45:54.677778+00:00",
+   "first_contact": "2025-04-15T20:50:19.244867+00:00",
+   "days": 184.62193788091434,
+   "vendors": 4,
+   "vendors_contacted": 4,
+   "cves": [
+    "CVE-2025-8036"
+   ],
+   "first_cve_published": "2025-07-22T20:49:25.303000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "517845",
+   "year": "2025",
+   "name": "Authenticated SMTP users may spoof other identities due to ambiguous \u201cFrom\u201d header interpretation",
+   "published": "2025-10-28T14:35:53.315965+00:00",
+   "first_contact": "2025-06-09T17:28:29.890436+00:00",
+   "days": 140.88013223991896,
+   "vendors": 56,
+   "vendors_contacted": 56,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "263614",
+   "year": "2025",
+   "name": "Vulnerability in expr-eval JavaScript library can lead to arbitrary code execution",
+   "published": "2025-11-07T21:48:35.885881+00:00",
+   "first_contact": "2025-09-11T13:59:50.892636+00:00",
+   "days": 57.325520755150464,
+   "vendors": 2,
+   "vendors_contacted": 2,
+   "cves": [
+    "CVE-2025-12735",
+    "CVE-2025-13204"
+   ],
+   "first_cve_published": "2025-11-05T00:22:55.297000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "516608",
+   "year": "2025",
+   "name": "Multiple Password Managers Vulnerable to Clickjacking Attacks",
+   "published": "2025-10-17T11:46:34.934208+00:00",
+   "first_contact": "2025-08-18T23:38:53.116721+00:00",
+   "days": 59.50534510980324,
+   "vendors": 7,
+   "vendors_contacted": 7,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "579478",
+   "year": "2025",
+   "name": "Lite XL Arbitrary Code Execution via Project Module and Legacy system.exec Function",
+   "published": "2025-11-11T16:51:02.911756+00:00",
+   "first_contact": "2025-10-15T16:08:13.268374+00:00",
+   "days": 27.02974124284722,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-12121",
+    "CVE-2025-12120"
+   ],
+   "first_cve_published": "2025-11-20T16:38:29.108000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "915947",
+   "year": "2026",
+   "name": "SGLang is vulnerable to remote code execution when rendering chat templates from a model file",
+   "published": "2026-04-20T13:46:04.747800+00:00",
+   "first_contact": "2026-04-07T16:44:13.636580+00:00",
+   "days": 12.876286009490741,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-5760"
+   ],
+   "first_cve_published": "2026-04-20T13:46:23.603000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "718077",
+   "year": "2026",
+   "name": "UEFI Shell module embedded in SPI Flash can be used to bypass Secure Boot",
+   "published": "2026-09-08T15:05:58.342563+00:00",
+   "first_contact": "2026-04-08T20:09:53.332456+00:00",
+   "days": 152.7889468762384,
+   "vendors": 22,
+   "vendors_contacted": 22,
+   "cves": [
+    "CVE-2026-20293",
+    "CVE-2026-6485",
+    "CVE-2026-33197"
+   ],
+   "first_cve_published": "2026-09-08T14:02:30.089000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "777338",
+   "year": "2026",
+   "name": "SGLang contains two remote code execution and one path traversal vulnerability",
+   "published": "2026-05-18T10:40:34.061443+00:00",
+   "first_contact": "2026-04-02T12:05:55.186286+00:00",
+   "days": 45.940727721724535,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-7301",
+    "CVE-2026-7304",
+    "CVE-2026-7302"
+   ],
+   "first_cve_published": "2026-05-18T10:38:56.493000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "260001",
+   "year": "2026",
+   "name": "Linux kernel contains local privilege escalation vulnerability (Copy Fail)",
+   "published": "2026-05-08T19:23:16.014092+00:00",
+   "first_contact": "2026-05-06T18:54:13.716348+00:00",
+   "days": 2.020165483148148,
+   "vendors": 23,
+   "vendors_contacted": 23,
+   "cves": [
+    "CVE-2026-31431"
+   ],
+   "first_cve_published": "2026-04-22T08:15:10.123000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "471747",
+   "year": "2026",
+   "name": "dnsmasq contains several vulnerabilities, including attacker DNS redirect, privilege escalation, and heap manipulation",
+   "published": "2026-05-11T16:49:36.659326+00:00",
+   "first_contact": "2026-02-10T15:48:28.337782+00:00",
+   "days": 90.04245742527777,
+   "vendors": 33,
+   "vendors_contacted": 33,
+   "cves": [
+    "CVE-2026-4891",
+    "CVE-2026-4892",
+    "CVE-2026-4890",
+    "CVE-2026-5172",
+    "CVE-2026-4893",
+    "CVE-2026-2291"
+   ],
+   "first_cve_published": "2026-05-11T16:47:01.981000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "937808",
+   "year": "2026",
+   "name": "Casdoor contains Arbitrary File Write vulnerability",
+   "published": "2026-05-11T14:48:19.004991+00:00",
+   "first_contact": "2026-02-23T21:22:10.041054+00:00",
+   "days": 76.72649263815973,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-6815"
+   ],
+   "first_cve_published": "2026-05-11T15:20:25.606000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "980487",
+   "year": "2026",
+   "name": "Local privilege escalation in Linux Kernel (Dirty Frag)",
+   "published": "2026-05-20T21:23:46.092345+00:00",
+   "first_contact": "2026-05-14T20:38:30.297300+00:00",
+   "days": 6.0314328130208334,
+   "vendors": 22,
+   "vendors_contacted": 22,
+   "cves": [
+    "CVE-2026-43284",
+    "CVE-2026-43500"
+   ],
+   "first_cve_published": "2026-05-08T07:21:47.524000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "780781",
+   "year": "2026",
+   "name": "Casdoor contains multiple authentication bypass and access management vulnerabilities",
+   "published": "2026-05-28T16:13:02.150558+00:00",
+   "first_contact": "2026-03-26T17:49:19.912448+00:00",
+   "days": 62.93312775590278,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-9094",
+    "CVE-2026-9097",
+    "CVE-2026-9090",
+    "CVE-2026-9095",
+    "CVE-2026-9096",
+    "CVE-2026-9093",
+    "CVE-2026-9098",
+    "CVE-2026-9092",
+    "CVE-2026-9091"
+   ],
+   "first_cve_published": "2026-05-28T16:17:21.953000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "158530",
+   "year": "2026",
+   "name": "PCTCore64.sys Windows kernel driver contains missing access control vulnerability",
+   "published": "2026-06-01T16:21:07.390312+00:00",
+   "first_contact": "2026-03-26T20:20:39.271533+00:00",
+   "days": 66.83365878216435,
+   "vendors": 2,
+   "vendors_contacted": 2,
+   "cves": [
+    "CVE-2026-8501"
+   ],
+   "first_cve_published": "2026-06-01T16:25:11.611000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "873170",
+   "year": "2026",
+   "name": "Collibra Agent contains improper authentication and path traversal vulnerabilities",
+   "published": "2026-06-02T13:54:00.342736+00:00",
+   "first_contact": "2026-03-06T13:57:08.587799+00:00",
+   "days": 87.99782123769675,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-10622",
+    "CVE-2026-10621"
+   ],
+   "first_cve_published": "2026-06-02T14:01:06.148000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "265691",
+   "year": "2026",
+   "name": "Appsmiths SQL Query autocomplete renderer contains a cross site scripting vulnerability",
+   "published": "2026-06-02T14:06:35.822520+00:00",
+   "first_contact": "2026-04-28T11:13:15.883984+00:00",
+   "days": 35.12036965898148,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-7299"
+   ],
+   "first_cve_published": "2026-06-02T14:07:52.626000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "615987",
+   "year": "2026",
+   "name": "Missing IPsec Integrity Protection for IMS SIP Signaling in Verizon VoLTE Deployments",
+   "published": "2026-06-02T14:27:25.648571+00:00",
+   "first_contact": "2026-04-30T16:32:06.633557+00:00",
+   "days": 32.913414525625,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-10629"
+   ],
+   "first_cve_published": "2026-06-02T14:35:07.902000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "595768",
+   "year": "2026",
+   "name": "Securly Chrome Extension contains multiple weak encryption and access control vulnerabilities",
+   "published": "2026-06-03T17:58:03.621119+00:00",
+   "first_contact": "2026-03-30T18:26:03.750346+00:00",
+   "days": 64.98055405987269,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-8878",
+    "CVE-2026-8881",
+    "CVE-2026-8879",
+    "CVE-2026-8888",
+    "CVE-2026-8889",
+    "CVE-2026-8874",
+    "CVE-2026-8876"
+   ],
+   "first_cve_published": "2026-06-03T18:03:04.592000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "862559",
+   "year": "2026",
+   "name": "crypton-x509-validation Haskell libraries do not enforce X.509 NameConstraints",
+   "published": "2026-06-11T14:30:20.378598+00:00",
+   "first_contact": "2026-05-20T14:14:52.622548+00:00",
+   "days": 22.01073791724537,
+   "vendors": 2,
+   "vendors_contacted": 2,
+   "cves": [
+    "CVE-2026-9648"
+   ],
+   "first_cve_published": "2026-06-11T14:30:30.800000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "380058",
+   "year": "2026",
+   "name": "SignalRGB kernel driver contains improper access control and IOCTL vulnerabilities",
+   "published": "2026-06-17T21:02:44.088207+00:00",
+   "first_contact": "2026-03-25T18:05:55.812522+00:00",
+   "days": 84.1227809685764,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-8049",
+    "CVE-2026-8050"
+   ],
+   "first_cve_published": "2026-06-17T21:05:25.402000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "457458",
+   "year": "2026",
+   "name": "Vendor-signed UEFI applications found vulnerable to Secure Boot bypass",
+   "published": "2026-06-18T19:41:08.432282+00:00",
+   "first_contact": "2026-03-17T22:30:55.819706+00:00",
+   "days": 92.88209042333334,
+   "vendors": 27,
+   "vendors_contacted": 27,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "226679",
+   "year": "2026",
+   "name": "Microsoft WinRE allows for bypass of UEFI/BIOS password enforcement",
+   "published": "2026-06-22T16:16:08.496996+00:00",
+   "first_contact": "2026-03-23T16:07:30.131030+00:00",
+   "days": 91.00599960608795,
+   "vendors": 23,
+   "vendors_contacted": 23,
+   "cves": [
+    "CVE-2026-116638"
+   ],
+   "first_cve_published": "2026-10-26T00:00:00+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "936962",
+   "year": "2026",
+   "name": "Multiple file parsing vulnerabilities in FastStone Image Viewer 8.3.0.0",
+   "published": "2026-06-22T18:41:47.640036+00:00",
+   "first_contact": "2026-05-12T20:22:55.609085+00:00",
+   "days": 40.92976887674768,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-30040",
+    "CVE-2026-30041"
+   ],
+   "first_cve_published": "2026-06-26T00:00:00+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "772695",
+   "year": "2026",
+   "name": "A flawed TLS handshake implementation affects Viber Proxy in multiple platforms",
+   "published": "2026-03-05T16:50:31.145152+00:00",
+   "first_contact": "2025-08-14T13:07:01.817461+00:00",
+   "days": 203.15520055197916,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-13476"
+   ],
+   "first_cve_published": "2026-03-05T16:53:32.465000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "828543",
+   "year": "2026",
+   "name": "HP Deskjet 2800 Printer Series Webservers contain Missing Authorization Vulnerability",
+   "published": "2026-07-06T17:59:25.586162+00:00",
+   "first_contact": "2026-05-15T18:02:15.454508+00:00",
+   "days": 51.99803393118056,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-13753"
+   ],
+   "first_cve_published": "2026-07-06T18:00:06.663000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "639124",
+   "year": "2026",
+   "name": "Multiple local privilege escalation vulnerabilities in Little Orbits GameFirst Anti-Cheat",
+   "published": "2026-07-02T14:34:36.661652+00:00",
+   "first_contact": "2026-05-14T15:10:48.737330+00:00",
+   "days": 48.97486023520833,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-12167",
+    "CVE-2026-12166",
+    "CVE-2026-12168"
+   ],
+   "first_cve_published": "2026-07-02T14:35:47.922000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "213560",
+   "year": "2026",
+   "name": "Tenda firmware (multiple versions) contains hidden authentication backdoor",
+   "published": "2026-07-06T19:22:18.450350+00:00",
+   "first_contact": "2026-05-19T21:16:06.636986+00:00",
+   "days": 47.920970062083335,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-11405"
+   ],
+   "first_cve_published": "2026-07-06T19:17:07.891000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "849433",
+   "year": "2026",
+   "name": "Adalo Database API Enables Cross-App User Data Extraction via Over-Fetching and Missing Authorization Controls",
+   "published": "2026-07-08T14:03:42.960760+00:00",
+   "first_contact": "2026-04-03T18:16:56.257984+00:00",
+   "days": 95.82415165249999,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-10708",
+    "CVE-2026-10706"
+   ],
+   "first_cve_published": "2026-07-08T14:05:15.678000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "734812",
+   "year": "2026",
+   "name": "Xerte Online Toolkit contains an authentication bypass that allows for RCE",
+   "published": "2026-07-09T12:37:51.667279+00:00",
+   "first_contact": "2026-06-01T15:14:27.716896+00:00",
+   "days": 37.891249425729164,
+   "vendors": 2,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-14261",
+    "CVE-2026-12116"
+   ],
+   "first_cve_published": "2026-07-09T12:37:31.679000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "685399",
+   "year": "2026",
+   "name": "PromZard context key code injection leads to remote code execution",
+   "published": "2026-11-12T15:09:39.357404+00:00",
+   "first_contact": "2026-10-13T14:12:43.081348+00:00",
+   "days": 30.03954023212963,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-127109"
+   ],
+   "first_cve_published": "2026-11-12T15:08:53.202000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "382143",
+   "year": "2026",
+   "name": "Lowcoder Query Library API contains cross-tenant authorization bypass allowing for data exfiltration",
+   "published": "2026-10-13T19:21:56.387558+00:00",
+   "first_contact": "2026-07-13T17:19:47.243665+00:00",
+   "days": 92.08482805431713,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-16753"
+   ],
+   "first_cve_published": "2026-10-13T19:21:10.107000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "944667",
+   "year": "2026",
+   "name": "ComfyUI-Easy-Use contains unauthenticated path traversal vulnerability",
+   "published": "2026-11-12T14:48:14.492460+00:00",
+   "first_contact": "2026-10-06T15:26:10.580306+00:00",
+   "days": 36.973656390671295,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-123790"
+   ],
+   "first_cve_published": "2026-11-12T14:48:30.110000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "580079",
+   "year": "2026",
+   "name": "Arbitrary file read/write vulnerability in ImageMagick-based applications with default configuration",
+   "published": "2026-11-12T18:12:09.576890+00:00",
+   "first_contact": "2026-08-26T21:49:46.927045+00:00",
+   "days": 77.84887326209491,
+   "vendors": 8,
+   "vendors_contacted": 8,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "644655",
+   "year": "2026",
+   "name": "TightVNC and UltraVNC Viewer contains a heap-based buffer overflow",
+   "published": "2026-11-13T00:08:48.263098+00:00",
+   "first_contact": "2026-09-21T19:21:44.854612+00:00",
+   "days": 52.199345005625005,
+   "vendors": 2,
+   "vendors_contacted": 2,
+   "cves": [
+    "CVE-2026-128321"
+   ],
+   "first_cve_published": "2026-11-13T00:08:32.021000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "691395",
+   "year": "2026",
+   "name": "Heap-based buffer overflow in orjson can lead to out-of-bounds write",
+   "published": "2026-12-08T17:39:53.299063+00:00",
+   "first_contact": "2026-10-19T16:50:37.377886+00:00",
+   "days": 50.03421205065972,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-120505",
+    "CVE-2026-120506"
+   ],
+   "first_cve_published": "2026-12-08T17:17:03.635000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "604762",
+   "year": "2026",
+   "name": "Multiple vendors vulnerable to Unicode Normalization Collision on macOS (APFS)",
+   "published": "2026-11-16T16:17:31.751246+00:00",
+   "first_contact": "2026-04-16T18:01:27.371426+00:00",
+   "days": 213.9278284701389,
+   "vendors": 15,
+   "vendors_contacted": 15,
+   "cves": [
+    "CVE-2026-14978",
+    "CVE-2026-59890",
+    "CVE-2026-49401",
+    "CVE-2026-45110"
+   ],
+   "first_cve_published": "2026-06-23T17:22:32.266000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "645818",
+   "year": "2026",
+   "name": "Xerj Console API authentication bypass leads to unauthorized credential minting",
+   "published": "2026-10-20T18:09:44.460556+00:00",
+   "first_contact": "2026-08-13T20:02:15.775324+00:00",
+   "days": 67.92185978277779,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-97406"
+   ],
+   "first_cve_published": "2026-10-20T18:11:08.475000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "128947",
+   "year": "2026",
+   "name": "COVESA vsomeip excessive memory allocation in reliable (TCP) endpoint buffer handling",
+   "published": "2026-10-26T19:07:02.688776+00:00",
+   "first_contact": "2026-07-13T19:22:08.257979+00:00",
+   "days": 104.98951887496527,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-91141"
+   ],
+   "first_cve_published": "2026-11-12T21:13:23.814000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "763488",
+   "year": "2026",
+   "name": "Memory corruption vulnerabilities in PHP",
+   "published": "2026-10-22T22:23:51.159697+00:00",
+   "first_contact": "2026-10-20T21:42:57.056505+00:00",
+   "days": 2.0284039721296296,
+   "vendors": 29,
+   "vendors_contacted": 28,
+   "cves": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "first_cve_published": "2026-10-21T13:48:34.845000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "166125",
+   "year": "2026",
+   "name": "Bisheng has authentication bypass vulnerabilities",
+   "published": "2026-10-14T12:39:18.342128+00:00",
+   "first_contact": "2026-08-06T19:06:57.912908+00:00",
+   "days": 68.73079200486112,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-96679",
+    "CVE-2026-100156",
+    "CVE-2026-96681"
+   ],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "369611",
+   "year": "2026",
+   "name": "ExLlamaV3 contains Denial of Service vulnerability via insufficient bounds checking on kernel dispatch index",
+   "published": "2026-09-11T20:11:37.865781+00:00",
+   "first_contact": "2026-07-30T19:35:35.698223+00:00",
+   "days": 43.02502508747685,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-84286"
+   ],
+   "first_cve_published": "2026-10-12T17:01:16.032000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "212479",
+   "year": "2026",
+   "name": "Sentry Seer vulnerability allows attacker-controlled input to be executed in a privileged environment",
+   "published": "2026-09-16T15:18:04.354700+00:00",
+   "first_contact": "2026-08-13T13:36:47.618283+00:00",
+   "days": 34.07033259741898,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-90999"
+   ],
+   "first_cve_published": "2026-09-16T15:45:47.463000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "221883",
+   "year": "2026",
+   "name": "CrewAI contains multiple vulnerabilities including SSRF, RCE and local file read",
+   "published": "2026-03-30T15:50:15.603599+00:00",
+   "first_contact": "2026-01-05T14:41:37.617077+00:00",
+   "days": 84.04766188104168,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-2286",
+    "CVE-2026-2285",
+    "CVE-2026-2287",
+    "CVE-2026-2275"
+   ],
+   "first_cve_published": "2026-03-30T15:50:25.922000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "951662",
+   "year": "2026",
+   "name": "MuPDF by Artifex contains integer overflow vulnerability.",
+   "published": "2026-04-02T17:23:15.240691+00:00",
+   "first_contact": "2026-01-16T14:09:00.918403+00:00",
+   "days": 76.13488798944445,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-3308"
+   ],
+   "first_cve_published": "2026-03-31T13:13:12.088000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "655822",
+   "year": "2026",
+   "name": "Kyverno is vulnerable to server-side request forgery (SSRF)",
+   "published": "2026-03-30T18:14:07.437312+00:00",
+   "first_contact": "2026-02-10T20:47:39.253832+00:00",
+   "days": 47.89338175324074,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-4789"
+   ],
+   "first_cve_published": "2026-03-30T20:44:00.607000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "665416",
+   "year": "2026",
+   "name": "SGLang (sglang) is vulnerable to code execution attacks via unsafe pickle deserialization",
+   "published": "2026-03-12T11:37:56.568033+00:00",
+   "first_contact": "2026-02-17T11:57:26.500265+00:00",
+   "days": 22.986459117685186,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-3989",
+    "CVE-2026-3060",
+    "CVE-2026-3059"
+   ],
+   "first_cve_published": "2026-03-12T11:37:25.713000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "414811",
+   "year": "2026",
+   "name": "Terrarium contains a vulnerability that allows arbitrary code execution",
+   "published": "2026-04-21T13:37:30.329244+00:00",
+   "first_contact": "2026-02-19T14:07:54.244590+00:00",
+   "days": 60.978889868680554,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-5752"
+   ],
+   "first_cve_published": "2026-04-14T17:53:10.330000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "536588",
+   "year": "2026",
+   "name": "Multiple Heap Buffer Overflows in Orthanc DICOM Server",
+   "published": "2026-04-09T14:40:11.514323+00:00",
+   "first_contact": "2026-03-12T15:14:59.942393+00:00",
+   "days": 27.975828378819447,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-5441",
+    "CVE-2026-5444",
+    "CVE-2026-5445",
+    "CVE-2026-5443",
+    "CVE-2026-5442",
+    "CVE-2026-5440",
+    "CVE-2026-5438",
+    "CVE-2026-5437",
+    "CVE-2026-5439"
+   ],
+   "first_cve_published": "2026-04-09T14:42:04.597000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "518910",
+   "year": "2026",
+   "name": "Ollama GGUF Quantization Remote Memory Leak",
+   "published": "2026-04-22T13:09:16.412607+00:00",
+   "first_contact": "2026-02-09T18:52:44.482125+00:00",
+   "days": 71.761480676875,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-5757"
+   ],
+   "first_cve_published": "2026-06-26T15:15:28.464000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "748485",
+   "year": "2026",
+   "name": "Unauthenticated configuration modification vulnerability in Central Office Services - Content Hosting Component",
+   "published": "2026-04-23T12:28:15.287457+00:00",
+   "first_contact": "2026-02-09T18:49:28.938644+00:00",
+   "days": 72.73525866681713,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-5756"
+   ],
+   "first_cve_published": "2026-04-14T17:51:53.628000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "152953",
+   "year": "2026",
+   "name": "PayRange Android app version 7.0.7 contains multiple vulnerabilities",
+   "published": "2026-07-09T17:03:26.232973+00:00",
+   "first_contact": "2026-05-18T20:30:55.376912+00:00",
+   "days": 51.855912685891205,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-13461",
+    "CVE-2026-13462"
+   ],
+   "first_cve_published": "2026-07-09T17:08:53.024000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "244846",
+   "year": "2026",
+   "name": "Server-Side Template Injection (SSTI) vulnerability exist in Genshi",
+   "published": "2026-01-20T13:33:36.108716+00:00",
+   "first_contact": "2025-11-19T15:06:48.839341+00:00",
+   "days": 61.93526932146991,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-0685"
+   ],
+   "first_cve_published": "2026-06-26T15:45:11.283000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "564823",
+   "year": "2026",
+   "name": "GNU Wget enables SSRF via unvalidated FTP PASV IPs",
+   "published": "2026-07-10T18:19:49.441164+00:00",
+   "first_contact": "2026-05-27T15:22:51.666405+00:00",
+   "days": 44.1228909115625,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-15146"
+   ],
+   "first_cve_published": "2026-07-10T18:20:58.269000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "818729",
+   "year": "2026",
+   "name": "Safetica contains a kernel driver vulnerability",
+   "published": "2026-01-20T13:35:14.934659+00:00",
+   "first_contact": "2025-11-25T16:48:12.620249+00:00",
+   "days": 55.865999009375,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-0828"
+   ],
+   "first_cve_published": "2026-06-26T15:47:32.364000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "361400",
+   "year": "2026",
+   "name": "BeeS Software Solutions BeeS Examination Tool (BET) portal contains SQL injection vulnerability",
+   "published": "2026-01-09T12:15:12.796775+00:00",
+   "first_contact": "2025-05-30T18:52:51.364909+00:00",
+   "days": 223.72385916511575,
+   "vendors": 3,
+   "vendors_contacted": 3,
+   "cves": [
+    "CVE-2025-14598"
+   ],
+   "first_cve_published": "2026-01-09T12:14:06.932000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "472136",
+   "year": "2026",
+   "name": "Information Leak and DoS Vulnerabilities in Redmi Buds 3 Pro through 6 Pro",
+   "published": "2026-01-15T15:16:43.150541+00:00",
+   "first_contact": "2025-09-30T21:05:06.663407+00:00",
+   "days": 106.75806119368056,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-13834",
+    "CVE-2025-13328"
+   ],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "650657",
+   "year": "2026",
+   "name": "Livewire Filemanager contains an insecure .php component that allows for unauthenticated RCE in Laravel Products",
+   "published": "2026-01-16T12:43:50.126515+00:00",
+   "first_contact": "2025-10-14T15:38:09.663722+00:00",
+   "days": 93.87894054158565,
+   "vendors": 3,
+   "vendors_contacted": 3,
+   "cves": [
+    "CVE-2025-14894"
+   ],
+   "first_cve_published": "2026-01-16T12:43:14.264000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "271649",
+   "year": "2026",
+   "name": "Stack-based buffer overflow in libtasn1 versions v4.20.0 and earlier",
+   "published": "2026-01-20T16:27:51.898155+00:00",
+   "first_contact": "2025-10-17T17:00:59.807410+00:00",
+   "days": 94.97699179103009,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-13151"
+   ],
+   "first_cve_published": "2026-01-07T21:14:05.223000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "458022",
+   "year": "2026",
+   "name": "Open5GS WebUI uses a hard-coded secrets including JSON Web Token signing key",
+   "published": "2026-01-20T17:41:53.104784+00:00",
+   "first_contact": "2025-11-25T20:27:48.113334+00:00",
+   "days": 55.884779993634254,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-0622"
+   ],
+   "first_cve_published": "2026-01-20T19:56:04.996000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "383552",
+   "year": "2026",
+   "name": "The Librarian does not secure its interface, allowing for access to internal system data",
+   "published": "2026-01-16T12:44:40.074392+00:00",
+   "first_contact": "2025-11-06T14:52:35.589548+00:00",
+   "days": 70.91116301902778,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-0613",
+    "CVE-2026-0615",
+    "CVE-2026-0616",
+    "CVE-2026-0612"
+   ],
+   "first_cve_published": "2026-01-16T12:44:59.806000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "385711",
+   "year": "2026",
+   "name": "PrestaShop debug mode configuration allows PHP code injection",
+   "published": "2026-11-09T14:53:28.663539+00:00",
+   "first_contact": "2026-09-09T15:41:55.829363+00:00",
+   "days": 60.96635224740741,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-124916"
+   ],
+   "first_cve_published": "2026-11-09T14:53:21.309000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "188754",
+   "year": "2026",
+   "name": "FrodoBots EarthRover Mini+ firmware contains multiple vulnerabilities",
+   "published": "2026-11-09T16:21:18.111696+00:00",
+   "first_contact": "2026-06-11T18:30:33.714738+00:00",
+   "days": 150.91023607590276,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-121689",
+    "CVE-2026-121686",
+    "CVE-2026-121685",
+    "CVE-2026-121690",
+    "CVE-2026-121688",
+    "CVE-2026-121687"
+   ],
+   "first_cve_published": "2026-11-09T16:23:05.993000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "616257",
+   "year": "2026",
+   "name": "Microsoft-signed UEFI shim bootloaders vulnerable to Secure Boot bypass",
+   "published": "2026-06-09T18:10:32.176646+00:00",
+   "first_contact": "2026-02-16T17:43:26.476061+00:00",
+   "days": 113.01881597899306,
+   "vendors": 38,
+   "vendors_contacted": 38,
+   "cves": [
+    "CVE-2026-8863",
+    "CVE-2026-10797"
+   ],
+   "first_cve_published": "2026-06-09T18:10:15.426000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "725167",
+   "year": "2026",
+   "name": "node-forge Signature Forgery Vulnerabilities in RSA-PKCS and ED25519 Implementations",
+   "published": "2026-07-15T16:07:29.953473+00:00",
+   "first_contact": "2026-04-23T14:54:42.496432+00:00",
+   "days": 83.05054927130787,
+   "vendors": 6,
+   "vendors_contacted": 6,
+   "cves": [
+    "CVE-2026-33895",
+    "CVE-2026-33894"
+   ],
+   "first_cve_published": "2026-03-27T20:45:49.583000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "529388",
+   "year": "2026",
+   "name": "Privilege escalation vulnerability via unprotected IOCTL interface in Pegatron Tdelo64.sys",
+   "published": "2026-07-15T17:08:59.351349+00:00",
+   "first_contact": "2026-06-10T13:47:05.508901+00:00",
+   "days": 35.14020650981481,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-14960",
+    "CVE-2026-14961"
+   ],
+   "first_cve_published": "2026-07-15T17:08:47.481000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "885548",
+   "year": "2026",
+   "name": "Denial-of-service vulnerability in HTTP/2 servers via stalled flow-control conditions",
+   "published": "2026-07-16T18:00:59.046427+00:00",
+   "first_contact": "2026-04-14T19:44:45.202887+00:00",
+   "days": 92.92793800393518,
+   "vendors": 118,
+   "vendors_contacted": 118,
+   "cves": [
+    "CVE-2026-44909",
+    "CVE-2026-59762",
+    "CVE-2026-59173"
+   ],
+   "first_cve_published": "2026-07-15T14:33:44.468000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "924114",
+   "year": "2026",
+   "name": "dr_flac contains an integer overflow vulnerability that allows for DoS when provided a crafted file",
+   "published": "2026-01-20T11:49:59.863588+00:00",
+   "first_contact": "2025-12-12T17:23:18.063825+00:00",
+   "days": 38.7685393491088,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-14369"
+   ],
+   "first_cve_published": "2026-01-20T11:49:08.348000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "624941",
+   "year": "2026",
+   "name": "LibreChat RAG API contains a log-injection vulnerability",
+   "published": "2026-03-16T15:30:40.895280+00:00",
+   "first_contact": "2026-01-26T21:14:20.619942+00:00",
+   "days": 48.761345779375,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-4276"
+   ],
+   "first_cve_published": "2026-03-16T15:31:35.542000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "577436",
+   "year": "2026",
+   "name": "Hard coded credentials vulnerability in GoHarbor's Harbor",
+   "published": "2026-03-24T14:11:03.732368+00:00",
+   "first_contact": "2025-12-16T19:00:21.410069+00:00",
+   "days": 97.79910095253472,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-4404"
+   ],
+   "first_cve_published": "2026-03-23T14:47:13.396000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "369093",
+   "year": "2026",
+   "name": "MLflow dspy and statsmodels flavors bypass pickle deserialization control",
+   "published": "2026-09-16T17:10:46.251142+00:00",
+   "first_contact": "2026-08-07T15:56:46.185585+00:00",
+   "days": 40.05138964765047,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-96804",
+    "CVE-2026-96775"
+   ],
+   "first_cve_published": "2026-09-23T16:28:59.493000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "762226",
+   "year": "2026",
+   "name": "Plane contains multi-tenant authorization bypass vulnerability",
+   "published": "2026-07-21T16:42:25.662843+00:00",
+   "first_contact": "2026-05-28T21:12:55.066725+00:00",
+   "days": 53.81215967729167,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-15342"
+   ],
+   "first_cve_published": "2026-07-21T16:42:52.478000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "280377",
+   "year": "2026",
+   "name": "Dokploy is vulnerable to OS command injection",
+   "published": "2026-09-17T15:02:59.850052+00:00",
+   "first_contact": "2026-07-27T19:40:42.394960+00:00",
+   "days": 51.80714647097222,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "360868",
+   "year": "2026",
+   "name": "Local Privilege escalation vulnerability in Analog Way Picturall Quad Compact Mark II version 3.5.8",
+   "published": "2026-07-22T14:30:26.613171+00:00",
+   "first_contact": "2026-03-25T17:41:17.169748+00:00",
+   "days": 118.86747040998841,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-14985"
+   ],
+   "first_cve_published": "2026-07-22T14:32:31.868000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "481830",
+   "year": "2026",
+   "name": "Libheif uncompressed codec lacks bounds check leading to application crash",
+   "published": "2026-01-20T19:56:22.846294+00:00",
+   "first_contact": "2025-12-15T19:45:39.927722+00:00",
+   "days": 36.00744118717593,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-65586"
+   ],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "738147",
+   "year": "2026",
+   "name": "Vendor-signed UEFI Shell applications allow Secure Boot bypass",
+   "published": "2026-09-22T18:13:12.712909+00:00",
+   "first_contact": "2026-06-25T17:32:19.948077+00:00",
+   "days": 89.02838848185185,
+   "vendors": 27,
+   "vendors_contacted": 27,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "458422",
+   "year": "2026",
+   "name": "CASL Ability contains a prototype pollution vulnerability",
+   "published": "2026-02-10T15:14:08.814831+00:00",
+   "first_contact": "2025-12-23T15:15:58.185535+00:00",
+   "days": 48.99873413537037,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-1774"
+   ],
+   "first_cve_published": "2026-02-10T15:38:03.265000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "102648",
+   "year": "2026",
+   "name": "Code injection vulnerability in binary-parser library",
+   "published": "2026-01-20T18:51:09.340672+00:00",
+   "first_contact": "2025-12-05T14:05:23.627900+00:00",
+   "days": 46.198445749675926,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-1245"
+   ],
+   "first_cve_published": "2026-01-20T18:50:34.232000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "754548",
+   "year": "2026",
+   "name": "Cinnamon's Kotaemon contains improper authorization checks in Kotaemon multi\u2011user chat handlers",
+   "published": "2026-09-23T17:41:05.327210+00:00",
+   "first_contact": "2026-08-11T14:00:11.831756+00:00",
+   "days": 43.153396938125,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-86867"
+   ],
+   "first_cve_published": "2026-09-23T17:44:52.482000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "273940",
+   "year": "2026",
+   "name": "Enterprise Access Management EAM does not rotate RSA keys",
+   "published": "2026-09-23T18:22:53.773573+00:00",
+   "first_contact": "2026-07-13T18:32:33.804043+00:00",
+   "days": 71.99328668437501,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-82356"
+   ],
+   "first_cve_published": "2026-09-23T18:25:22.672000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "573195",
+   "year": "2026",
+   "name": "Go, OpenSSL, Apple, LibreSSL, pyca, wolfSSL Name-Constraint inconsistency in RFC 5280 implementation",
+   "published": "2026-10-13T18:27:20.433572+00:00",
+   "first_contact": "2026-08-21T13:56:08.731117+00:00",
+   "days": 53.18832988952546,
+   "vendors": 6,
+   "vendors_contacted": 6,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "847406",
+   "year": "2026",
+   "name": "Duplicati backup software v2.3.0.1 is vulnerable to an incorrect permission assignment vulnerability",
+   "published": "2026-07-22T17:24:02.844545+00:00",
+   "first_contact": "2026-06-12T15:05:13.267547+00:00",
+   "days": 40.096407141180556,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-16157"
+   ],
+   "first_cve_published": "2026-07-22T17:29:25.278000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "492466",
+   "year": "2026",
+   "name": "Logto Identity Platform has authentication and authorization failures in core protocol handling",
+   "published": "2026-07-23T15:40:37.211938+00:00",
+   "first_contact": "2026-05-26T15:01:58.560748+00:00",
+   "days": 58.026836240624995,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-15617",
+    "CVE-2026-15616",
+    "CVE-2026-15615",
+    "CVE-2026-15614",
+    "CVE-2026-15612",
+    "CVE-2026-15611"
+   ],
+   "first_cve_published": "2026-07-23T15:41:29.123000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "141367",
+   "year": "2026",
+   "name": "AT&T's Arris BGW210-700 gateway contains authentication bypass vulnerability in LAN-side management interface",
+   "published": "2026-07-28T18:19:12.342407+00:00",
+   "first_contact": "2026-04-17T15:19:26.224117+00:00",
+   "days": 102.12483933206018,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-16771"
+   ],
+   "first_cve_published": "2026-07-28T18:21:40.048000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "305509",
+   "year": "2026",
+   "name": "OPeNDAP Hyrax is vulnerable to SSRF and Credential Disclosure",
+   "published": "2026-07-29T15:18:13.593845+00:00",
+   "first_contact": "2026-06-09T12:32:17.383837+00:00",
+   "days": 50.11523391212963,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-16637"
+   ],
+   "first_cve_published": "2026-08-07T13:14:10.900000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "293714",
+   "year": "2026",
+   "name": "Arbitrary File Overwrite in Develar app-builder (zipx.Unzip) via Symlink Following on macOS (APFS)",
+   "published": "2026-07-29T17:25:10.943206+00:00",
+   "first_contact": "2026-05-27T19:50:57.827060+00:00",
+   "days": 62.89876291835648,
+   "vendors": 2,
+   "vendors_contacted": 2,
+   "cves": [
+    "CVE-2026-13723"
+   ],
+   "first_cve_published": "2026-07-29T17:25:22.185000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "790363",
+   "year": "2026",
+   "name": "foreUP golf management platform's web API contains multiple vulnerabilities",
+   "published": "2026-07-30T15:12:59.599995+00:00",
+   "first_contact": "2026-05-27T16:55:53.559638+00:00",
+   "days": 63.928542133761574,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-15658",
+    "CVE-2026-15657"
+   ],
+   "first_cve_published": "2026-07-30T15:18:31.011000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "243636",
+   "year": "2026",
+   "name": "VPS.org one-click deployment templates contain multiple vulnerabilities",
+   "published": "2026-07-31T15:15:50.485667+00:00",
+   "first_contact": "2026-06-05T14:38:32.910019+00:00",
+   "days": 56.025897866296305,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-16503",
+    "CVE-2026-16504"
+   ],
+   "first_cve_published": "2026-07-31T15:18:33.052000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "948176",
+   "year": "2026",
+   "name": "Multiple TLS libraries can bypass delegation enforcement",
+   "published": "2026-10-14T15:11:20.471674+00:00",
+   "first_contact": "2026-08-21T13:57:27.280589+00:00",
+   "days": 54.05131008200231,
+   "vendors": 13,
+   "vendors_contacted": 13,
+   "cves": [
+    "CVE-2026-34073"
+   ],
+   "first_cve_published": "2026-03-31T02:04:36.275000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "203719",
+   "year": "2026",
+   "name": "INFINITT PACS System Manager contains multiple code execution vulnerabilities",
+   "published": "2026-11-02T15:38:19.438399+00:00",
+   "first_contact": "2026-06-30T15:24:03.296125+00:00",
+   "days": 125.00990905409722,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-16306",
+    "CVE-2026-16305"
+   ],
+   "first_cve_published": "2026-11-02T15:38:11.487000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "987105",
+   "year": "2026",
+   "name": "The nothings stb TrueType library, up to version 1.26, contains a heap buffer overflow vulnerability",
+   "published": "2026-08-07T14:15:19.038176+00:00",
+   "first_contact": "2026-07-09T13:51:06.817412+00:00",
+   "days": 29.016808110694445,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-18497"
+   ],
+   "first_cve_published": "2026-08-07T14:19:42.854000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "699627",
+   "year": "2026",
+   "name": "Readwise Reader for Android, version 8.7.2, contains multiple XSS vulnerabilities",
+   "published": "2026-09-25T16:25:10.791585+00:00",
+   "first_contact": "2026-07-20T19:06:36.898400+00:00",
+   "days": 66.88789228223379,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-18312",
+    "CVE-2026-18320",
+    "CVE-2026-18311"
+   ],
+   "first_cve_published": "2026-09-25T16:27:28.079000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "762428",
+   "year": "2026",
+   "name": "Authlib library contains a signature\u2011verification bypass vulnerability",
+   "published": "2026-09-28T19:36:11.488016+00:00",
+   "first_contact": "2026-08-21T15:24:52.218256+00:00",
+   "days": 38.174528585185186,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-96760"
+   ],
+   "first_cve_published": "2026-09-28T19:37:58.973000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "553437",
+   "year": "2026",
+   "name": "InsydeH2O IHISI SMM is vulnerable to unsafe memory write operations",
+   "published": "2026-10-01T14:33:19.418341+00:00",
+   "first_contact": "2026-06-17T20:55:35.740380+00:00",
+   "days": 105.73453330973379,
+   "vendors": 19,
+   "vendors_contacted": 19,
+   "cves": [
+    "CVE-2026-12855"
+   ],
+   "first_cve_published": "2026-09-09T03:59:11.348000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "162329",
+   "year": "2026",
+   "name": "Multiple vulnerabilities in Thelia 2.6.0 and 2.6.1",
+   "published": "2026-10-12T14:52:17.431997+00:00",
+   "first_contact": "2026-08-11T21:46:19.784540+00:00",
+   "days": 61.712472771493054,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-103535",
+    "CVE-2026-107248",
+    "CVE-2026-103528",
+    "CVE-2026-103522",
+    "CVE-2026-103537",
+    "CVE-2026-103526",
+    "CVE-2026-103524",
+    "CVE-2026-103521",
+    "CVE-2026-103529",
+    "CVE-2026-103527",
+    "CVE-2026-103523"
+   ],
+   "first_cve_published": "2026-10-12T14:52:56.850000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "456950",
+   "year": "2026",
+   "name": "Komodo Periphery agent contains an OS command injection vulnerability",
+   "published": "2026-10-13T19:24:10.004944+00:00",
+   "first_contact": "2026-08-19T17:30:22.869323+00:00",
+   "days": 55.07901777339121,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-110005"
+   ],
+   "first_cve_published": "2026-10-13T19:23:52.191000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "420440",
+   "year": "2026",
+   "name": "Vulnerable Python version used in Forcepoint One DLP Client",
+   "published": "2026-01-06T14:38:37.357238+00:00",
+   "first_contact": "2025-10-27T17:18:52.051447+00:00",
+   "days": 70.88871881702546,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-14026"
+   ],
+   "first_cve_published": "2026-01-06T14:45:29.207000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "431093",
+   "year": "2026",
+   "name": "TCG TPM 2.0 reference code found vulnerable to information leakage and timing side-channel attacks",
+   "published": "2026-08-11T15:12:29.297759+00:00",
+   "first_contact": "2026-04-20T21:33:22.787395+00:00",
+   "days": 112.73549201810185,
+   "vendors": 37,
+   "vendors_contacted": 37,
+   "cves": [
+    "CVE-2026-6727",
+    "CVE-2026-6726"
+   ],
+   "first_cve_published": "2026-08-11T15:22:18.547000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "157374",
+   "year": "2026",
+   "name": "XSS vulnerability in Shopware 6 enables Admin Token Theft and RCE",
+   "published": "2026-10-13T18:14:02.229148+00:00",
+   "first_contact": "2026-09-08T16:43:39.022620+00:00",
+   "days": 35.06276859407407,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-104937"
+   ],
+   "first_cve_published": "2026-10-13T18:15:10.935000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "410595",
+   "year": "2026",
+   "name": "Google BoringSSL Name Constraints bypass in SAN validation logic",
+   "published": "2026-10-14T15:11:33.058399+00:00",
+   "first_contact": "2026-08-21T13:55:39.405806+00:00",
+   "days": 54.05270431241898,
+   "vendors": 2,
+   "vendors_contacted": 2,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "874418",
+   "year": "2026",
+   "name": "RDK-B WebUI contains multiple vulnerabilities",
+   "published": "2026-08-19T19:28:37.210827+00:00",
+   "first_contact": "2026-06-15T19:16:22.919939+00:00",
+   "days": 65.00849873712963,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-19505",
+    "CVE-2026-19506",
+    "CVE-2026-19507",
+    "CVE-2026-19509",
+    "CVE-2026-19508"
+   ],
+   "first_cve_published": "2026-08-19T19:27:40.654000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "431821",
+   "year": "2026",
+   "name": "MS-Agent does not properly sanitize commands sent to its shell tool, allowing for RCE",
+   "published": "2026-03-02T20:09:05.123248+00:00",
+   "first_contact": "2026-01-15T15:23:53.499418+00:00",
+   "days": 46.198051201736114,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-2256"
+   ],
+   "first_cve_published": "2026-03-02T20:09:11.808000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "295169",
+   "year": "2026",
+   "name": "TOTOLINK EX200 firmware-upload error handling can activate an unauthenticated root telnet service",
+   "published": "2026-01-06T14:49:22.549853+00:00",
+   "first_contact": "2025-11-17T21:32:52.206396+00:00",
+   "days": 49.71979564186343,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-65606"
+   ],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "504749",
+   "year": "2026",
+   "name": "PyMuPDF path traversal and arbitrary file write vulnerabilities",
+   "published": "2026-02-12T18:05:13.094066+00:00",
+   "first_contact": "2025-11-19T15:06:23.766089+00:00",
+   "days": 85.12418203677083,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-3029"
+   ],
+   "first_cve_published": "2026-03-19T15:53:38.778000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "487613",
+   "year": "2026",
+   "name": "Alinto SOGo v5.12.7 vulnerable to cross-site scripting via malformed ICS calendar invitations",
+   "published": "2026-08-06T18:36:37.747196+00:00",
+   "first_contact": "2026-05-26T15:32:08.494021+00:00",
+   "days": 72.12811635619212,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-8496"
+   ],
+   "first_cve_published": "2026-05-13T18:02:54.459000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "907705",
+   "year": "2026",
+   "name": "Graphql-upload-minimal has a prototype pollution vulnerability.",
+   "published": "2026-03-12T18:47:17.506603+00:00",
+   "first_contact": "2025-11-25T18:40:50.038189+00:00",
+   "days": 107.004484588125,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-65587"
+   ],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "614868",
+   "year": "2026",
+   "name": "OpenCart ecommerce platform contains directory traversal vulnerability",
+   "published": "2026-08-10T14:47:20.804416+00:00",
+   "first_contact": "2026-06-11T17:30:46.761871+00:00",
+   "days": 59.88650512204861,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-18412"
+   ],
+   "first_cve_published": "2026-08-10T14:50:54.864000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "308749",
+   "year": "2026",
+   "name": "Remote Code Execution and Arbitrary File Read Vulnerabilities in Kaltura Servers",
+   "published": "2026-08-25T16:11:49.036497+00:00",
+   "first_contact": "2026-07-08T18:17:00.991667+00:00",
+   "days": 47.9130560744213,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-19912",
+    "CVE-2026-19913"
+   ],
+   "first_cve_published": "2026-08-25T16:20:45.532000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "889462",
+   "year": "2026",
+   "name": "Casdoor authentication server is vulnerable to authorization bypass",
+   "published": "2026-09-03T17:03:30.139953+00:00",
+   "first_contact": "2026-05-27T17:50:31.728950+00:00",
+   "days": 98.96734271994212,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-15630"
+   ],
+   "first_cve_published": "2026-07-23T19:57:48.908000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "456290",
+   "year": "2026",
+   "name": "Hugging Face Transformers library writes remote code to disk prior to consent check",
+   "published": "2026-09-01T13:35:43.290043+00:00",
+   "first_contact": "2026-08-04T19:02:34.621601+00:00",
+   "days": 27.773016995856484,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-80047"
+   ],
+   "first_cve_published": "2026-09-01T13:40:05.952000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "687587",
+   "year": "2026",
+   "name": "AOMEI Backupper amwrtdrv.sys local privilege escalation vulnerability allows arbitrary writes to physical disks",
+   "published": "2026-09-10T17:46:33.261977+00:00",
+   "first_contact": "2026-06-29T17:05:00.320084+00:00",
+   "days": 73.02885349413195,
+   "vendors": 3,
+   "vendors_contacted": 3,
+   "cves": [
+    "CVE-2026-12780"
+   ],
+   "first_cve_published": "2026-06-21T05:30:08.835000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "943094",
+   "year": "2026",
+   "name": "ONLYOFFICE ownCloud integration plugin contains a Server-Side Request Forgery (SSRF) vulnerability",
+   "published": "2026-09-08T14:23:49.586245+00:00",
+   "first_contact": "2026-08-03T16:04:40.807933+00:00",
+   "days": 35.92996271194444,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-84282"
+   ],
+   "first_cve_published": "2026-09-08T14:27:08.525000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "330121",
+   "year": "2026",
+   "name": "IDrive for Windows contains local privilege escalation vulnerability",
+   "published": "2026-03-24T17:58:34.697581+00:00",
+   "first_contact": "2025-12-03T22:48:57.339740+00:00",
+   "days": 110.79834904908564,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-1995"
+   ],
+   "first_cve_published": "2026-03-24T18:00:15.664000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "728712",
+   "year": "2026",
+   "name": "Konami's Metal Gear Online 3 contains a heap-based buffer overflow",
+   "published": "2026-08-24T14:57:41.816549+00:00",
+   "first_contact": "2026-07-15T20:57:32.209868+00:00",
+   "days": 39.7501111884375,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-19874"
+   ],
+   "first_cve_published": "2026-08-24T15:02:51.022000+00:00",
+   "cve_public_first": false
+  },
+  {
+   "id": "890999",
+   "year": "2026",
+   "name": "Radware Alteon has a reflected XSS vulnerability that can execute JavaScript in the host browser",
+   "published": "2026-04-21T15:16:57.335235+00:00",
+   "first_contact": "2026-02-09T18:59:19.533078+00:00",
+   "days": 70.84557641385416,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-5754"
+   ],
+   "first_cve_published": "2026-04-14T17:51:12.616000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "859658",
+   "year": "2026",
+   "name": "Skullcandy Dime 3 wireless earbuds contain an unauthenticated Bluetooth pairing vulnerability",
+   "published": "2026-09-08T14:42:31.959988+00:00",
+   "first_contact": "2026-07-30T19:51:16.703621+00:00",
+   "days": 39.785593244988426,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2025-20701"
+   ],
+   "first_cve_published": "2025-08-04T06:20:32.057000+00:00",
+   "cve_public_first": true
+  },
+  {
+   "id": "124705",
+   "year": "2026",
+   "name": "BaseChat \u2013 Audio Dating App, Android version 9.8.1, contains multiple vulnerabilities",
+   "published": "2026-11-03T15:42:35.704372+00:00",
+   "first_contact": "2026-10-14T14:08:38.613979+00:00",
+   "days": 20.065244101770833,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [],
+   "first_cve_published": null,
+   "cve_public_first": false
+  },
+  {
+   "id": "234131",
+   "year": "2026",
+   "name": "ViewSonic vCast media streaming service allows unauthenticated screen exfiltration and device compromise",
+   "published": "2026-09-24T19:27:42.401731+00:00",
+   "first_contact": "2026-04-17T12:14:24.309021+00:00",
+   "days": 160.3009038508102,
+   "vendors": 1,
+   "vendors_contacted": 1,
+   "cves": [
+    "CVE-2026-82989",
+    "CVE-2026-82988",
+    "CVE-2026-82987"
+   ],
+   "first_cve_published": "2026-10-05T23:14:14.325000+00:00",
+   "cve_public_first": false
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+2024 19 notes
+FAILED https://cveawg.mitre.org/api/cve/CVE-2024 20659 URL can't contain control characters. '/api/cve/CVE-2024 20659' (found at least ' ')
+  2024 0
+2025 47 notes
+  2025 0
+  2025 25
+FAILED https://cveawg.mitre.org/api/cve/CVE-2025‑14302 'ascii' codec can't encode character '\u2011' in position 21: ordinal not in range(128)
+2026 118 notes
+  2026 0
+  2026 25
+  2026 50
+  2026 75
+  2026 100
+done
