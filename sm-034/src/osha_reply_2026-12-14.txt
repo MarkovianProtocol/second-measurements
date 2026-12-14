@@ -1,0 +1,32 @@
+OSHA ITA Help Desk reply, received 14 December 2026 14:47 UTC by email from the U.S. Department of Labor Enterprise Service Desk
+(enterpriseservicedesk@dol.gov), subject "CS0050875 - ##01|Recordkeeping rule requirements and policy##".
+Their text as received, below. The rest of the email repeats our Help Request Form submission (our questions, already on the page,
+and our contact details) and is left out.
+
+Good morning,
+
+1. Is the date in the published file the day the establishment submitted? When a record is updated after the deadline, does the published date become the update's? 
+
+Yes. However, each time a record is edited and then resubmitted, the ITA user is re-submitting their data to OSHA. OSHA will retain the last record submitted. 
+
+OSHA generally posts ITA data three times per year:
+
+  The first dataset covers submissions during timely submission (January 2 – March 2) and is typically posted around April;
+  The second update covers submissions from January 2 – August 31 and is typically posted around September;
+  The final update covers submissions for the entire year (January 2 – December 31) and includes Occupational Injury and Illness Classification System (OIICS) codes to each record in the Case Detail dataset.
+
+2. Does OSHA track late 300A submissions, and has a late submission led to a citation under 1904.41?
+
+Yes. See https://www.osha.gov/memos/2026-03-23/injury-tracking-application-ita-non-responder-enforcement-program [https://www.osha.gov/memos/2026-03-23/injury-tracking-application-ita-non-responder-enforcement-program]
+
+3. How many establishments OSHA expected to submit for 2025 did not submit at all?
+
+This question goes beyond the scope of what the ITA Help Desk can answer. 
+
+4. H-E-B stores appear in the 2024 and 2025 files but not, under that name, in the 2023 file. Did they submit for 2023 under another name?
+
+It is possible. ITA users are encouraged, but not required, to maintain the same establishment profile for each data submission. A new establishment profile can be created at any time.
+
+Thank you
+
+OSHA ITA Help Desk
