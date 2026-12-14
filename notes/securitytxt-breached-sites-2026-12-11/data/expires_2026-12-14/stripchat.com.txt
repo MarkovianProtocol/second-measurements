@@ -1,0 +1,5 @@
+Contact: https://hackerone.com/stripchat/reports/new
+Expires: 2026-12-31T23:01:00.000Z
+Acknowledgments: https://hackerone.com/stripchat/thanks
+Preferred-Languages: en
+Policy: https://hackerone.com/stripchat

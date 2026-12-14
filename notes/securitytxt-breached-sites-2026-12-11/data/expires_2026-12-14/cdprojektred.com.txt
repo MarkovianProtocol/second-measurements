@@ -1,0 +1,6 @@
+# Canonical URI
+Canonical: https://cdprojektred.com/.well-known/security.txt
+
+# Our security vulnerability report submission form
+Contact: https://cdpred.ly/security-support
+Preferred-Languages: en

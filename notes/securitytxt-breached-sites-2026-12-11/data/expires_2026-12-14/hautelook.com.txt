@@ -1,0 +1,5 @@
+Contact: mailto:security@nordstrom.com
+Expires: 2027-10-26T20:00:00.000Z
+Preferred-Languages: en
+Canonical: https://www.nordstromrack.com/.well-known/security.txt
+Hiring: https://careers.nordstrom.com/

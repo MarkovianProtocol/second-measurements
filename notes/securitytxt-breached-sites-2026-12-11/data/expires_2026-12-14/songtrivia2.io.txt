@@ -1,0 +1,4 @@
+Contact: mailto:contact@songtrivia.io
+Expires: 2027-12-13T02:08:28Z
+Preferred-Languages: en, fr
+Canonical: https://songtrivia.io/.well-known/security.txt

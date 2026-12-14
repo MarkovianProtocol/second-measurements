@@ -1,0 +1,8 @@
+Contact: mailto:privacy@paidwork.com
+Expires: 2027-08-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://www.paidwork.com/.well-known/security.txt
+Policy: https://policies.paidwork.com/privacy-policy
+
+# Please report security vulnerabilities privately. Do not include exploit PoCs against production
+# without prior coordination. We aim to acknowledge reports within 5 business days.

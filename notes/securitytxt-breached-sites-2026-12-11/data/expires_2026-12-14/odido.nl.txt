@@ -1,0 +1,15 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Contact: mailto:CERT@odido.nl
+Expires: 2027-10-06T13:17
+Policy: https://assets.odido.nl/x/70e0c93ba2/responsible_disclosure.pdf
+Preferred-Languages: en, nl
+Canonical: https://www.odido.nl/.well-known/security.txt
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTfB9vwiz4TXUA/5uduXeOxh2YFHQUCasdb0wAKCRBuXeOxh2YF
+HYJBAP976XBhfV0lhPNEw20ZkHfxbeJn58ijl0sgZMFHoYPRsAEAkGUc3HQPEvmW
+XoTbMOeZRxIzgiv25ZwjfJ3UP6mPKAU=
+=Xw9F
+-----END PGP SIGNATURE-----

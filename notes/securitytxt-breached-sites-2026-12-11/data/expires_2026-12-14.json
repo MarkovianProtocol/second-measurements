@@ -1,0 +1,877 @@
+{
+ "read_at": "2026-12-14T02:08:05.135870+00:00",
+ "rows": [
+  {
+   "domain": "1win.com",
+   "chain": [
+    [
+     "https://1win.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "adobe.com",
+   "chain": [
+    [
+     "https://adobe.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.adobe.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-07-30T01:00:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "ancestry.com",
+   "chain": [
+    [
+     "https://ancestry.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.ancestry.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-01-15T00:00:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "archive.org",
+   "chain": [
+    [
+     "https://archive.org/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "autocentrum.pl",
+   "chain": [
+    [
+     "https://autocentrum.pl/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.autocentrum.pl/.well-known/security.txt",
+     302
+    ],
+    [
+     "https://holding.wp.pl/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-08-06T00:00:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "badoo.com",
+   "chain": [
+    [
+     "https://badoo.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "bitly.com",
+   "chain": [
+    [
+     "https://bitly.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "bouyguestelecom.fr",
+   "chain": [
+    [
+     "https://bouyguestelecom.fr/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.bouyguestelecom.fr/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "canva.com",
+   "chain": [
+    [
+     "https://canva.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.canva.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "cdprojektred.com",
+   "chain": [
+    [
+     "https://cdprojektred.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.cdprojektred.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "chess.com",
+   "chain": [
+    [
+     "https://chess.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.chess.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "crunchbase.com",
+   "chain": [
+    [
+     "https://crunchbase.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.crunchbase.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "dailymotion.com",
+   "chain": [
+    [
+     "https://dailymotion.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.dailymotion.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "decathlon.fr",
+   "chain": [
+    [
+     "https://decathlon.fr/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.decathlon.fr/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-10-21T23:59:59Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "deezer.com",
+   "chain": [
+    [
+     "https://deezer.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.deezer.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2023-07-30T22:00:00.000Z"
+   ],
+   "verdict": "expired"
+  },
+  {
+   "domain": "elance.com",
+   "chain": [
+    [
+     "https://elance.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.upwork.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-07-23T23:59:00Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "epicgames.com",
+   "chain": [
+    [
+     "https://epicgames.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.epicgames.com:443/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-06-10T12:00:00Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "ethereum.org",
+   "chain": [
+    [
+     "https://ethereum.org/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2026-12-31T23:59:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "facebook.com",
+   "chain": [
+    [
+     "https://facebook.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.facebook.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-01-12T18:08:15-08:00"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "free.fr",
+   "chain": [
+    [
+     "https://free.fr/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-09-01T00:00:00z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "gemini.com",
+   "chain": [
+    [
+     "https://gemini.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.gemini.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "hautelook.com",
+   "chain": [
+    [
+     "https://hautelook.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.hautelook.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.nordstromrack.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-10-26T20:00:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "jobandtalent.com",
+   "chain": [
+    [
+     "https://jobandtalent.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2030-12-31T22:59:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "jukinmedia.com",
+   "chain": [
+    [
+     "https://jukinmedia.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2030-02-02T13:08:00Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "kitchenpalapp.com",
+   "chain": [
+    [
+     "https://kitchenpalapp.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-06-18T00:00:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "knuddels.de",
+   "chain": [
+    [
+     "https://knuddels.de/.well-known/security.txt",
+     308
+    ],
+    [
+     "https://www.knuddels.de/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "locally.com",
+   "chain": [
+    [
+     "https://locally.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2026-01-14T20:00:00.000Z"
+   ],
+   "verdict": "expired"
+  },
+  {
+   "domain": "malwarebytes.org",
+   "chain": [
+    [
+     "https://malwarebytes.org/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2037-04-07T23:59:59.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "mckesson.com",
+   "chain": [
+    [
+     "https://mckesson.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.mckesson.com/.well-known/security.txt",
+     302
+    ],
+    [
+     "https://mckcvd.blob.core.windows.net/cvd/Security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2028-04-21"
+   ],
+   "verdict": "Expires unparseable"
+  },
+  {
+   "domain": "multiplayer.it",
+   "chain": [
+    [
+     "https://multiplayer.it/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-11-09T00:00:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "myfitnesspal.com",
+   "chain": [
+    [
+     "https://myfitnesspal.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-01-01T00:00:00Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "nius.de",
+   "chain": [
+    [
+     "https://nius.de/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-03-22T00:00:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "odido.nl",
+   "chain": [
+    [
+     "https://odido.nl/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.odido.nl/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-10-06T13:17"
+   ],
+   "verdict": "Expires unparseable"
+  },
+  {
+   "domain": "ovh.com",
+   "chain": [
+    [
+     "https://ovh.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.ovh.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "paidwork.com",
+   "chain": [
+    [
+     "https://paidwork.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-08-01T00:00:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "patreon.com",
+   "chain": [
+    [
+     "https://patreon.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "peatix.com",
+   "chain": [
+    [
+     "https://peatix.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-06-30T03:00:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "plex.tv",
+   "chain": [
+    [
+     "https://plex.tv/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "promofarma.com",
+   "chain": [
+    [
+     "https://promofarma.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.promofarma.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "questionpro.com",
+   "chain": [
+    [
+     "https://questionpro.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.questionpro.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-01-01T10:29:00Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "reborngaming.net",
+   "chain": [
+    [
+     "https://reborngaming.net/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2030-01-01T22:15:00Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "robinhood.com",
+   "chain": [
+    [
+     "https://robinhood.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-07-12T11:59:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "roblox.com",
+   "chain": [
+    [
+     "https://roblox.com/.well-known/security.txt",
+     308
+    ],
+    [
+     "https://www.roblox.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "sitepoint.com",
+   "chain": [
+    [
+     "https://sitepoint.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.sitepoint.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "snapchat.com",
+   "chain": [
+    [
+     "https://snapchat.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "songtrivia2.io",
+   "chain": [
+    [
+     "https://songtrivia2.io/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://songtrivia.io/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-12-13T02:08:28Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "soundcloud.com",
+   "chain": [
+    [
+     "https://soundcloud.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-03-12T00:00:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "stripchat.com",
+   "chain": [
+    [
+     "https://stripchat.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2026-12-31T23:01:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "terravision.eu",
+   "chain": [
+    [
+     "https://terravision.eu/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.terravision.eu/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "traceup.com",
+   "chain": [
+    [
+     "https://traceup.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-03-19T00:00:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "trello.com",
+   "chain": [
+    [
+     "https://trello.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-02-04T00:00:00.000Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "troyhunt.com",
+   "chain": [
+    [
+     "https://troyhunt.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.troyhunt.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "truckersmp.com",
+   "chain": [
+    [
+     "https://truckersmp.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-11-01T23:59:59Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "tumblr.com",
+   "chain": [
+    [
+     "https://tumblr.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.tumblr.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "twitter.com",
+   "chain": [
+    [
+     "https://twitter.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2024-01-01T06:00:00.000Z"
+   ],
+   "verdict": "expired"
+  },
+  {
+   "domain": "unrealengine.com",
+   "chain": [
+    [
+     "https://unrealengine.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.unrealengine.com:443/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-06-10T00:00:00Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "vimeo.com",
+   "chain": [
+    [
+     "https://vimeo.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  },
+  {
+   "domain": "whmcs.com",
+   "chain": [
+    [
+     "https://whmcs.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://webpros.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.webpros.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2027-01-01T11:59:00Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "yahoo.com",
+   "chain": [
+    [
+     "https://yahoo.com/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [
+    "2026-12-31T12:00:00.0Z"
+   ],
+   "verdict": "valid"
+  },
+  {
+   "domain": "zomato.com",
+   "chain": [
+    [
+     "https://zomato.com/.well-known/security.txt",
+     301
+    ],
+    [
+     "https://www.zomato.com:443/.well-known/security.txt",
+     200
+    ]
+   ],
+   "expires": [],
+   "verdict": "no Expires"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+# Terravision.eu Secure Vulnerability Disclosure
+
+Contact: mailto:security@terravision.eu
+Encryption: https://www.terravision.eu/pgp-key.txt
+Preferred-Languages: en
+Canonical: https://www.terravision.eu/.well-known/security.txt
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQS8Cy2gqKoD6PmdEFJRAsodRCrDegUCZJCqEwAKCRBRAsodRCrD
+epWWAQDejRMGhbJ+hVWRI4SULEhJCOiPBgq1BAPGBcXDsnS2FwEAvrQcaPrLqWSL
+FICDdhP6Xse3asYaQ/r9DaHHQDc6AAw=
+=5WU2
+-----END PGP SIGNATURE-----

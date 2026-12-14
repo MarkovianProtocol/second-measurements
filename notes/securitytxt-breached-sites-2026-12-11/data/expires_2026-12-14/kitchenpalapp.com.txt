@@ -1,0 +1,8 @@
+Contact: mailto:dev@kitchenpalapp.com
+Expires: 2027-06-18T00:00:00.000Z
+Preferred-Languages: en, fr, es, de, it, pt, nl, sv
+Canonical: https://kitchenpalapp.com/.well-known/security.txt
+Policy: https://kitchenpalapp.com/en/security.html
+Acknowledgments: https://kitchenpalapp.com/en/security.html
+
+# Official KitchenPal website — not affiliated with kitchenpal.ai
