@@ -1,0 +1,28 @@
+cve,severity,advisory,reported,days,cves_in_advisory,file,reporter,report_text
+CVE-2014-3513,High,2014-10-15,2014-09-26,19,3,20141015.txt,the LibreSSL project,"reported to OpenSSL on 26th September 2014, based on an origina"
+CVE-2015-0291,High,2015-03-19,2015-02-26,21,14,20150319.txt,David Ramos of Stanford University,reported to OpenSSL on 26th February 2015 by David Ramos of Sta
+CVE-2015-0204,High,2015-03-19,,,14,20150319.txt,Karthikeyan Bhargavan of the PROSECCO team at INRIA,"by hand: reported 22 Oct 2014, but rated Low while private and published as Low on 8 January 2015 (20150108.txt); the 19 March 2015 advisory raised it to High after it was public; never kept private as a High"
+CVE-2015-1793,High,2015-07-09,2015-06-24,15,1,20150709.txt,Adam Langley/David Benjamin (Google/BoringSSL),reported to OpenSSL on 24th June 2015 by Adam Langley/David Ben
+CVE-2016-0701,High,2016-01-28,2016-01-12,16,2,20160128.txt,Antonio Sanso (Adobe),reported to OpenSSL on 12 January 2016 by Antonio Sanso (Adobe)
+CVE-2016-0800,High,2016-03-01,2015-12-29,63,8,20160301.txt,Nimrod Aviram and Sebastian Schinzel,reported to OpenSSL on December 29th 2015 by Nimrod Aviram and 
+CVE-2016-0703,High,2016-03-01,2016-02-10,20,8,20160301.txt,David Adrian and J,reported to OpenSSL on February 10th 2016 by David Adrian and J
+CVE-2016-2108,High,2016-05-03,2016-03-31,33,6,20160503.txt,Huzaifa Sidhpurwala (Red Hat) and independently by Hanno Böck in April 2015,"by hand: two bugs, reported April 2015 and 1 March 2016; that together they were a vulnerability ""was reported by David Benjamin (Google) on March 31st 2016"""
+CVE-2016-2107,High,2016-05-03,2016-04-13,20,6,20160503.txt,Juraj Somorovsky using TLS-Attacker,reported to OpenSSL on 13th of April 2016 by Juraj Somorovsky u
+CVE-2016-6304,High,2016-09-22,2016-08-29,24,14,20160922.txt,"Shi Lei (Gear Team, Qihoo 360 Inc","reported to OpenSSL on 29th August 2016 by Shi Lei (Gear Team, "
+CVE-2016-6309,Critical,2016-09-26,2016-09-23,3,2,20160926.txt,"Robert Święcki (Google Security Team), and was found using honggfuzz",reported to OpenSSL on 23rd September 2016 by Robert Święcki (G
+CVE-2016-7054,High,2016-11-10,2016-09-25,46,3,20161110.txt,"Robert Święcki (Google Security Team), and was found using honggfuzz",reported to OpenSSL on 25th September 2016 by Robert Święcki (G
+CVE-2017-3733,High,2017-02-16,2017-01-31,16,1,20170216.txt,Joe Orton (Red Hat),reported to OpenSSL on 31st January 2017 by Joe Orton (Red Hat)
+CVE-2020-1967,High,2020-04-21,2020-04-07,14,1,20200421.txt,,reported to OpenSSL on 7th April 2020. It was found using the n
+CVE-2020-1971,High,2020-12-08,2020-11-09,29,1,20201208.txt,David Benjamin (Google),reported to OpenSSL on 9th November 2020 by David Benjamin (Goo
+CVE-2021-3450,High,2021-03-25,2021-03-18,7,2,20210325.txt,Benjamin Kaduk from Akamai and was discovered by Xiang Ding and others at Akamai,reported to OpenSSL on 18th March 2021 by Benjamin Kaduk from A
+CVE-2021-3449,High,2021-03-25,2021-03-17,8,2,20210325.txt,Nokia,reported to OpenSSL on 17th March 2021 by Nokia. The fix was de
+CVE-2021-3711,High,2021-08-24,2021-08-12,12,2,20210824.txt,John Ouyang,reported to OpenSSL on 12th August 2021 by John Ouyang. The fix
+CVE-2022-0778,High,2022-03-15,2022-02-24,19,1,20220315.txt,Tavis Ormandy from Google,reported to OpenSSL on the 24th February 2022 by Tavis Ormandy 
+CVE-2022-2274,High,2022-07-05,2022-06-22,13,2,20220705.txt,Xi Ruoyao,reported to OpenSSL on 22nd June 2022 by Xi Ruoyao. The fix was
+CVE-2022-3602,High,2022-11-01,2022-10-17,15,2,20221101.txt,Polar Bear,reported to OpenSSL on 17th October 2022 by Polar Bear. The fix
+CVE-2022-3786,High,2022-11-01,2022-10-18,14,2,20221101.txt,,by hand: discovered on 18th October 2022 by Viktor Dukhovni while researching CVE-2022-3602
+CVE-2023-0286,High,2023-02-07,2023-01-11,27,8,20230207.txt,David Benjamin (Google),reported on 11th January 2023 by David Benjamin (Goo
+CVE-2024-12797,High,2025-02-11,2024-12-18,55,1,20250211.txt,Apple Inc,reported on 18th December 2024 by Apple Inc. The fix
+CVE-2025-15467,High,2026-01-27,2025-12-14,44,12,20260127.txt,Stanislav Fort (Aisle Research),reported on 14th December 2025 by Stanislav Fort (Ai
+CVE-2026-45447,High,2026-06-09,2026-04-27,43,18,20260609.txt,Thai Duong (Calif,reported by Thai Duong (Calif.io in collaboration with Claude and Anthropic Research). on 27th April 2026. The fix was developed b
+CVE-2026-84782,High,2026-09-29,2026-08-17,43,14,20260929.txt,Laurent Gaffie (secorizon,reported on 17 August 2026 by Laurent Gaffie (secori

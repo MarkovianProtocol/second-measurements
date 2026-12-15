@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>
+      
+        Security Policy | OpenSSL Library
+      
+    </title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+  
+    
+    
+      
+        
+          <link rel="stylesheet" href="/css/main.365ab85dcfa55e30f6ff8a1600ce255d66095a3a9c6591bf72d13c05160fb84c.css" integrity="sha256-Nlq4Xc&#43;lXjD2/4oWAM4lXWYJWjqcZZG/ctE8BRYPuEw=" crossorigin="anonymous" />
+        
+      
+    
+  
+
+
+
+
+
+  
+    
+      <link rel="stylesheet" href="/css/fontawesome.min.80a5cf80e4ba6d1ff172b4995ad5ce996071022227860700308ed797fbd150ad.css" integrity="sha256-gKXPgOS6bR/xcrSZWtXOmWBxAiInhgcAMI7Xl/vRUK0=" crossorigin="anonymous" />
+    
+  
+
+
+
+  
+    
+      <link rel="stylesheet" href="/css/brands.9c662012d93fb448c96f67697bbee60ae06d6552398ca9487dcc79df4a032eb3.css" integrity="sha256-nGYgEtk/tEjJb2dpe77mCuBtZVI5jKlIfcx530oDLrM=" crossorigin="anonymous" />
+    
+  
+
+
+
+  
+    
+      <link rel="stylesheet" href="/css/solid.40e9c76835b2f8346bf5a2dda24f8a0ec0624a4a2232ad15dad086f44a672772.css" integrity="sha256-QOnHaDWy&#43;DRr9aLdok&#43;KDsBiSkoiMq0V2tCG9EpnJ3I=" crossorigin="anonymous" />
+    
+  
+
+
+  </head>
+  <body class="flex flex-col min-h-screen">
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50 xl:relative">
+  <div class="container mx-auto px-4">
+    
+    <input id="menu-toggle" type="checkbox" class="peer sr-only xl:!hidden " />
+
+    
+    <div class="flex px-8 h-24 items-center justify-between">
+      
+      <a href="/" class="flex items-center space-x-2">
+        <img src="/images/openssl_logo_library.svg" alt="OpenSSL Library logo" class="h-12 w-auto" />
+      </a>
+
+      
+      <label for="menu-toggle" class="xl:hidden p-2 cursor-pointer focus:outline-none" aria-label="Toggle main menu">
+        <i class="fa-solid fa-bars text-2xl"></i>
+      </label>
+
+      
+      <ul class="hidden xl:flex items-center space-x-4 [&>li:last-child>ul]:2xl:left-auto [&>li:last-child>ul]:2xl:right-0">
+        
+        
+          
+            
+            
+              <li>
+                <a href="/search/" class="p-2">
+                  <i class="fa-solid fa-magnifying-glass h-5 w-5"></i>
+                </a>
+              </li>
+
+              
+            
+          
+        
+          
+            
+            
+              <li>
+                <a href="/roadmap" class="inline-block py-2 px-3 text-lg hover:underline hover:decoration-dotted hover:underline-offset-4">
+                  Roadmap
+                </a>
+              </li>
+            
+          
+        
+          
+            
+            
+              <li class="relative group">
+                <a href="/community/" class="inline-flex items-center py-2 px-3 text-lg">
+                  Community
+                  <svg
+                    aria-hidden="true"
+                    class="ml-1 h-4 w-4 transition-transform group-hover:rotate-180"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M5.23 7.21a.75.75 0 011.06.02L10 11.146l3.71-3.914a.75.75 0 111.08 1.04l-4.24 4.47a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z"
+                    />
+                  </svg>
+                </a>
+
+                <ul
+                  class="absolute left-0 top-full z-50 hidden w-56 rounded-md bg-white
+                        py-2 shadow-lg translate-y-2 opacity-0 transition duration-150
+                        group-hover:block group-hover:translate-y-0 group-hover:opacity-100
+                        focus-within:block focus-within:translate-y-0 focus-within:opacity-100"
+                >
+                  
+                    <li>
+                      <a
+                        href="/community/getting-started/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        Getting Started
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="https://openssl-communities.org/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        OpenSSL Communities
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="https://github.com/openssl/openssl/discussions/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        GitHub Discussions
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="/community/mailinglists/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        Mailing Lists
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="/community/support/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        Community Support
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="/community/conduct/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        Code Of Conduct
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="/community/thanks/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        Thanks
+                      </a>
+                    </li>
+                  
+                </ul>
+              </li>
+
+              
+            
+          
+        
+          
+            
+            
+              <li>
+                <a href="https://openssl-corporation.org/solutions/support/" class="inline-block py-2 px-3 text-lg hover:underline hover:decoration-dotted hover:underline-offset-4">
+                  Support
+                </a>
+              </li>
+            
+          
+        
+          
+            
+            
+              <li>
+                <a href="https://openssl.foundation/donate/ways-to-give" class="inline-block py-2 px-3 text-lg hover:underline hover:decoration-dotted hover:underline-offset-4">
+                  Sponsor
+                </a>
+              </li>
+            
+          
+        
+          
+            
+            
+              <li class="relative group">
+                <a href="#" class="inline-flex items-center py-2 px-3 text-lg">
+                  Policies
+                  <svg
+                    aria-hidden="true"
+                    class="ml-1 h-4 w-4 transition-transform group-hover:rotate-180"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M5.23 7.21a.75.75 0 011.06.02L10 11.146l3.71-3.914a.75.75 0 111.08 1.04l-4.24 4.47a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z"
+                    />
+                  </svg>
+                </a>
+
+                <ul
+                  class="absolute left-0 top-full z-50 hidden w-56 rounded-md bg-white
+                        py-2 shadow-lg translate-y-2 opacity-0 transition duration-150
+                        group-hover:block group-hover:translate-y-0 group-hover:opacity-100
+                        focus-within:block focus-within:translate-y-0 focus-within:opacity-100"
+                >
+                  
+                    <li>
+                      <a
+                        href="/policies/general/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        General
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="/policies/technical/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        Technical
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="/policies/cla/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        Contributor Agreements
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="/policies/releasestrat"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        Release Strategy
+                      </a>
+                    </li>
+                  
+                </ul>
+              </li>
+
+              
+            
+          
+        
+          
+            
+            
+              <li>
+                <a href="/source/" class="inline-block py-2 px-3 text-lg hover:underline hover:decoration-dotted hover:underline-offset-4">
+                  Downloads
+                </a>
+              </li>
+            
+          
+        
+          
+            
+            
+              <li class="relative group">
+                <a href="" class="inline-flex items-center py-2 px-3 text-lg">
+                  Resources
+                  <svg
+                    aria-hidden="true"
+                    class="ml-1 h-4 w-4 transition-transform group-hover:rotate-180"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M5.23 7.21a.75.75 0 011.06.02L10 11.146l3.71-3.914a.75.75 0 111.08 1.04l-4.24 4.47a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z"
+                    />
+                  </svg>
+                </a>
+
+                <ul
+                  class="absolute left-0 top-full z-50 hidden w-56 rounded-md bg-white
+                        py-2 shadow-lg translate-y-2 opacity-0 transition duration-150
+                        group-hover:block group-hover:translate-y-0 group-hover:opacity-100
+                        focus-within:block focus-within:translate-y-0 focus-within:opacity-100"
+                >
+                  
+                    <li>
+                      <a
+                        href="/news/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        News
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="/blog/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        Blog
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="/faq/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        FAQ
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="https://github.com/openssl/openssl/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        GitHub Repository
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="https://docs.openssl.org"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        OpenSSL Documentation
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="https://docs.openssl.org/3.2/man7/ossl-guide-introduction/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        OpenSSL Guide
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="https://docs.openssl.org/3.2/man7/ossl-guide-migration/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        OpenSSL Migration Guide
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="/performance/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        Performance benchmarks
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="https://graph.openssl.org/public-dashboards/2f7de83e0880458885dfd5aedbaf72c8"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        OpenSSL Issues and PRs statistics
+                      </a>
+                    </li>
+                  
+                </ul>
+              </li>
+
+              
+            
+          
+        
+          
+            
+            
+              <li class="relative group">
+                <a href="" class="inline-flex items-center py-2 px-3 text-lg">
+                  About
+                  <svg
+                    aria-hidden="true"
+                    class="ml-1 h-4 w-4 transition-transform group-hover:rotate-180"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M5.23 7.21a.75.75 0 011.06.02L10 11.146l3.71-3.914a.75.75 0 111.08 1.04l-4.24 4.47a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z"
+                    />
+                  </svg>
+                </a>
+
+                <ul
+                  class="absolute left-0 top-full z-50 hidden w-56 rounded-md bg-white
+                        py-2 shadow-lg translate-y-2 opacity-0 transition duration-150
+                        group-hover:block group-hover:translate-y-0 group-hover:opacity-100
+                        focus-within:block focus-within:translate-y-0 focus-within:opacity-100"
+                >
+                  
+                    <li>
+                      <a
+                        href="/about/contact/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        Contact
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="/about/management/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        Management
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="/about/committers/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        Committers
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="/about/sponsors/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        Sponsors
+                      </a>
+                    </li>
+                  
+                    <li>
+                      <a
+                        href="/about/bylaws/"
+                        class="block px-4 py-2 text-base hover:bg-gray-100 focus:bg-gray-100"
+                      >
+                        ByLaws
+                      </a>
+                    </li>
+                  
+                </ul>
+              </li>
+
+              
+            
+          
+        
+      </ul>
+    </div>
+
+    
+    <div class="hidden peer-checked:flex xl:!hidden flex-col space-y-1 fixed inset-x-0 top-24 border-t border-gray-200 bg-white shadow-lg z-40 overflow-y-auto max-h-screen">
+      <ul class="pt-4 pb-6 space-y-1">
+        
+          
+            
+            
+              <li class="px-4 py-2">
+                <a href="/search/" class="inline-flex items-center space-x-2">
+                  <i class="fa-solid fa-magnifying-glass h-5 w-5"></i>
+                  <span class="sr-only">Search</span>
+                </a>
+              </li>
+
+            
+            
+          
+        
+          
+            
+            
+              <li>
+                <a href="/roadmap" class="block px-4 py-2 text-base hover:bg-gray-100">
+                  Roadmap
+                </a>
+              </li>
+            
+          
+        
+          
+            
+            
+              <li>
+                <details class="group">
+                  <summary class="flex items-center justify-between px-4 py-2 text-base cursor-pointer hover:bg-gray-100">
+                    <span>Community</span>
+                    <svg
+                      class="h-4 w-4 transition-transform group-open:rotate-180"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M5.23 7.21a.75.75 0 011.06.02L10 11.146l3.71-3.914a.75.75 0 111.08 1.04l-4.24 4.47a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z"
+                      />
+                    </svg>
+                  </summary>
+
+                  <ul class="pl-6 mt-1 space-y-1">
+                    
+                      <li>
+                        <a href="/community/getting-started/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          Getting Started
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="https://openssl-communities.org/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          OpenSSL Communities
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="https://github.com/openssl/openssl/discussions/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          GitHub Discussions
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="/community/mailinglists/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          Mailing Lists
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="/community/support/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          Community Support
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="/community/conduct/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          Code Of Conduct
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="/community/thanks/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          Thanks
+                        </a>
+                      </li>
+                    
+                  </ul>
+                </details>
+              </li>
+
+            
+            
+          
+        
+          
+            
+            
+              <li>
+                <a href="https://openssl-corporation.org/solutions/support/" class="block px-4 py-2 text-base hover:bg-gray-100">
+                  Support
+                </a>
+              </li>
+            
+          
+        
+          
+            
+            
+              <li>
+                <a href="https://openssl.foundation/donate/ways-to-give" class="block px-4 py-2 text-base hover:bg-gray-100">
+                  Sponsor
+                </a>
+              </li>
+            
+          
+        
+          
+            
+            
+              <li>
+                <details class="group">
+                  <summary class="flex items-center justify-between px-4 py-2 text-base cursor-pointer hover:bg-gray-100">
+                    <span>Policies</span>
+                    <svg
+                      class="h-4 w-4 transition-transform group-open:rotate-180"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M5.23 7.21a.75.75 0 011.06.02L10 11.146l3.71-3.914a.75.75 0 111.08 1.04l-4.24 4.47a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z"
+                      />
+                    </svg>
+                  </summary>
+
+                  <ul class="pl-6 mt-1 space-y-1">
+                    
+                      <li>
+                        <a href="/policies/general/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          General
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="/policies/technical/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          Technical
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="/policies/cla/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          Contributor Agreements
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="/policies/releasestrat" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          Release Strategy
+                        </a>
+                      </li>
+                    
+                  </ul>
+                </details>
+              </li>
+
+            
+            
+          
+        
+          
+            
+            
+              <li>
+                <a href="/source/" class="block px-4 py-2 text-base hover:bg-gray-100">
+                  Downloads
+                </a>
+              </li>
+            
+          
+        
+          
+            
+            
+              <li>
+                <details class="group">
+                  <summary class="flex items-center justify-between px-4 py-2 text-base cursor-pointer hover:bg-gray-100">
+                    <span>Resources</span>
+                    <svg
+                      class="h-4 w-4 transition-transform group-open:rotate-180"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M5.23 7.21a.75.75 0 011.06.02L10 11.146l3.71-3.914a.75.75 0 111.08 1.04l-4.24 4.47a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z"
+                      />
+                    </svg>
+                  </summary>
+
+                  <ul class="pl-6 mt-1 space-y-1">
+                    
+                      <li>
+                        <a href="/news/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          News
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="/blog/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          Blog
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="/faq/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          FAQ
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="https://github.com/openssl/openssl/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          GitHub Repository
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="https://docs.openssl.org" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          OpenSSL Documentation
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="https://docs.openssl.org/3.2/man7/ossl-guide-introduction/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          OpenSSL Guide
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="https://docs.openssl.org/3.2/man7/ossl-guide-migration/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          OpenSSL Migration Guide
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="/performance/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          Performance benchmarks
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="https://graph.openssl.org/public-dashboards/2f7de83e0880458885dfd5aedbaf72c8" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          OpenSSL Issues and PRs statistics
+                        </a>
+                      </li>
+                    
+                  </ul>
+                </details>
+              </li>
+
+            
+            
+          
+        
+          
+            
+            
+              <li>
+                <details class="group">
+                  <summary class="flex items-center justify-between px-4 py-2 text-base cursor-pointer hover:bg-gray-100">
+                    <span>About</span>
+                    <svg
+                      class="h-4 w-4 transition-transform group-open:rotate-180"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M5.23 7.21a.75.75 0 011.06.02L10 11.146l3.71-3.914a.75.75 0 111.08 1.04l-4.24 4.47a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z"
+                      />
+                    </svg>
+                  </summary>
+
+                  <ul class="pl-6 mt-1 space-y-1">
+                    
+                      <li>
+                        <a href="/about/contact/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          Contact
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="/about/management/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          Management
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="/about/committers/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          Committers
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="/about/sponsors/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          Sponsors
+                        </a>
+                      </li>
+                    
+                      <li>
+                        <a href="/about/bylaws/" class="block px-2 py-1 text-sm rounded hover:bg-gray-100">
+                          ByLaws
+                        </a>
+                      </li>
+                    
+                  </ul>
+                </details>
+              </li>
+
+            
+            
+          
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    
+
+
+    <main class="flex-1 flex max-md:flex-col py-10 justify-center container px-4 mx-auto">
+      <div class="px-8 basis-8/12">
+        
+  <header>
+    <h1>Security Policy</h1>
+    
+    
+    
+  </header><h2 id="reporting-security-issues">Reporting security issues</h2>
+<p>If you wish to report a possible security issue in OpenSSL please
+<a href="/community/#reporting-security-bugssecurityreports">notify us</a> by
+sending an e-mail to
+<a href="mailto:openssl-security@openssl.org">openssl-security@openssl.org</a>.</p>
+<p>If you have multiple issues to report, please always send a separate
+e-mail for each issue.</p>
+<h2 id="issue-triage">Issue triage</h2>
+<p>Notifications are received by the OpenSSL Security Response Team (<a href="/policies/general/glossary/#srt">SRT</a>)
+designated by the OpenSSL Foundation and the OpenSSL Corporation directors.
+The SRT contains resources from within the OpenSSL Foundation and the
+OpenSSL Corporation and also members from the Committers community who
+decided to participate in the SRT.</p>
+<p>We may work in private with individuals who are not part of the <a href="/policies/general/glossary/#srt">SRT</a>
+as well as other organisations where we believe this can help with the
+issue investigation, resolution, or testing.</p>
+<h2 id="threat-model">Threat Model</h2>
+<p>Certain threats are currently considered outside of the scope of the
+OpenSSL threat model. Accordingly, we do not consider OpenSSL secure
+against the following classes of attacks:</p>
+<ul>
+<li>same physical system side channel</li>
+<li>CPU/hardware flaws</li>
+<li>physical fault injection</li>
+<li>physical observation side channels (e.g. power consumption,
+EM emissions, etc)</li>
+<li>those which just cause a denial of service of the OpenSSL command
+line utility</li>
+<li>API misuse by an application where such API is not supposed to be
+directly exposed to attacker-controlled data</li>
+</ul>
+<p>Mitigations for security issues outside of our threat scope may still be
+addressed, however we do not class these as OpenSSL vulnerabilities and
+will therefore not issue CVEs for any mitigations to address these issues.</p>
+<p>Prior to the threat model being included in this policy, CVEs were sometimes
+issued for these classes of attacks. The existence of a previous CVE does
+not override this policy going forward.</p>
+<h2 id="issue-severity">Issue severity</h2>
+<p>We will determine the risk of each issue, taking into account our experience
+dealing with past issues, versions affected, common defaults, and use cases.
+We use the following severity categories:</p>
+<ul>
+<li><a name="critical"><strong>Critical</strong></a> Severity. This affects common
+configurations and which are also likely to be exploitable. Examples
+include significant disclosure of the contents of server memory
+(potentially revealing user details), vulnerabilities which can be easily
+exploited remotely to compromise server private keys or where remote code
+execution is considered likely in common situations. These issues will be
+kept private and will trigger a new release of all supported versions. We
+will attempt to address these as soon as possible.</li>
+<li><a name="high"><strong>High</strong></a> Severity. This includes issues that are of a
+lower risk than critical, perhaps due to affecting less common
+configurations, affecting only protocol clients, or which are less likely
+to be exploitable. These issues will be kept private and will trigger
+a new release of all supported versions. We will attempt to keep the time
+these issues are private to a minimum; our aim would be no longer than
+a month where this is something under our control.</li>
+<li><a name="moderate"><strong>Moderate</strong></a> Severity. This includes issues whose
+impact is only a denial of service, flaws in protocols that are less
+commonly used (such as CMP), and local flaws. These will in general be kept
+private until the next scheduled patch release, as defined in the
+<a href="/policies/general/release-policy/">Release Policy</a>.</li>
+<li><a name="low"><strong>Low</strong></a> Severity. This includes issues such as those
+that only affect the openssl command line utility, cause only a denial
+of service for less common protocols or on client side only, or require
+multiple unlikely conditions to be fulfilled for the attack to succeed.
+These issues will be developed and fixed in public. The issue CVE will be
+noted in the changelog and commit message, and we will update the
+vulnerabilities page. The fix will be released in the next scheduled patch
+release, as defined in the <a href="/policies/general/release-policy/">Release Policy</a>; the advisory will state that
+release and its scheduled date. If a <strong>Low</strong> severity issue is later
+determined to be of <strong>Moderate</strong> or higher severity, we will publish a new
+release as soon as possible.</li>
+</ul>
+<h2 id="prenotification-policy">Prenotification policy</h2>
+<ul>
+<li><strong>Low</strong> severity issues fixed during a particular week are announced in
+a weekly summary on the <a href="https://groups.google.com/a/openssl.org/g/openssl-announce/">openssl-announce list</a>.
+No summary is sent for a week without such fixes.</li>
+<li>Where we are planning an update that fixes security issues we will notify
+the <a href="https://groups.google.com/a/openssl.org/g/openssl-announce/">openssl-announce list</a>
+to give our scheduled update release date and time and the severity of
+issues being fixed by the update. No further information about embargoed
+issues will be given. This is usually done one week before the actual
+release.</li>
+<li>Where we are planning an update that includes <strong>Critical</strong>, <strong>High</strong>, or
+<strong>Moderate</strong> severity issues we will also prenotify certain organisations
+with more details and patches. We usually do that two weeks before the
+actual release.
+<ul>
+<li>The organisations we prenotify include those that produce a general
+purpose OS that uses OpenSSL as included on <a href="http://oss-security.openwall.org/wiki/mailing-lists/distros">this list of Operating
+System distribution security contacts</a>.</li>
+<li>We also include other open source projects that are derived from OpenSSL
+which have a significant user base and a reciprocal arrangement.</li>
+<li>We may also include other organisations that are not listed but would
+otherwise qualify for list membership.</li>
+<li>We may also include organisations with which we have a commercial
+relationship.</li>
+<li>We may withdraw notifying certain organisations from future
+prenotifications if they leak issues before they are public or over time
+do not add value.</li>
+</ul>
+</li>
+</ul>
+<p>Note: researchers or intermediaries who notify us of issues may have their
+own prenotification policy in addition to ours.</p>
+<h2 id="principles">Principles</h2>
+<p>The policy above is guided by our security principles:</p>
+<ul>
+<li>It&rsquo;s in the best interests of the Internet as a whole to get fixes for
+OpenSSL security issues out quickly. OpenSSL embargoes should be measured
+in days and weeks, not months or years.</li>
+<li>Many sites affected by OpenSSL issues will be running a version of OpenSSL
+they got from some vendor (and likely bundled with an operating system).
+The most effective way for these sites to get protected is to get an
+updated version from that vendor.</li>
+</ul>
+<p>This policy is primarily guidance and there might be exceptions to it if
+they are warranted by the circumstances. For example, if a fix for a seemingly
+regular issue, that was already published, is later determined to fix
+a security issue, some parts of the process for handling security issues might
+be skipped for that issue.</p>
+<h2 id="security-release-update-recommendations">Security release update recommendations</h2>
+<p>Our security advisories describe the affected configurations or applications.
+We always recommend reviewing the advisories before updating the systems
+running the unfixed releases.</p>
+<p>However in general it is a good idea to update the systems as soon as possible
+with the security update releases that contain <strong>Critical</strong> or <strong>High</strong>
+severity issue fixes.</p>
+<p>As the <strong>Moderate</strong> and <strong>Low</strong> severity issues are either unlikely to be
+exploitable and/or the impact of the successful exploit is limited, we
+recommend scheduling the updates without undue haste.</p>
+<h2 id="cvss-score-differences">CVSS score differences</h2>
+<p>The CVSS scoring system does not properly reflect the broad usage of the
+OpenSSL Library and does not fully account for likelihood of a configuration
+being affected. For that reason we do not use the CVSS scoring system to
+determine the severity and the CVSS score provided by independent parties
+might severely differ from the severity we have assigned.</p>
+
+
+
+      </div>
+        <div class="px-8 basis-4/12">
+          <div class="sticky top-10">
+    
+<div>
+    <span class="font-semibold">more in this section</span>
+    <ul>
+                <li><a href="/policies/general/feature-branch-approval-policy/">Feature Branch Approval Policy</a></li>
+                <li><a href="/policies/general/glossary/">Glossary of OpenSSL terms</a></li>
+                <li><a href="/policies/general/ai-policy/">OpenSSL AI Code and Documentation Contribution Policy</a></li>
+                <li><a href="/policies/general/fips-module-support-policy/">OpenSSL Library FIPS Module Support Policy</a></li>
+                <li><a href="/policies/general/versioning-policy/">OpenSSL release versioning policy</a></li>
+                <li><a href="/policies/general/platform-policy/">Platform Policy</a></li>
+                <li><a href="/policies/general/committer-policy/">Policy for OpenSSL Committers</a></li>
+                <li><a href="/policies/general/artifact-signing-policy/">Release Artifacts Signing Policy</a></li>
+                <li class="active">Security Policy</li>
+                <li><a href="/policies/general/release-policy/">Time-based Release Policy</a></li>
+                <li><a href="/policies/general/trademarkpolicy/">Trademark Policy</a></li>
+        <li><a href="https://openssl-library.org/policies/general/">Top of General Policies</a></li>
+    </ul>
+</div>
+
+          </div>
+        </div>
+    </main>
+
+    <footer class="bg-neutral-100 text-lg text-neutral-400 pt-2 pb-8">
+  <div class="container px-4 mx-auto flex flex-col gap-4 items-center">
+    <ul class="icons">
+    </ul>
+
+    <ul class="text-center font-light flex flex-wrap max-sm:gap-2 max-sm:flex-col *:px-4.5 sm:divide-x-1 divide-neutral-300">
+          <li><a href="https://openssl.org">OpenSSL.org</a></li>
+          <li><a href="https://openssl-library.org">Library</a></li>
+          <li><a href="https://openssl-mission.org">Mission</a></li>
+          <li><a href="https://openssl-communities.org">Communities</a></li>
+          <li><a href="https://openssl-corporation.org">Corporation</a></li>
+          <li><a href="https://openssl.foundation">Foundation</a></li>
+          <li><a href="https://openssl-projects.org">Projects</a></li>
+          <li><a href="https://openssl-conference.org">Conference</a></li>
+    </ul>
+
+    <div class="py-2 font-light">
+      © 2026 OpenSSL. All rights reserved
+    </div>
+  </div>
+</footer>
+
+
+    
+
+
+
+
+  </body>
+</html>
