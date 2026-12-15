@@ -1,0 +1,7 @@
+Alex Gough (Chrome Security), email to hello@markovianprotocol.com, Mon, 14 Dec 2026 18:18:22 -0800 (15 Dec 02:18 UTC),
+subject "Re: [chromium-security] Not a vulnerability report: fixed security bugs from 2026 that are still closed on the tracker",
+in reply to his 8 Dec message (saved in chrome_reply_2026-12-08.txt). His new text, as received:
+
+Thanks for letting us know about this we believe we have resolved the bug
+that kept some issues from being made public in the expected timeframes,
+and the backlog of affected issues is now cleared.
