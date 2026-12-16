@@ -1,0 +1,42 @@
+Matt Caswell (Executive Director, OpenSSL Foundation), email to hello@markovianprotocol.com, Wed, 16 Dec 2026 10:46:35 +0000,
+subject "Re: Not a vulnerability report: four questions on how long High issues stay private". His text in full, lines rejoined:
+
+Hello,
+
+Thank you for your questions, and for publishing the method and data behind your measurement. We have checked your figures against our own records and they are accurate.
+
+1. How we count the month
+
+Yes, from the report to the advisory. The aim in our policy concerns how long a High severity issue is kept private, and an issue remains private until we publish the advisory, so that is the point the month runs to. For releases that fix Critical, High or Moderate severity issues, our current policy is to prenotify operating system vendors and certain other organisations, usually two weeks before the release, and to announce the release publicly, usually one week before. For a High severity issue, both notices fall within the month.
+
+2. Time outside our control
+
+In none of the four cases did the reporter ask us to wait, and none involved coordination with other projects or vendors. The time beyond a month was within our control.
+
+3. Triggering a release
+
+In practice, "trigger a new release" means that a High severity issue causes us to plan a security release of all supported versions if one is not already planned. It does not mean the issue is released on its own: we include other pending security fixes in the same release, so that users have fewer updates to apply. Nor does it mean we bring forward a release date that has already been set.
+
+For CVE-2026-45447 and CVE-2026-84782, a security release was already being planned when we rated the issue High, and each was included in that release. For CVE-2025-15467, no security release was planned when we rated the issue High, so it triggered the January 2026 release, which also included other fixes awaiting release at the time.
+
+4. The one-month aim
+
+The one-month aim remains our policy. We acknowledge that we have not met it for the High severity issues of the past two years. Several factors contributed, including a substantial increase in the number of security reports we receive, which has lengthened the time it takes to assess each issue, and the time needed to prepare, review and coordinate fixes across all supported versions before release.
+
+From 2027 we are moving to a published schedule of security patch releases, described here:
+https://openssl-library.org/post/2026-12-10-security-release-policy/
+
+We will assess how well the new approach works, and we may make changes to our policy based on what we learn. If the policy changes, we will update the policy page to say so.
+
+A few small points about the page itself:
+
+- My title is Executive Director of the OpenSSL Foundation, rather than of OpenSSL.
+
+- The links to sm-036/ (under "Run it yourself") and to sm-036/src/adv (in reference 4) return "not found", although the individual files in those directories load.
+
+- We will investigate the cause of the broken link on our site you mentioned.
+
+Kind regards,
+
+Matt Caswell
+Executive Director, OpenSSL Foundation
