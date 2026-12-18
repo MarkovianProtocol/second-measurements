@@ -15,7 +15,7 @@ def federal_holidays(y):   # 5 U.S.C. 6103, with the Saturday/Sunday observance 
 # Days EDGAR was closed by executive order and the SEC said would be treated as federal holidays for filing purposes (notices in src/).
 # Earlier closures of that kind (before 2024) are not included; they touch only the 20 dates of event before 2024, all late by years.
 EDGAR_CLOSED={dt.date(2024,12,24),dt.date(2025,1,9),dt.date(2025,12,24),dt.date(2025,12,26)}
-HOL=set().union(*(federal_holidays(y) for y in range(2014,2028)))|EDGAR_CLOSED
+HOL=set().union(*(federal_holidays(y) for y in range(2014,dt.date.today().year+2)))|EDGAR_CLOSED
 def bd(a,b):
     if b<a: return -1
     c=0
