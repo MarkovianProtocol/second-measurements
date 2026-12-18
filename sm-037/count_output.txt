@@ -1,0 +1,277 @@
+missing xml 1 no event date 0
+all                          n  2214 late  683  30.8% | >10bd 499 >30bd 303 >250bd 53 | neg 2 med 5.0
+2025 Q1                      n   269 late   81  30.1% | >10bd 52 >30bd 34 >250bd 5 | neg 0 med 5
+2025 Q2                      n   272 late   93  34.2% | >10bd 71 >30bd 40 >250bd 4 | neg 0 med 5.0
+2025 Q3                      n   278 late   77  27.7% | >10bd 54 >30bd 27 >250bd 4 | neg 0 med 5.0
+2025 Q4                      n   295 late  104  35.3% | >10bd 74 >30bd 46 >250bd 3 | neg 0 med 5
+2026 Q1                      n   288 late   93  32.3% | >10bd 76 >30bd 47 >250bd 5 | neg 1 med 5.0
+2026 Q2                      n   286 late   94  32.9% | >10bd 66 >30bd 41 >250bd 9 | neg 0 med 5.0
+2026 Q3                      n   270 late   85  31.5% | >10bd 62 >30bd 41 >250bd 16 | neg 0 med 5.0
+2026 Q4                      n   256 late   56  21.9% | >10bd 44 >30bd 27 >250bd 7 | neg 1 med 5.0
+prev13G=true                 n   241 late   41  17.0% | >10bd 33 >30bd 22 >250bd 6 | neg 1 med 2
+prev13G=false                n  1922 late  633  32.9% | >10bd 459 >30bd 278 >250bd 46 | neg 1 med 5.0
+prev13G=                     n    51 late    9  17.6% | >10bd 7 >30bd 3 >250bd 1 | neg 0 med 5
+only individuals (IN)        n   516 late  220  42.6% | >10bd 167 >30bd 102 >250bd 17 | neg 0 med 5.0
+has adviser (IA)             n   349 late   31   8.9% | >10bd 22 >30bd 21 >250bd 3 | neg 1 med 4
+others                       n  1349 late  432  32.0% | >10bd 310 >30bd 180 >250bd 33 | neg 1 med 5
+day histogram [(-1, 2), (0, 169), (1, 164), (2, 208), (3, 114), (4, 190), (5, 684), (6, 52), (7, 41), (8, 35), (9, 31), (10, 25), (11, 10), (12, 21), (13, 15), (14, 15), (15, 21), (16, 417)]
+{
+ "read": "2026-12-17",
+ "filings_in_index": 2215,
+ "with_event_date": 2214,
+ "excluded_5pct_or_less": 157,
+ "excluded_bogus": {
+  "0001652795-26-000005": "Link Co claims 10% of Phillips 66 \"through LMZ & Berkshire Hathaway Co\"",
+  "0001652795-26-000006": "Link Co claims 10% of Kraft Heinz the same way"
+ },
+ "headline_late": [
+  653,
+  2055,
+  31.8
+ ],
+ "over_10bd": [
+  479,
+  2055,
+  23.3
+ ],
+ "over_30bd": [
+  288,
+  2055,
+  14.0
+ ],
+ "over_250bd": [
+  48,
+  2055,
+  2.3
+ ],
+ "on_time_exactly_day5": 654,
+ "median_bd_late_ones": 23,
+ "one_per_issuer_event": [
+  539,
+  1778,
+  30.3
+ ],
+ "two_day_grace": [
+  566,
+  2055,
+  27.5
+ ],
+ "old_10_calendar_day_rule": [
+  574,
+  2055,
+  27.9
+ ],
+ "without_over_250bd": [
+  605,
+  2007,
+  30.1
+ ],
+ "by_quarter": {
+  "2025Q1": [
+   78,
+   254,
+   30.7
+  ],
+  "2025Q2": [
+   90,
+   250,
+   36.0
+  ],
+  "2025Q3": [
+   74,
+   255,
+   29.0
+  ],
+  "2025Q4": [
+   99,
+   274,
+   36.1
+  ],
+  "2026Q1": [
+   87,
+   263,
+   33.1
+  ],
+  "2026Q2": [
+   88,
+   268,
+   32.8
+  ],
+  "2026Q3": [
+   83,
+   254,
+   32.7
+  ],
+  "2026Q4": [
+   54,
+   237,
+   22.8
+  ]
+ },
+ "switch_from_13G": [
+  40,
+  234,
+  17.1
+ ],
+ "not_switch": [
+  613,
+  1821,
+  33.7
+ ],
+ "individuals_only": [
+  212,
+  486,
+  43.6
+ ],
+ "with_registered_adviser": [
+  29,
+  300,
+  9.7
+ ],
+ "everyone_else": [
+  412,
+  1269,
+  32.5
+ ],
+ "negative_gap": [
+  "0001104659-26-120721",
+  "0002041777-26-000001"
+ ],
+ "bands": {
+  "0-5": 1400,
+  "day5": 654,
+  "6-10": 174,
+  "11-30": 191,
+  "31-250": 240,
+  "over250": 48,
+  "negative": 2
+ },
+ "at_least_18bd_like_MCB": 372,
+ "at_least_17bd": 385,
+ "MCB_check": 18,
+ "late_filers": 624,
+ "late_issuers": 482,
+ "event_before_2024-02-05": [
+  20,
+  20
+ ],
+ "self_described_late": [
+  "0000919574-25-005403",
+  "0001062993-25-015044",
+  "0001193125-26-114552",
+  "0001213900-26-057989",
+  "0001213900-26-084715",
+  "0001356849-26-000011",
+  "0001437749-25-019732",
+  "0001493152-26-043321",
+  "0001493152-26-043552",
+  "0002157971-26-000001"
+ ],
+ "any_rule_late": [
+  563,
+  2055,
+  27.4
+ ],
+ "regwin": {
+  "filings": 430,
+  "late_5day": 128,
+  "inside_13G_window": 90
+ },
+ "any_rule_days_late": {
+  "1-5": 140,
+  "6-30": 177,
+  "over30": 246,
+  "over250": 46
+ },
+ "strict_days_late": {
+  "1-5": 174,
+  "6-30": 216,
+  "over30": 263,
+  "over250": 46
+ },
+ "any_rule_drop_no_registration_on_file": [
+  510,
+  1896,
+  26.9
+ ],
+ "no_registration_on_file": [
+  159,
+  53
+ ],
+ "issuer_without_sic_mostly_funds": [
+  35,
+  120,
+  29.2
+ ],
+ "any_rule_without_those": [
+  528,
+  1935,
+  27.3
+ ],
+ "any_rule_individuals_only": [
+  190,
+  486,
+  39.1
+ ],
+ "any_rule_with_registered_adviser": [
+  27,
+  300,
+  9.0
+ ],
+ "any_rule_everyone_else": [
+  346,
+  1269,
+  27.3
+ ],
+ "any_rule_by_quarter": {
+  "2025Q1": [
+   76,
+   254,
+   29.9
+  ],
+  "2025Q2": [
+   73,
+   250,
+   29.2
+  ],
+  "2025Q3": [
+   63,
+   255,
+   24.7
+  ],
+  "2025Q4": [
+   85,
+   274,
+   31.0
+  ],
+  "2026Q1": [
+   71,
+   263,
+   27.0
+  ],
+  "2026Q2": [
+   69,
+   268,
+   25.7
+  ],
+  "2026Q3": [
+   77,
+   254,
+   30.3
+  ],
+  "2026Q4": [
+   49,
+   237,
+   20.7
+  ]
+ },
+ "any_rule_at_least_18bd": 334,
+ "any_rule_late_filers": 536,
+ "any_rule_late_issuers": 411,
+ "any_rule_self_described": 10,
+ "any_rule_one_per_issuer_event": [
+  474,
+  1778,
+  26.7
+ ]
+}

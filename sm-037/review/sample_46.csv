@@ -1,0 +1,47 @@
+acc,class,event,filed,business_days_after_event,late_any_rule_in_our_count,reviewer_note
+0000950170-25-090208,a: plainly late under the five-day rule,2025-06-12,2025-06-26,9,True,
+0001641172-25-000982,a: plainly late under the five-day rule,2025-03-13,2025-03-27,10,True,
+0001213900-25-090826,b: argument for a different deadline,2025-09-10,2025-09-23,9,False,0001213900-25-090826 Talon
+0001213900-26-058455,b: argument for a different deadline,2026-05-07,2026-05-18,7,False,0001213900-26-058455 Vernal
+0000947871-26-000814,b: argument for a different deadline,2026-08-07,2026-08-18,7,False,0000947871-26-000814 OrbiMed / Braveheart
+0001213900-25-039121,b: argument for a different deadline,2025-04-24,2025-05-02,6,False,0001213900-25-039121 Crane Harbor
+0001213900-26-016730,b: argument for a different deadline,2026-01-30,2026-02-13,10,False,0001213900-26-016730 K2
+0001104659-26-115597,a: plainly late under the five-day rule,2026-10-01,2026-10-13,7,True,
+0000929638-26-002599,c: date of event unclear or wrong,2026-07-01,2026-07-14,8,True,"0000929638-26-002599, AMG BBH fund: seed purchase on 20 May, but the cover gives 1 July."
+0001213900-25-084722,a: plainly late under the five-day rule,2025-08-27,2025-09-05,6,True,
+0000947871-25-001032,a: plainly late under the five-day rule,2025-11-12,2025-11-20,6,True,
+0000950170-25-017802,a: plainly late under the five-day rule,2025-02-03,2025-02-11,6,True,
+0001213900-26-015615,a: plainly late under the five-day rule,2025-12-31,2026-02-12,29,True,
+0001493152-25-009535,a: plainly late under the five-day rule,2025-02-18,2025-03-07,13,True,
+0001213900-26-025899,a: plainly late under the five-day rule,2026-02-09,2026-03-10,20,True,
+0001493152-25-019712,a: plainly late under the five-day rule,2025-09-29,2025-10-27,19,True,
+0001493152-26-018541,a: plainly late under the five-day rule,2026-04-07,2026-04-22,11,True,
+0001213900-25-071815,b: argument for a different deadline,2025-07-10,2025-08-05,18,False,0001213900-25-071815 Delixy
+0001493152-25-016258,a: plainly late under the five-day rule,2025-08-21,2025-09-30,27,True,
+0001213900-25-043302,c: date of event unclear or wrong,2025-04-22,2025-05-14,16,True,"0001213900-25-043302, Graphjet: the agreements are dated 22 Apr 2024 but the cover says 2025. It is about 250 bd later than shown."
+0002052595-26-000044,b: argument for a different deadline,2026-02-19,2026-03-06,11,True,"13d-1(b) qualified institution, no control purpose stated: 0002052595-26-000044 (TD, BlackRock MuniVest II VMTP). On time under the 13G (b) deadline."
+0002069861-26-000005,b: argument for a different deadline,2026-05-06,2026-06-10,24,True,"Not a 13(d) class: 0002069861-26-000005, 100% of an unregistered ""Series NMC Preferred"" class of an OTC company. No filing was owed at all."
+0001104659-25-099266,a: plainly late under the five-day rule,2025-09-18,2025-10-14,17,True,
+0001213900-26-038543,a: plainly late under the five-day rule,2026-03-02,2026-04-01,22,True,
+0001213900-26-095166,a: plainly late under the five-day rule,2026-03-31,2026-08-28,105,True,
+0000897101-26-000112,c: date of event unclear or wrong,2025-12-31,2026-03-31,61,True,"0000897101-26-000112, Mistras: 12/31 placeholder; shares came by gift."
+0001193125-26-057702,b: argument for a different deadline,2025-12-10,2026-02-18,44,True,"Crossed 5% because shares outstanding fell, with no acquisition (CDI 103.08): 0001193125-26-057702 (David Hayne, URBN). Even under the 13G deadline (17 Feb 2026) it was one day late."
+0002126287-26-000001,a: plainly late under the five-day rule,2026-02-03,2026-04-13,48,True,
+0001193125-26-018264,a: plainly late under the five-day rule,2025-10-10,2026-01-21,65,True,
+0001104659-26-090388,c: date of event unclear or wrong,2025-11-15,2026-08-04,177,True,"0001104659-26-090388, XWELL: crossing by option vesting; date unclear."
+0001104659-26-045241,a: plainly late under the five-day rule,2025-05-15,2026-04-20,229,True,
+0001213900-25-048513,a: plainly late under the five-day rule,2025-03-14,2025-05-29,53,True,
+0001493152-25-025860,b: argument for a different deadline,2025-10-03,2025-12-03,40,False,0001493152-25-025860 BTCS Labs: bought 100% of a shell before it registered
+0001493152-26-055367,a: plainly late under the five-day rule,2026-09-23,2026-12-04,49,True,
+0002157971-26-000001,c: date of event unclear or wrong,2025-12-31,2026-10-02,190,True,"0002157971-26-000001, LogicMark: 12/31 placeholder; crossing likely from a reverse split."
+0001493152-26-018974,c: date of event unclear or wrong,2025-11-20,2026-04-24,104,True,"0001493152-26-018974, SMX: crossing from reverse splits plus RSUs; the filer is at 3.08% on the filing date."
+0001096906-26-001629,a: plainly late under the five-day rule,2025-06-13,2026-10-26,339,True,
+0001493152-26-035147,b: argument for a different deadline,2024-08-06,2026-07-29,490,True,"Late under either rule: 0001493152-26-035147 and 0001493152-26-035145 (JBDI, pre-IPO holders), and 0001213900-25-023797 (Nutriband founder stock from 2016)."
+0001213900-25-023797,b: argument for a different deadline,2021-09-29,2025-03-13,874,True,"Late under either rule: 0001493152-26-035147 and 0001493152-26-035145 (JBDI, pre-IPO holders), and 0001213900-25-023797 (Nutriband founder stock from 2016)."
+0000950170-25-051626,b: argument for a different deadline,2024-02-28,2025-04-07,275,True,"0000950170-25-051626, Donaghy / Universal Insurance"
+0002106590-26-000003,a: plainly late under the five-day rule,2025-06-06,2026-09-15,316,True,
+0001380106-25-000185,b: argument for a different deadline,2024-03-28,2025-08-19,347,True,"0001380106-25-000185, Spignesi / Rapid Micro"
+0001493152-26-043552,a: plainly late under the five-day rule,2025-01-02,2026-09-21,427,True,
+0001683168-26-005875,a: plainly late under the five-day rule,2024-10-01,2026-07-31,453,True,
+0001493152-26-035145,b: argument for a different deadline,2024-08-06,2026-07-29,490,True,"Late under either rule: 0001493152-26-035147 and 0001493152-26-035145 (JBDI, pre-IPO holders), and 0001213900-25-023797 (Nutriband founder stock from 2016)."
+0001493152-26-043321,a: plainly late under the five-day rule,2025-01-02,2026-09-18,426,True,
