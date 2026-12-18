@@ -1,0 +1,20 @@
+
+== A: exact upstream artifact ==
+coverage: {'no patched version for the artifact': 316, 'measured': 416, 'no GitHub advisory': 43, 'patched version not on Maven Central': 57}
+before NVD: 367 of 416 (88.2%)
+after: 49; days after NVD: median 43.0, max 1915; >30 d 28, >120 d 11; same day (<1 d) 2
+before: median lead 29.6 days
+same version, index vs Last-Modified differ >1 day: 0 of 506 versions with both []
+Last-Modified fallback used (no index time): ['CVE-2014-3600']
+before NVD by at least 1 day: 353 of 416 (84.9%)
+
+== B: same Maven group ==
+coverage: {'no patched version for the artifact': 61, 'measured': 596, 'patched version not on Maven Central': 132, 'no GitHub advisory': 43}
+before NVD: 531 of 596 (89.1%)
+after: 65; days after NVD: median 33.8, max 1915; >30 d 34, >120 d 14; same day (<1 d) 4
+before: median lead 28.2 days
+same version, index vs Last-Modified differ >1 day: 0 of 506 versions with both []
+Last-Modified fallback used (no index time): []
+before NVD by at least 1 day: 513 of 596 (86.1%)
+A: exact upstream artifact, index times only: earliest fixed line before NVD 366/415 (88.2%); every listed line fixed before NVD 354/415 (85.3%)
+B: same Maven group, index times only: earliest fixed line before NVD 531/596 (89.1%); every listed line fixed before NVD 511/596 (85.7%)

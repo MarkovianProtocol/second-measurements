@@ -1,0 +1,7108 @@
+{
+ "A_exact_upstream": {
+  "coverage": {
+   "no patched version for the artifact": 316,
+   "measured": 416,
+   "no GitHub advisory": 43,
+   "patched version not on Maven Central": 57
+  },
+  "rows": [
+   {
+    "cve": "CVE-2007-5615",
+    "release": "2007-10-04T05:03:51+00:00",
+    "nvd": "2007-12-05T11:46:00+00:00",
+    "release_before_nvd_days": 62.28,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2008-6505",
+    "release": "2008-10-20T18:28:36+00:00",
+    "nvd": "2009-03-23T14:19:00+00:00",
+    "release_before_nvd_days": 153.83,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2010-2232",
+    "release": "2008-09-08T20:01:55+00:00",
+    "nvd": "2017-10-23T13:29:00+00:00",
+    "release_before_nvd_days": 3331.73,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2011-1498",
+    "release": "2011-03-14T21:07:28+00:00",
+    "nvd": "2011-07-07T21:55:00+00:00",
+    "release_before_nvd_days": 115.03,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2011-4905",
+    "release": "2012-05-02T11:09:52+00:00",
+    "nvd": "2012-01-05T16:55:00+00:00",
+    "release_before_nvd_days": -117.76,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-0213",
+    "release": "2013-07-02T13:37:24+00:00",
+    "nvd": "2012-08-07T21:55:00+00:00",
+    "release_before_nvd_days": -328.65,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-0391",
+    "release": "2011-09-05T22:52:40+00:00",
+    "nvd": "2012-01-08T15:55:00+00:00",
+    "release_before_nvd_days": 124.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-0392",
+    "release": "2011-09-05T22:54:51+00:00",
+    "nvd": "2012-01-08T15:55:00+00:00",
+    "release_before_nvd_days": 124.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-0393",
+    "release": "2011-12-25T09:26:45+00:00",
+    "nvd": "2012-01-08T15:55:00+00:00",
+    "release_before_nvd_days": 14.27,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-0838",
+    "release": "2011-09-05T22:52:40+00:00",
+    "nvd": "2012-03-02T22:55:00+00:00",
+    "release_before_nvd_days": 179.0,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-2098",
+    "release": "2012-05-22T04:57:32+00:00",
+    "nvd": "2012-06-29T19:55:00+00:00",
+    "release_before_nvd_days": 38.62,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-3353",
+    "release": "2012-07-04T08:18:47+00:00",
+    "nvd": "2018-01-09T02:29:00+00:00",
+    "release_before_nvd_days": 2014.76,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-4386",
+    "release": "2012-08-03T14:12:02+00:00",
+    "nvd": "2012-09-05T23:55:00+00:00",
+    "release_before_nvd_days": 33.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-4387",
+    "release": "2012-08-03T14:10:05+00:00",
+    "nvd": "2012-09-05T23:55:00+00:00",
+    "release_before_nvd_days": 33.41,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-6153",
+    "release": "2013-01-10T22:19:54+00:00",
+    "nvd": "2014-09-04T17:55:04.623000+00:00",
+    "release_before_nvd_days": 601.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-6612",
+    "release": "2013-01-21T14:43:44+00:00",
+    "nvd": "2013-12-07T21:55:00+00:00",
+    "release_before_nvd_days": 320.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-1879",
+    "release": "2013-10-14T22:43:26+00:00",
+    "nvd": "2013-07-20T03:37:00+00:00",
+    "release_before_nvd_days": -86.8,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-1965",
+    "release": "2013-06-03T09:26:13+00:00",
+    "nvd": "2013-07-10T19:55:00+00:00",
+    "release_before_nvd_days": 37.44,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-1966",
+    "release": "2013-05-24T19:09:26+00:00",
+    "nvd": "2013-07-10T19:55:00+00:00",
+    "release_before_nvd_days": 47.03,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2035",
+    "release": "2013-05-13T12:54:23+00:00",
+    "nvd": "2013-08-28T23:55:00+00:00",
+    "release_before_nvd_days": 107.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2115",
+    "release": "2013-05-24T19:09:26+00:00",
+    "nvd": "2013-07-10T19:55:00+00:00",
+    "release_before_nvd_days": 47.03,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2134",
+    "release": "2013-06-03T09:26:13+00:00",
+    "nvd": "2013-07-16T18:55:00+00:00",
+    "release_before_nvd_days": 43.39,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2135",
+    "release": "2013-06-03T09:26:13+00:00",
+    "nvd": "2013-07-16T18:55:00+00:00",
+    "release_before_nvd_days": 43.39,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2172",
+    "release": "2013-06-17T15:00:15+00:00",
+    "nvd": "2013-08-20T22:55:00+00:00",
+    "release_before_nvd_days": 64.33,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2186",
+    "release": "2014-02-06T17:04:01+00:00",
+    "nvd": "2013-10-28T21:55:00+00:00",
+    "release_before_nvd_days": -100.8,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2248",
+    "release": "2013-07-14T19:02:53+00:00",
+    "nvd": "2013-07-20T03:37:00+00:00",
+    "release_before_nvd_days": 5.36,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2251",
+    "release": "2013-07-14T19:02:53+00:00",
+    "nvd": "2013-07-20T03:37:00+00:00",
+    "release_before_nvd_days": 5.36,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4112",
+    "release": "2013-05-22T07:22:58+00:00",
+    "nvd": "2013-09-28T19:55:00+00:00",
+    "release_before_nvd_days": 129.52,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4152",
+    "release": "2013-08-06T23:17:40+00:00",
+    "nvd": "2014-01-23T21:55:00+00:00",
+    "release_before_nvd_days": 169.94,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4310",
+    "release": "2013-10-15T19:07:46+00:00",
+    "nvd": "2013-09-30T21:55:00+00:00",
+    "release_before_nvd_days": -14.88,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4316",
+    "release": "2013-09-18T06:41:44+00:00",
+    "nvd": "2013-09-30T21:55:00+00:00",
+    "release_before_nvd_days": 12.63,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4330",
+    "release": "2013-04-24T18:35:17+00:00",
+    "nvd": "2013-10-04T17:55:00+00:00",
+    "release_before_nvd_days": 162.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4366",
+    "release": "2013-10-03T19:43:02+00:00",
+    "nvd": "2017-10-30T19:29:00+00:00",
+    "release_before_nvd_days": 1487.99,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4390",
+    "release": "2013-10-03T08:23:20+00:00",
+    "nvd": "2013-10-24T03:48:00+00:00",
+    "release_before_nvd_days": 20.81,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4517",
+    "release": "2013-11-05T12:02:06+00:00",
+    "nvd": "2014-01-11T01:55:00+00:00",
+    "release_before_nvd_days": 66.58,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4600",
+    "release": "2013-07-21T19:28:46+00:00",
+    "nvd": "2013-08-09T21:55:00+00:00",
+    "release_before_nvd_days": 19.1,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-5679",
+    "release": "2013-09-03T01:17:59+00:00",
+    "nvd": "2013-09-30T17:09:00+00:00",
+    "release_before_nvd_days": 27.66,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-5823",
+    "release": "2012-10-15T15:14:15+00:00",
+    "nvd": "2013-10-16T17:55:00+00:00",
+    "release_before_nvd_days": 366.11,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-5960",
+    "release": "2016-02-06T23:41:02+00:00",
+    "nvd": "2013-09-30T17:09:00+00:00",
+    "release_before_nvd_days": -859.27,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-6397",
+    "release": "2013-11-22T14:12:10+00:00",
+    "nvd": "2013-12-07T20:55:00+00:00",
+    "release_before_nvd_days": 15.28,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-6407",
+    "release": "2013-01-21T14:43:44+00:00",
+    "nvd": "2013-12-07T20:55:00+00:00",
+    "release_before_nvd_days": 320.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-6408",
+    "release": "2013-06-16T03:11:07+00:00",
+    "nvd": "2013-12-07T20:55:00+00:00",
+    "release_before_nvd_days": 174.74,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-6430",
+    "release": "2013-03-13T21:56:19+00:00",
+    "nvd": "2020-01-10T14:15:00+00:00",
+    "release_before_nvd_days": 2493.68,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-7285",
+    "release": "2014-02-08T10:51:19+00:00",
+    "nvd": "2019-05-15T17:29:00+00:00",
+    "release_before_nvd_days": 1922.28,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-7397",
+    "release": "2014-12-01T18:59:48+00:00",
+    "nvd": "2015-06-24T16:59:00+00:00",
+    "release_before_nvd_days": 204.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-7398",
+    "release": "2014-12-01T18:59:48+00:00",
+    "nvd": "2015-06-24T16:59:00+00:00",
+    "release_before_nvd_days": 204.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0002",
+    "release": "2014-02-15T19:08:18+00:00",
+    "nvd": "2014-03-21T04:38:00+00:00",
+    "release_before_nvd_days": 33.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0003",
+    "release": "2014-02-15T19:08:18+00:00",
+    "nvd": "2014-03-21T04:38:00+00:00",
+    "release_before_nvd_days": 33.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0050",
+    "release": "2014-02-06T17:04:01+00:00",
+    "nvd": "2014-04-01T06:27:00+00:00",
+    "release_before_nvd_days": 53.56,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0075",
+    "release": "2014-03-25T07:34:50+00:00",
+    "nvd": "2014-05-31T11:17:00+00:00",
+    "release_before_nvd_days": 67.15,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0096",
+    "release": "2014-05-20T09:36:53+00:00",
+    "nvd": "2014-05-31T11:17:00+00:00",
+    "release_before_nvd_days": 11.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0099",
+    "release": "2014-05-20T09:39:52+00:00",
+    "nvd": "2014-05-31T11:17:00+00:00",
+    "release_before_nvd_days": 11.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0107",
+    "release": "2014-07-24T18:48:30+00:00",
+    "nvd": "2014-04-15T23:13:00+00:00",
+    "release_before_nvd_days": -99.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0113",
+    "release": "2014-11-21T20:15:15+00:00",
+    "nvd": "2014-04-29T10:37:00+00:00",
+    "release_before_nvd_days": -206.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0114",
+    "release": "2019-07-28T22:16:54+00:00",
+    "nvd": "2014-04-30T10:49:00+00:00",
+    "release_before_nvd_days": -1915.48,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0116",
+    "release": "2014-11-21T20:15:15+00:00",
+    "nvd": "2014-05-08T10:55:00+00:00",
+    "release_before_nvd_days": -197.39,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0119",
+    "release": "2014-05-20T09:36:53+00:00",
+    "nvd": "2014-05-31T11:17:00+00:00",
+    "release_before_nvd_days": 11.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0168",
+    "release": "2014-04-29T13:51:19+00:00",
+    "nvd": "2014-10-06T14:55:00+00:00",
+    "release_before_nvd_days": 160.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0228",
+    "release": "2014-06-02T19:51:04+00:00",
+    "nvd": "2014-11-16T17:59:00.127000+00:00",
+    "release_before_nvd_days": 166.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-1904",
+    "release": "2014-02-19T01:24:58+00:00",
+    "nvd": "2014-03-20T16:55:00+00:00",
+    "release_before_nvd_days": 29.65,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-1972",
+    "release": "2012-10-09T15:53:08+00:00",
+    "nvd": "2015-08-22T23:59:00+00:00",
+    "release_before_nvd_days": 1047.34,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3120",
+    "release": "2014-10-01T15:01:49+00:00",
+    "nvd": "2014-07-28T19:55:00+00:00",
+    "release_before_nvd_days": -64.8,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3577",
+    "release": "2014-07-30T18:24:04+00:00",
+    "nvd": "2014-08-21T14:55:00+00:00",
+    "release_before_nvd_days": 21.85,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3600",
+    "release": "2015-01-15T15:59:15+00:00",
+    "nvd": "2017-10-27T19:29:00+00:00",
+    "release_before_nvd_days": 1016.15,
+    "source": "last-modified"
+   },
+   {
+    "cve": "CVE-2014-3612",
+    "release": "2015-01-15T15:58:58+00:00",
+    "nvd": "2015-08-24T14:59:00+00:00",
+    "release_before_nvd_days": 220.96,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3643",
+    "release": "2012-06-29T17:13:56+00:00",
+    "nvd": "2019-12-15T22:15:00+00:00",
+    "release_before_nvd_days": 2725.21,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3652",
+    "release": "2014-11-04T23:31:12+00:00",
+    "nvd": "2019-12-15T22:15:00+00:00",
+    "release_before_nvd_days": 1866.95,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3709",
+    "release": "2014-10-28T08:59:56+00:00",
+    "nvd": "2017-10-18T14:29:00+00:00",
+    "release_before_nvd_days": 1086.23,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-6439",
+    "release": "2014-10-01T15:01:49+00:00",
+    "nvd": "2014-10-10T01:55:00+00:00",
+    "release_before_nvd_days": 8.45,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-7808",
+    "release": "2015-01-26T09:16:47+00:00",
+    "nvd": "2017-09-15T20:29:00+00:00",
+    "release_before_nvd_days": 963.47,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-7816",
+    "release": "2014-10-21T22:54:52+00:00",
+    "nvd": "2014-12-01T15:59:00+00:00",
+    "release_before_nvd_days": 40.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-7839",
+    "release": "2015-03-20T14:31:43+00:00",
+    "nvd": "2014-11-25T15:59:00+00:00",
+    "release_before_nvd_days": -114.94,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-8125",
+    "release": "2015-03-04T21:27:24+00:00",
+    "nvd": "2015-04-21T17:59:00+00:00",
+    "release_before_nvd_days": 47.86,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-8152",
+    "release": "2015-01-09T14:08:41+00:00",
+    "nvd": "2015-01-21T18:59:00+00:00",
+    "release_before_nvd_days": 12.2,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-9970",
+    "release": "2014-02-25T21:13:00+00:00",
+    "nvd": "2017-05-21T18:29:00+00:00",
+    "release_before_nvd_days": 1180.89,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-0263",
+    "release": "2015-03-03T11:17:28+00:00",
+    "nvd": "2015-06-03T20:59:02.917000+00:00",
+    "release_before_nvd_days": 92.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-0264",
+    "release": "2015-03-03T11:17:28+00:00",
+    "nvd": "2015-06-03T20:59:04.403000+00:00",
+    "release_before_nvd_days": 92.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-0886",
+    "release": "2017-02-13T18:23:31+00:00",
+    "nvd": "2015-02-28T02:59:00+00:00",
+    "release_before_nvd_days": -716.64,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-1427",
+    "release": "2015-02-11T14:24:11+00:00",
+    "nvd": "2015-02-17T15:59:00+00:00",
+    "release_before_nvd_days": 6.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-1832",
+    "release": "2015-10-11T00:13:19+00:00",
+    "nvd": "2016-10-03T21:59:00+00:00",
+    "release_before_nvd_days": 358.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-2351",
+    "release": "2015-06-23T15:13:30+00:00",
+    "nvd": "2015-03-19T14:59:00+00:00",
+    "release_before_nvd_days": -96.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-2944",
+    "release": "2011-08-10T12:25:03+00:00",
+    "nvd": "2015-06-02T14:59:00+00:00",
+    "release_before_nvd_days": 1392.11,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-3158",
+    "release": "2015-12-17T02:46:58+00:00",
+    "nvd": "2015-08-26T19:59:00+00:00",
+    "release_before_nvd_days": -112.28,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-4165",
+    "release": "2015-06-09T13:35:11+00:00",
+    "nvd": "2017-08-09T16:29:00+00:00",
+    "release_before_nvd_days": 792.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-5254",
+    "release": "2015-10-29T15:15:48+00:00",
+    "nvd": "2016-01-08T19:59:00+00:00",
+    "release_before_nvd_days": 71.2,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-5258",
+    "release": "2015-11-11T22:35:19+00:00",
+    "nvd": "2017-08-22T18:29:00+00:00",
+    "release_before_nvd_days": 649.83,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-5262",
+    "release": "2014-11-02T13:46:02+00:00",
+    "nvd": "2015-10-27T16:59:00+00:00",
+    "release_before_nvd_days": 359.13,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-5531",
+    "release": "2015-07-16T14:03:55+00:00",
+    "nvd": "2015-08-17T15:59:00+00:00",
+    "release_before_nvd_days": 32.08,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-6524",
+    "release": "2015-02-13T18:55:02+00:00",
+    "nvd": "2015-08-24T14:59:00+00:00",
+    "release_before_nvd_days": 191.84,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-7521",
+    "release": "2017-04-03T07:47:03+00:00",
+    "nvd": "2016-01-29T20:59:00.110000+00:00",
+    "release_before_nvd_days": -429.45,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-7559",
+    "release": "2017-04-11T15:38:39+00:00",
+    "nvd": "2019-08-01T14:15:00+00:00",
+    "release_before_nvd_days": 841.94,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-7940",
+    "release": "2014-07-28T01:59:10+00:00",
+    "nvd": "2015-11-09T16:59:09+00:00",
+    "release_before_nvd_days": 469.62,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-0793",
+    "release": "2016-01-29T22:07:09+00:00",
+    "nvd": "2016-04-01T19:59:00+00:00",
+    "release_before_nvd_days": 62.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-0956",
+    "release": "2015-06-11T09:10:09+00:00",
+    "nvd": "2016-02-10T20:59:00+00:00",
+    "release_before_nvd_days": 244.49,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000031",
+    "release": "2017-06-09T23:00:03+00:00",
+    "nvd": "2016-10-25T14:29:00+00:00",
+    "release_before_nvd_days": -227.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000338",
+    "release": "2017-05-12T03:58:01+00:00",
+    "nvd": "2018-06-01T20:29:00+00:00",
+    "release_before_nvd_days": 385.69,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000339",
+    "release": "2016-12-23T05:11:36+00:00",
+    "nvd": "2018-06-04T13:29:00+00:00",
+    "release_before_nvd_days": 528.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000341",
+    "release": "2016-12-23T05:11:36+00:00",
+    "nvd": "2018-06-04T13:29:00+00:00",
+    "release_before_nvd_days": 528.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000342",
+    "release": "2016-12-23T05:11:36+00:00",
+    "nvd": "2018-06-04T13:29:00+00:00",
+    "release_before_nvd_days": 528.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000343",
+    "release": "2016-12-23T05:11:36+00:00",
+    "nvd": "2018-06-04T13:29:00+00:00",
+    "release_before_nvd_days": 528.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000345",
+    "release": "2016-12-23T05:11:36+00:00",
+    "nvd": "2018-06-04T21:29:00+00:00",
+    "release_before_nvd_days": 528.68,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000346",
+    "release": "2016-12-23T05:11:36+00:00",
+    "nvd": "2018-06-04T21:29:00+00:00",
+    "release_before_nvd_days": 528.68,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000352",
+    "release": "2016-12-23T05:11:36+00:00",
+    "nvd": "2018-06-04T21:29:00+00:00",
+    "release_before_nvd_days": 528.68,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-10006",
+    "release": "2016-12-22T19:50:10+00:00",
+    "nvd": "2016-12-24T18:59:00+00:00",
+    "release_before_nvd_days": 1.96,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-10750",
+    "release": "2018-10-23T13:23:32+00:00",
+    "nvd": "2019-05-22T14:29:00+00:00",
+    "release_before_nvd_days": 211.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-2141",
+    "release": "2016-06-01T14:58:00+00:00",
+    "nvd": "2016-06-30T16:59:00+00:00",
+    "release_before_nvd_days": 29.08,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-2402",
+    "release": "2016-02-10T13:43:22+00:00",
+    "nvd": "2017-01-30T22:59:00+00:00",
+    "release_before_nvd_days": 355.39,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-2510",
+    "release": "2016-02-18T15:14:22+00:00",
+    "nvd": "2016-04-07T20:59:00+00:00",
+    "release_before_nvd_days": 49.24,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3081",
+    "release": "2016-04-19T12:51:20+00:00",
+    "nvd": "2016-04-26T14:59:00+00:00",
+    "release_before_nvd_days": 7.09,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3082",
+    "release": "2016-04-19T12:51:20+00:00",
+    "nvd": "2016-04-26T14:59:00+00:00",
+    "release_before_nvd_days": 7.09,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3083",
+    "release": "2016-05-28T01:31:13+00:00",
+    "nvd": "2017-05-30T14:29:00.207000+00:00",
+    "release_before_nvd_days": 367.54,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3087",
+    "release": "2016-04-19T12:51:20+00:00",
+    "nvd": "2016-06-07T18:59:00+00:00",
+    "release_before_nvd_days": 49.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3092",
+    "release": "2016-05-23T14:48:09+00:00",
+    "nvd": "2016-07-04T22:59:00+00:00",
+    "release_before_nvd_days": 42.34,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3093",
+    "release": "2015-09-01T06:59:11+00:00",
+    "nvd": "2016-06-07T18:59:00+00:00",
+    "release_before_nvd_days": 280.5,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3674",
+    "release": "2016-03-15T23:15:35+00:00",
+    "nvd": "2016-05-17T14:08:03+00:00",
+    "release_before_nvd_days": 62.62,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3720",
+    "release": "2016-04-29T16:47:21+00:00",
+    "nvd": "2016-06-10T15:59:04.297000+00:00",
+    "release_before_nvd_days": 41.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-4000",
+    "release": "2016-02-03T04:16:26+00:00",
+    "nvd": "2017-07-06T16:29:00+00:00",
+    "release_before_nvd_days": 519.51,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-4003",
+    "release": "2016-03-18T19:56:19+00:00",
+    "nvd": "2016-04-12T16:59:00+00:00",
+    "release_before_nvd_days": 24.88,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-4430",
+    "release": "2016-06-14T05:13:41+00:00",
+    "nvd": "2016-07-04T22:59:00+00:00",
+    "release_before_nvd_days": 20.74,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-4433",
+    "release": "2016-06-14T05:13:41+00:00",
+    "nvd": "2016-07-04T22:59:00+00:00",
+    "release_before_nvd_days": 20.74,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-4436",
+    "release": "2016-06-14T05:15:05+00:00",
+    "nvd": "2016-10-03T15:59:00+00:00",
+    "release_before_nvd_days": 111.45,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-4437",
+    "release": "2016-05-19T04:10:54+00:00",
+    "nvd": "2016-06-07T14:06:00+00:00",
+    "release_before_nvd_days": 19.41,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-5018",
+    "release": "2016-08-31T15:09:23+00:00",
+    "nvd": "2017-08-10T16:29:00+00:00",
+    "release_before_nvd_days": 344.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-5388",
+    "release": "2016-08-31T20:16:22+00:00",
+    "nvd": "2016-07-19T02:00:00+00:00",
+    "release_before_nvd_days": -43.76,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-5393",
+    "release": "2016-08-18T01:03:17+00:00",
+    "nvd": "2016-11-29T06:59:00+00:00",
+    "release_before_nvd_days": 103.25,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6346",
+    "release": "2017-01-20T22:54:03+00:00",
+    "nvd": "2016-09-07T18:59:00+00:00",
+    "release_before_nvd_days": -135.16,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6798",
+    "release": "2016-08-12T08:17:11+00:00",
+    "nvd": "2017-07-19T15:29:00+00:00",
+    "release_before_nvd_days": 341.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6801",
+    "release": "2016-09-01T16:13:24+00:00",
+    "nvd": "2016-09-21T14:25:00+00:00",
+    "release_before_nvd_days": 19.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6802",
+    "release": "2016-09-09T22:02:03+00:00",
+    "nvd": "2016-09-20T19:59:00+00:00",
+    "release_before_nvd_days": 10.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6806",
+    "release": "2016-10-19T19:15:58+00:00",
+    "nvd": "2017-10-03T01:29:00+00:00",
+    "release_before_nvd_days": 348.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6816",
+    "release": "2016-11-03T21:37:04+00:00",
+    "nvd": "2017-03-20T18:59:00+00:00",
+    "release_before_nvd_days": 136.89,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-7051",
+    "release": "2016-09-27T03:14:05+00:00",
+    "nvd": "2017-04-14T18:59:00.813000+00:00",
+    "release_before_nvd_days": 199.66,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-8738",
+    "release": "2017-08-23T11:12:49+00:00",
+    "nvd": "2017-09-20T17:29:00+00:00",
+    "release_before_nvd_days": 28.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-8746",
+    "release": "2017-01-31T04:15:00+00:00",
+    "nvd": "2017-06-14T17:29:00.187000+00:00",
+    "release_before_nvd_days": 134.55,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-8749",
+    "release": "2016-12-16T17:13:05+00:00",
+    "nvd": "2017-03-28T18:59:00.143000+00:00",
+    "release_before_nvd_days": 102.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-9177",
+    "release": "2016-11-06T16:43:43+00:00",
+    "nvd": "2016-11-04T10:59:00.177000+00:00",
+    "release_before_nvd_days": -2.24,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-1000208",
+    "release": "2017-07-14T19:22:51+00:00",
+    "nvd": "2017-11-17T02:29:01.050000+00:00",
+    "release_before_nvd_days": 125.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-1000209",
+    "release": "2017-04-23T07:03:40+00:00",
+    "nvd": "2017-11-17T02:29:00+00:00",
+    "release_before_nvd_days": 207.81,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-1000486",
+    "release": "2016-06-07T06:07:31+00:00",
+    "nvd": "2018-01-03T20:29:00+00:00",
+    "release_before_nvd_days": 575.6,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-1000487",
+    "release": "2013-12-21T18:08:41+00:00",
+    "nvd": "2018-01-03T20:29:00+00:00",
+    "release_before_nvd_days": 1474.1,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-11467",
+    "release": "2017-07-10T14:42:32+00:00",
+    "nvd": "2017-07-20T00:29:00.433000+00:00",
+    "release_before_nvd_days": 9.41,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12165",
+    "release": "2018-02-01T11:58:22+00:00",
+    "nvd": "2018-07-27T15:29:00+00:00",
+    "release_before_nvd_days": 176.15,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12196",
+    "release": "2018-04-12T05:27:57+00:00",
+    "nvd": "2018-04-18T01:29:00+00:00",
+    "release_before_nvd_days": 5.83,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12197",
+    "release": "2018-05-29T18:22:15+00:00",
+    "nvd": "2018-01-18T21:29:00+00:00",
+    "release_before_nvd_days": -130.87,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12611",
+    "release": "2017-09-05T19:12:56+00:00",
+    "nvd": "2017-09-20T17:29:00.400000+00:00",
+    "release_before_nvd_days": 14.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12616",
+    "release": "2017-08-11T10:34:24+00:00",
+    "nvd": "2017-09-19T13:29:00+00:00",
+    "release_before_nvd_days": 39.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12617",
+    "release": "2017-09-27T18:19:18+00:00",
+    "nvd": "2017-10-04T01:29:00+00:00",
+    "release_before_nvd_days": 6.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12620",
+    "release": "2017-09-11T07:08:48+00:00",
+    "nvd": "2017-10-03T01:29:00+00:00",
+    "release_before_nvd_days": 21.76,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12622",
+    "release": "2017-10-26T17:01:35+00:00",
+    "nvd": "2018-01-10T03:29:00+00:00",
+    "release_before_nvd_days": 75.44,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12624",
+    "release": "2017-11-02T18:08:29+00:00",
+    "nvd": "2017-11-14T16:29:00+00:00",
+    "release_before_nvd_days": 11.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12625",
+    "release": "2017-10-20T02:45:09+00:00",
+    "nvd": "2017-11-01T13:29:00.583000+00:00",
+    "release_before_nvd_days": 12.45,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12626",
+    "release": "2017-09-08T21:23:59+00:00",
+    "nvd": "2018-01-29T17:29:00+00:00",
+    "release_before_nvd_days": 142.84,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-14063",
+    "release": "2017-08-28T10:08:04+00:00",
+    "nvd": "2017-08-31T16:29:00.303000+00:00",
+    "release_before_nvd_days": 3.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-14735",
+    "release": "2017-09-28T16:48:02+00:00",
+    "nvd": "2017-09-25T21:29:00+00:00",
+    "release_before_nvd_days": -2.8,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15691",
+    "release": "2017-10-30T20:35:08+00:00",
+    "nvd": "2018-04-26T17:29:00+00:00",
+    "release_before_nvd_days": 177.87,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15693",
+    "release": "2018-01-29T20:36:47+00:00",
+    "nvd": "2018-02-27T15:29:00+00:00",
+    "release_before_nvd_days": 28.79,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15694",
+    "release": "2019-04-19T18:53:52+00:00",
+    "nvd": "2019-06-21T16:15:00+00:00",
+    "release_before_nvd_days": 62.89,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15695",
+    "release": "2018-03-30T18:25:53+00:00",
+    "nvd": "2018-06-13T17:29:00+00:00",
+    "release_before_nvd_days": 74.96,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15696",
+    "release": "2018-01-29T20:36:47+00:00",
+    "nvd": "2018-02-26T02:29:00+00:00",
+    "release_before_nvd_days": 27.24,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15700",
+    "release": "2017-12-15T07:10:04+00:00",
+    "nvd": "2017-12-18T20:29:00+00:00",
+    "release_before_nvd_days": 3.55,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15712",
+    "release": "2018-04-06T14:18:53+00:00",
+    "nvd": "2018-02-19T14:29:00+00:00",
+    "release_before_nvd_days": -45.99,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15717",
+    "release": "2017-12-28T13:05:34+00:00",
+    "nvd": "2018-01-10T14:29:00+00:00",
+    "release_before_nvd_days": 13.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-17485",
+    "release": "2017-12-20T03:26:38+00:00",
+    "nvd": "2018-01-10T18:29:00+00:00",
+    "release_before_nvd_days": 21.63,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-18349",
+    "release": "2017-04-03T07:50:52+00:00",
+    "nvd": "2018-10-23T20:29:00.263000+00:00",
+    "release_before_nvd_days": 568.53,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-3159",
+    "release": "2017-01-18T01:27:26+00:00",
+    "nvd": "2017-03-07T15:59:00.517000+00:00",
+    "release_before_nvd_days": 48.61,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-3164",
+    "release": "2019-02-08T10:24:18+00:00",
+    "nvd": "2019-03-08T21:29:00.250000+00:00",
+    "release_before_nvd_days": 28.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-3523",
+    "release": "2017-02-14T20:27:59+00:00",
+    "nvd": "2017-04-24T19:59:00+00:00",
+    "release_before_nvd_days": 68.98,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-3586",
+    "release": "2017-04-17T18:23:36+00:00",
+    "nvd": "2017-04-24T19:59:00+00:00",
+    "release_before_nvd_days": 7.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-3589",
+    "release": "2017-04-17T18:23:36+00:00",
+    "nvd": "2017-04-24T19:59:00+00:00",
+    "release_before_nvd_days": 7.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-4995",
+    "release": "2017-06-08T04:56:52+00:00",
+    "nvd": "2017-11-27T10:29:00+00:00",
+    "release_before_nvd_days": 172.23,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5637",
+    "release": "2017-03-23T12:08:36+00:00",
+    "nvd": "2017-10-10T01:30:00+00:00",
+    "release_before_nvd_days": 200.56,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5638",
+    "release": "2017-03-06T10:30:08+00:00",
+    "nvd": "2017-03-11T02:59:00+00:00",
+    "release_before_nvd_days": 4.69,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5641",
+    "release": "2017-03-27T20:48:07+00:00",
+    "nvd": "2017-12-28T15:29:00+00:00",
+    "release_before_nvd_days": 275.78,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5643",
+    "release": "2017-01-22T16:43:02+00:00",
+    "nvd": "2017-03-16T15:59:00.947000+00:00",
+    "release_before_nvd_days": 52.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5645",
+    "release": "2017-04-02T20:36:48+00:00",
+    "nvd": "2017-04-17T21:59:00+00:00",
+    "release_before_nvd_days": 15.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5648",
+    "release": "2017-03-08T15:42:16+00:00",
+    "nvd": "2017-04-17T16:59:00+00:00",
+    "release_before_nvd_days": 40.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5651",
+    "release": "2017-03-27T12:41:01+00:00",
+    "nvd": "2017-04-17T16:59:00+00:00",
+    "release_before_nvd_days": 21.18,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7525",
+    "release": "2017-04-18T05:12:27+00:00",
+    "nvd": "2018-02-06T15:29:00+00:00",
+    "release_before_nvd_days": 294.43,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7536",
+    "release": "2017-03-15T14:56:33+00:00",
+    "nvd": "2018-01-10T15:29:00+00:00",
+    "release_before_nvd_days": 301.02,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7559",
+    "release": "2017-06-26T04:29:13+00:00",
+    "nvd": "2018-01-10T15:29:00+00:00",
+    "release_before_nvd_days": 198.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7561",
+    "release": "2018-02-06T17:44:13+00:00",
+    "nvd": "2017-09-13T17:29:00+00:00",
+    "release_before_nvd_days": -146.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7660",
+    "release": "2017-06-05T17:43:50+00:00",
+    "nvd": "2017-07-07T19:29:00+00:00",
+    "release_before_nvd_days": 32.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7672",
+    "release": "2017-07-06T07:45:50+00:00",
+    "nvd": "2017-07-13T15:29:00.363000+00:00",
+    "release_before_nvd_days": 7.32,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7957",
+    "release": "2017-05-23T14:29:55+00:00",
+    "nvd": "2017-04-29T19:59:00+00:00",
+    "release_before_nvd_days": -23.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-9096",
+    "release": "2017-08-18T14:59:36+00:00",
+    "nvd": "2017-11-08T16:29:00+00:00",
+    "release_before_nvd_days": 82.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-9794",
+    "release": "2017-09-16T14:31:22+00:00",
+    "nvd": "2017-09-30T01:29:00+00:00",
+    "release_before_nvd_days": 13.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-9795",
+    "release": "2017-10-26T17:01:35+00:00",
+    "nvd": "2018-01-10T03:29:00+00:00",
+    "release_before_nvd_days": 75.44,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-9796",
+    "release": "2017-10-26T17:01:35+00:00",
+    "nvd": "2018-01-10T03:29:00+00:00",
+    "release_before_nvd_days": 75.44,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-9797",
+    "release": "2017-09-16T14:31:22+00:00",
+    "nvd": "2017-10-03T01:29:00+00:00",
+    "release_before_nvd_days": 16.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-9799",
+    "release": "2017-07-24T17:23:25+00:00",
+    "nvd": "2017-08-09T21:29:01.633000+00:00",
+    "release_before_nvd_days": 16.17,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-9803",
+    "release": "2017-09-05T14:37:11+00:00",
+    "nvd": "2017-09-18T21:29:00+00:00",
+    "release_before_nvd_days": 13.29,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000129",
+    "release": "2018-02-08T09:41:41+00:00",
+    "nvd": "2018-03-14T13:29:00+00:00",
+    "release_before_nvd_days": 34.16,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000130",
+    "release": "2018-02-08T09:41:41+00:00",
+    "nvd": "2018-03-14T13:29:00+00:00",
+    "release_before_nvd_days": 34.16,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000134",
+    "release": "2018-03-19T07:28:02+00:00",
+    "nvd": "2018-03-16T14:29:00+00:00",
+    "release_before_nvd_days": -2.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000180",
+    "release": "2018-07-06T00:19:43+00:00",
+    "nvd": "2018-06-05T13:29:00+00:00",
+    "release_before_nvd_days": -30.45,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000613",
+    "release": "2018-07-06T00:19:43+00:00",
+    "nvd": "2018-07-09T20:29:00+00:00",
+    "release_before_nvd_days": 3.84,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000632",
+    "release": "2018-07-01T15:30:06+00:00",
+    "nvd": "2018-08-20T19:31:00+00:00",
+    "release_before_nvd_days": 50.17,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000820",
+    "release": "2018-11-16T17:30:47+00:00",
+    "nvd": "2018-12-20T15:29:00+00:00",
+    "release_before_nvd_days": 33.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000822",
+    "release": "2018-10-08T20:55:58+00:00",
+    "nvd": "2018-12-20T15:29:00.860000+00:00",
+    "release_before_nvd_days": 72.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000850",
+    "release": "2018-11-18T21:27:23+00:00",
+    "nvd": "2018-12-20T15:29:02.423000+00:00",
+    "release_before_nvd_days": 31.75,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000854",
+    "release": "2018-10-18T16:05:51+00:00",
+    "nvd": "2018-12-20T17:29:00.267000+00:00",
+    "release_before_nvd_days": 63.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1002200",
+    "release": "2018-05-06T12:14:25+00:00",
+    "nvd": "2018-07-25T17:29:00+00:00",
+    "release_before_nvd_days": 80.22,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1002201",
+    "release": "2018-05-02T11:47:18+00:00",
+    "nvd": "2018-07-25T17:29:00+00:00",
+    "release_before_nvd_days": 84.24,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-10237",
+    "release": "2018-04-26T02:34:26+00:00",
+    "nvd": "2018-04-26T21:29:00+00:00",
+    "release_before_nvd_days": 0.79,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1114",
+    "release": "2018-05-02T22:27:58+00:00",
+    "nvd": "2018-09-11T15:29:00+00:00",
+    "release_before_nvd_days": 131.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1131",
+    "release": "2018-07-13T20:50:17+00:00",
+    "nvd": "2018-05-15T13:29:00+00:00",
+    "release_before_nvd_days": -59.31,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11761",
+    "release": "2018-10-04T21:26:09+00:00",
+    "nvd": "2018-09-19T14:29:00.287000+00:00",
+    "release_before_nvd_days": -15.29,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11771",
+    "release": "2018-08-13T07:24:52+00:00",
+    "nvd": "2018-08-16T15:29:00+00:00",
+    "release_before_nvd_days": 3.34,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11775",
+    "release": "2018-09-04T11:47:00+00:00",
+    "nvd": "2018-09-10T20:29:00+00:00",
+    "release_before_nvd_days": 6.36,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11776",
+    "release": "2018-07-24T11:50:28+00:00",
+    "nvd": "2018-08-22T13:29:00+00:00",
+    "release_before_nvd_days": 29.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11777",
+    "release": "2018-10-24T23:44:45+00:00",
+    "nvd": "2018-11-08T14:29:00.197000+00:00",
+    "release_before_nvd_days": 14.61,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11797",
+    "release": "2018-10-01T18:17:15+00:00",
+    "nvd": "2018-10-05T20:29:00+00:00",
+    "release_before_nvd_days": 4.09,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11799",
+    "release": "2018-12-19T15:08:28+00:00",
+    "nvd": "2018-12-19T20:29:00.230000+00:00",
+    "release_before_nvd_days": 0.22,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11802",
+    "release": "2019-02-08T10:24:18+00:00",
+    "nvd": "2020-04-01T22:15:00+00:00",
+    "release_before_nvd_days": 418.49,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-12418",
+    "release": "2018-06-02T02:35:52+00:00",
+    "nvd": "2018-06-14T16:29:00.287000+00:00",
+    "release_before_nvd_days": 12.58,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-12537",
+    "release": "2018-06-04T15:05:44+00:00",
+    "nvd": "2018-08-14T19:29:00.247000+00:00",
+    "release_before_nvd_days": 71.18,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-12538",
+    "release": "2018-06-05T18:27:29+00:00",
+    "nvd": "2018-06-22T19:29:00.220000+00:00",
+    "release_before_nvd_days": 17.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-12540",
+    "release": "2018-07-11T07:26:01+00:00",
+    "nvd": "2018-07-12T14:29:00.273000+00:00",
+    "release_before_nvd_days": 1.29,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-12541",
+    "release": "2018-10-01T06:27:20+00:00",
+    "nvd": "2018-10-10T20:29:00+00:00",
+    "release_before_nvd_days": 9.58,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-12542",
+    "release": "2018-10-01T06:31:18+00:00",
+    "nvd": "2018-10-10T20:29:00.553000+00:00",
+    "release_before_nvd_days": 9.58,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1270",
+    "release": "2018-04-03T20:36:48+00:00",
+    "nvd": "2018-04-06T13:29:00+00:00",
+    "release_before_nvd_days": 2.7,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1275",
+    "release": "2018-04-03T20:36:48+00:00",
+    "nvd": "2018-04-11T13:29:00+00:00",
+    "release_before_nvd_days": 7.7,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1282",
+    "release": "2018-03-29T00:17:29+00:00",
+    "nvd": "2018-04-05T13:29:00.997000+00:00",
+    "release_before_nvd_days": 7.55,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1284",
+    "release": "2018-03-29T00:16:35+00:00",
+    "nvd": "2018-04-05T13:29:01.057000+00:00",
+    "release_before_nvd_days": 7.55,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1294",
+    "release": "2017-07-29T14:03:20+00:00",
+    "nvd": "2018-03-20T17:29:00+00:00",
+    "release_before_nvd_days": 234.14,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1307",
+    "release": "2017-11-18T15:59:59+00:00",
+    "nvd": "2018-02-09T19:29:00.227000+00:00",
+    "release_before_nvd_days": 83.15,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1313",
+    "release": "2018-05-03T18:58:40+00:00",
+    "nvd": "2018-05-07T13:29:00+00:00",
+    "release_before_nvd_days": 3.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1320",
+    "release": "2019-01-22T13:51:44+00:00",
+    "nvd": "2019-01-07T17:29:00+00:00",
+    "release_before_nvd_days": -14.85,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1324",
+    "release": "2018-02-02T17:45:10+00:00",
+    "nvd": "2018-03-16T13:29:00+00:00",
+    "release_before_nvd_days": 41.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1331",
+    "release": "2018-05-17T19:10:44+00:00",
+    "nvd": "2018-07-10T17:29:00.213000+00:00",
+    "release_before_nvd_days": 53.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1332",
+    "release": "2018-05-17T19:10:44+00:00",
+    "nvd": "2018-06-05T19:29:00.217000+00:00",
+    "release_before_nvd_days": 19.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1335",
+    "release": "2018-04-20T20:06:20+00:00",
+    "nvd": "2018-04-25T21:29:00.297000+00:00",
+    "release_before_nvd_days": 5.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1339",
+    "release": "2018-04-20T20:11:13+00:00",
+    "nvd": "2018-04-25T21:29:00.420000+00:00",
+    "release_before_nvd_days": 5.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-15758",
+    "release": "2018-10-15T17:18:17+00:00",
+    "nvd": "2018-10-18T22:29:00.537000+00:00",
+    "release_before_nvd_days": 3.22,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-17187",
+    "release": "2018-11-06T17:33:36+00:00",
+    "nvd": "2018-11-13T15:29:00.313000+00:00",
+    "release_before_nvd_days": 6.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-17197",
+    "release": "2018-12-18T01:14:55+00:00",
+    "nvd": "2018-12-24T14:29:00.757000+00:00",
+    "release_before_nvd_days": 6.55,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-17297",
+    "release": "2018-09-14T00:33:22+00:00",
+    "nvd": "2018-09-21T07:29:00.787000+00:00",
+    "release_before_nvd_days": 7.29,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-18240",
+    "release": "2018-12-11T20:19:11+00:00",
+    "nvd": "2018-10-11T07:29:00+00:00",
+    "release_before_nvd_days": -61.53,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-20433",
+    "release": "2019-01-27T08:21:46+00:00",
+    "nvd": "2018-12-24T13:29:00.210000+00:00",
+    "release_before_nvd_days": -33.79,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-21234",
+    "release": "2018-08-18T14:53:29+00:00",
+    "nvd": "2020-05-21T23:15:00+00:00",
+    "release_before_nvd_days": 642.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-25007",
+    "release": "2018-11-22T08:29:36+00:00",
+    "nvd": "2021-04-23T16:15:00+00:00",
+    "release_before_nvd_days": 883.32,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-3831",
+    "release": "2018-09-13T23:51:46+00:00",
+    "nvd": "2018-09-19T19:29:00+00:00",
+    "release_before_nvd_days": 5.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-7489",
+    "release": "2018-02-11T03:39:53+00:00",
+    "nvd": "2018-02-26T15:29:00+00:00",
+    "release_before_nvd_days": 15.49,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8008",
+    "release": "2018-05-17T19:10:44+00:00",
+    "nvd": "2018-06-05T19:29:00.277000+00:00",
+    "release_before_nvd_days": 19.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8010",
+    "release": "2018-05-14T09:03:07+00:00",
+    "nvd": "2018-05-21T19:29:00.203000+00:00",
+    "release_before_nvd_days": 7.43,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8012",
+    "release": "2017-03-23T12:08:36+00:00",
+    "nvd": "2018-05-21T19:29:00+00:00",
+    "release_before_nvd_days": 424.31,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8016",
+    "release": "2018-02-14T20:49:38+00:00",
+    "nvd": "2018-06-28T16:29:00+00:00",
+    "release_before_nvd_days": 133.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8026",
+    "release": "2018-06-22T07:52:58+00:00",
+    "nvd": "2018-07-05T14:29:00.347000+00:00",
+    "release_before_nvd_days": 13.28,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8027",
+    "release": "2018-04-29T06:16:42+00:00",
+    "nvd": "2018-07-31T13:29:00.857000+00:00",
+    "release_before_nvd_days": 93.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8039",
+    "release": "2018-06-18T17:32:03+00:00",
+    "nvd": "2018-07-02T13:29:00+00:00",
+    "release_before_nvd_days": 13.83,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8041",
+    "release": "2018-07-16T19:23:04+00:00",
+    "nvd": "2018-09-17T14:29:00.920000+00:00",
+    "release_before_nvd_days": 62.8,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-9159",
+    "release": "2018-03-07T14:15:29+00:00",
+    "nvd": "2018-03-31T21:29:00.373000+00:00",
+    "release_before_nvd_days": 24.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-0194",
+    "release": "2019-01-12T13:59:49+00:00",
+    "nvd": "2019-04-30T22:29:00+00:00",
+    "release_before_nvd_days": 108.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-0199",
+    "release": "2019-02-04T16:44:06+00:00",
+    "nvd": "2019-04-10T15:29:00+00:00",
+    "release_before_nvd_days": 64.95,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-0201",
+    "release": "2019-03-06T18:49:49+00:00",
+    "nvd": "2019-05-23T14:29:00+00:00",
+    "release_before_nvd_days": 77.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-0228",
+    "release": "2019-04-08T15:02:24+00:00",
+    "nvd": "2019-04-17T15:29:00+00:00",
+    "release_before_nvd_days": 9.02,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-0231",
+    "release": "2019-04-12T09:15:22+00:00",
+    "nvd": "2019-10-01T20:15:00+00:00",
+    "release_before_nvd_days": 172.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-0233",
+    "release": "2019-11-17T19:21:30+00:00",
+    "nvd": "2020-09-14T17:15:00+00:00",
+    "release_before_nvd_days": 301.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10071",
+    "release": "2019-09-03T01:50:09+00:00",
+    "nvd": "2019-09-16T18:15:00+00:00",
+    "release_before_nvd_days": 13.68,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10088",
+    "release": "2019-07-29T16:15:21+00:00",
+    "nvd": "2019-08-02T19:15:00+00:00",
+    "release_before_nvd_days": 4.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10093",
+    "release": "2019-07-29T16:19:08+00:00",
+    "nvd": "2019-08-02T19:15:00+00:00",
+    "release_before_nvd_days": 4.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10094",
+    "release": "2019-07-29T16:15:21+00:00",
+    "nvd": "2019-08-02T19:15:00+00:00",
+    "release_before_nvd_days": 4.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10173",
+    "release": "2018-10-22T20:28:46+00:00",
+    "nvd": "2019-07-23T13:15:00+00:00",
+    "release_before_nvd_days": 273.7,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10219",
+    "release": "2019-07-19T13:48:26+00:00",
+    "nvd": "2019-11-08T15:15:00+00:00",
+    "release_before_nvd_days": 112.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10247",
+    "release": "2019-04-18T16:26:48+00:00",
+    "nvd": "2019-04-22T20:29:00+00:00",
+    "release_before_nvd_days": 4.17,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10755",
+    "release": "2019-09-24T12:11:43+00:00",
+    "nvd": "2019-09-23T23:15:00+00:00",
+    "release_before_nvd_days": -0.54,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10770",
+    "release": "2020-01-25T16:00:43+00:00",
+    "nvd": "2020-01-28T01:15:10.753000+00:00",
+    "release_before_nvd_days": 2.39,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10797",
+    "release": "2020-02-10T04:52:07+00:00",
+    "nvd": "2020-02-19T19:15:00+00:00",
+    "release_before_nvd_days": 9.6,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-11343",
+    "release": "2019-10-11T19:48:18+00:00",
+    "nvd": "2020-03-12T21:15:00+00:00",
+    "release_before_nvd_days": 153.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-11777",
+    "release": "2019-02-20T13:31:30+00:00",
+    "nvd": "2019-09-11T18:15:00+00:00",
+    "release_before_nvd_days": 203.2,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-11808",
+    "release": "2019-04-24T16:34:56+00:00",
+    "nvd": "2019-05-07T07:29:00+00:00",
+    "release_before_nvd_days": 12.62,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-12086",
+    "release": "2019-05-16T03:10:18+00:00",
+    "nvd": "2019-05-17T17:29:00+00:00",
+    "release_before_nvd_days": 1.6,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-12400",
+    "release": "2019-07-16T15:42:55+00:00",
+    "nvd": "2019-08-23T21:15:00+00:00",
+    "release_before_nvd_days": 38.23,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-12402",
+    "release": "2019-08-24T16:21:57+00:00",
+    "nvd": "2019-08-30T09:15:00+00:00",
+    "release_before_nvd_days": 5.7,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-13234",
+    "release": "2019-09-05T06:47:42+00:00",
+    "nvd": "2019-08-27T12:15:12.373000+00:00",
+    "release_before_nvd_days": -8.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-13235",
+    "release": "2019-09-05T06:47:42+00:00",
+    "nvd": "2019-08-27T12:15:12.453000+00:00",
+    "release_before_nvd_days": -8.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-13236",
+    "release": "2019-09-05T06:47:42+00:00",
+    "nvd": "2019-08-27T12:15:12.517000+00:00",
+    "release_before_nvd_days": -8.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-13237",
+    "release": "2019-09-05T06:47:42+00:00",
+    "nvd": "2019-08-27T12:15:00+00:00",
+    "release_before_nvd_days": -8.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-14832",
+    "release": "2019-10-21T08:15:58+00:00",
+    "nvd": "2019-10-15T19:15:00+00:00",
+    "release_before_nvd_days": -5.54,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-15477",
+    "release": "2019-08-27T00:34:09+00:00",
+    "nvd": "2019-08-23T13:15:00+00:00",
+    "release_before_nvd_days": -3.47,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-16771",
+    "release": "2019-12-06T09:08:29+00:00",
+    "nvd": "2019-12-06T19:15:10.787000+00:00",
+    "release_before_nvd_days": 0.42,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-16869",
+    "release": "2019-09-25T07:35:39+00:00",
+    "nvd": "2019-09-26T16:15:00+00:00",
+    "release_before_nvd_days": 1.36,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-16942",
+    "release": "2019-10-16T04:14:45+00:00",
+    "nvd": "2019-10-01T17:15:00+00:00",
+    "release_before_nvd_days": -14.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-16943",
+    "release": "2019-10-16T04:14:45+00:00",
+    "nvd": "2019-10-01T17:15:00+00:00",
+    "release_before_nvd_days": -14.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17091",
+    "release": "2019-07-10T07:48:08+00:00",
+    "nvd": "2019-10-02T14:15:00+00:00",
+    "release_before_nvd_days": 84.27,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17513",
+    "release": "2019-10-09T03:05:38+00:00",
+    "nvd": "2019-10-18T03:15:09.897000+00:00",
+    "release_before_nvd_days": 9.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17554",
+    "release": "2019-12-01T13:25:29+00:00",
+    "nvd": "2019-12-04T17:16:43.867000+00:00",
+    "release_before_nvd_days": 3.16,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17572",
+    "release": "2020-01-20T14:19:19+00:00",
+    "nvd": "2020-05-14T17:15:11.977000+00:00",
+    "release_before_nvd_days": 115.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17632",
+    "release": "2019-11-20T21:39:36+00:00",
+    "nvd": "2019-11-25T22:15:00+00:00",
+    "release_before_nvd_days": 5.02,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17638",
+    "release": "2020-06-11T12:36:36+00:00",
+    "nvd": "2020-07-09T18:15:00+00:00",
+    "release_before_nvd_days": 28.23,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-25027",
+    "release": "2019-03-29T12:19:13+00:00",
+    "nvd": "2021-04-23T16:15:00+00:00",
+    "release_before_nvd_days": 756.16,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-3778",
+    "release": "2019-02-19T20:37:43+00:00",
+    "nvd": "2019-03-07T18:29:00+00:00",
+    "release_before_nvd_days": 15.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-5427",
+    "release": "2019-03-24T06:01:47+00:00",
+    "nvd": "2019-04-22T21:29:00+00:00",
+    "release_before_nvd_days": 29.64,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-7614",
+    "release": "2019-07-24T17:00:19+00:00",
+    "nvd": "2019-07-30T22:15:00+00:00",
+    "release_before_nvd_days": 6.22,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-7722",
+    "release": "2017-12-15T15:11:11+00:00",
+    "nvd": "2019-02-11T14:29:00+00:00",
+    "release_before_nvd_days": 422.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-9658",
+    "release": "2019-02-25T04:36:10+00:00",
+    "nvd": "2019-03-11T05:29:00.617000+00:00",
+    "release_before_nvd_days": 14.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-10683",
+    "release": "2020-04-11T17:52:18+00:00",
+    "nvd": "2020-05-01T19:15:00+00:00",
+    "release_before_nvd_days": 20.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-10719",
+    "release": "2020-05-15T06:44:55+00:00",
+    "nvd": "2020-05-26T16:15:00+00:00",
+    "release_before_nvd_days": 11.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-11002",
+    "release": "2020-03-26T21:14:06+00:00",
+    "nvd": "2020-04-10T19:15:13.007000+00:00",
+    "release_before_nvd_days": 14.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-11050",
+    "release": "2020-05-05T17:59:11+00:00",
+    "nvd": "2020-05-07T21:15:00+00:00",
+    "release_before_nvd_days": 2.14,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-11987",
+    "release": "2021-01-12T13:39:04+00:00",
+    "nvd": "2021-02-24T18:15:00+00:00",
+    "release_before_nvd_days": 43.19,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-11988",
+    "release": "2021-01-12T13:52:21+00:00",
+    "nvd": "2021-02-24T18:15:00+00:00",
+    "release_before_nvd_days": 43.18,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13692",
+    "release": "2020-06-04T13:16:11+00:00",
+    "nvd": "2020-06-04T16:15:00+00:00",
+    "release_before_nvd_days": 0.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13934",
+    "release": "2020-06-03T14:58:56+00:00",
+    "nvd": "2020-07-14T15:15:00+00:00",
+    "release_before_nvd_days": 41.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13943",
+    "release": "2020-09-09T13:18:22+00:00",
+    "nvd": "2020-10-12T14:15:00+00:00",
+    "release_before_nvd_days": 33.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13946",
+    "release": "2015-12-02T16:05:24+00:00",
+    "nvd": "2020-09-01T21:15:00+00:00",
+    "release_before_nvd_days": 1735.21,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13955",
+    "release": "2020-10-03T14:52:54+00:00",
+    "nvd": "2020-10-09T13:15:00+00:00",
+    "release_before_nvd_days": 5.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13957",
+    "release": "2020-10-07T18:04:36+00:00",
+    "nvd": "2020-10-13T19:15:00+00:00",
+    "release_before_nvd_days": 6.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-15250",
+    "release": "2020-10-11T15:19:50+00:00",
+    "nvd": "2020-10-12T18:15:00+00:00",
+    "release_before_nvd_days": 1.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1714",
+    "release": "2020-07-22T09:51:55+00:00",
+    "nvd": "2020-05-13T19:15:00+00:00",
+    "release_before_nvd_days": -69.61,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-17516",
+    "release": "2021-01-29T11:24:44+00:00",
+    "nvd": "2021-02-03T17:15:00+00:00",
+    "release_before_nvd_days": 5.24,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-17521",
+    "release": "2020-12-03T11:01:54+00:00",
+    "nvd": "2020-12-07T20:15:00+00:00",
+    "release_before_nvd_days": 4.38,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-17527",
+    "release": "2020-11-12T12:11:58+00:00",
+    "nvd": "2020-12-03T19:15:00+00:00",
+    "release_before_nvd_days": 21.29,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-17530",
+    "release": "2020-11-25T16:39:19+00:00",
+    "nvd": "2020-12-11T02:15:00+00:00",
+    "release_before_nvd_days": 15.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1940",
+    "release": "2020-01-24T17:03:15+00:00",
+    "nvd": "2020-01-28T17:15:00+00:00",
+    "release_before_nvd_days": 4.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1945",
+    "release": "2020-05-10T13:57:08+00:00",
+    "nvd": "2020-05-14T16:15:00+00:00",
+    "release_before_nvd_days": 4.1,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1953",
+    "release": "2020-03-09T14:30:14+00:00",
+    "nvd": "2020-03-13T15:15:00+00:00",
+    "release_before_nvd_days": 4.03,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1954",
+    "release": "2020-03-24T17:34:25+00:00",
+    "nvd": "2020-04-01T21:15:00+00:00",
+    "release_before_nvd_days": 8.15,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1957",
+    "release": "2020-03-18T16:53:57+00:00",
+    "nvd": "2020-03-25T16:15:00+00:00",
+    "release_before_nvd_days": 6.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-26217",
+    "release": "2020-11-24T19:38:21+00:00",
+    "nvd": "2020-11-16T21:15:00+00:00",
+    "release_before_nvd_days": -7.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-26234",
+    "release": "2021-01-21T00:18:29+00:00",
+    "nvd": "2020-12-08T23:15:12.060000+00:00",
+    "release_before_nvd_days": -43.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-26259",
+    "release": "2020-12-12T23:23:20+00:00",
+    "nvd": "2020-12-16T01:15:00+00:00",
+    "release_before_nvd_days": 3.08,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-26939",
+    "release": "2019-02-11T08:17:54+00:00",
+    "nvd": "2020-11-02T22:15:00+00:00",
+    "release_before_nvd_days": 630.58,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-26945",
+    "release": "2020-10-06T20:42:41+00:00",
+    "nvd": "2020-10-10T20:15:00+00:00",
+    "release_before_nvd_days": 3.98,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-27218",
+    "release": "2020-11-20T21:19:20+00:00",
+    "nvd": "2020-11-28T01:15:00+00:00",
+    "release_before_nvd_days": 7.16,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-28052",
+    "release": "2020-11-01T08:26:21+00:00",
+    "nvd": "2020-12-18T01:15:00+00:00",
+    "release_before_nvd_days": 46.7,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-28491",
+    "release": "2020-12-12T00:56:00+00:00",
+    "nvd": "2021-02-18T16:15:00+00:00",
+    "release_before_nvd_days": 68.64,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-35217",
+    "release": "2020-05-28T07:56:08+00:00",
+    "nvd": "2021-01-20T13:15:00+00:00",
+    "release_before_nvd_days": 237.22,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-35460",
+    "release": "2020-12-15T09:09:10+00:00",
+    "nvd": "2020-12-14T23:15:00+00:00",
+    "release_before_nvd_days": -0.41,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-36282",
+    "release": "2020-11-03T12:55:09+00:00",
+    "nvd": "2021-03-12T01:15:00+00:00",
+    "release_before_nvd_days": 128.51,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-36319",
+    "release": "2020-04-19T13:36:48+00:00",
+    "nvd": "2021-04-23T16:15:00+00:00",
+    "release_before_nvd_days": 369.11,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-5206",
+    "release": "2020-03-09T21:14:10+00:00",
+    "nvd": "2020-01-30T22:15:10.093000+00:00",
+    "release_before_nvd_days": -38.96,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-5245",
+    "release": "2020-02-20T02:18:24+00:00",
+    "nvd": "2020-02-24T18:15:00+00:00",
+    "release_before_nvd_days": 4.66,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-5529",
+    "release": "2020-01-28T20:10:29+00:00",
+    "nvd": "2020-02-11T12:15:00+00:00",
+    "release_before_nvd_days": 13.67,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-7226",
+    "release": "2020-02-07T15:14:47+00:00",
+    "nvd": "2020-01-24T15:15:00+00:00",
+    "release_before_nvd_days": -14.0,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-7692",
+    "release": "2020-06-29T21:07:24+00:00",
+    "nvd": "2020-07-09T14:15:00+00:00",
+    "release_before_nvd_days": 9.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-8570",
+    "release": "2020-08-18T05:09:51+00:00",
+    "nvd": "2021-01-21T17:15:00+00:00",
+    "release_before_nvd_days": 156.5,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-8897",
+    "release": "2020-09-25T01:47:34+00:00",
+    "nvd": "2020-11-16T12:15:00+00:00",
+    "release_before_nvd_days": 52.44,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-8929",
+    "release": "2020-10-15T01:48:22+00:00",
+    "nvd": "2020-10-19T13:15:13+00:00",
+    "release_before_nvd_days": 4.48,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-9484",
+    "release": "2020-05-05T18:57:12+00:00",
+    "nvd": "2020-05-20T19:15:00+00:00",
+    "release_before_nvd_days": 15.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-20218",
+    "release": "2021-02-05T06:08:21+00:00",
+    "nvd": "2021-03-16T21:15:00+00:00",
+    "release_before_nvd_days": 39.63,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-20328",
+    "release": "2021-02-18T20:42:31+00:00",
+    "nvd": "2021-02-25T17:15:00+00:00",
+    "release_before_nvd_days": 6.86,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-21295",
+    "release": "2021-03-09T08:32:14+00:00",
+    "nvd": "2021-03-09T19:15:00+00:00",
+    "release_before_nvd_days": 0.45,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-21343",
+    "release": "2021-03-12T23:24:03+00:00",
+    "nvd": "2021-03-23T00:15:00+00:00",
+    "release_before_nvd_days": 10.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-21346",
+    "release": "2021-03-12T23:24:03+00:00",
+    "nvd": "2021-03-23T00:15:00+00:00",
+    "release_before_nvd_days": 10.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-21347",
+    "release": "2021-03-12T23:24:03+00:00",
+    "nvd": "2021-03-23T00:15:00+00:00",
+    "release_before_nvd_days": 10.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-21349",
+    "release": "2021-03-12T23:24:03+00:00",
+    "nvd": "2021-03-23T00:15:00+00:00",
+    "release_before_nvd_days": 10.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-21351",
+    "release": "2021-03-12T23:24:03+00:00",
+    "nvd": "2021-03-23T00:15:00+00:00",
+    "release_before_nvd_days": 10.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-21409",
+    "release": "2021-03-30T08:00:34+00:00",
+    "nvd": "2021-03-30T15:15:00+00:00",
+    "release_before_nvd_days": 0.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-22044",
+    "release": "2021-10-21T11:47:36+00:00",
+    "nvd": "2021-10-28T16:15:00+00:00",
+    "release_before_nvd_days": 7.19,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-22053",
+    "release": "2021-11-17T19:43:48+00:00",
+    "nvd": "2021-11-19T16:15:00+00:00",
+    "release_before_nvd_days": 1.85,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-22097",
+    "release": "2021-10-18T16:21:06+00:00",
+    "nvd": "2021-10-28T16:15:00+00:00",
+    "release_before_nvd_days": 10.0,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-22112",
+    "release": "2021-02-12T01:15:32+00:00",
+    "nvd": "2021-02-23T19:15:00+00:00",
+    "release_before_nvd_days": 11.75,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-22118",
+    "release": "2021-05-12T06:05:52+00:00",
+    "nvd": "2021-05-27T15:15:00+00:00",
+    "release_before_nvd_days": 15.38,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-22569",
+    "release": "2022-01-05T20:57:15+00:00",
+    "nvd": "2022-01-10T14:10:00+00:00",
+    "release_before_nvd_days": 4.72,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-23463",
+    "release": "2021-11-29T11:00:04+00:00",
+    "nvd": "2021-12-10T20:15:00+00:00",
+    "release_before_nvd_days": 11.39,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-23899",
+    "release": "2021-01-11T15:51:54+00:00",
+    "nvd": "2021-01-13T16:15:00+00:00",
+    "release_before_nvd_days": 2.02,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-23900",
+    "release": "2021-01-11T15:51:54+00:00",
+    "nvd": "2021-01-13T16:15:00+00:00",
+    "release_before_nvd_days": 2.02,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-25122",
+    "release": "2021-01-28T19:09:59+00:00",
+    "nvd": "2021-03-01T12:15:00+00:00",
+    "release_before_nvd_days": 31.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-25738",
+    "release": "2021-03-03T06:32:03+00:00",
+    "nvd": "2021-10-11T19:15:00+00:00",
+    "release_before_nvd_days": 222.53,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-26118",
+    "release": "2020-11-02T23:47:21+00:00",
+    "nvd": "2021-01-27T19:15:00+00:00",
+    "release_before_nvd_days": 85.81,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-27807",
+    "release": "2021-03-15T16:54:08+00:00",
+    "nvd": "2021-03-19T16:15:00+00:00",
+    "release_before_nvd_days": 3.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-27850",
+    "release": "2021-03-09T14:29:18+00:00",
+    "nvd": "2021-04-15T08:15:00+00:00",
+    "release_before_nvd_days": 36.74,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-27906",
+    "release": "2021-03-15T16:54:08+00:00",
+    "nvd": "2021-03-19T16:15:00+00:00",
+    "release_before_nvd_days": 3.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-28163",
+    "release": "2021-03-26T06:21:15+00:00",
+    "nvd": "2021-04-01T15:15:00+00:00",
+    "release_before_nvd_days": 6.37,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-28168",
+    "release": "2021-04-16T19:50:55+00:00",
+    "nvd": "2021-04-22T18:15:00+00:00",
+    "release_before_nvd_days": 5.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-28169",
+    "release": "2021-05-20T21:17:23+00:00",
+    "nvd": "2021-06-09T02:15:00+00:00",
+    "release_before_nvd_days": 19.21,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-29262",
+    "release": "2021-04-12T15:58:29+00:00",
+    "nvd": "2021-04-13T07:15:00+00:00",
+    "release_before_nvd_days": 0.64,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-29425",
+    "release": "2020-05-24T20:10:55+00:00",
+    "nvd": "2021-04-13T07:15:00+00:00",
+    "release_before_nvd_days": 323.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-29451",
+    "release": "2021-04-09T17:09:51+00:00",
+    "nvd": "2021-04-16T22:15:00+00:00",
+    "release_before_nvd_days": 7.21,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-30179",
+    "release": "2021-04-02T12:56:12+00:00",
+    "nvd": "2021-06-01T14:15:00+00:00",
+    "release_before_nvd_days": 60.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-31404",
+    "release": "2021-02-05T10:14:59+00:00",
+    "nvd": "2021-04-23T16:15:00+00:00",
+    "release_before_nvd_days": 77.25,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-31406",
+    "release": "2021-03-04T11:50:21+00:00",
+    "nvd": "2021-04-23T16:15:00+00:00",
+    "release_before_nvd_days": 50.18,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-31407",
+    "release": "2021-03-08T14:38:18+00:00",
+    "nvd": "2021-04-23T16:15:00+00:00",
+    "release_before_nvd_days": 46.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-31409",
+    "release": "2021-04-21T06:58:58+00:00",
+    "nvd": "2021-05-06T13:15:00+00:00",
+    "release_before_nvd_days": 15.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-31684",
+    "release": "2021-04-17T16:55:49+00:00",
+    "nvd": "2021-06-01T20:15:00+00:00",
+    "release_before_nvd_days": 45.14,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-34428",
+    "release": "2021-05-20T21:16:11+00:00",
+    "nvd": "2021-06-22T15:15:00+00:00",
+    "release_before_nvd_days": 32.75,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-34797",
+    "release": "2021-10-20T20:32:28+00:00",
+    "nvd": "2022-01-04T09:15:00+00:00",
+    "release_before_nvd_days": 75.53,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-36090",
+    "release": "2021-07-09T17:11:50+00:00",
+    "nvd": "2021-07-13T08:15:00+00:00",
+    "release_before_nvd_days": 3.63,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-37136",
+    "release": "2021-09-09T13:46:36+00:00",
+    "nvd": "2021-10-19T15:15:00+00:00",
+    "release_before_nvd_days": 40.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-37137",
+    "release": "2021-09-09T13:46:36+00:00",
+    "nvd": "2021-10-19T15:15:00+00:00",
+    "release_before_nvd_days": 40.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-37714",
+    "release": "2021-08-15T05:56:33+00:00",
+    "nvd": "2021-08-18T15:15:00+00:00",
+    "release_before_nvd_days": 3.39,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-38153",
+    "release": "2021-09-14T13:19:51+00:00",
+    "nvd": "2021-09-22T09:15:00+00:00",
+    "release_before_nvd_days": 7.83,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39139",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39140",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T19:15:00+00:00",
+    "release_before_nvd_days": 1.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39141",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39147",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39148",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39149",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39151",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39152",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T19:15:00+00:00",
+    "release_before_nvd_days": 1.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39153",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39154",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-40690",
+    "release": "2021-09-10T13:19:12+00:00",
+    "nvd": "2021-09-19T18:15:00+00:00",
+    "release_before_nvd_days": 9.21,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-41269",
+    "release": "2021-11-14T21:41:52+00:00",
+    "nvd": "2021-11-15T21:15:00+00:00",
+    "release_before_nvd_days": 0.98,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-42392",
+    "release": "2022-01-04T20:53:00+00:00",
+    "nvd": "2022-01-10T14:10:00+00:00",
+    "release_before_nvd_days": 5.72,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-42575",
+    "release": "2021-10-18T13:36:12+00:00",
+    "nvd": "2021-10-18T15:15:00+00:00",
+    "release_before_nvd_days": 0.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-43570",
+    "release": "2021-11-05T02:10:25+00:00",
+    "nvd": "2021-11-09T22:15:00+00:00",
+    "release_before_nvd_days": 4.84,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-43795",
+    "release": "2021-12-02T15:38:19+00:00",
+    "nvd": "2021-12-02T18:15:00+00:00",
+    "release_before_nvd_days": 0.11,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-43797",
+    "release": "2021-12-09T14:47:56+00:00",
+    "nvd": "2021-12-09T19:15:00+00:00",
+    "release_before_nvd_days": 0.19,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-43859",
+    "release": "2022-01-29T16:49:13+00:00",
+    "nvd": "2022-02-01T12:15:00+00:00",
+    "release_before_nvd_days": 2.81,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-44228",
+    "release": "2021-12-09T18:26:12+00:00",
+    "nvd": "2021-12-10T10:15:00+00:00",
+    "release_before_nvd_days": 0.66,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-44832",
+    "release": "2021-12-27T23:30:56+00:00",
+    "nvd": "2021-12-28T20:15:00+00:00",
+    "release_before_nvd_days": 0.86,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-44878",
+    "release": "2022-02-01T06:52:28+00:00",
+    "nvd": "2022-01-06T13:15:00+00:00",
+    "release_before_nvd_days": -25.73,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-45046",
+    "release": "2021-12-13T05:41:34+00:00",
+    "nvd": "2021-12-14T19:15:00+00:00",
+    "release_before_nvd_days": 1.56,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-0239",
+    "release": "2022-01-21T00:06:10+00:00",
+    "nvd": "2022-01-17T07:15:00+00:00",
+    "release_before_nvd_days": -3.7,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-0265",
+    "release": "2022-02-28T09:31:48+00:00",
+    "nvd": "2022-03-03T22:15:00+00:00",
+    "release_before_nvd_days": 3.53,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-0839",
+    "release": "2022-02-22T16:50:52+00:00",
+    "nvd": "2022-03-04T15:15:00+00:00",
+    "release_before_nvd_days": 9.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-21724",
+    "release": "2022-02-01T14:51:15+00:00",
+    "nvd": "2022-02-02T12:15:00+00:00",
+    "release_before_nvd_days": 0.89,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-22885",
+    "release": "2022-01-07T13:07:07+00:00",
+    "nvd": "2022-02-16T22:15:00+00:00",
+    "release_before_nvd_days": 40.38,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-23221",
+    "release": "2022-01-17T16:18:52+00:00",
+    "nvd": "2022-01-19T17:15:00+00:00",
+    "release_before_nvd_days": 2.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-23596",
+    "release": "2022-01-27T04:33:30+00:00",
+    "nvd": "2022-02-01T12:15:00+00:00",
+    "release_before_nvd_days": 5.32,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-23640",
+    "release": "2018-11-11T22:28:03+00:00",
+    "nvd": "2022-03-02T20:15:00+00:00",
+    "release_before_nvd_days": 1206.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-23913",
+    "release": "2022-01-26T17:23:08+00:00",
+    "nvd": "2022-02-04T23:15:00+00:00",
+    "release_before_nvd_days": 9.24,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-24289",
+    "release": "2021-12-20T16:36:32+00:00",
+    "nvd": "2022-02-11T13:15:00+00:00",
+    "release_before_nvd_days": 52.86,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-26336",
+    "release": "2022-02-24T23:30:28+00:00",
+    "nvd": "2022-03-04T16:15:00+00:00",
+    "release_before_nvd_days": 7.7,
+    "source": "index"
+   }
+  ],
+  "index_lastmod_disagree": []
+ },
+ "B_same_group": {
+  "coverage": {
+   "no patched version for the artifact": 61,
+   "measured": 596,
+   "patched version not on Maven Central": 132,
+   "no GitHub advisory": 43
+  },
+  "rows": [
+   {
+    "cve": "CVE-2007-5615",
+    "release": "2007-10-04T05:03:51+00:00",
+    "nvd": "2007-12-05T11:46:00+00:00",
+    "release_before_nvd_days": 62.28,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2008-6505",
+    "release": "2008-10-20T18:28:36+00:00",
+    "nvd": "2009-03-23T14:19:00+00:00",
+    "release_before_nvd_days": 153.83,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2009-1523",
+    "release": "2009-04-30T14:04:26+00:00",
+    "nvd": "2009-05-05T17:30:00+00:00",
+    "release_before_nvd_days": 5.14,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2010-2232",
+    "release": "2008-09-08T20:01:55+00:00",
+    "nvd": "2017-10-23T13:29:00+00:00",
+    "release_before_nvd_days": 3331.73,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2011-1498",
+    "release": "2011-03-14T21:07:28+00:00",
+    "nvd": "2011-07-07T21:55:00+00:00",
+    "release_before_nvd_days": 115.03,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2011-2730",
+    "release": "2011-09-09T22:43:38+00:00",
+    "nvd": "2012-12-05T17:55:00+00:00",
+    "release_before_nvd_days": 452.8,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2011-4461",
+    "release": "2012-01-13T17:27:33+00:00",
+    "nvd": "2011-12-30T01:55:00+00:00",
+    "release_before_nvd_days": -14.65,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2011-4905",
+    "release": "2012-05-02T11:09:52+00:00",
+    "nvd": "2012-01-05T16:55:00+00:00",
+    "release_before_nvd_days": -117.76,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-0213",
+    "release": "2013-07-02T13:37:24+00:00",
+    "nvd": "2012-08-07T21:55:00+00:00",
+    "release_before_nvd_days": -328.65,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-0391",
+    "release": "2011-09-05T22:52:40+00:00",
+    "nvd": "2012-01-08T15:55:00+00:00",
+    "release_before_nvd_days": 124.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-0392",
+    "release": "2011-09-05T22:54:51+00:00",
+    "nvd": "2012-01-08T15:55:00+00:00",
+    "release_before_nvd_days": 124.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-0393",
+    "release": "2011-12-25T09:26:45+00:00",
+    "nvd": "2012-01-08T15:55:00+00:00",
+    "release_before_nvd_days": 14.27,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-0838",
+    "release": "2011-09-05T22:52:40+00:00",
+    "nvd": "2012-03-02T22:55:00+00:00",
+    "release_before_nvd_days": 179.0,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-2098",
+    "release": "2012-05-22T04:57:32+00:00",
+    "nvd": "2012-06-29T19:55:00+00:00",
+    "release_before_nvd_days": 38.62,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-3353",
+    "release": "2012-07-04T08:18:47+00:00",
+    "nvd": "2018-01-09T02:29:00+00:00",
+    "release_before_nvd_days": 2014.76,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-3376",
+    "release": "2012-07-18T17:25:38+00:00",
+    "nvd": "2012-07-12T19:55:00+00:00",
+    "release_before_nvd_days": -5.9,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-3428",
+    "release": "2012-08-02T13:59:31+00:00",
+    "nvd": "2012-12-20T12:02:00+00:00",
+    "release_before_nvd_days": 139.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-4386",
+    "release": "2012-08-03T14:12:02+00:00",
+    "nvd": "2012-09-05T23:55:00+00:00",
+    "release_before_nvd_days": 33.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-4387",
+    "release": "2012-08-03T14:10:05+00:00",
+    "nvd": "2012-09-05T23:55:00+00:00",
+    "release_before_nvd_days": 33.41,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-5633",
+    "release": "2013-01-04T19:43:15+00:00",
+    "nvd": "2013-03-12T23:55:00+00:00",
+    "release_before_nvd_days": 67.17,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-6153",
+    "release": "2013-01-10T22:19:54+00:00",
+    "nvd": "2014-09-04T17:55:04.623000+00:00",
+    "release_before_nvd_days": 601.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2012-6612",
+    "release": "2013-01-21T14:43:44+00:00",
+    "nvd": "2013-12-07T21:55:00+00:00",
+    "release_before_nvd_days": 320.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-0239",
+    "release": "2013-01-28T21:40:22+00:00",
+    "nvd": "2013-03-12T23:55:00+00:00",
+    "release_before_nvd_days": 43.09,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-1768",
+    "release": "2013-04-12T19:56:19+00:00",
+    "nvd": "2013-07-11T22:55:00+00:00",
+    "release_before_nvd_days": 90.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-1879",
+    "release": "2013-10-14T22:43:26+00:00",
+    "nvd": "2013-07-20T03:37:00+00:00",
+    "release_before_nvd_days": -86.8,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-1965",
+    "release": "2013-06-03T09:26:13+00:00",
+    "nvd": "2013-07-10T19:55:00+00:00",
+    "release_before_nvd_days": 37.44,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-1966",
+    "release": "2013-05-24T19:09:26+00:00",
+    "nvd": "2013-07-10T19:55:00+00:00",
+    "release_before_nvd_days": 47.03,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2035",
+    "release": "2013-05-13T12:54:23+00:00",
+    "nvd": "2013-08-28T23:55:00+00:00",
+    "release_before_nvd_days": 107.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2071",
+    "release": "2013-05-05T10:37:18+00:00",
+    "nvd": "2013-06-01T14:21:00+00:00",
+    "release_before_nvd_days": 27.16,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2115",
+    "release": "2013-05-24T19:09:26+00:00",
+    "nvd": "2013-07-10T19:55:00+00:00",
+    "release_before_nvd_days": 47.03,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2134",
+    "release": "2013-06-03T09:26:13+00:00",
+    "nvd": "2013-07-16T18:55:00+00:00",
+    "release_before_nvd_days": 43.39,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2135",
+    "release": "2013-06-03T09:26:13+00:00",
+    "nvd": "2013-07-16T18:55:00+00:00",
+    "release_before_nvd_days": 43.39,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2172",
+    "release": "2013-06-17T15:00:15+00:00",
+    "nvd": "2013-08-20T22:55:00+00:00",
+    "release_before_nvd_days": 64.33,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2186",
+    "release": "2014-02-06T17:04:01+00:00",
+    "nvd": "2013-10-28T21:55:00+00:00",
+    "release_before_nvd_days": -100.8,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2248",
+    "release": "2013-07-14T19:02:53+00:00",
+    "nvd": "2013-07-20T03:37:00+00:00",
+    "release_before_nvd_days": 5.36,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2251",
+    "release": "2013-07-14T19:02:53+00:00",
+    "nvd": "2013-07-20T03:37:00+00:00",
+    "release_before_nvd_days": 5.36,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-2254",
+    "release": "2013-04-15T12:47:52+00:00",
+    "nvd": "2013-10-17T23:55:00+00:00",
+    "release_before_nvd_days": 185.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4112",
+    "release": "2013-05-22T07:22:58+00:00",
+    "nvd": "2013-09-28T19:55:00+00:00",
+    "release_before_nvd_days": 129.52,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4152",
+    "release": "2013-08-06T23:17:40+00:00",
+    "nvd": "2014-01-23T21:55:00+00:00",
+    "release_before_nvd_days": 169.94,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4286",
+    "release": "2013-09-19T15:34:34+00:00",
+    "nvd": "2014-02-26T14:55:00+00:00",
+    "release_before_nvd_days": 159.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4310",
+    "release": "2013-10-15T19:07:46+00:00",
+    "nvd": "2013-09-30T21:55:00+00:00",
+    "release_before_nvd_days": -14.88,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4316",
+    "release": "2013-09-18T06:41:44+00:00",
+    "nvd": "2013-09-30T21:55:00+00:00",
+    "release_before_nvd_days": 12.63,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4322",
+    "release": "2013-12-19T17:49:52+00:00",
+    "nvd": "2014-02-26T14:55:00+00:00",
+    "release_before_nvd_days": 68.88,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4330",
+    "release": "2013-04-24T18:35:17+00:00",
+    "nvd": "2013-10-04T17:55:00+00:00",
+    "release_before_nvd_days": 162.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4366",
+    "release": "2013-10-03T19:43:02+00:00",
+    "nvd": "2017-10-30T19:29:00+00:00",
+    "release_before_nvd_days": 1487.99,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4390",
+    "release": "2013-10-03T08:23:20+00:00",
+    "nvd": "2013-10-24T03:48:00+00:00",
+    "release_before_nvd_days": 20.81,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4517",
+    "release": "2013-11-05T12:02:06+00:00",
+    "nvd": "2014-01-11T01:55:00+00:00",
+    "release_before_nvd_days": 66.58,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4590",
+    "release": "2013-12-19T17:49:52+00:00",
+    "nvd": "2014-02-26T14:55:00+00:00",
+    "release_before_nvd_days": 68.88,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-4600",
+    "release": "2013-07-21T19:28:46+00:00",
+    "nvd": "2013-08-09T21:55:00+00:00",
+    "release_before_nvd_days": 19.1,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-5679",
+    "release": "2013-09-03T01:17:59+00:00",
+    "nvd": "2013-09-30T17:09:00+00:00",
+    "release_before_nvd_days": 27.66,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-5823",
+    "release": "2012-10-15T15:14:15+00:00",
+    "nvd": "2013-10-16T17:55:00+00:00",
+    "release_before_nvd_days": 366.11,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-5960",
+    "release": "2016-02-06T23:41:02+00:00",
+    "nvd": "2013-09-30T17:09:00+00:00",
+    "release_before_nvd_days": -859.27,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-6397",
+    "release": "2013-11-22T14:12:10+00:00",
+    "nvd": "2013-12-07T20:55:00+00:00",
+    "release_before_nvd_days": 15.28,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-6407",
+    "release": "2013-01-21T14:43:44+00:00",
+    "nvd": "2013-12-07T20:55:00+00:00",
+    "release_before_nvd_days": 320.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-6408",
+    "release": "2013-06-16T03:11:07+00:00",
+    "nvd": "2013-12-07T20:55:00+00:00",
+    "release_before_nvd_days": 174.74,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-6429",
+    "release": "2013-11-07T04:08:15+00:00",
+    "nvd": "2014-01-26T16:58:00+00:00",
+    "release_before_nvd_days": 80.53,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-6430",
+    "release": "2013-03-13T21:56:19+00:00",
+    "nvd": "2020-01-10T14:15:00+00:00",
+    "release_before_nvd_days": 2493.68,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-7285",
+    "release": "2014-02-08T10:51:19+00:00",
+    "nvd": "2019-05-15T17:29:00+00:00",
+    "release_before_nvd_days": 1922.28,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-7315",
+    "release": "2013-08-06T23:17:40+00:00",
+    "nvd": "2014-01-23T21:55:00+00:00",
+    "release_before_nvd_days": 169.94,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-7397",
+    "release": "2014-12-01T18:59:48+00:00",
+    "nvd": "2015-06-24T16:59:00+00:00",
+    "release_before_nvd_days": 204.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2013-7398",
+    "release": "2014-12-01T18:59:48+00:00",
+    "nvd": "2015-06-24T16:59:00+00:00",
+    "release_before_nvd_days": 204.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0002",
+    "release": "2014-02-15T19:08:18+00:00",
+    "nvd": "2014-03-21T04:38:00+00:00",
+    "release_before_nvd_days": 33.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0003",
+    "release": "2014-02-15T19:08:18+00:00",
+    "nvd": "2014-03-21T04:38:00+00:00",
+    "release_before_nvd_days": 33.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0050",
+    "release": "2014-02-06T17:04:01+00:00",
+    "nvd": "2014-04-01T06:27:00+00:00",
+    "release_before_nvd_days": 53.56,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0075",
+    "release": "2014-03-25T07:34:50+00:00",
+    "nvd": "2014-05-31T11:17:00+00:00",
+    "release_before_nvd_days": 67.15,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0096",
+    "release": "2014-05-20T09:36:53+00:00",
+    "nvd": "2014-05-31T11:17:00+00:00",
+    "release_before_nvd_days": 11.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0099",
+    "release": "2014-05-20T09:39:52+00:00",
+    "nvd": "2014-05-31T11:17:00+00:00",
+    "release_before_nvd_days": 11.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0107",
+    "release": "2014-07-24T18:48:30+00:00",
+    "nvd": "2014-04-15T23:13:00+00:00",
+    "release_before_nvd_days": -99.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0113",
+    "release": "2014-11-21T20:15:15+00:00",
+    "nvd": "2014-04-29T10:37:00+00:00",
+    "release_before_nvd_days": -206.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0114",
+    "release": "2019-07-28T22:16:54+00:00",
+    "nvd": "2014-04-30T10:49:00+00:00",
+    "release_before_nvd_days": -1915.48,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0116",
+    "release": "2014-11-21T20:15:15+00:00",
+    "nvd": "2014-05-08T10:55:00+00:00",
+    "release_before_nvd_days": -197.39,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0119",
+    "release": "2014-05-20T09:36:53+00:00",
+    "nvd": "2014-05-31T11:17:00+00:00",
+    "release_before_nvd_days": 11.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0168",
+    "release": "2014-04-29T13:51:19+00:00",
+    "nvd": "2014-10-06T14:55:00+00:00",
+    "release_before_nvd_days": 160.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0193",
+    "release": "2014-04-30T13:01:21+00:00",
+    "nvd": "2014-05-06T14:55:00+00:00",
+    "release_before_nvd_days": 6.08,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0228",
+    "release": "2014-06-02T19:45:16+00:00",
+    "nvd": "2014-11-16T17:59:00.127000+00:00",
+    "release_before_nvd_days": 166.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-0230",
+    "release": "2014-06-19T13:29:58+00:00",
+    "nvd": "2015-06-07T23:59:00+00:00",
+    "release_before_nvd_days": 353.44,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-1904",
+    "release": "2014-02-19T01:24:58+00:00",
+    "nvd": "2014-03-20T16:55:00+00:00",
+    "release_before_nvd_days": 29.65,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-1972",
+    "release": "2012-10-09T15:53:08+00:00",
+    "nvd": "2015-08-22T23:59:00+00:00",
+    "release_before_nvd_days": 1047.34,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3120",
+    "release": "2014-10-01T15:01:49+00:00",
+    "nvd": "2014-07-28T19:55:00+00:00",
+    "release_before_nvd_days": -64.8,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3490",
+    "release": "2014-09-17T18:01:29+00:00",
+    "nvd": "2014-08-19T18:55:00+00:00",
+    "release_before_nvd_days": -28.96,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3529",
+    "release": "2014-08-18T05:50:25+00:00",
+    "nvd": "2014-09-04T17:55:00+00:00",
+    "release_before_nvd_days": 17.5,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3574",
+    "release": "2014-08-18T05:50:25+00:00",
+    "nvd": "2014-09-04T17:55:00+00:00",
+    "release_before_nvd_days": 17.5,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3576",
+    "release": "2015-01-30T12:49:49+00:00",
+    "nvd": "2015-08-14T18:59:00+00:00",
+    "release_before_nvd_days": 196.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3577",
+    "release": "2014-07-30T18:24:04+00:00",
+    "nvd": "2014-08-21T14:55:00+00:00",
+    "release_before_nvd_days": 21.85,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3579",
+    "release": "2015-01-29T15:44:51+00:00",
+    "nvd": "2017-10-27T19:29:00+00:00",
+    "release_before_nvd_days": 1002.16,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3600",
+    "release": "2015-01-15T15:58:09+00:00",
+    "nvd": "2017-10-27T19:29:00+00:00",
+    "release_before_nvd_days": 1016.15,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3612",
+    "release": "2015-01-15T15:58:58+00:00",
+    "nvd": "2015-08-24T14:59:00+00:00",
+    "release_before_nvd_days": 220.96,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3643",
+    "release": "2012-06-29T17:13:56+00:00",
+    "nvd": "2019-12-15T22:15:00+00:00",
+    "release_before_nvd_days": 2725.21,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3652",
+    "release": "2014-11-04T23:31:12+00:00",
+    "nvd": "2019-12-15T22:15:00+00:00",
+    "release_before_nvd_days": 1866.95,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3656",
+    "release": "2014-11-04T23:29:37+00:00",
+    "nvd": "2019-12-10T14:15:00+00:00",
+    "release_before_nvd_days": 1861.61,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-3709",
+    "release": "2014-10-28T08:59:56+00:00",
+    "nvd": "2017-10-18T14:29:00+00:00",
+    "release_before_nvd_days": 1086.23,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-6439",
+    "release": "2014-10-01T15:01:49+00:00",
+    "nvd": "2014-10-10T01:55:00+00:00",
+    "release_before_nvd_days": 8.45,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-7808",
+    "release": "2015-01-26T09:16:47+00:00",
+    "nvd": "2017-09-15T20:29:00+00:00",
+    "release_before_nvd_days": 963.47,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-7816",
+    "release": "2014-10-21T22:54:52+00:00",
+    "nvd": "2014-12-01T15:59:00+00:00",
+    "release_before_nvd_days": 40.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-7839",
+    "release": "2015-03-20T14:31:43+00:00",
+    "nvd": "2014-11-25T15:59:00+00:00",
+    "release_before_nvd_days": -114.94,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-8125",
+    "release": "2015-03-04T21:27:24+00:00",
+    "nvd": "2015-04-21T17:59:00+00:00",
+    "release_before_nvd_days": 47.86,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-8152",
+    "release": "2015-01-09T14:08:41+00:00",
+    "nvd": "2015-01-21T18:59:00+00:00",
+    "release_before_nvd_days": 12.2,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-9527",
+    "release": "2014-12-22T00:37:26+00:00",
+    "nvd": "2015-01-06T15:59:00+00:00",
+    "release_before_nvd_days": 15.64,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2014-9970",
+    "release": "2014-02-25T21:13:00+00:00",
+    "nvd": "2017-05-21T18:29:00+00:00",
+    "release_before_nvd_days": 1180.89,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-0225",
+    "release": "2015-03-30T14:22:23+00:00",
+    "nvd": "2015-04-03T14:59:00+00:00",
+    "release_before_nvd_days": 4.03,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-0263",
+    "release": "2015-03-03T11:17:28+00:00",
+    "nvd": "2015-06-03T20:59:02.917000+00:00",
+    "release_before_nvd_days": 92.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-0264",
+    "release": "2015-03-03T11:17:28+00:00",
+    "nvd": "2015-06-03T20:59:04.403000+00:00",
+    "release_before_nvd_days": 92.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-0886",
+    "release": "2017-02-13T18:23:31+00:00",
+    "nvd": "2015-02-28T02:59:00+00:00",
+    "release_before_nvd_days": -716.64,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-1427",
+    "release": "2015-02-11T14:24:11+00:00",
+    "nvd": "2015-02-17T15:59:00+00:00",
+    "release_before_nvd_days": 6.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-1776",
+    "release": "2016-10-02T23:08:54+00:00",
+    "nvd": "2016-04-19T21:59:00+00:00",
+    "release_before_nvd_days": -166.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-1832",
+    "release": "2015-10-11T00:13:19+00:00",
+    "nvd": "2016-10-03T21:59:00+00:00",
+    "release_before_nvd_days": 358.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-1833",
+    "release": "2015-05-21T08:31:01+00:00",
+    "nvd": "2015-05-29T15:59:00+00:00",
+    "release_before_nvd_days": 8.31,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-1836",
+    "release": "2015-05-17T21:25:56+00:00",
+    "nvd": "2015-12-21T11:59:01.140000+00:00",
+    "release_before_nvd_days": 217.61,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-2080",
+    "release": "2015-02-24T16:48:25+00:00",
+    "nvd": "2016-10-07T14:59:00.193000+00:00",
+    "release_before_nvd_days": 590.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-2156",
+    "release": "2015-05-07T15:36:39+00:00",
+    "nvd": "2017-10-18T15:29:00.173000+00:00",
+    "release_before_nvd_days": 894.99,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-2351",
+    "release": "2015-06-23T15:13:30+00:00",
+    "nvd": "2015-03-19T14:59:00+00:00",
+    "release_before_nvd_days": -96.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-2944",
+    "release": "2011-08-10T12:25:03+00:00",
+    "nvd": "2015-06-02T14:59:00+00:00",
+    "release_before_nvd_days": 1392.11,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-3158",
+    "release": "2015-12-17T02:46:58+00:00",
+    "nvd": "2015-08-26T19:59:00+00:00",
+    "release_before_nvd_days": -112.28,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-4165",
+    "release": "2015-06-09T13:35:11+00:00",
+    "nvd": "2017-08-09T16:29:00+00:00",
+    "release_before_nvd_days": 792.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-5254",
+    "release": "2015-10-29T15:15:48+00:00",
+    "nvd": "2016-01-08T19:59:00+00:00",
+    "release_before_nvd_days": 71.2,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-5258",
+    "release": "2015-11-11T22:35:19+00:00",
+    "nvd": "2017-08-22T18:29:00+00:00",
+    "release_before_nvd_days": 649.83,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-5262",
+    "release": "2014-11-02T13:46:02+00:00",
+    "nvd": "2015-10-27T16:59:00+00:00",
+    "release_before_nvd_days": 359.13,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-5345",
+    "release": "2015-12-01T22:51:20+00:00",
+    "nvd": "2016-02-25T01:59:00+00:00",
+    "release_before_nvd_days": 85.13,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-5531",
+    "release": "2015-07-16T14:03:55+00:00",
+    "nvd": "2015-08-17T15:59:00+00:00",
+    "release_before_nvd_days": 32.08,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-6524",
+    "release": "2015-02-13T18:55:02+00:00",
+    "nvd": "2015-08-24T14:59:00+00:00",
+    "release_before_nvd_days": 191.84,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-7521",
+    "release": "2017-04-03T07:43:48+00:00",
+    "nvd": "2016-01-29T20:59:00.110000+00:00",
+    "release_before_nvd_days": -429.45,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-7559",
+    "release": "2017-04-11T15:38:39+00:00",
+    "nvd": "2019-08-01T14:15:00+00:00",
+    "release_before_nvd_days": 841.94,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2015-7940",
+    "release": "2014-07-28T01:59:10+00:00",
+    "nvd": "2015-11-09T16:59:09+00:00",
+    "release_before_nvd_days": 469.62,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-0714",
+    "release": "2016-02-02T19:55:48+00:00",
+    "nvd": "2016-02-25T01:59:00+00:00",
+    "release_before_nvd_days": 22.25,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-0734",
+    "release": "2016-03-01T16:43:12+00:00",
+    "nvd": "2016-04-07T19:59:00+00:00",
+    "release_before_nvd_days": 37.14,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-0750",
+    "release": "2017-07-14T16:19:54+00:00",
+    "nvd": "2018-09-11T13:29:00+00:00",
+    "release_before_nvd_days": 423.88,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-0763",
+    "release": "2016-02-01T21:19:33+00:00",
+    "nvd": "2016-02-25T01:59:00+00:00",
+    "release_before_nvd_days": 23.19,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-0793",
+    "release": "2016-01-29T22:05:15+00:00",
+    "nvd": "2016-04-01T19:59:00+00:00",
+    "release_before_nvd_days": 62.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-0956",
+    "release": "2015-06-11T09:10:09+00:00",
+    "nvd": "2016-02-10T20:59:00+00:00",
+    "release_before_nvd_days": 244.49,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000031",
+    "release": "2017-06-09T23:00:03+00:00",
+    "nvd": "2016-10-25T14:29:00+00:00",
+    "release_before_nvd_days": -227.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000338",
+    "release": "2016-12-23T05:11:36+00:00",
+    "nvd": "2018-06-01T20:29:00+00:00",
+    "release_before_nvd_days": 525.64,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000339",
+    "release": "2016-12-23T05:11:36+00:00",
+    "nvd": "2018-06-04T13:29:00+00:00",
+    "release_before_nvd_days": 528.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000341",
+    "release": "2016-12-23T05:11:36+00:00",
+    "nvd": "2018-06-04T13:29:00+00:00",
+    "release_before_nvd_days": 528.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000342",
+    "release": "2016-12-23T05:11:36+00:00",
+    "nvd": "2018-06-04T13:29:00+00:00",
+    "release_before_nvd_days": 528.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000343",
+    "release": "2016-12-23T05:11:36+00:00",
+    "nvd": "2018-06-04T13:29:00+00:00",
+    "release_before_nvd_days": 528.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000345",
+    "release": "2016-12-23T05:11:36+00:00",
+    "nvd": "2018-06-04T21:29:00+00:00",
+    "release_before_nvd_days": 528.68,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000346",
+    "release": "2016-12-23T05:11:36+00:00",
+    "nvd": "2018-06-04T21:29:00+00:00",
+    "release_before_nvd_days": 528.68,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-1000352",
+    "release": "2016-12-23T05:11:36+00:00",
+    "nvd": "2018-06-04T21:29:00+00:00",
+    "release_before_nvd_days": 528.68,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-10006",
+    "release": "2016-12-22T19:50:10+00:00",
+    "nvd": "2016-12-24T18:59:00+00:00",
+    "release_before_nvd_days": 1.96,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-10027",
+    "release": "2016-11-19T14:16:44+00:00",
+    "nvd": "2017-01-12T23:59:00+00:00",
+    "release_before_nvd_days": 54.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-10750",
+    "release": "2018-10-23T13:23:32+00:00",
+    "nvd": "2019-05-22T14:29:00+00:00",
+    "release_before_nvd_days": 211.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-2141",
+    "release": "2016-06-01T14:58:00+00:00",
+    "nvd": "2016-06-30T16:59:00+00:00",
+    "release_before_nvd_days": 29.08,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-2175",
+    "release": "2016-04-22T16:40:12+00:00",
+    "nvd": "2016-06-01T20:59:01.747000+00:00",
+    "release_before_nvd_days": 40.18,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-2402",
+    "release": "2016-02-10T13:43:22+00:00",
+    "nvd": "2017-01-30T22:59:00+00:00",
+    "release_before_nvd_days": 355.39,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-2510",
+    "release": "2016-02-18T15:14:22+00:00",
+    "nvd": "2016-04-07T20:59:00+00:00",
+    "release_before_nvd_days": 49.24,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3081",
+    "release": "2016-04-19T12:51:20+00:00",
+    "nvd": "2016-04-26T14:59:00+00:00",
+    "release_before_nvd_days": 7.09,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3082",
+    "release": "2016-04-19T12:51:20+00:00",
+    "nvd": "2016-04-26T14:59:00+00:00",
+    "release_before_nvd_days": 7.09,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3083",
+    "release": "2016-05-28T01:22:23+00:00",
+    "nvd": "2017-05-30T14:29:00.207000+00:00",
+    "release_before_nvd_days": 367.55,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3086",
+    "release": "2016-08-18T01:18:00+00:00",
+    "nvd": "2017-09-05T13:29:00+00:00",
+    "release_before_nvd_days": 383.51,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3087",
+    "release": "2016-04-19T12:51:20+00:00",
+    "nvd": "2016-06-07T18:59:00+00:00",
+    "release_before_nvd_days": 49.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3092",
+    "release": "2016-05-23T14:48:09+00:00",
+    "nvd": "2016-07-04T22:59:00+00:00",
+    "release_before_nvd_days": 42.34,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3093",
+    "release": "2015-09-01T06:59:11+00:00",
+    "nvd": "2016-06-07T18:59:00+00:00",
+    "release_before_nvd_days": 280.5,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3674",
+    "release": "2016-03-15T23:15:35+00:00",
+    "nvd": "2016-05-17T14:08:03+00:00",
+    "release_before_nvd_days": 62.62,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-3720",
+    "release": "2016-04-29T16:47:21+00:00",
+    "nvd": "2016-06-10T15:59:04.297000+00:00",
+    "release_before_nvd_days": 41.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-4000",
+    "release": "2016-02-03T04:16:26+00:00",
+    "nvd": "2017-07-06T16:29:00+00:00",
+    "release_before_nvd_days": 519.51,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-4003",
+    "release": "2016-03-18T19:56:19+00:00",
+    "nvd": "2016-04-12T16:59:00+00:00",
+    "release_before_nvd_days": 24.88,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-4430",
+    "release": "2016-06-14T05:13:41+00:00",
+    "nvd": "2016-07-04T22:59:00+00:00",
+    "release_before_nvd_days": 20.74,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-4433",
+    "release": "2016-06-14T05:13:41+00:00",
+    "nvd": "2016-07-04T22:59:00+00:00",
+    "release_before_nvd_days": 20.74,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-4434",
+    "release": "2016-05-09T17:18:32+00:00",
+    "nvd": "2017-09-30T01:29:00.413000+00:00",
+    "release_before_nvd_days": 508.34,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-4436",
+    "release": "2016-06-14T05:15:05+00:00",
+    "nvd": "2016-10-03T15:59:00+00:00",
+    "release_before_nvd_days": 111.45,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-4437",
+    "release": "2016-05-19T04:10:54+00:00",
+    "nvd": "2016-06-07T14:06:00+00:00",
+    "release_before_nvd_days": 19.41,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-4970",
+    "release": "2016-06-07T16:59:42+00:00",
+    "nvd": "2017-04-13T14:59:00+00:00",
+    "release_before_nvd_days": 309.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-5001",
+    "release": "2016-01-14T21:34:28+00:00",
+    "nvd": "2017-08-30T19:29:00+00:00",
+    "release_before_nvd_days": 593.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-5018",
+    "release": "2016-08-31T15:09:23+00:00",
+    "nvd": "2017-08-10T16:29:00+00:00",
+    "release_before_nvd_days": 344.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-5388",
+    "release": "2016-08-31T20:16:22+00:00",
+    "nvd": "2016-07-19T02:00:00+00:00",
+    "release_before_nvd_days": -43.76,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-5393",
+    "release": "2016-08-18T01:03:17+00:00",
+    "nvd": "2016-11-29T06:59:00+00:00",
+    "release_before_nvd_days": 103.25,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6345",
+    "release": "2016-09-30T20:10:29+00:00",
+    "nvd": "2016-09-07T18:59:00+00:00",
+    "release_before_nvd_days": -23.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6346",
+    "release": "2017-01-20T22:54:03+00:00",
+    "nvd": "2016-09-07T18:59:00+00:00",
+    "release_before_nvd_days": -135.16,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6795",
+    "release": "2016-10-05T06:58:56+00:00",
+    "nvd": "2017-09-20T17:29:00+00:00",
+    "release_before_nvd_days": 350.44,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6797",
+    "release": "2016-08-31T15:13:14+00:00",
+    "nvd": "2017-08-10T22:29:00+00:00",
+    "release_before_nvd_days": 344.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6798",
+    "release": "2016-08-12T08:17:11+00:00",
+    "nvd": "2017-07-19T15:29:00+00:00",
+    "release_before_nvd_days": 341.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6801",
+    "release": "2016-09-01T16:13:24+00:00",
+    "nvd": "2016-09-21T14:25:00+00:00",
+    "release_before_nvd_days": 19.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6802",
+    "release": "2016-09-09T22:01:59+00:00",
+    "nvd": "2016-09-20T19:59:00+00:00",
+    "release_before_nvd_days": 10.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6806",
+    "release": "2016-10-19T19:15:58+00:00",
+    "nvd": "2017-10-03T01:29:00+00:00",
+    "release_before_nvd_days": 348.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6812",
+    "release": "2016-12-09T18:40:28+00:00",
+    "nvd": "2017-08-10T16:29:00+00:00",
+    "release_before_nvd_days": 243.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-6816",
+    "release": "2016-11-03T21:37:04+00:00",
+    "nvd": "2017-03-20T18:59:00+00:00",
+    "release_before_nvd_days": 136.89,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-7051",
+    "release": "2016-09-27T03:14:05+00:00",
+    "nvd": "2017-04-14T18:59:00.813000+00:00",
+    "release_before_nvd_days": 199.66,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-8738",
+    "release": "2017-08-23T11:12:49+00:00",
+    "nvd": "2017-09-20T17:29:00+00:00",
+    "release_before_nvd_days": 28.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-8739",
+    "release": "2016-12-09T18:40:28+00:00",
+    "nvd": "2017-08-10T18:29:00+00:00",
+    "release_before_nvd_days": 243.99,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-8745",
+    "release": "2016-12-05T20:31:30+00:00",
+    "nvd": "2017-08-10T22:29:00+00:00",
+    "release_before_nvd_days": 248.08,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-8746",
+    "release": "2017-01-31T04:15:00+00:00",
+    "nvd": "2017-06-14T17:29:00.187000+00:00",
+    "release_before_nvd_days": 134.55,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-8749",
+    "release": "2016-12-16T17:13:05+00:00",
+    "nvd": "2017-03-28T18:59:00.143000+00:00",
+    "release_before_nvd_days": 102.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-8751",
+    "release": "2017-01-31T04:14:36+00:00",
+    "nvd": "2017-06-14T17:29:00.217000+00:00",
+    "release_before_nvd_days": 134.55,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-9177",
+    "release": "2016-11-06T16:43:43+00:00",
+    "nvd": "2016-11-04T10:59:00.177000+00:00",
+    "release_before_nvd_days": -2.24,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2016-9879",
+    "release": "2016-12-21T17:17:03+00:00",
+    "nvd": "2017-01-06T22:59:00+00:00",
+    "release_before_nvd_days": 16.24,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-1000208",
+    "release": "2017-03-01T19:52:36+00:00",
+    "nvd": "2017-11-17T02:29:01.050000+00:00",
+    "release_before_nvd_days": 260.28,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-1000209",
+    "release": "2017-04-23T07:03:40+00:00",
+    "nvd": "2017-11-17T02:29:00+00:00",
+    "release_before_nvd_days": 207.81,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-1000486",
+    "release": "2016-06-07T06:07:31+00:00",
+    "nvd": "2018-01-03T20:29:00+00:00",
+    "release_before_nvd_days": 575.6,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-1000487",
+    "release": "2013-12-21T18:08:41+00:00",
+    "nvd": "2018-01-03T20:29:00+00:00",
+    "release_before_nvd_days": 1474.1,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-11467",
+    "release": "2017-07-10T14:42:32+00:00",
+    "nvd": "2017-07-20T00:29:00.433000+00:00",
+    "release_before_nvd_days": 9.41,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12160",
+    "release": "2017-10-26T16:00:37+00:00",
+    "nvd": "2017-10-26T17:29:00+00:00",
+    "release_before_nvd_days": 0.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12165",
+    "release": "2018-02-01T11:58:22+00:00",
+    "nvd": "2018-07-27T15:29:00+00:00",
+    "release_before_nvd_days": 176.15,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12196",
+    "release": "2018-04-12T05:27:57+00:00",
+    "nvd": "2018-04-18T01:29:00+00:00",
+    "release_before_nvd_days": 5.83,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12197",
+    "release": "2018-05-29T18:22:15+00:00",
+    "nvd": "2018-01-18T21:29:00+00:00",
+    "release_before_nvd_days": -130.87,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12611",
+    "release": "2017-09-05T19:12:56+00:00",
+    "nvd": "2017-09-20T17:29:00.400000+00:00",
+    "release_before_nvd_days": 14.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12616",
+    "release": "2017-08-11T10:34:24+00:00",
+    "nvd": "2017-09-19T13:29:00+00:00",
+    "release_before_nvd_days": 39.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12617",
+    "release": "2017-09-27T18:19:18+00:00",
+    "nvd": "2017-10-04T01:29:00+00:00",
+    "release_before_nvd_days": 6.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12620",
+    "release": "2017-09-11T07:08:48+00:00",
+    "nvd": "2017-10-03T01:29:00+00:00",
+    "release_before_nvd_days": 21.76,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12622",
+    "release": "2017-10-26T17:01:35+00:00",
+    "nvd": "2018-01-10T03:29:00+00:00",
+    "release_before_nvd_days": 75.44,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12623",
+    "release": "2017-09-28T18:22:48+00:00",
+    "nvd": "2017-10-10T18:29:00+00:00",
+    "release_before_nvd_days": 12.0,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12624",
+    "release": "2017-11-02T18:08:29+00:00",
+    "nvd": "2017-11-14T16:29:00+00:00",
+    "release_before_nvd_days": 11.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12625",
+    "release": "2017-10-20T02:34:50+00:00",
+    "nvd": "2017-11-01T13:29:00.583000+00:00",
+    "release_before_nvd_days": 12.45,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-12626",
+    "release": "2017-09-08T21:23:59+00:00",
+    "nvd": "2018-01-29T17:29:00+00:00",
+    "release_before_nvd_days": 142.84,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-14063",
+    "release": "2017-08-28T10:08:04+00:00",
+    "nvd": "2017-08-31T16:29:00.303000+00:00",
+    "release_before_nvd_days": 3.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-14735",
+    "release": "2017-09-28T16:48:02+00:00",
+    "nvd": "2017-09-25T21:29:00+00:00",
+    "release_before_nvd_days": -2.8,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15691",
+    "release": "2017-10-30T20:35:08+00:00",
+    "nvd": "2018-04-26T17:29:00+00:00",
+    "release_before_nvd_days": 177.87,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15693",
+    "release": "2018-01-29T20:36:47+00:00",
+    "nvd": "2018-02-27T15:29:00+00:00",
+    "release_before_nvd_days": 28.79,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15694",
+    "release": "2019-04-19T18:53:52+00:00",
+    "nvd": "2019-06-21T16:15:00+00:00",
+    "release_before_nvd_days": 62.89,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15695",
+    "release": "2018-03-30T18:25:53+00:00",
+    "nvd": "2018-06-13T17:29:00+00:00",
+    "release_before_nvd_days": 74.96,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15696",
+    "release": "2018-01-29T20:36:47+00:00",
+    "nvd": "2018-02-26T02:29:00+00:00",
+    "release_before_nvd_days": 27.24,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15700",
+    "release": "2017-12-15T07:10:04+00:00",
+    "nvd": "2017-12-18T20:29:00+00:00",
+    "release_before_nvd_days": 3.55,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15703",
+    "release": "2018-01-09T07:25:10+00:00",
+    "nvd": "2018-01-25T21:29:00.207000+00:00",
+    "release_before_nvd_days": 16.59,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15709",
+    "release": "2018-01-29T13:48:27+00:00",
+    "nvd": "2018-02-13T20:29:00+00:00",
+    "release_before_nvd_days": 15.28,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15712",
+    "release": "2018-04-06T14:18:53+00:00",
+    "nvd": "2018-02-19T14:29:00+00:00",
+    "release_before_nvd_days": -45.99,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15713",
+    "release": "2017-12-05T09:20:16+00:00",
+    "nvd": "2018-01-19T17:29:00.210000+00:00",
+    "release_before_nvd_days": 45.34,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15717",
+    "release": "2017-12-28T13:05:34+00:00",
+    "nvd": "2018-01-10T14:29:00+00:00",
+    "release_before_nvd_days": 13.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-15718",
+    "release": "2017-12-16T01:37:09+00:00",
+    "nvd": "2018-01-24T14:29:00.327000+00:00",
+    "release_before_nvd_days": 39.54,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-17485",
+    "release": "2017-12-20T03:26:38+00:00",
+    "nvd": "2018-01-10T18:29:00+00:00",
+    "release_before_nvd_days": 21.63,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-18349",
+    "release": "2017-04-03T07:50:52+00:00",
+    "nvd": "2018-10-23T20:29:00.263000+00:00",
+    "release_before_nvd_days": 568.53,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-2594",
+    "release": "2017-02-27T07:55:29+00:00",
+    "nvd": "2018-05-08T17:29:00+00:00",
+    "release_before_nvd_days": 435.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-3159",
+    "release": "2017-01-18T01:27:26+00:00",
+    "nvd": "2017-03-07T15:59:00.517000+00:00",
+    "release_before_nvd_days": 48.61,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-3164",
+    "release": "2019-02-08T10:24:18+00:00",
+    "nvd": "2019-03-08T21:29:00.250000+00:00",
+    "release_before_nvd_days": 28.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-3166",
+    "release": "2016-08-18T00:58:55+00:00",
+    "nvd": "2017-11-13T14:29:00.870000+00:00",
+    "release_before_nvd_days": 452.56,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-3523",
+    "release": "2017-02-14T20:27:59+00:00",
+    "nvd": "2017-04-24T19:59:00+00:00",
+    "release_before_nvd_days": 68.98,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-3586",
+    "release": "2017-04-17T18:23:36+00:00",
+    "nvd": "2017-04-24T19:59:00+00:00",
+    "release_before_nvd_days": 7.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-3589",
+    "release": "2017-04-17T18:23:36+00:00",
+    "nvd": "2017-04-24T19:59:00+00:00",
+    "release_before_nvd_days": 7.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-4995",
+    "release": "2017-06-08T04:56:52+00:00",
+    "nvd": "2017-11-27T10:29:00+00:00",
+    "release_before_nvd_days": 172.23,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5637",
+    "release": "2017-03-23T12:08:36+00:00",
+    "nvd": "2017-10-10T01:30:00+00:00",
+    "release_before_nvd_days": 200.56,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5638",
+    "release": "2017-03-06T10:30:08+00:00",
+    "nvd": "2017-03-11T02:59:00+00:00",
+    "release_before_nvd_days": 4.69,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5641",
+    "release": "2017-03-27T20:48:07+00:00",
+    "nvd": "2017-12-28T15:29:00+00:00",
+    "release_before_nvd_days": 275.78,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5643",
+    "release": "2017-01-22T16:43:02+00:00",
+    "nvd": "2017-03-16T15:59:00.947000+00:00",
+    "release_before_nvd_days": 52.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5644",
+    "release": "2016-09-17T16:47:46+00:00",
+    "nvd": "2017-03-24T14:59:00+00:00",
+    "release_before_nvd_days": 187.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5645",
+    "release": "2017-04-02T20:23:30+00:00",
+    "nvd": "2017-04-17T21:59:00+00:00",
+    "release_before_nvd_days": 15.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5647",
+    "release": "2017-03-27T12:42:57+00:00",
+    "nvd": "2017-04-17T16:59:00+00:00",
+    "release_before_nvd_days": 21.18,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5648",
+    "release": "2017-03-08T15:42:16+00:00",
+    "nvd": "2017-04-17T16:59:00+00:00",
+    "release_before_nvd_days": 40.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5650",
+    "release": "2017-03-27T12:42:57+00:00",
+    "nvd": "2017-04-17T16:59:00+00:00",
+    "release_before_nvd_days": 21.18,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5651",
+    "release": "2017-03-27T12:41:01+00:00",
+    "nvd": "2017-04-17T16:59:00+00:00",
+    "release_before_nvd_days": 21.18,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5656",
+    "release": "2017-04-05T19:53:04+00:00",
+    "nvd": "2017-04-18T16:59:00+00:00",
+    "release_before_nvd_days": 12.88,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-5664",
+    "release": "2017-05-04T22:55:01+00:00",
+    "nvd": "2017-06-06T14:29:00+00:00",
+    "release_before_nvd_days": 32.65,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7525",
+    "release": "2017-04-18T05:12:27+00:00",
+    "nvd": "2018-02-06T15:29:00+00:00",
+    "release_before_nvd_days": 294.43,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7536",
+    "release": "2017-03-15T14:56:33+00:00",
+    "nvd": "2018-01-10T15:29:00+00:00",
+    "release_before_nvd_days": 301.02,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7556",
+    "release": "2017-09-05T04:42:55+00:00",
+    "nvd": "2017-08-17T19:29:00+00:00",
+    "release_before_nvd_days": -18.38,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7559",
+    "release": "2017-06-26T04:29:13+00:00",
+    "nvd": "2018-01-10T15:29:00+00:00",
+    "release_before_nvd_days": 198.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7561",
+    "release": "2018-02-06T17:44:13+00:00",
+    "nvd": "2017-09-13T17:29:00+00:00",
+    "release_before_nvd_days": -146.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7656",
+    "release": "2018-06-05T17:17:05+00:00",
+    "nvd": "2018-06-26T15:29:00+00:00",
+    "release_before_nvd_days": 20.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7657",
+    "release": "2018-06-05T17:17:05+00:00",
+    "nvd": "2018-06-26T16:29:00+00:00",
+    "release_before_nvd_days": 20.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7658",
+    "release": "2018-06-05T17:17:05+00:00",
+    "nvd": "2018-06-26T17:29:00+00:00",
+    "release_before_nvd_days": 21.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7660",
+    "release": "2017-06-05T17:43:50+00:00",
+    "nvd": "2017-07-07T19:29:00+00:00",
+    "release_before_nvd_days": 32.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7672",
+    "release": "2017-07-06T07:45:50+00:00",
+    "nvd": "2017-07-13T15:29:00.363000+00:00",
+    "release_before_nvd_days": 7.32,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7674",
+    "release": "2017-06-21T09:56:32+00:00",
+    "nvd": "2017-08-11T02:29:00+00:00",
+    "release_before_nvd_days": 50.69,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7675",
+    "release": "2017-06-21T09:56:32+00:00",
+    "nvd": "2017-08-11T02:29:00+00:00",
+    "release_before_nvd_days": 50.69,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-7957",
+    "release": "2017-05-23T14:29:55+00:00",
+    "nvd": "2017-04-29T19:59:00+00:00",
+    "release_before_nvd_days": -23.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-9096",
+    "release": "2017-08-18T14:59:36+00:00",
+    "nvd": "2017-11-08T16:29:00+00:00",
+    "release_before_nvd_days": 82.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-9735",
+    "release": "2017-05-31T22:31:58+00:00",
+    "nvd": "2017-06-16T21:29:00+00:00",
+    "release_before_nvd_days": 15.96,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-9794",
+    "release": "2017-09-16T14:31:22+00:00",
+    "nvd": "2017-09-30T01:29:00+00:00",
+    "release_before_nvd_days": 13.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-9795",
+    "release": "2017-10-26T17:01:35+00:00",
+    "nvd": "2018-01-10T03:29:00+00:00",
+    "release_before_nvd_days": 75.44,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-9796",
+    "release": "2017-10-26T17:01:35+00:00",
+    "nvd": "2018-01-10T03:29:00+00:00",
+    "release_before_nvd_days": 75.44,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-9797",
+    "release": "2017-09-16T14:31:22+00:00",
+    "nvd": "2017-10-03T01:29:00+00:00",
+    "release_before_nvd_days": 16.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-9799",
+    "release": "2017-07-24T17:23:25+00:00",
+    "nvd": "2017-08-09T21:29:01.633000+00:00",
+    "release_before_nvd_days": 16.17,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2017-9803",
+    "release": "2017-09-05T14:37:11+00:00",
+    "nvd": "2017-09-18T21:29:00+00:00",
+    "release_before_nvd_days": 13.29,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000129",
+    "release": "2018-02-08T09:41:41+00:00",
+    "nvd": "2018-03-14T13:29:00+00:00",
+    "release_before_nvd_days": 34.16,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000130",
+    "release": "2018-02-08T09:41:41+00:00",
+    "nvd": "2018-03-14T13:29:00+00:00",
+    "release_before_nvd_days": 34.16,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000134",
+    "release": "2018-03-19T07:28:02+00:00",
+    "nvd": "2018-03-16T14:29:00+00:00",
+    "release_before_nvd_days": -2.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000180",
+    "release": "2018-07-06T00:19:43+00:00",
+    "nvd": "2018-06-05T13:29:00+00:00",
+    "release_before_nvd_days": -30.45,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000613",
+    "release": "2018-07-06T00:19:43+00:00",
+    "nvd": "2018-07-09T20:29:00+00:00",
+    "release_before_nvd_days": 3.84,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000632",
+    "release": "2018-07-01T15:30:06+00:00",
+    "nvd": "2018-08-20T19:31:00+00:00",
+    "release_before_nvd_days": 50.17,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000644",
+    "release": "2018-10-04T09:42:58+00:00",
+    "nvd": "2018-08-20T19:31:39.777000+00:00",
+    "release_before_nvd_days": -44.59,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000820",
+    "release": "2018-11-16T17:30:47+00:00",
+    "nvd": "2018-12-20T15:29:00+00:00",
+    "release_before_nvd_days": 33.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000822",
+    "release": "2018-10-08T20:55:58+00:00",
+    "nvd": "2018-12-20T15:29:00.860000+00:00",
+    "release_before_nvd_days": 72.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000850",
+    "release": "2018-11-18T21:27:23+00:00",
+    "nvd": "2018-12-20T15:29:02.423000+00:00",
+    "release_before_nvd_days": 31.75,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1000854",
+    "release": "2018-10-18T16:05:51+00:00",
+    "nvd": "2018-12-20T17:29:00.267000+00:00",
+    "release_before_nvd_days": 63.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1002200",
+    "release": "2018-05-06T12:14:25+00:00",
+    "nvd": "2018-07-25T17:29:00+00:00",
+    "release_before_nvd_days": 80.22,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1002201",
+    "release": "2018-05-02T11:47:18+00:00",
+    "nvd": "2018-07-25T17:29:00+00:00",
+    "release_before_nvd_days": 84.24,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-10237",
+    "release": "2018-04-26T02:34:26+00:00",
+    "nvd": "2018-04-26T21:29:00+00:00",
+    "release_before_nvd_days": 0.79,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-10936",
+    "release": "2018-08-27T15:43:20+00:00",
+    "nvd": "2018-08-30T13:29:00.377000+00:00",
+    "release_before_nvd_days": 2.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1114",
+    "release": "2018-05-02T22:27:58+00:00",
+    "nvd": "2018-09-11T15:29:00+00:00",
+    "release_before_nvd_days": 131.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1131",
+    "release": "2018-07-13T20:50:17+00:00",
+    "nvd": "2018-05-15T13:29:00+00:00",
+    "release_before_nvd_days": -59.31,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11758",
+    "release": "2018-07-11T09:50:46+00:00",
+    "nvd": "2018-08-22T20:29:00+00:00",
+    "release_before_nvd_days": 42.44,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11761",
+    "release": "2018-10-04T21:26:09+00:00",
+    "nvd": "2018-09-19T14:29:00.287000+00:00",
+    "release_before_nvd_days": -15.29,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11762",
+    "release": "2018-09-14T20:40:32+00:00",
+    "nvd": "2018-09-19T14:29:00.397000+00:00",
+    "release_before_nvd_days": 4.74,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11764",
+    "release": "2018-03-16T22:43:36+00:00",
+    "nvd": "2020-10-21T19:15:00+00:00",
+    "release_before_nvd_days": 949.86,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11765",
+    "release": "2018-03-16T22:43:36+00:00",
+    "nvd": "2020-09-30T18:15:00+00:00",
+    "release_before_nvd_days": 928.81,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11768",
+    "release": "2018-08-02T16:54:44+00:00",
+    "nvd": "2019-10-04T14:15:10.903000+00:00",
+    "release_before_nvd_days": 427.89,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11771",
+    "release": "2018-08-13T07:24:52+00:00",
+    "nvd": "2018-08-16T15:29:00+00:00",
+    "release_before_nvd_days": 3.34,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11775",
+    "release": "2018-09-04T11:47:00+00:00",
+    "nvd": "2018-09-10T20:29:00+00:00",
+    "release_before_nvd_days": 6.36,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11776",
+    "release": "2018-07-24T11:50:28+00:00",
+    "nvd": "2018-08-22T13:29:00+00:00",
+    "release_before_nvd_days": 29.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11777",
+    "release": "2018-10-24T23:44:45+00:00",
+    "nvd": "2018-11-08T14:29:00.197000+00:00",
+    "release_before_nvd_days": 14.61,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11797",
+    "release": "2018-10-01T18:17:15+00:00",
+    "nvd": "2018-10-05T20:29:00+00:00",
+    "release_before_nvd_days": 4.09,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11799",
+    "release": "2018-12-19T15:08:28+00:00",
+    "nvd": "2018-12-19T20:29:00.230000+00:00",
+    "release_before_nvd_days": 0.22,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-11802",
+    "release": "2019-02-08T10:24:18+00:00",
+    "nvd": "2020-04-01T22:15:00+00:00",
+    "release_before_nvd_days": 418.49,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-12036",
+    "release": "2018-05-21T10:34:03+00:00",
+    "nvd": "2018-06-07T18:29:00+00:00",
+    "release_before_nvd_days": 17.33,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-12418",
+    "release": "2018-06-02T02:35:52+00:00",
+    "nvd": "2018-06-14T16:29:00.287000+00:00",
+    "release_before_nvd_days": 12.58,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-12536",
+    "release": "2018-06-05T17:17:05+00:00",
+    "nvd": "2018-06-27T17:29:00+00:00",
+    "release_before_nvd_days": 22.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-12537",
+    "release": "2018-06-04T15:05:44+00:00",
+    "nvd": "2018-08-14T19:29:00.247000+00:00",
+    "release_before_nvd_days": 71.18,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-12538",
+    "release": "2018-06-05T18:27:29+00:00",
+    "nvd": "2018-06-22T19:29:00.220000+00:00",
+    "release_before_nvd_days": 17.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-12540",
+    "release": "2018-07-11T07:26:01+00:00",
+    "nvd": "2018-07-12T14:29:00.273000+00:00",
+    "release_before_nvd_days": 1.29,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-12541",
+    "release": "2018-10-01T06:27:20+00:00",
+    "nvd": "2018-10-10T20:29:00+00:00",
+    "release_before_nvd_days": 9.58,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-12542",
+    "release": "2018-10-01T06:31:18+00:00",
+    "nvd": "2018-10-10T20:29:00.553000+00:00",
+    "release_before_nvd_days": 9.58,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1270",
+    "release": "2018-04-03T20:36:48+00:00",
+    "nvd": "2018-04-06T13:29:00+00:00",
+    "release_before_nvd_days": 2.7,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1275",
+    "release": "2018-04-03T20:36:48+00:00",
+    "nvd": "2018-04-11T13:29:00+00:00",
+    "release_before_nvd_days": 7.7,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1282",
+    "release": "2018-03-29T00:17:29+00:00",
+    "nvd": "2018-04-05T13:29:00.997000+00:00",
+    "release_before_nvd_days": 7.55,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1284",
+    "release": "2018-03-29T00:14:12+00:00",
+    "nvd": "2018-04-05T13:29:01.057000+00:00",
+    "release_before_nvd_days": 7.55,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1287",
+    "release": "2018-02-07T07:16:11+00:00",
+    "nvd": "2018-02-14T14:29:00+00:00",
+    "release_before_nvd_days": 7.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1294",
+    "release": "2017-07-29T14:03:20+00:00",
+    "nvd": "2018-03-20T17:29:00+00:00",
+    "release_before_nvd_days": 234.14,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1296",
+    "release": "2018-04-17T23:11:22+00:00",
+    "nvd": "2019-02-07T22:29:00.240000+00:00",
+    "release_before_nvd_days": 295.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1307",
+    "release": "2017-11-18T15:59:59+00:00",
+    "nvd": "2018-02-09T19:29:00.227000+00:00",
+    "release_before_nvd_days": 83.15,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1313",
+    "release": "2018-05-03T18:58:40+00:00",
+    "nvd": "2018-05-07T13:29:00+00:00",
+    "release_before_nvd_days": 3.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1314",
+    "release": "2018-10-24T23:46:00+00:00",
+    "nvd": "2018-11-08T14:29:00.273000+00:00",
+    "release_before_nvd_days": 14.61,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1317",
+    "release": "2018-06-24T01:33:32+00:00",
+    "nvd": "2019-04-23T15:29:00+00:00",
+    "release_before_nvd_days": 303.58,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1320",
+    "release": "2019-01-22T13:51:44+00:00",
+    "nvd": "2019-01-07T17:29:00+00:00",
+    "release_before_nvd_days": -14.85,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1324",
+    "release": "2018-02-02T17:45:10+00:00",
+    "nvd": "2018-03-16T13:29:00+00:00",
+    "release_before_nvd_days": 41.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1331",
+    "release": "2018-05-17T19:10:44+00:00",
+    "nvd": "2018-07-10T17:29:00.213000+00:00",
+    "release_before_nvd_days": 53.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1332",
+    "release": "2018-05-17T19:10:44+00:00",
+    "nvd": "2018-06-05T19:29:00.217000+00:00",
+    "release_before_nvd_days": 19.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1335",
+    "release": "2018-04-20T20:06:20+00:00",
+    "nvd": "2018-04-25T21:29:00.297000+00:00",
+    "release_before_nvd_days": 5.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-1339",
+    "release": "2018-04-20T20:11:13+00:00",
+    "nvd": "2018-04-25T21:29:00.420000+00:00",
+    "release_before_nvd_days": 5.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-15756",
+    "release": "2018-10-15T07:42:32+00:00",
+    "nvd": "2018-10-18T22:29:00+00:00",
+    "release_before_nvd_days": 3.62,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-15758",
+    "release": "2018-10-15T17:18:17+00:00",
+    "nvd": "2018-10-18T22:29:00.537000+00:00",
+    "release_before_nvd_days": 3.22,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-17187",
+    "release": "2018-11-06T17:33:36+00:00",
+    "nvd": "2018-11-13T15:29:00.313000+00:00",
+    "release_before_nvd_days": 6.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-17197",
+    "release": "2018-12-18T01:14:55+00:00",
+    "nvd": "2018-12-24T14:29:00.757000+00:00",
+    "release_before_nvd_days": 6.55,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-17297",
+    "release": "2018-09-14T00:32:37+00:00",
+    "nvd": "2018-09-21T07:29:00.787000+00:00",
+    "release_before_nvd_days": 7.29,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-18240",
+    "release": "2018-12-11T20:15:37+00:00",
+    "nvd": "2018-10-11T07:29:00+00:00",
+    "release_before_nvd_days": -61.53,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-18628",
+    "release": "2018-12-11T20:15:37+00:00",
+    "nvd": "2018-10-23T20:29:00.797000+00:00",
+    "release_before_nvd_days": -48.99,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-20059",
+    "release": "2018-12-11T20:15:37+00:00",
+    "nvd": "2018-12-11T10:29:00.200000+00:00",
+    "release_before_nvd_days": -0.41,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-20433",
+    "release": "2019-01-27T08:21:46+00:00",
+    "nvd": "2018-12-24T13:29:00.210000+00:00",
+    "release_before_nvd_days": -33.79,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-21234",
+    "release": "2018-08-18T14:53:29+00:00",
+    "nvd": "2020-05-21T23:15:00+00:00",
+    "release_before_nvd_days": 642.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-25007",
+    "release": "2018-11-22T08:29:36+00:00",
+    "nvd": "2021-04-23T16:15:00+00:00",
+    "release_before_nvd_days": 883.32,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-3831",
+    "release": "2018-09-13T23:51:46+00:00",
+    "nvd": "2018-09-19T19:29:00+00:00",
+    "release_before_nvd_days": 5.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-7489",
+    "release": "2018-02-11T03:39:53+00:00",
+    "nvd": "2018-02-26T15:29:00+00:00",
+    "release_before_nvd_days": 15.49,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8008",
+    "release": "2018-05-17T19:10:44+00:00",
+    "nvd": "2018-06-05T19:29:00.277000+00:00",
+    "release_before_nvd_days": 19.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8009",
+    "release": "2018-07-08T14:42:55+00:00",
+    "nvd": "2018-11-13T21:29:00.417000+00:00",
+    "release_before_nvd_days": 128.28,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8010",
+    "release": "2018-05-14T09:03:07+00:00",
+    "nvd": "2018-05-21T19:29:00.203000+00:00",
+    "release_before_nvd_days": 7.43,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8012",
+    "release": "2017-03-23T12:08:36+00:00",
+    "nvd": "2018-05-21T19:29:00+00:00",
+    "release_before_nvd_days": 424.31,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8013",
+    "release": "2018-05-11T13:53:00+00:00",
+    "nvd": "2018-05-24T16:29:00+00:00",
+    "release_before_nvd_days": 13.11,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8015",
+    "release": "2018-05-14T21:49:21+00:00",
+    "nvd": "2018-05-18T17:29:00+00:00",
+    "release_before_nvd_days": 3.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8016",
+    "release": "2018-02-14T20:49:38+00:00",
+    "nvd": "2018-06-28T16:29:00+00:00",
+    "release_before_nvd_days": 133.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8017",
+    "release": "2018-09-14T20:40:32+00:00",
+    "nvd": "2018-09-19T14:29:02.380000+00:00",
+    "release_before_nvd_days": 4.74,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8026",
+    "release": "2018-06-22T07:52:58+00:00",
+    "nvd": "2018-07-05T14:29:00.347000+00:00",
+    "release_before_nvd_days": 13.28,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8027",
+    "release": "2018-04-29T06:16:42+00:00",
+    "nvd": "2018-07-31T13:29:00.857000+00:00",
+    "release_before_nvd_days": 93.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8030",
+    "release": "2018-12-24T11:29:43+00:00",
+    "nvd": "2018-06-20T01:29:03.977000+00:00",
+    "release_before_nvd_days": -187.42,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8036",
+    "release": "2018-06-25T17:55:19+00:00",
+    "nvd": "2018-07-03T20:29:00+00:00",
+    "release_before_nvd_days": 8.11,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8039",
+    "release": "2018-06-18T17:32:03+00:00",
+    "nvd": "2018-07-02T13:29:00+00:00",
+    "release_before_nvd_days": 13.83,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-8041",
+    "release": "2018-07-16T19:23:04+00:00",
+    "nvd": "2018-09-17T14:29:00.920000+00:00",
+    "release_before_nvd_days": 62.8,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2018-9159",
+    "release": "2018-03-07T14:15:29+00:00",
+    "nvd": "2018-03-31T21:29:00.373000+00:00",
+    "release_before_nvd_days": 24.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-0187",
+    "release": "2019-02-15T11:50:00+00:00",
+    "nvd": "2019-03-06T17:29:00.383000+00:00",
+    "release_before_nvd_days": 19.24,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-0194",
+    "release": "2019-01-12T13:59:49+00:00",
+    "nvd": "2019-04-30T22:29:00+00:00",
+    "release_before_nvd_days": 108.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-0199",
+    "release": "2019-02-04T16:44:06+00:00",
+    "nvd": "2019-04-10T15:29:00+00:00",
+    "release_before_nvd_days": 64.95,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-0201",
+    "release": "2019-03-06T18:49:49+00:00",
+    "nvd": "2019-05-23T14:29:00+00:00",
+    "release_before_nvd_days": 77.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-0207",
+    "release": "2019-09-03T01:50:09+00:00",
+    "nvd": "2019-09-16T17:15:00+00:00",
+    "release_before_nvd_days": 13.64,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-0212",
+    "release": "2019-03-18T17:31:59+00:00",
+    "nvd": "2019-03-28T22:29:00.370000+00:00",
+    "release_before_nvd_days": 10.21,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-0228",
+    "release": "2019-04-08T15:02:24+00:00",
+    "nvd": "2019-04-17T15:29:00+00:00",
+    "release_before_nvd_days": 9.02,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-0231",
+    "release": "2019-04-12T09:15:22+00:00",
+    "nvd": "2019-10-01T20:15:00+00:00",
+    "release_before_nvd_days": 172.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-0233",
+    "release": "2019-11-17T19:21:30+00:00",
+    "nvd": "2020-09-14T17:15:00+00:00",
+    "release_before_nvd_days": 301.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10071",
+    "release": "2019-09-03T01:50:09+00:00",
+    "nvd": "2019-09-16T18:15:00+00:00",
+    "release_before_nvd_days": 13.68,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10088",
+    "release": "2019-07-29T16:15:21+00:00",
+    "nvd": "2019-08-02T19:15:00+00:00",
+    "release_before_nvd_days": 4.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10093",
+    "release": "2019-07-29T16:19:08+00:00",
+    "nvd": "2019-08-02T19:15:00+00:00",
+    "release_before_nvd_days": 4.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10094",
+    "release": "2019-07-29T16:15:21+00:00",
+    "nvd": "2019-08-02T19:15:00+00:00",
+    "release_before_nvd_days": 4.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10095",
+    "release": "2021-08-18T02:50:31+00:00",
+    "nvd": "2021-09-02T17:15:00+00:00",
+    "release_before_nvd_days": 15.6,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10158",
+    "release": "2019-06-17T18:28:35+00:00",
+    "nvd": "2020-01-02T15:15:00+00:00",
+    "release_before_nvd_days": 198.87,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10173",
+    "release": "2018-10-22T20:28:46+00:00",
+    "nvd": "2019-07-23T13:15:00+00:00",
+    "release_before_nvd_days": 273.7,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10174",
+    "release": "2019-12-08T19:05:56+00:00",
+    "nvd": "2019-11-25T11:15:00+00:00",
+    "release_before_nvd_days": -13.33,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10219",
+    "release": "2019-07-19T13:48:26+00:00",
+    "nvd": "2019-11-08T15:15:00+00:00",
+    "release_before_nvd_days": 112.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10241",
+    "release": "2019-04-03T23:19:32+00:00",
+    "nvd": "2019-04-22T20:29:00+00:00",
+    "release_before_nvd_days": 18.88,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10247",
+    "release": "2019-04-18T16:26:48+00:00",
+    "nvd": "2019-04-22T20:29:00+00:00",
+    "release_before_nvd_days": 4.17,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10755",
+    "release": "2019-09-24T12:11:43+00:00",
+    "nvd": "2019-09-23T23:15:00+00:00",
+    "release_before_nvd_days": -0.54,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10770",
+    "release": "2020-01-25T16:00:43+00:00",
+    "nvd": "2020-01-28T01:15:10.753000+00:00",
+    "release_before_nvd_days": 2.39,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-10797",
+    "release": "2020-02-10T04:52:07+00:00",
+    "nvd": "2020-02-19T19:15:00+00:00",
+    "release_before_nvd_days": 9.6,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-11272",
+    "release": "2019-06-19T19:21:55+00:00",
+    "nvd": "2019-06-26T14:15:00+00:00",
+    "release_before_nvd_days": 6.79,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-11343",
+    "release": "2019-10-11T19:48:18+00:00",
+    "nvd": "2020-03-12T21:15:00+00:00",
+    "release_before_nvd_days": 153.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-11777",
+    "release": "2019-02-20T13:31:30+00:00",
+    "nvd": "2019-09-11T18:15:00+00:00",
+    "release_before_nvd_days": 203.2,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-11808",
+    "release": "2019-04-24T16:34:47+00:00",
+    "nvd": "2019-05-07T07:29:00+00:00",
+    "release_before_nvd_days": 12.62,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-12086",
+    "release": "2019-05-16T03:10:18+00:00",
+    "nvd": "2019-05-17T17:29:00+00:00",
+    "release_before_nvd_days": 1.6,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-12400",
+    "release": "2019-07-16T15:42:55+00:00",
+    "nvd": "2019-08-23T21:15:00+00:00",
+    "release_before_nvd_days": 38.23,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-12402",
+    "release": "2019-08-24T16:21:57+00:00",
+    "nvd": "2019-08-30T09:15:00+00:00",
+    "release_before_nvd_days": 5.7,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-12406",
+    "release": "2019-10-21T17:49:57+00:00",
+    "nvd": "2019-11-06T21:15:00+00:00",
+    "release_before_nvd_days": 16.14,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-12415",
+    "release": "2019-10-15T22:48:13+00:00",
+    "nvd": "2019-10-23T20:15:00+00:00",
+    "release_before_nvd_days": 7.89,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-12423",
+    "release": "2020-01-10T17:34:30+00:00",
+    "nvd": "2020-01-16T18:15:00+00:00",
+    "release_before_nvd_days": 6.03,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-13234",
+    "release": "2019-09-05T06:47:42+00:00",
+    "nvd": "2019-08-27T12:15:12.373000+00:00",
+    "release_before_nvd_days": -8.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-13235",
+    "release": "2019-09-05T06:47:42+00:00",
+    "nvd": "2019-08-27T12:15:12.453000+00:00",
+    "release_before_nvd_days": -8.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-13236",
+    "release": "2019-09-05T06:47:42+00:00",
+    "nvd": "2019-08-27T12:15:12.517000+00:00",
+    "release_before_nvd_days": -8.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-13237",
+    "release": "2019-09-05T06:47:42+00:00",
+    "nvd": "2019-08-27T12:15:00+00:00",
+    "release_before_nvd_days": -8.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-14832",
+    "release": "2019-10-21T08:15:58+00:00",
+    "nvd": "2019-10-15T19:15:00+00:00",
+    "release_before_nvd_days": -5.54,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-14837",
+    "release": "2019-11-15T16:08:18+00:00",
+    "nvd": "2020-01-07T17:15:00+00:00",
+    "release_before_nvd_days": 53.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-15477",
+    "release": "2019-08-27T00:34:09+00:00",
+    "nvd": "2019-08-23T13:15:00+00:00",
+    "release_before_nvd_days": -3.47,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-16771",
+    "release": "2019-12-06T09:08:29+00:00",
+    "nvd": "2019-12-06T19:15:10.787000+00:00",
+    "release_before_nvd_days": 0.42,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-16869",
+    "release": "2019-09-25T07:35:39+00:00",
+    "nvd": "2019-09-26T16:15:00+00:00",
+    "release_before_nvd_days": 1.36,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-16942",
+    "release": "2019-10-16T04:14:45+00:00",
+    "nvd": "2019-10-01T17:15:00+00:00",
+    "release_before_nvd_days": -14.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-16943",
+    "release": "2019-10-16T04:14:45+00:00",
+    "nvd": "2019-10-01T17:15:00+00:00",
+    "release_before_nvd_days": -14.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17091",
+    "release": "2019-07-10T07:48:08+00:00",
+    "nvd": "2019-10-02T14:15:00+00:00",
+    "release_before_nvd_days": 84.27,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17359",
+    "release": "2019-10-12T01:17:45+00:00",
+    "nvd": "2019-10-08T14:15:00+00:00",
+    "release_before_nvd_days": -3.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17513",
+    "release": "2019-10-09T03:05:38+00:00",
+    "nvd": "2019-10-18T03:15:09.897000+00:00",
+    "release_before_nvd_days": 9.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17554",
+    "release": "2019-12-01T13:24:38+00:00",
+    "nvd": "2019-12-04T17:16:43.867000+00:00",
+    "release_before_nvd_days": 3.16,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17558",
+    "release": "2019-12-28T17:12:15+00:00",
+    "nvd": "2019-12-30T17:15:00+00:00",
+    "release_before_nvd_days": 2.0,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17566",
+    "release": "2020-05-05T13:34:14+00:00",
+    "nvd": "2020-11-12T18:15:00+00:00",
+    "release_before_nvd_days": 191.19,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17569",
+    "release": "2020-02-05T21:10:26+00:00",
+    "nvd": "2020-02-24T22:15:00+00:00",
+    "release_before_nvd_days": 19.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17572",
+    "release": "2020-01-20T14:19:19+00:00",
+    "nvd": "2020-05-14T17:15:11.977000+00:00",
+    "release_before_nvd_days": 115.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17573",
+    "release": "2020-01-10T17:34:30+00:00",
+    "nvd": "2020-01-16T18:15:00+00:00",
+    "release_before_nvd_days": 6.03,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17632",
+    "release": "2019-11-20T21:39:36+00:00",
+    "nvd": "2019-11-25T22:15:00+00:00",
+    "release_before_nvd_days": 5.02,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-17638",
+    "release": "2020-06-11T12:36:36+00:00",
+    "nvd": "2020-07-09T18:15:00+00:00",
+    "release_before_nvd_days": 28.23,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-25027",
+    "release": "2019-03-29T12:19:13+00:00",
+    "nvd": "2021-04-23T16:15:00+00:00",
+    "release_before_nvd_days": 756.16,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-3774",
+    "release": "2019-01-11T07:09:01+00:00",
+    "nvd": "2019-01-18T22:29:01.050000+00:00",
+    "release_before_nvd_days": 7.64,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-3778",
+    "release": "2019-02-19T20:37:11+00:00",
+    "nvd": "2019-03-07T18:29:00+00:00",
+    "release_before_nvd_days": 15.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-5427",
+    "release": "2019-03-24T06:01:47+00:00",
+    "nvd": "2019-04-22T21:29:00+00:00",
+    "release_before_nvd_days": 29.64,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-7614",
+    "release": "2019-07-24T17:00:19+00:00",
+    "nvd": "2019-07-30T22:15:00+00:00",
+    "release_before_nvd_days": 6.22,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-7722",
+    "release": "2017-12-15T15:11:11+00:00",
+    "nvd": "2019-02-11T14:29:00+00:00",
+    "release_before_nvd_days": 422.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-9658",
+    "release": "2019-02-25T04:36:10+00:00",
+    "nvd": "2019-03-11T05:29:00.617000+00:00",
+    "release_before_nvd_days": 14.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2019-9827",
+    "release": "2019-02-06T07:26:47+00:00",
+    "nvd": "2019-07-03T21:15:00+00:00",
+    "release_before_nvd_days": 147.58,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-10683",
+    "release": "2020-04-11T17:52:18+00:00",
+    "nvd": "2020-05-01T19:15:00+00:00",
+    "release_before_nvd_days": 20.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-10686",
+    "release": "2020-03-24T06:04:02+00:00",
+    "nvd": "2020-05-04T21:15:00+00:00",
+    "release_before_nvd_days": 41.63,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-10688",
+    "release": "2020-03-24T23:23:23+00:00",
+    "nvd": "2021-05-27T19:15:00+00:00",
+    "release_before_nvd_days": 428.83,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-10719",
+    "release": "2020-05-15T06:44:55+00:00",
+    "nvd": "2020-05-26T16:15:00+00:00",
+    "release_before_nvd_days": 11.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-10727",
+    "release": "2020-05-16T22:59:22+00:00",
+    "nvd": "2020-06-26T16:15:00+00:00",
+    "release_before_nvd_days": 40.72,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-10740",
+    "release": "2020-06-07T20:25:47+00:00",
+    "nvd": "2020-06-22T18:15:00+00:00",
+    "release_before_nvd_days": 14.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-11002",
+    "release": "2020-03-26T21:14:06+00:00",
+    "nvd": "2020-04-10T19:15:13.007000+00:00",
+    "release_before_nvd_days": 14.92,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-11050",
+    "release": "2020-05-05T17:59:11+00:00",
+    "nvd": "2020-05-07T21:15:00+00:00",
+    "release_before_nvd_days": 2.14,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-11969",
+    "release": "2020-05-19T11:46:24+00:00",
+    "nvd": "2020-06-15T20:15:00+00:00",
+    "release_before_nvd_days": 27.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-11971",
+    "release": "2020-04-01T20:20:38+00:00",
+    "nvd": "2020-05-14T17:15:00+00:00",
+    "release_before_nvd_days": 42.87,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-11987",
+    "release": "2021-01-12T13:39:04+00:00",
+    "nvd": "2021-02-24T18:15:00+00:00",
+    "release_before_nvd_days": 43.19,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-11988",
+    "release": "2021-01-12T13:52:21+00:00",
+    "nvd": "2021-02-24T18:15:00+00:00",
+    "release_before_nvd_days": 43.18,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-11989",
+    "release": "2020-04-26T19:27:20+00:00",
+    "nvd": "2020-06-22T19:15:00+00:00",
+    "release_before_nvd_days": 56.99,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-11995",
+    "release": "2020-07-27T08:59:36+00:00",
+    "nvd": "2021-01-11T10:15:00+00:00",
+    "release_before_nvd_days": 168.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-11996",
+    "release": "2020-05-05T19:02:43+00:00",
+    "nvd": "2020-06-26T17:15:00+00:00",
+    "release_before_nvd_days": 51.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-11998",
+    "release": "2020-05-25T06:06:21+00:00",
+    "nvd": "2020-09-10T19:15:00+00:00",
+    "release_before_nvd_days": 108.55,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-12480",
+    "release": "2020-05-20T17:29:23+00:00",
+    "nvd": "2020-08-17T21:15:11.523000+00:00",
+    "release_before_nvd_days": 89.16,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13692",
+    "release": "2020-06-04T13:16:11+00:00",
+    "nvd": "2020-06-04T16:15:00+00:00",
+    "release_before_nvd_days": 0.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13920",
+    "release": "2020-03-13T10:15:27+00:00",
+    "nvd": "2020-09-10T19:15:00+00:00",
+    "release_before_nvd_days": 181.37,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13929",
+    "release": "2021-08-18T02:50:31+00:00",
+    "nvd": "2021-09-02T17:15:00+00:00",
+    "release_before_nvd_days": 15.6,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13933",
+    "release": "2020-08-11T20:25:03+00:00",
+    "nvd": "2020-08-17T21:15:00+00:00",
+    "release_before_nvd_days": 6.03,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13934",
+    "release": "2020-06-03T14:58:56+00:00",
+    "nvd": "2020-07-14T15:15:00+00:00",
+    "release_before_nvd_days": 41.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13936",
+    "release": "2021-03-03T12:14:39+00:00",
+    "nvd": "2021-03-10T08:15:00+00:00",
+    "release_before_nvd_days": 6.83,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13941",
+    "release": "2020-07-13T09:15:16+00:00",
+    "nvd": "2020-08-17T13:15:00+00:00",
+    "release_before_nvd_days": 35.17,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13943",
+    "release": "2020-09-09T13:18:22+00:00",
+    "nvd": "2020-10-12T14:15:00+00:00",
+    "release_before_nvd_days": 33.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13946",
+    "release": "2015-12-02T16:05:24+00:00",
+    "nvd": "2020-09-01T21:15:00+00:00",
+    "release_before_nvd_days": 1735.21,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13954",
+    "release": "2020-11-03T17:29:10+00:00",
+    "nvd": "2020-11-12T13:15:00+00:00",
+    "release_before_nvd_days": 8.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13955",
+    "release": "2020-10-03T14:52:54+00:00",
+    "nvd": "2020-10-09T13:15:00+00:00",
+    "release_before_nvd_days": 5.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13957",
+    "release": "2020-10-07T18:03:36+00:00",
+    "nvd": "2020-10-13T19:15:00+00:00",
+    "release_before_nvd_days": 6.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-13959",
+    "release": "2021-02-27T20:20:31+00:00",
+    "nvd": "2021-03-10T08:15:00+00:00",
+    "release_before_nvd_days": 10.5,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-15250",
+    "release": "2020-10-11T15:19:50+00:00",
+    "nvd": "2020-10-12T18:15:00+00:00",
+    "release_before_nvd_days": 1.12,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1698",
+    "release": "2020-02-17T11:48:33+00:00",
+    "nvd": "2020-05-11T14:15:00+00:00",
+    "release_before_nvd_days": 84.1,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1714",
+    "release": "2020-07-22T09:51:55+00:00",
+    "nvd": "2020-05-13T19:15:00+00:00",
+    "release_before_nvd_days": -69.61,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-17516",
+    "release": "2021-01-29T11:24:44+00:00",
+    "nvd": "2021-02-03T17:15:00+00:00",
+    "release_before_nvd_days": 5.24,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-17521",
+    "release": "2020-12-03T10:59:49+00:00",
+    "nvd": "2020-12-07T20:15:00+00:00",
+    "release_before_nvd_days": 4.39,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-17523",
+    "release": "2021-01-27T20:54:40+00:00",
+    "nvd": "2021-02-03T17:15:00+00:00",
+    "release_before_nvd_days": 6.85,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-17527",
+    "release": "2020-11-12T12:11:58+00:00",
+    "nvd": "2020-12-03T19:15:00+00:00",
+    "release_before_nvd_days": 21.29,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-17530",
+    "release": "2020-11-25T16:39:19+00:00",
+    "nvd": "2020-12-11T02:15:00+00:00",
+    "release_before_nvd_days": 15.4,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1758",
+    "release": "2020-04-29T08:12:10+00:00",
+    "nvd": "2020-05-15T19:15:00+00:00",
+    "release_before_nvd_days": 16.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1926",
+    "release": "2021-01-07T23:59:06+00:00",
+    "nvd": "2021-03-16T13:15:00+00:00",
+    "release_before_nvd_days": 67.55,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1928",
+    "release": "2020-01-19T19:39:09+00:00",
+    "nvd": "2020-01-28T01:15:00+00:00",
+    "release_before_nvd_days": 8.23,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1933",
+    "release": "2020-01-19T19:49:32+00:00",
+    "nvd": "2020-01-28T01:15:00+00:00",
+    "release_before_nvd_days": 8.23,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1935",
+    "release": "2020-02-05T21:10:26+00:00",
+    "nvd": "2020-02-24T22:15:00+00:00",
+    "release_before_nvd_days": 19.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1940",
+    "release": "2020-01-24T17:03:15+00:00",
+    "nvd": "2020-01-28T17:15:00+00:00",
+    "release_before_nvd_days": 4.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1945",
+    "release": "2020-05-10T13:57:08+00:00",
+    "nvd": "2020-05-14T16:15:00+00:00",
+    "release_before_nvd_days": 4.1,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1950",
+    "release": "2020-03-11T18:27:43+00:00",
+    "nvd": "2020-03-23T14:15:00+00:00",
+    "release_before_nvd_days": 11.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1951",
+    "release": "2020-03-11T18:27:43+00:00",
+    "nvd": "2020-03-23T14:15:00+00:00",
+    "release_before_nvd_days": 11.82,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1953",
+    "release": "2020-03-09T14:30:14+00:00",
+    "nvd": "2020-03-13T15:15:00+00:00",
+    "release_before_nvd_days": 4.03,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1954",
+    "release": "2020-03-24T17:34:25+00:00",
+    "nvd": "2020-04-01T21:15:00+00:00",
+    "release_before_nvd_days": 8.15,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1957",
+    "release": "2020-03-18T16:53:57+00:00",
+    "nvd": "2020-03-25T16:15:00+00:00",
+    "release_before_nvd_days": 6.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1960",
+    "release": "2020-04-17T12:36:31+00:00",
+    "nvd": "2020-05-14T17:15:00+00:00",
+    "release_before_nvd_days": 27.19,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-1963",
+    "release": "2020-05-22T06:36:23+00:00",
+    "nvd": "2020-06-03T13:15:00+00:00",
+    "release_before_nvd_days": 12.28,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-25711",
+    "release": "2020-11-30T08:46:13+00:00",
+    "nvd": "2020-12-03T17:15:00+00:00",
+    "release_before_nvd_days": 3.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-26217",
+    "release": "2020-11-24T19:38:21+00:00",
+    "nvd": "2020-11-16T21:15:00+00:00",
+    "release_before_nvd_days": -7.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-26234",
+    "release": "2021-01-21T00:18:29+00:00",
+    "nvd": "2020-12-08T23:15:12.060000+00:00",
+    "release_before_nvd_days": -43.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-26259",
+    "release": "2020-12-12T23:23:20+00:00",
+    "nvd": "2020-12-16T01:15:00+00:00",
+    "release_before_nvd_days": 3.08,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-26939",
+    "release": "2019-02-11T08:05:21+00:00",
+    "nvd": "2020-11-02T22:15:00+00:00",
+    "release_before_nvd_days": 630.59,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-26945",
+    "release": "2020-10-06T20:42:41+00:00",
+    "nvd": "2020-10-10T20:15:00+00:00",
+    "release_before_nvd_days": 3.98,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-27178",
+    "release": "2020-10-14T11:16:06+00:00",
+    "nvd": "2020-10-16T16:15:00+00:00",
+    "release_before_nvd_days": 2.21,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-27216",
+    "release": "2020-10-20T23:42:43+00:00",
+    "nvd": "2020-10-23T13:15:00+00:00",
+    "release_before_nvd_days": 2.56,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-27218",
+    "release": "2020-11-20T21:19:20+00:00",
+    "nvd": "2020-11-28T01:15:00+00:00",
+    "release_before_nvd_days": 7.16,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-28052",
+    "release": "2020-11-01T08:25:04+00:00",
+    "nvd": "2020-12-18T01:15:00+00:00",
+    "release_before_nvd_days": 46.7,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-28491",
+    "release": "2020-12-12T00:56:00+00:00",
+    "nvd": "2021-02-18T16:15:00+00:00",
+    "release_before_nvd_days": 68.64,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-35217",
+    "release": "2020-05-28T07:56:08+00:00",
+    "nvd": "2021-01-20T13:15:00+00:00",
+    "release_before_nvd_days": 237.22,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-35460",
+    "release": "2020-12-15T09:09:10+00:00",
+    "nvd": "2020-12-14T23:15:00+00:00",
+    "release_before_nvd_days": -0.41,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-36282",
+    "release": "2020-11-03T12:55:09+00:00",
+    "nvd": "2021-03-12T01:15:00+00:00",
+    "release_before_nvd_days": 128.51,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-36319",
+    "release": "2020-04-19T13:36:48+00:00",
+    "nvd": "2021-04-23T16:15:00+00:00",
+    "release_before_nvd_days": 369.11,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-5206",
+    "release": "2020-03-09T21:14:10+00:00",
+    "nvd": "2020-01-30T22:15:10.093000+00:00",
+    "release_before_nvd_days": -38.96,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-5230",
+    "release": "2020-03-09T21:14:33+00:00",
+    "nvd": "2020-01-30T21:15:15.167000+00:00",
+    "release_before_nvd_days": -39.0,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-5245",
+    "release": "2020-02-20T02:18:24+00:00",
+    "nvd": "2020-02-24T18:15:00+00:00",
+    "release_before_nvd_days": 4.66,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-5398",
+    "release": "2020-01-14T09:02:32+00:00",
+    "nvd": "2020-01-17T00:15:00+00:00",
+    "release_before_nvd_days": 2.63,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-5529",
+    "release": "2020-01-28T20:10:29+00:00",
+    "nvd": "2020-02-11T12:15:00+00:00",
+    "release_before_nvd_days": 13.67,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-6950",
+    "release": "2019-10-04T13:11:53+00:00",
+    "nvd": "2021-06-02T16:15:00+00:00",
+    "release_before_nvd_days": 607.13,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-7226",
+    "release": "2020-02-07T15:14:47+00:00",
+    "nvd": "2020-01-24T15:15:00+00:00",
+    "release_before_nvd_days": -14.0,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-7611",
+    "release": "2020-02-21T20:59:04+00:00",
+    "nvd": "2020-03-30T22:15:15.603000+00:00",
+    "release_before_nvd_days": 38.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-7692",
+    "release": "2020-06-29T21:07:24+00:00",
+    "nvd": "2020-07-09T14:15:00+00:00",
+    "release_before_nvd_days": 9.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-7961",
+    "release": "2019-11-05T19:15:25+00:00",
+    "nvd": "2020-03-20T19:15:00+00:00",
+    "release_before_nvd_days": 136.0,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-8570",
+    "release": "2020-08-18T05:09:51+00:00",
+    "nvd": "2021-01-21T17:15:00+00:00",
+    "release_before_nvd_days": 156.5,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-8897",
+    "release": "2020-09-25T01:47:34+00:00",
+    "nvd": "2020-11-16T12:15:00+00:00",
+    "release_before_nvd_days": 52.44,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-8929",
+    "release": "2020-10-15T01:48:22+00:00",
+    "nvd": "2020-10-19T13:15:13+00:00",
+    "release_before_nvd_days": 4.48,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-9480",
+    "release": "2020-05-30T05:08:44+00:00",
+    "nvd": "2020-06-23T22:15:00+00:00",
+    "release_before_nvd_days": 24.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-9484",
+    "release": "2020-05-05T18:57:12+00:00",
+    "nvd": "2020-05-20T19:15:00+00:00",
+    "release_before_nvd_days": 15.01,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2020-9492",
+    "release": "2020-09-14T15:56:20+00:00",
+    "nvd": "2021-01-26T18:16:00+00:00",
+    "release_before_nvd_days": 134.1,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-20218",
+    "release": "2021-02-05T06:08:21+00:00",
+    "nvd": "2021-03-16T21:15:00+00:00",
+    "release_before_nvd_days": 39.63,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-20328",
+    "release": "2021-02-18T20:42:08+00:00",
+    "nvd": "2021-02-25T17:15:00+00:00",
+    "release_before_nvd_days": 6.86,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-21290",
+    "release": "2021-02-08T11:07:59+00:00",
+    "nvd": "2021-02-08T20:15:00+00:00",
+    "release_before_nvd_days": 0.38,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-21295",
+    "release": "2021-03-09T08:32:14+00:00",
+    "nvd": "2021-03-09T19:15:00+00:00",
+    "release_before_nvd_days": 0.45,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-21343",
+    "release": "2021-03-12T23:24:03+00:00",
+    "nvd": "2021-03-23T00:15:00+00:00",
+    "release_before_nvd_days": 10.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-21346",
+    "release": "2021-03-12T23:24:03+00:00",
+    "nvd": "2021-03-23T00:15:00+00:00",
+    "release_before_nvd_days": 10.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-21347",
+    "release": "2021-03-12T23:24:03+00:00",
+    "nvd": "2021-03-23T00:15:00+00:00",
+    "release_before_nvd_days": 10.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-21349",
+    "release": "2021-03-12T23:24:03+00:00",
+    "nvd": "2021-03-23T00:15:00+00:00",
+    "release_before_nvd_days": 10.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-21351",
+    "release": "2021-03-12T23:24:03+00:00",
+    "nvd": "2021-03-23T00:15:00+00:00",
+    "release_before_nvd_days": 10.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-21409",
+    "release": "2021-03-30T08:00:34+00:00",
+    "nvd": "2021-03-30T15:15:00+00:00",
+    "release_before_nvd_days": 0.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-22044",
+    "release": "2021-10-21T11:47:36+00:00",
+    "nvd": "2021-10-28T16:15:00+00:00",
+    "release_before_nvd_days": 7.19,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-22053",
+    "release": "2021-11-17T19:43:48+00:00",
+    "nvd": "2021-11-19T16:15:00+00:00",
+    "release_before_nvd_days": 1.85,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-22097",
+    "release": "2021-10-18T16:21:06+00:00",
+    "nvd": "2021-10-28T16:15:00+00:00",
+    "release_before_nvd_days": 10.0,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-22112",
+    "release": "2021-02-12T01:12:43+00:00",
+    "nvd": "2021-02-23T19:15:00+00:00",
+    "release_before_nvd_days": 11.75,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-22118",
+    "release": "2021-05-12T06:05:52+00:00",
+    "nvd": "2021-05-27T15:15:00+00:00",
+    "release_before_nvd_days": 15.38,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-22160",
+    "release": "2021-05-04T10:38:48+00:00",
+    "nvd": "2021-05-26T13:15:00+00:00",
+    "release_before_nvd_days": 22.11,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-22569",
+    "release": "2022-01-05T20:57:12+00:00",
+    "nvd": "2022-01-10T14:10:00+00:00",
+    "release_before_nvd_days": 4.72,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-22696",
+    "release": "2021-03-15T19:25:33+00:00",
+    "nvd": "2021-04-02T10:15:00+00:00",
+    "release_before_nvd_days": 17.62,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-23463",
+    "release": "2021-11-29T11:00:04+00:00",
+    "nvd": "2021-12-10T20:15:00+00:00",
+    "release_before_nvd_days": 11.39,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-23899",
+    "release": "2021-01-11T15:51:54+00:00",
+    "nvd": "2021-01-13T16:15:00+00:00",
+    "release_before_nvd_days": 2.02,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-23900",
+    "release": "2021-01-11T15:51:54+00:00",
+    "nvd": "2021-01-13T16:15:00+00:00",
+    "release_before_nvd_days": 2.02,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-25122",
+    "release": "2021-01-28T19:09:59+00:00",
+    "nvd": "2021-03-01T12:15:00+00:00",
+    "release_before_nvd_days": 31.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-25640",
+    "release": "2021-04-02T12:56:12+00:00",
+    "nvd": "2021-06-01T14:15:00+00:00",
+    "release_before_nvd_days": 60.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-25646",
+    "release": "2021-01-27T08:11:10+00:00",
+    "nvd": "2021-01-29T20:15:00+00:00",
+    "release_before_nvd_days": 2.5,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-25738",
+    "release": "2021-03-03T06:32:03+00:00",
+    "nvd": "2021-10-11T19:15:00+00:00",
+    "release_before_nvd_days": 222.53,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-26117",
+    "release": "2020-11-02T23:55:47+00:00",
+    "nvd": "2021-01-27T19:15:00+00:00",
+    "release_before_nvd_days": 85.81,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-26118",
+    "release": "2020-11-02T23:47:21+00:00",
+    "nvd": "2021-01-27T19:15:00+00:00",
+    "release_before_nvd_days": 85.81,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-26296",
+    "release": "2021-01-28T15:54:28+00:00",
+    "nvd": "2021-02-19T09:15:00+00:00",
+    "release_before_nvd_days": 21.72,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-27807",
+    "release": "2021-03-15T16:54:08+00:00",
+    "nvd": "2021-03-19T16:15:00+00:00",
+    "release_before_nvd_days": 3.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-27850",
+    "release": "2021-03-09T14:29:18+00:00",
+    "nvd": "2021-04-15T08:15:00+00:00",
+    "release_before_nvd_days": 36.74,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-27906",
+    "release": "2021-03-15T16:54:08+00:00",
+    "nvd": "2021-03-19T16:15:00+00:00",
+    "release_before_nvd_days": 3.97,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-28163",
+    "release": "2021-03-26T06:21:15+00:00",
+    "nvd": "2021-04-01T15:15:00+00:00",
+    "release_before_nvd_days": 6.37,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-28168",
+    "release": "2021-04-16T19:50:55+00:00",
+    "nvd": "2021-04-22T18:15:00+00:00",
+    "release_before_nvd_days": 5.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-28169",
+    "release": "2021-05-20T21:17:23+00:00",
+    "nvd": "2021-06-09T02:15:00+00:00",
+    "release_before_nvd_days": 19.21,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-28657",
+    "release": "2021-03-24T14:56:41+00:00",
+    "nvd": "2021-03-31T08:15:00+00:00",
+    "release_before_nvd_days": 6.72,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-29043",
+    "release": "2021-01-19T19:31:30+00:00",
+    "nvd": "2021-05-17T11:15:00+00:00",
+    "release_before_nvd_days": 117.66,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-29262",
+    "release": "2021-04-12T15:58:29+00:00",
+    "nvd": "2021-04-13T07:15:00+00:00",
+    "release_before_nvd_days": 0.64,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-29425",
+    "release": "2020-05-24T20:10:55+00:00",
+    "nvd": "2021-04-13T07:15:00+00:00",
+    "release_before_nvd_days": 323.46,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-29451",
+    "release": "2021-04-09T17:09:51+00:00",
+    "nvd": "2021-04-16T22:15:00+00:00",
+    "release_before_nvd_days": 7.21,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-29943",
+    "release": "2021-04-12T15:58:43+00:00",
+    "nvd": "2021-04-13T07:15:00+00:00",
+    "release_before_nvd_days": 0.64,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-30179",
+    "release": "2021-04-02T12:56:12+00:00",
+    "nvd": "2021-06-01T14:15:00+00:00",
+    "release_before_nvd_days": 60.05,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-30468",
+    "release": "2021-06-04T17:43:12+00:00",
+    "nvd": "2021-06-16T12:15:00+00:00",
+    "release_before_nvd_days": 11.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-31404",
+    "release": "2021-02-05T10:14:59+00:00",
+    "nvd": "2021-04-23T16:15:00+00:00",
+    "release_before_nvd_days": 77.25,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-31406",
+    "release": "2021-03-04T11:50:21+00:00",
+    "nvd": "2021-04-23T16:15:00+00:00",
+    "release_before_nvd_days": 50.18,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-31407",
+    "release": "2021-03-08T14:38:18+00:00",
+    "nvd": "2021-04-23T16:15:00+00:00",
+    "release_before_nvd_days": 46.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-31409",
+    "release": "2021-04-21T06:58:58+00:00",
+    "nvd": "2021-05-06T13:15:00+00:00",
+    "release_before_nvd_days": 15.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-31411",
+    "release": "2021-04-19T07:58:41+00:00",
+    "nvd": "2021-05-05T19:15:00+00:00",
+    "release_before_nvd_days": 16.47,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-31412",
+    "release": "2021-06-07T09:44:04+00:00",
+    "nvd": "2021-06-24T12:15:00+00:00",
+    "release_before_nvd_days": 17.1,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-31684",
+    "release": "2021-04-17T16:55:49+00:00",
+    "nvd": "2021-06-01T20:15:00+00:00",
+    "release_before_nvd_days": 45.14,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-32053",
+    "release": "2021-05-19T09:53:28+00:00",
+    "nvd": "2021-05-10T21:15:00+00:00",
+    "release_before_nvd_days": -8.53,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-32623",
+    "release": "2021-06-16T18:10:44+00:00",
+    "nvd": "2021-06-16T00:15:00+00:00",
+    "release_before_nvd_days": -0.75,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-32769",
+    "release": "2021-07-14T17:06:31+00:00",
+    "nvd": "2021-07-16T19:15:00+00:00",
+    "release_before_nvd_days": 2.09,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-33604",
+    "release": "2021-06-07T09:44:04+00:00",
+    "nvd": "2021-06-24T12:15:00+00:00",
+    "release_before_nvd_days": 17.1,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-34428",
+    "release": "2021-05-20T21:16:11+00:00",
+    "nvd": "2021-06-22T15:15:00+00:00",
+    "release_before_nvd_days": 32.75,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-34797",
+    "release": "2021-10-20T20:32:28+00:00",
+    "nvd": "2022-01-04T09:15:00+00:00",
+    "release_before_nvd_days": 75.53,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-36090",
+    "release": "2021-07-09T17:11:50+00:00",
+    "nvd": "2021-07-13T08:15:00+00:00",
+    "release_before_nvd_days": 3.63,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-36151",
+    "release": "2022-02-03T10:07:22+00:00",
+    "nvd": "2022-02-04T23:15:00+00:00",
+    "release_before_nvd_days": 1.55,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-37136",
+    "release": "2021-09-09T13:46:36+00:00",
+    "nvd": "2021-10-19T15:15:00+00:00",
+    "release_before_nvd_days": 40.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-37137",
+    "release": "2021-09-09T13:46:36+00:00",
+    "nvd": "2021-10-19T15:15:00+00:00",
+    "release_before_nvd_days": 40.06,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-37714",
+    "release": "2021-08-15T05:56:33+00:00",
+    "nvd": "2021-08-18T15:15:00+00:00",
+    "release_before_nvd_days": 3.39,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-38153",
+    "release": "2021-09-14T13:18:22+00:00",
+    "nvd": "2021-09-22T09:15:00+00:00",
+    "release_before_nvd_days": 7.83,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-38294",
+    "release": "2021-09-29T14:57:58+00:00",
+    "nvd": "2021-10-25T13:15:00+00:00",
+    "release_before_nvd_days": 25.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39139",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39140",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T19:15:00+00:00",
+    "release_before_nvd_days": 1.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39141",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39147",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39148",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39149",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39151",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39152",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T19:15:00+00:00",
+    "release_before_nvd_days": 1.3,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39153",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-39154",
+    "release": "2021-08-22T11:59:06+00:00",
+    "nvd": "2021-08-23T18:15:00+00:00",
+    "release_before_nvd_days": 1.26,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-40690",
+    "release": "2021-09-10T13:19:12+00:00",
+    "nvd": "2021-09-19T18:15:00+00:00",
+    "release_before_nvd_days": 9.21,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-40865",
+    "release": "2021-09-29T14:57:58+00:00",
+    "nvd": "2021-10-25T13:15:00+00:00",
+    "release_before_nvd_days": 25.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-41079",
+    "release": "2021-03-04T22:09:29+00:00",
+    "nvd": "2021-09-16T15:15:00+00:00",
+    "release_before_nvd_days": 195.71,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-41269",
+    "release": "2021-11-14T21:41:52+00:00",
+    "nvd": "2021-11-15T21:15:00+00:00",
+    "release_before_nvd_days": 0.98,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-41561",
+    "release": "2021-09-30T11:24:25+00:00",
+    "nvd": "2021-12-20T12:15:00+00:00",
+    "release_before_nvd_days": 81.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-41973",
+    "release": "2021-10-04T22:32:45+00:00",
+    "nvd": "2021-11-01T09:15:00+00:00",
+    "release_before_nvd_days": 27.45,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-42340",
+    "release": "2021-09-28T11:50:35+00:00",
+    "nvd": "2021-10-14T20:15:00+00:00",
+    "release_before_nvd_days": 16.35,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-42392",
+    "release": "2022-01-04T20:53:00+00:00",
+    "nvd": "2022-01-10T14:10:00+00:00",
+    "release_before_nvd_days": 5.72,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-42575",
+    "release": "2021-10-18T13:36:12+00:00",
+    "nvd": "2021-10-18T15:15:00+00:00",
+    "release_before_nvd_days": 0.07,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-43113",
+    "release": "2021-10-25T12:44:30+00:00",
+    "nvd": "2021-12-15T07:15:00+00:00",
+    "release_before_nvd_days": 50.77,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-43570",
+    "release": "2021-11-05T02:10:25+00:00",
+    "nvd": "2021-11-09T22:15:00+00:00",
+    "release_before_nvd_days": 4.84,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-43795",
+    "release": "2021-12-02T15:38:19+00:00",
+    "nvd": "2021-12-02T18:15:00+00:00",
+    "release_before_nvd_days": 0.11,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-43797",
+    "release": "2021-12-09T14:47:56+00:00",
+    "nvd": "2021-12-09T19:15:00+00:00",
+    "release_before_nvd_days": 0.19,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-43859",
+    "release": "2022-01-29T16:49:13+00:00",
+    "nvd": "2022-02-01T12:15:00+00:00",
+    "release_before_nvd_days": 2.81,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-44228",
+    "release": "2021-12-09T18:26:12+00:00",
+    "nvd": "2021-12-10T10:15:00+00:00",
+    "release_before_nvd_days": 0.66,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-44548",
+    "release": "2021-12-16T08:31:13+00:00",
+    "nvd": "2021-12-23T09:15:00+00:00",
+    "release_before_nvd_days": 7.03,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-44832",
+    "release": "2021-12-27T23:30:56+00:00",
+    "nvd": "2021-12-28T20:15:00+00:00",
+    "release_before_nvd_days": 0.86,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-44878",
+    "release": "2022-02-01T06:52:28+00:00",
+    "nvd": "2022-01-06T13:15:00+00:00",
+    "release_before_nvd_days": -25.73,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-45046",
+    "release": "2021-12-13T05:41:34+00:00",
+    "nvd": "2021-12-14T19:15:00+00:00",
+    "release_before_nvd_days": 1.56,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2021-45105",
+    "release": "2021-12-18T01:58:11+00:00",
+    "nvd": "2021-12-18T12:15:00+00:00",
+    "release_before_nvd_days": 0.43,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-0239",
+    "release": "2022-01-21T00:06:10+00:00",
+    "nvd": "2022-01-17T07:15:00+00:00",
+    "release_before_nvd_days": -3.7,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-0265",
+    "release": "2022-02-28T09:31:48+00:00",
+    "nvd": "2022-03-03T22:15:00+00:00",
+    "release_before_nvd_days": 3.53,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-0839",
+    "release": "2022-02-22T16:50:52+00:00",
+    "nvd": "2022-03-04T15:15:00+00:00",
+    "release_before_nvd_days": 9.93,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-21724",
+    "release": "2022-02-01T14:51:15+00:00",
+    "nvd": "2022-02-02T12:15:00+00:00",
+    "release_before_nvd_days": 0.89,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-22885",
+    "release": "2022-01-07T13:07:07+00:00",
+    "nvd": "2022-02-16T22:15:00+00:00",
+    "release_before_nvd_days": 40.38,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-23181",
+    "release": "2022-01-15T13:30:47+00:00",
+    "nvd": "2022-01-27T13:15:00+00:00",
+    "release_before_nvd_days": 11.99,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-23221",
+    "release": "2022-01-17T16:18:52+00:00",
+    "nvd": "2022-01-19T17:15:00+00:00",
+    "release_before_nvd_days": 2.04,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-23596",
+    "release": "2022-01-27T04:33:30+00:00",
+    "nvd": "2022-02-01T12:15:00+00:00",
+    "release_before_nvd_days": 5.32,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-23640",
+    "release": "2018-11-11T22:28:03+00:00",
+    "nvd": "2022-03-02T20:15:00+00:00",
+    "release_before_nvd_days": 1206.91,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-23913",
+    "release": "2022-01-26T17:23:08+00:00",
+    "nvd": "2022-02-04T23:15:00+00:00",
+    "release_before_nvd_days": 9.24,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-24197",
+    "release": "2022-12-14T08:04:29+00:00",
+    "nvd": "2022-02-01T20:15:00+00:00",
+    "release_before_nvd_days": -315.49,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-24198",
+    "release": "2021-10-05T08:51:06+00:00",
+    "nvd": "2022-02-01T20:15:00+00:00",
+    "release_before_nvd_days": 119.47,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-24289",
+    "release": "2021-12-20T16:36:32+00:00",
+    "nvd": "2022-02-11T13:15:00+00:00",
+    "release_before_nvd_days": 52.86,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-25312",
+    "release": "2022-02-21T18:34:53+00:00",
+    "nvd": "2022-03-05T00:15:00+00:00",
+    "release_before_nvd_days": 11.24,
+    "source": "index"
+   },
+   {
+    "cve": "CVE-2022-26336",
+    "release": "2022-02-24T23:30:28+00:00",
+    "nvd": "2022-03-04T16:15:00+00:00",
+    "release_before_nvd_days": 7.7,
+    "source": "index"
+   }
+  ],
+  "index_lastmod_disagree": []
+ }
+}
