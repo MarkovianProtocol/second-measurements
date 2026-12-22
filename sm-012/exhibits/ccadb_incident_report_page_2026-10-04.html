@@ -1,0 +1,947 @@
+  <!DOCTYPE html>
+<html>
+  <head>
+    <meta charset='utf-8'>
+    <meta http-equiv="X-UA-Compatible" content="chrome=1">
+    <link href='https://fonts.googleapis.com/css?family=Chivo:900' rel='stylesheet' type='text/css'>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/style.css?v=">
+    <link rel="stylesheet" type="text/css" href="/assets/css/print.css" media="print">
+    <!--[if lt IE 9]>
+    <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <title>Common CA Database by the Linux Foundation</title>
+  </head>
+
+  <body>
+    <div id="container">
+      <div class="inner">
+
+        <header style="padding-bottom: 0px">
+          <h1>Common CA Database</h1>
+           <table><tr><td>
+             <a href="/">Home</a> |
+             <a href="/policy">Policy</a> |
+             <a href="/cas">For CAs</a> |
+             <a href="/auditors">For Auditors</a> |
+             <a href="/rootstores">For Root Stores</a> |
+             <a href="/resources">Resources</a>
+           </td></tr>
+           </table>
+        </header>
+        <section id="main_content">
+          <h1 id="incident-reporting-guidelines">Incident Reporting Guidelines</h1>
+
+<h2 id="change-history">Change History</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Version</th>
+      <th>Effective Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>3.2 (current)</td>
+      <td>March 20, 2026</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/mozilla/www.ccadb.org/blob/master/incident_archive/ir_version_3_1.md">3.1</a></td>
+      <td>July 15, 2025</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/mozilla/www.ccadb.org/blob/master/incident_archive/ir_version_3_0.md">3.0</a></td>
+      <td>March 1, 2025</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/mozilla/www.ccadb.org/blob/master/incident_archive/ir_version_2_0.md">2.0</a></td>
+      <td>October 17, 2023</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/mozilla/www.ccadb.org/blob/master/incident_archive/ir_version_1_0.md">1.0</a></td>
+      <td>February 15, 2023</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="incident-reporting">Incident Reporting</h2>
+
+<p>Systems, processes, and people aren’t perfect. Omissions and deviations from expected outcomes can sometimes happen. However, when omissions or deviations are discovered, the underlying issues (i.e., root causes) need to be identified and remediated to discourage future recurrence. Formally documenting these cases, in the form of an Incident Report, promotes a thorough understanding of contributing factors and facilitates clear communication of remediation plans, while also fostering a culture of continuous improvement within the Web PKI ecosystem.</p>
+
+<p>This page describes the CCADB Incident Reporting Framework and corresponding guidelines. For questions, contact support [at] ccadb [dot] org.</p>
+
+<h3 id="definitions">Definitions</h3>
+
+<p>The key words “MUST”, “MUST NOT”, “REQUIRED”, “SHALL”, “SHALL NOT”, “SHOULD”, “SHOULD NOT”, “RECOMMENDED”, “MAY”, and “OPTIONAL” on this page are to be interpreted as described in <a href="https://datatracker.ietf.org/doc/html/rfc2119">RFC 2119</a>.</p>
+
+<p>Unless otherwise stated, “certificate” on this page refers to a final certificate, distinct from a precertificate (as described in <a href="https://datatracker.ietf.org/doc/html/rfc6962">RFC 6962</a>).</p>
+
+<h2 id="table-of-contents">Table of Contents</h2>
+
+<p><a href="#useful-background"><strong>Useful background</strong></a></p>
+<ul>
+  <li><a href="#what-is-considered-an-incident">What is considered an incident?</a></li>
+  <li><a href="#what-is-considered-an-audit-finding">What is considered an audit finding?</a></li>
+  <li><a href="#why-is-public-reporting-important">Why is public reporting important?</a></li>
+  <li><a href="#what-are-the-key-characteristics-of-these-reports">What are the key characteristics of these reports?</a></li>
+  <li><a href="#what-does-root-cause-analysis-consider">What does root cause analysis consider?</a></li>
+</ul>
+
+<p><a href="#community-participation-in-the-reporting-process"><strong>Community participation in the reporting process</strong></a></p>
+<ul>
+  <li><a href="#who-can-submit-an-incident-report">Who can submit an Incident Report?</a></li>
+  <li><a href="#are-there-other-ways-to-become-involved-in-the-reporting-process">Are there other ways to become involved in the reporting process?</a></li>
+  <li><a href="#can-auditors-participate-in-the-reporting-process">Can Auditors participate in the reporting process?</a></li>
+  <li><a href="#what-bugzilla-account-can-i-use">What Bugzilla account can I use?</a></li>
+</ul>
+
+<p><a href="#report-lifecycle-management"><strong>Report lifecycle management</strong></a></p>
+<ul>
+  <li><a href="#how-do-i-submit-a-report">How do I submit a report?</a></li>
+  <li><a href="#how-do-i-submit-a-security-sensitive-incident-report">How do I submit a security-sensitive incident report?</a></li>
+  <li><a href="#how-are-reports-scoped">How are reports scoped?</a></li>
+  <li><a href="#what-format-is-used">What format is used?</a></li>
+  <li><a href="#when-are-reports-expected">When are reports expected?</a></li>
+  <li><a href="#when-are-reports-updated">When are reports updated?</a></li>
+  <li><a href="#how-are-reports-closed">How are reports closed?</a></li>
+</ul>
+
+<p><a href="#report-templates"><strong>Report templates</strong></a></p>
+<ul>
+  <li><a href="#preliminary-incident-report">Preliminary Incident Report Template</a></li>
+  <li><a href="#full-incident-report">Full Incident Report Template</a></li>
+  <li><a href="#closure-report">Report Closure Template</a></li>
+</ul>
+
+<p><a href="#report-field-definitions-and-expectations"><strong>Report field definitions and expectations</strong></a></p>
+<ul>
+  <li><a href="#incident-reports">Incident Reports</a></li>
+  <li><a href="#incident-closure-summary">Incident Closure Summary</a></li>
+</ul>
+
+<p><a href="#illustrative-practices"><strong>Illustrative practices</strong></a></p>
+<ul>
+  <li><a href="#are-there-examples-of-good-practices">Are there examples of “good” practices?</a></li>
+  <li><a href="#are-there-examples-of-bad-practices">Are there examples of “bad” practices?</a></li>
+  <li><a href="#are-there-examples-of-good-reports">Are there examples of “good” reports?</a></li>
+</ul>
+
+<h3 id="useful-background">Useful background</h3>
+
+<h4 id="what-is-considered-an-incident">What is considered an incident?</h4>
+
+<p>Minimally, a failure to meet the commitments described in any of the following policies is considered an incident:</p>
+<ul>
+  <li>a CA Owner’s own policies (e.g., CP, CPS, or combined CP/CPS);</li>
+  <li>applicable requirements promulgated by the CA/Browser Forum;</li>
+  <li>the CCADB Policy; or</li>
+  <li>any applicable Root Store Operator policy.</li>
+</ul>
+
+<p>Root Store Operator policies may further define what those individual programs consider incidents and/or outline additional incident reporting expectations.</p>
+
+<p>It’s important to note that the existence of an Incident Report does not generally indicate serious problems with a CA.</p>
+
+<p>For publicly-trusted CA Owners, the number of incident reports filed in Bugzilla is less important than the content and quality of those reports.</p>
+
+<h4 id="what-is-considered-an-audit-finding">What is considered an audit finding?</h4>
+
+<p>Qualifications, non-conformities, and other deviations or omissions identified during audits are considered “findings.”</p>
+
+<p>The WebTrust Audit scheme commonly, but not exclusively, presents these as:</p>
+<ul>
+  <li>qualifications,</li>
+  <li>qualified opinions, or</li>
+  <li>other matters</li>
+</ul>
+
+<p>The ETSI Audit scheme commonly, but not exclusively, presents these as:</p>
+<ul>
+  <li>non-conformities (sometimes prefaced by “major” or “minor”)</li>
+</ul>
+
+<p>As described later in these guidelines, an audit finding MUST be subject of an incident report.</p>
+
+<h4 id="why-is-public-reporting-important">Why is public reporting important?</h4>
+
+<p>Incident Reports provide lessons learned and transparency about the steps the CA Owner takes to address the immediate issue and prevent future issues. If the underlying problem goes unfixed, then other issues that share the same root cause will subsequently surface.</p>
+
+<p>The public reporting process is important because it promotes continuous improvement, information sharing, and highlights opportunities to define and adopt improved practices, policies, and controls. Further, public reporting helps convey the implications and impact of an event so that affected stakeholders have an opportunity to assess risk and determine if it warrants further action. Together, these activities help build a more secure web.</p>
+
+<h4 id="what-are-the-key-characteristics-of-these-reports">What are the key characteristics of these reports?</h4>
+
+<p>Reports are expected to:</p>
+<ul>
+  <li>be candid (i.e., focusing on honesty and forthrightness, even when revealing uncomfortable truths), timely (i.e., released without undue delay), and transparent (i.e., emphasizing open accessibility of information);</li>
+  <li>clearly (i.e., avoiding jargon, defining technical terms, adding useful background information) and objectively (i.e., supporting claims with data) communicate the scope, impact, and severity of an incident;</li>
+  <li>help community members understand the relevant architectures, implementations, operations, and external dependencies surrounding an incident;</li>
+  <li>demonstrate a detailed understanding of the root cause(s) of an incident;</li>
+  <li>unambiguously explain how systems, processes, and/or policies failed;</li>
+  <li>describe the circumstances that prevented the problem(s) from being detected earlier;</li>
+  <li>describe a clear timeline of a CA Owner’s actions while responding to and remediating an incident;</li>
+  <li>include a detailed and measurable explanation of actions taken or planned by the CA Owner that demonstrate a substantive commitment of how the CA Owner’s systems, policies, and/or processes will be made more robust (i.e., demonstrate continuous improvement); and</li>
+  <li>share lessons learned that could be helpful to all CA Owners in building better systems, policies, and/or processes.</li>
+</ul>
+
+<h4 id="what-does-root-cause-analysis-consider">What does Root Cause Analysis consider?</h4>
+
+<p>Effective Root Cause Analysis (RCA) minimally considers the following points:</p>
+
+<ol>
+  <li>
+    <p><strong>Focus on the “why,” not just the “what”</strong>. RCAs go beyond identifying what went wrong and delve deeper into why it happened. This often involves looking past the immediate technical or policy failure and considers contributing factors like human error, process deficiencies, or system design flaws.</p>
+  </li>
+  <li><strong>Use a systematic approach</strong>. Employ structured methodologies like the following approaches to help ensure a thorough and organized investigation:
+    <ul>
+      <li><a href="https://fs.blog/chestertons-fence/"><strong>Chesterton’s Fence</strong></a>: Before changing anything, understand why it’s there. This helps avoid unintended consequences and ensures solutions address the root cause, not just symptoms.</li>
+      <li><a href="https://en.wikipedia.org/wiki/Five_whys"><strong>5 Whys</strong></a>: Repeatedly ask “why” as many times as necessary to uncover the underlying cause of a problem. This simple technique helps drill down to the core issue and prevents superficial solutions.</li>
+      <li><strong>Multi/Second Order Thinking</strong> (<a href="https://fs.blog/second-order-thinking/">1</a>, <a href="https://betterletter.substack.com/p/second-order-thinking">2</a>, <a href="https://medium.com/@noahmp/second-order-thinking-3fc2a224b131">3</a>): Think beyond immediate consequences. Consider the ripple effects of actions and potential downstream impacts to make more informed decisions.</li>
+      <li><a href="https://www.toolshero.com/problem-solving/catwoe-analysis/"><strong>CATWOE</strong></a>: Analyze a problem from different perspectives (customers, actors, transformation, world view, owner, environmental constraints). This ensures a holistic understanding of the issue and its context.</li>
+      <li><a href="https://en.wikipedia.org/wiki/Ishikawa_diagram"><strong>Cause and Effect / Fishbone or Ishikawa</strong></a>: Visually map potential causes of a problem, categorizing them to identify root causes and relationships. This promotes systematic exploration and prevents overlooking factors.</li>
+      <li><a href="https://sigma.software/about/media/problem-solving-techniques-part-two#2.-drill-down"><strong>Drilling Down</strong></a>: Break complex problems into smaller, more manageable parts. This allows for focused investigation and helps identify specific areas for improvement.</li>
+      <li><strong>SRE Handbook Guidance</strong>: These chapters provide practical advice on managing incidents effectively, including communication, coordination, and postmortem analysis. They emphasize a blameless culture focused on learning and improvement.
+        <ul>
+          <li><a href="https://sre.google/sre-book/managing-incidents/">Chapter 14</a></li>
+          <li><a href="https://sre.google/sre-book/postmortem-culture/">Chapter 15</a></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <p><strong>Consider all potential contributing factors</strong>. RCAs consider a broad range of potential causes, including technical issues, policy issues, human factors, process breakdowns, and external influences. It’s crucial to avoid jumping to conclusions or focusing solely on the most obvious cause(s).</p>
+  </li>
+  <li>
+    <p><strong>Collect and analyze data</strong>. Data is critical for supporting RCA conclusions and may include reviewing logs, monitoring metrics, internal incident reports, and other relevant information to identify patterns and anomalies.</p>
+  </li>
+  <li>
+    <p><strong>Involve relevant stakeholders</strong>. RCAs are a collaborative effort involving engineers, operators, support teams, and other relevant stakeholders to ensure a diverse range of perspectives and expertise is considered.</p>
+  </li>
+  <li>
+    <p><strong>Prioritize action items</strong>. The ultimate goal of an RCA is to prevent future incidents caused by the same failures; therefore, it’s important to identify and prioritize actionable recommendations that address the identified root causes.</p>
+  </li>
+  <li>
+    <p><strong>Focus on blameless postmortems</strong>. Emphasize a blameless culture when conducting postmortems. The focus is on learning from the incident and improving systems, not on assigning blame or punishing individuals.</p>
+  </li>
+  <li><strong>Continuously improve the process</strong>. RCA is an iterative process where an organization continuously refines its approach based on lessons learned from previous incidents and evolving best practices.</li>
+</ol>
+
+<h3 id="community-participation-in-the-reporting-process">Community participation in the reporting process</h3>
+
+<h4 id="who-can-submit-an-incident-report">Who can submit an Incident Report?</h4>
+
+<p>Anyone should feel encouraged to submit an Incident Report that’s founded upon credible and well-substantiated evidence.</p>
+
+<p>Some Root Store Operator policies require CA Owners to submit an Incident Report as described on this page after self-discovering or being made aware of an Incident (e.g., receiving and corroborating an issue described in a <a href="https://cabforum.org/working-groups/server/baseline-requirements/requirements/#161-definitions">Certificate Problem Report</a>).</p>
+
+<h4 id="are-there-other-ways-to-become-involved-in-the-reporting-process">Are there other ways to become involved in the reporting process?</h4>
+
+<p>Absolutely! There are many ways to participate in the incident reporting process beyond submitting new reports. Everyone is encouraged to actively contribute by commenting on existing reports and engaging in constructive discussions. This can include, but is not limited to:</p>
+<ul>
+  <li>providing additional information,</li>
+  <li>asking clarifying questions,</li>
+  <li>discussing technical aspects of the incident,</li>
+  <li>suggesting corrective actions,</li>
+  <li>highlighting opportunities for improvement,</li>
+  <li>contributing lints to open source linting projects to promote improved future issue detection/prevention, and</li>
+  <li>sharing lessons learned from past experiences.</li>
+</ul>
+
+<p>Individuals representing CA Owners are especially encouraged to participate broadly in the reporting processes, extending their contributions beyond incidents involving only their own organization. Sharing insights and perspectives across organizational boundaries fosters a collaborative learning environment and strengthens the overall security posture of the Web PKI ecosystem.</p>
+
+<p>Please keep all comments constructive, relevant, and in line with the <a href="https://docs.google.com/document/d/19ALqEvHtTE6OUTz2FaOXrU9gruIdvia5EDh3hXeGpZA/edit#heading=h.cumc0pgd1s7c">CCADB Code of Conduct</a> to ensure productive dialogue.</p>
+
+<h4 id="can-auditors-participate-in-the-reporting-process">Can Auditors participate in the reporting process?</h4>
+
+<p>Yes. Auditors are very much encouraged to participate in the incident reporting process.</p>
+
+<p>The <a href="https://www.ccadb.org/policy">CCADB Policy</a> states that Auditors SHOULD opine on incidents that occurred or were open during the audit period. This includes confirming that:</p>
+<ol>
+  <li>The scope, impact, and root cause of incidents are accurately and fairly stated in the publicly-disclosed incident reports; and</li>
+  <li>The corresponding actions taken by the CA Owner satisfactorily address those root causes and meaningfully reduce the likelihood of the issue’s recurrence.</li>
+</ol>
+
+<h4 id="what-bugzilla-account-can-i-use">What Bugzilla account can I use?</h4>
+
+<p><strong>For individuals affiliated with a Publicly-Trusted CA Owner:</strong></p>
+<ul>
+  <li><strong>To better encourage blamelessness</strong>, when posting incident reports or responding to comments on reports for which they are affiliated, participants MAY respond from a Bugzilla account associated with one of the CA e-mail aliases disclosed to the CCADB, rather than an individual contributor’s account.</li>
+  <li><strong>To better respect a desire for individual privacy and potential risk of retaliation</strong>, individuals participating in the reporting process MAY participate <strong>responsibly</strong> from an account that does not identify the individual posting or their organizational affiliation.</li>
+</ul>
+
+<p><strong>For everyone else:</strong> Create a new Bugzilla account following <a href="https://bugzilla.mozilla.org/createaccount.cgi">these</a> instructions.</p>
+
+<p><strong>Remember</strong>, please keep all comments constructive, relevant to the corresponding report, and in line with the <a href="https://docs.google.com/document/d/19ALqEvHtTE6OUTz2FaOXrU9gruIdvia5EDh3hXeGpZA/edit#heading=h.cumc0pgd1s7c">CCADB Code of Conduct</a>.</p>
+
+<h3 id="report-lifecycle-management">Report lifecycle management</h3>
+
+<h4 id="how-do-i-submit-a-report">How do I submit a report?</h4>
+
+<p>Create a new Bugzilla issue by filling out <a href="https://bugzilla.mozilla.org/enter_bug.cgi?format=__default__&amp;product=CA%20Program&amp;component=CA%20Certificate%20Compliance&amp;bug_type=task">this form</a>.</p>
+
+<ul>
+  <li>The “Summary” field in Bugzilla (i.e., “Subject line”) MUST begin with the CA Owner’s name, followed by a colon, and a brief title that highlights the type of incident being reported (e.g., “EXAMPLE CA OWNER: Incorrect Subject RDN Encoding”). The CA Owner’s name SHOULD match exactly with the CA Owner value in the CCADB.</li>
+  <li>The “Description” field MAY contain a Preliminary or Full Incident Report (copied and pasted from the corresponding Markdown template, as explained <a href="#report-templates">below</a>).</li>
+</ul>
+
+<h4 id="how-do-i-submit-a-security-sensitive-incident-report">How do I submit a security-sensitive incident report?</h4>
+
+<p>For additional context on what might be considered a “security-sensitive” incident, see <a href="https://wiki.mozilla.org/CA/Vulnerability_Disclosure">here</a>.</p>
+
+<p>Sensitive security incidents and vulnerabilities can be reported in Bugzilla by filling out <a href="https://bugzilla.mozilla.org/enter_bug.cgi?bug_type=task&amp;component=CA%20Security%20Vulnerability&amp;groups=ca-program-security&amp;product=CA%20Program">this form</a>. Under the heading “People”, be sure to add incident-reporting [at] ccadb [dot] org to the report’s CC list.</p>
+
+<p><em><strong>Under the heading “Security”, make sure that the “CA Program Security” checkbox is ticked – leaving all security boxes unchecked makes it a public bug.</strong></em></p>
+
+<p>After opening a security-sensitive incident in Bugzilla, also email incident-reporting [at] ccadb [dot] org.</p>
+
+<p>Following the submission of a security-sensitive incident in Bugzilla, and once the associated security risk is mitigated, the corresponding CA Owner MUST either:</p>
+<ul>
+  <li>file a new public incident report for the event, or</li>
+  <li>send an email to incident-reporting [at] ccadb [dot] org and request the existing security-sensitive incident be converted to a public incident report.</li>
+</ul>
+
+<h4 id="how-are-reports-scoped">How are reports scoped?</h4>
+
+<p>There SHOULD be a single Incident Report for each distinct matter, and CA Owners MUST submit an additional, separate Incident Report when:</p>
+<ul>
+  <li>policy requires the revocation of one or more certificates by a certain deadline, such as those in BR Section 4.9, but that deadline will not be or has not been met by the CA Owner (i.e., a delayed revocation Incident Report).</li>
+  <li>in the process of researching one incident, another incident with a distinct root cause and/or remediation is discovered.</li>
+  <li>after an incident is marked resolved in Bugzilla, the incident reoccurs.</li>
+</ul>
+
+<p>All reports MUST be free-standing and not rely on the contents of other reports.  While reports MAY repeat information from discussions or Bugzilla comments, they SHOULD summarize previous findings.  CA Owners are responsible for compiling a complete report according to these guidelines, even if information exists elsewhere.</p>
+
+<h4 id="what-format-is-used">What format is used?</h4>
+
+<p>Use one of the templates below, depending on the type of report being disclosed:</p>
+
+<ul>
+  <li><a href="#preliminary-incident-report">Preliminary Incident Report</a> (for third party reporters and CA Owners submitting Preliminary Incident Reports)</li>
+  <li><a href="#full-incident-report">Full Incident Report</a> (for CA Owners submitting Full Incident Reports)</li>
+</ul>
+
+<p>Report content MUST be provided in Markdown (i.e., not in the form of an attachment) and SHOULD utilize Markdown’s <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">formatting features</a> (headers, lists, emphasis, etc.) to ensure clarity and readability. Individuals submitting reports SHOULD use Bugzilla’s “preview” feature to confirm rendering appears as expected before posting.</p>
+
+<p>Learn more about expected report content and a description of the fields included in the reporting templates <a href="#report-field-definitions-and-expectations">here</a>.</p>
+
+<h4 id="when-are-reports-expected">When are reports expected?</h4>
+
+<p>Within 72 hours of a CA Owner becoming aware of an incident (i.e., the “initial incident disclosure”) or an audit finding not previously disclosed in an Incident Report, the CA Owner MUST either:</p>
+
+<ul>
+  <li>disclose a Preliminary or Full Incident Report; or</li>
+  <li>respond to a Preliminary Incident Report previously created for the incident by a third party reporter.</li>
+</ul>
+
+<p>In its initial report (i.e, Preliminary or Full Incident Report) or reply to a third-party report, the CA Owner MUST:</p>
+
+<ul>
+  <li>accurately disclose the impact of the incident (e.g., the corpus of then-known mis-issued certificates); and</li>
+  <li>describe whether the incident should be considered contained (e.g., because certificate issuance was stopped) or ongoing.</li>
+</ul>
+
+<p>If the described impact of the incident is later found to be inaccurate, the CA Owner MUST clearly communicate a correction, identifying when each following change was detected, the circumstances that led to the inaccuracy, and how this will be avoided in the future.</p>
+
+<p>While Full Incident Reports SHOULD be posted as soon as possible, they MUST be posted within 14 days of the incident’s initial disclosure.</p>
+
+<h4 id="when-are-reports-updated">When are reports updated?</h4>
+
+<p>CA Owners SHOULD respond promptly to comments and questions, and MUST respond within 7 days, even if only to acknowledge the request and provide a timeline for a full response.</p>
+
+<p>Unless a <a href="#closure-report">Closure Report</a> has been posted and no further questions have been raised, open incident reports MUST be updated:</p>
+<ul>
+  <li>on or before the “Next update” date in the “Whiteboard” field of the bug and CA Owners SHOULD request the “Next update” Whiteboard field be set by a Root Store Operator to align with a specific date related to an open Action Item;</li>
+  <li>within 7 days, if a “Next update” date is not recorded; or</li>
+  <li>within 3 days of an Action Item being changed, completed, or delayed.</li>
+</ul>
+
+<p>In the case of Incident Reports with a Whiteboard field of “revocation-delay”, reports SHOULD be updated every 3 days and MUST be updated no less frequently than every 7 days to describe a summary of:</p>
+<ul>
+  <li>the number of certificates that have been revoked;</li>
+  <li>the number of certificates that have not yet been revoked;</li>
+  <li>the number of certificates planned for revocation that have expired; and</li>
+  <li>an estimate for when all remaining revocations will be completed.</li>
+</ul>
+
+<h4 id="how-are-reports-closed">How are reports closed?</h4>
+
+<p>When all Action Items are complete and no outstanding comments or questions remain, CA Owners MUST (1) request closure in a Bugzilla comment using the template <a href="#incident-closure-summary">below</a> and (2) select the “Request information from” checkbox and add incident-reporting [at] ccadb [dot] org. Upon doing so, a final call for comments will be made by a Bugzilla moderator, and the report will be closed accordingly. After an Incident Closure Summary has been posted, CA Owners are not required to continue updating the incident report unless further questions are asked.</p>
+
+<h3 id="report-templates">Report Templates</h3>
+
+<p>The following templates MUST be used when submitting incident reports or requesting report closures.</p>
+<ul>
+  <li><a href="#preliminary-incident-report">Preliminary Incident Report Template</a></li>
+  <li><a href="#full-incident-report">Full Incident Report Template</a></li>
+  <li><a href="#closure-report">Closure Report Template</a></li>
+</ul>
+
+<p>CA Owners submitting reports MUST complete all applicable fields in the relevant template.  Fields that are not applicable MUST still be included and marked ‘N/A’.</p>
+
+<p>Learn more about expected report content and a description of the fields included in the templates <a href="#incident-report-field-definitions-and-expectations">below</a>.</p>
+
+<h4 id="preliminary-incident-report">Preliminary Incident Report</h4>
+
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gu">## Preliminary Incident Report</span>
+
+<span class="gu">### Summary</span>
+<span class="p">-</span> <span class="gs">**Incident description:**</span>
+<span class="p">-</span> <span class="gs">**Relevant policies:**</span> 
+<span class="p">-</span> <span class="gs">**Source of incident disclosure:**</span> 
+
+</code></pre></div></div>
+
+<h4 id="full-incident-report">Full Incident Report</h4>
+
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gu">## Full Incident Report</span>
+
+<span class="gu">### Summary</span>
+<span class="p">
+-</span> <span class="gs">**CA Owner CCADB unique ID:**</span> 
+<span class="p">-</span> <span class="gs">**Incident description:**</span> 
+<span class="p">-</span> <span class="gs">**Timeline summary:**</span>
+<span class="p">   -</span> <span class="gs">**Non-compliance start date:**</span> 
+<span class="p">   -</span> <span class="gs">**Non-compliance identified date:**</span> 
+<span class="p">   -</span> <span class="gs">**Non-compliance end date:**</span> 
+<span class="p">-</span> <span class="gs">**Relevant policies:**</span> 
+<span class="p">-</span> <span class="gs">**Source of incident disclosure:**</span> 
+
+<span class="gu">### Impact</span>
+<span class="p">
+-</span> <span class="gs">**Total number of certificates:**</span>
+<span class="p">-</span> <span class="gs">**Total number of "remaining valid" certificates:**</span> 
+<span class="p">-</span> <span class="gs">**Affected certificate types:**</span> 
+<span class="p">-</span> <span class="gs">**Incident heuristic:**</span> 
+<span class="p">-</span> <span class="gs">**Was issuance stopped in response to this incident, and why or why not?:**</span> 
+<span class="p">-</span> <span class="gs">**Analysis:**</span> 
+<span class="p">-</span> <span class="gs">**Additional considerations:**</span> 
+
+<span class="gu">### Timeline</span>
+
+<span class="gu">### Related Incidents</span>
+
+| Bug                                | Date                        | Description                                                            |
+|------------------------------------|-----------------------------|------------------------------------------------------------------------|
+| <span class="p">[</span><span class="nv">Related Bug ID</span><span class="p">](</span><span class="sx">Related</span> Bug URL)  | Date Related Bug was opened | A description of how the subject Bug is related to the Bug referenced. |
+
+<span class="gu">### Root Cause Analysis</span>
+
+<span class="gs">**Contributing Factor #: title**</span>
+<span class="p">-</span> <span class="gs">**Description:**</span> 
+<span class="p">-</span> <span class="gs">**Timeline:**</span> 
+<span class="p">-</span> <span class="gs">**Detection:**</span> 
+<span class="p">-</span> <span class="gs">**Interaction with other factors:**</span> 
+<span class="p">-</span> <span class="gs">**Root Cause Analysis methodology used:**</span>
+
+<span class="gu">### Lessons Learned</span>
+<span class="p">
+-</span> <span class="gs">**What went well:**</span> 
+<span class="p">-</span> <span class="gs">**What didn’t go well:**</span> 
+<span class="p">-</span> <span class="gs">**Where we got lucky:**</span> 
+<span class="p">-</span> <span class="gs">**Additional:**</span> 
+
+<span class="gu">### Action Items</span>
+
+| Action Item | Kind    | Corresponding Root Cause(s) | Evaluation Criteria | Due Date   | Status |
+| ----------- | ----    | --------------------------- | ------------------- | -----------| ------ |
+| Example     | Prevent | Root Cause # 1              | Criteria            | 2025-01-19 | Value  |
+
+<span class="gu">### Appendix</span>
+
+</code></pre></div></div>
+
+<h4 id="closure-report">Closure Report</h4>
+
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code>
+<span class="gu">### Report Closure Summary</span>
+<span class="p">
+-</span> <span class="gs">**Incident description:**</span> 
+<span class="p">-</span> <span class="gs">**Incident Root Cause(s):**</span>  
+<span class="p">-</span> <span class="gs">**Remediation description:**</span>
+<span class="p">-</span> <span class="gs">**Commitment summary:**</span>  
+
+All Action Items disclosed in this report have been completed as described, and we request its closure.
+
+</code></pre></div></div>
+
+<h3 id="report-field-definitions-and-expectations">Report field definitions and expectations</h3>
+
+<p>The following sections are intended to describe expected Incident Report content. All fields are mandatory for the corresponding report type, except when described below.</p>
+
+<p>If submitted by the CA Owner corresponding with the report, all fields included in the relevant template MUST be completed. Fields that are not applicable MUST be included in the report and identified as ‘N/A’.</p>
+
+<h4 id="incident-reports">Incident Reports</h4>
+
+<p><strong>Summary:</strong> The Summary section contains a short description of the nature of the issue and useful background information. This provides just enough context for readers to understand the details in the rest of the report.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>CA Owner CCADB unique ID</strong>*</td>
+      <td>The CCADB unique ID value (begins with “A” followed by a six-digit number) corresponding to the CA Owner’s “CA Owner/Certificate” record disclosed in the CCADB.</td>
+    </tr>
+    <tr>
+      <td><strong>Incident description</strong></td>
+      <td>A short description of the nature of the issue. This provides just enough context for new readers to understand the details of the incident.</td>
+    </tr>
+    <tr>
+      <td><strong>Timeline summary</strong>*</td>
+      <td>Describe (1) when the non-compliance began (2), when the non-compliance was detected, and (3) when the non-compliance ended or is expected to end.</td>
+    </tr>
+    <tr>
+      <td><strong>Relevant policies</strong></td>
+      <td>Describe the policy name(s), applicable version(s), and corresponding section(s) that result in this problem being diagnosed as an incident.</td>
+    </tr>
+    <tr>
+      <td><strong>Source of incident disclosure</strong>*</td>
+      <td>Choice of “Self Reported”, “Third Party Reported”, or “Audit”.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><em>Note</em>: If notified of an incident by an external, third party reporter, please respect their privacy by <em>only</em> disclosing their name if affirmatively approved to do so (e.g., say “we received a report from a community member” instead of explicitly naming individuals). Fields marked with an asterisk (*) are not required in Preliminary Incident Reports if submitted by a third party reporter.</p>
+
+<p><strong>Impact:</strong> The Impact section contains a description of the size and nature of the incident. For example: how many certificates, OCSP responses, or CRLs were affected; whether the affected objects share features (such as issuance time, signature algorithm, or validation type); and whether the CA Owner had to cease issuance during the incident.</p>
+
+<p>If certificates are impacted, the Impact section MUST include the following information:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Total number of certificates</strong></td>
+      <td>The total count of all certificates affected by the issue(s) described in this Incident Report, including expired and revoked certificates.</td>
+    </tr>
+    <tr>
+      <td><strong>Total number of “remaining valid” certificates</strong></td>
+      <td>The total count of certificates affected by the issue(s) described in this Incident Report, minus expired and revoked certificates. Minimally, this set of certificates MUST be disclosed in the Appendix section of this report.</td>
+    </tr>
+    <tr>
+      <td><strong>Affected certificate types</strong></td>
+      <td>A summary of the corresponding CA/Browser Forum policy OIDs (i.e., DV, IV, OV, and EV) that appear in the certificates affected by this incident (e.g., “This incident affects DV and OV certificates.”)</td>
+    </tr>
+    <tr>
+      <td><strong>Incident heuristic</strong></td>
+      <td><strong>EITHER:</strong> <br /><br /><strong>(1)</strong> describe a heuristic that would allow a third party to assemble the full corpus of affected certificates, if not provided in the Appendix (e.g., “Any certificate containing policy OID 1.2.3.4.5.6 and issued between 11/13/2024 and 4/11/2024 is affected by this incident. Certificates that have been revoked or are expired are omitted from the certificate list disclosed in the Appendix.”) <br /><br /> <strong>(2)</strong> clearly explain why this isn’t possible (e.g., “This incident affected every certificate issued between 5/25/2023 and 6/15/2024 that relied upon BR Validation Method 3.2.2.4.19. Because the relied upon validation method is not described in a certificate, this heuristic cannot be used by a third party to assemble the full corpus of affected certificates. Certificates that have been revoked or expired have been omitted from the certificate list disclosed in the Appendix.), or <br /><br /> <strong>(3)</strong> the full corpus of affected certificates are disclosed in the Appendix.</td>
+    </tr>
+    <tr>
+      <td><strong>Was issuance stopped in response to this incident, and why or why not?</strong></td>
+      <td>Yes/No with explanation (e.g., “Yes. As described in the incident timeline, issuance was stopped after learning of this issue to correct the corresponding certificate profile.”)</td>
+    </tr>
+    <tr>
+      <td><strong>Analysis</strong></td>
+      <td>Required when the Whiteboard field contains ‘revocation-delay’, the factors and rationales behind the decision to delay revocation (including detailed and substantiated explanations of how extensive harm would result to third parties–such as essential public services or widely relied-upon systems–and why the situation is exceptionally rare and unavoidable).</td>
+    </tr>
+    <tr>
+      <td><strong>Additional considerations</strong></td>
+      <td>This field is optional. Share any additional considerations that might be useful in describing the size and nature of the incident. For example, if the issue affected precertificates and certificates differently, describe how and why in more detail here.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Timeline:</strong> The Timeline section includes a detailed timeline of all events and actions leading up to and taken during and after the incident. The timeline MUST include not just the actual discovery of the incident and subsequent events, but also relevant events occurring beforehand (e.g., something changed or was introduced). All times MUST be in UTC or UTC+local offset, and SHOULD have at least minute-level granularity.</p>
+
+<p>Expected Timeline elements:</p>
+<ul>
+  <li>All policy, process, and software changes that contributed to the Root Cause(s)</li>
+  <li>The time at which the incident began</li>
+  <li>The time at which the CA Owner became aware of the incident</li>
+  <li>The time at which the CA Owner received a Certificate Problem Report (if applicable)</li>
+  <li>The time at which the CA Owner provided a preliminary report on its findings to the entity who filed the Certificate Problem Report (if applicable)</li>
+  <li>The time at which the CA Owner provided a preliminary report on its findings to the affected Subscriber(s) (if applicable)</li>
+  <li>The time at which the CA Owner concluded and disclosed the scope and impact of the incident</li>
+  <li>The time at which the CA Owner updated the scope and impact of the incident (if applicable)</li>
+  <li>The time(s) at which the CA Owner is expected to complete revocation of affected certificates (if applicable, but required when Whiteboard field contains ‘revocation-delay’)</li>
+  <li>The time(s) at which the CA Owner actually completed revocation of affected certificates (if applicable, but required when Whiteboard field contains ‘revocation-delay’)</li>
+  <li>The time at which the incident ended</li>
+  <li>The times at which issuance ceased and resumed (if applicable)</li>
+</ul>
+
+<p><strong>Related Incidents:</strong> The Related Incidents section includes a list of all incidents disclosed to the <a href="https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&amp;component=CA%20Certificate%20Compliance&amp;resolution=---">‘CA Certificate Compliance’ Bugzilla Component</a> related to this incident that have taken place minimally in the last two (2) years. “Related Incidents” MUST consider incidents beyond those corresponding to the CA Owner subject of this report.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Related Bug ID</strong></td>
+      <td>The Bugzilla ID corresponding to the related incident.</td>
+    </tr>
+    <tr>
+      <td><strong>Related Bug URL</strong></td>
+      <td>The Bugzilla URL corresponding to the related incident.</td>
+    </tr>
+    <tr>
+      <td><strong>Opened date</strong></td>
+      <td>The date the related incident was opened.</td>
+    </tr>
+    <tr>
+      <td><strong>Description</strong></td>
+      <td>A description of how the related incident is similar to the subject incident report.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Root Causes:</strong> The Root Causes section contains a detailed analysis of the conditions which combined to give rise to the issue. It is unusual for an incident to have a single root cause; often there is a confluence of several issues such as a software bug, insufficient checks, and a malformed request. Make sure that all contributing factors are identified and described, including noting when they first arose and how they avoided detection until they were discovered or identified.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Description</strong></td>
+      <td>Describe the specific condition, event, or issue that contributed to the incident. Analyze its role in the incident’s development. Consider when this factor first arose and its initial impact.</td>
+    </tr>
+    <tr>
+      <td><strong>Timeline</strong></td>
+      <td>Trace the timeline of the contributing factor from its inception to its role in the incident. When was it introduced or created? How did it evolve over time?</td>
+    </tr>
+    <tr>
+      <td><strong>Detection</strong></td>
+      <td>Describe how the contributing factor was detected, and explain how it avoided detection prior to the incident. Were there inadequate safeguards, missed signals, or other factors that allowed it to persist?</td>
+    </tr>
+    <tr>
+      <td><strong>Interaction with other factors</strong></td>
+      <td>Analyze how the contributing factor interacted with other identified factors to create the conditions for the incident. Did it amplify other issues or create new vulnerabilities?</td>
+    </tr>
+    <tr>
+      <td><strong>Root Cause Analysis methodology used</strong></td>
+      <td>This field is optional, but recommended. A description of the methodology used to derive the issue described above (e.g., “5-Whys”, Fishbone Diagram, Pareto Analysis, etc.)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Lessons Learned:</strong> The Lessons Learned section describes what the organization learned from the incident, including what they did well and what they need to improve.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>What went well?</strong></td>
+      <td>A list of things that caused the incident to have less impact than it otherwise could have, such as early detection, rapid response, or good safety mechanisms. This section provides an opportunity for others to learn from the good practices of this CA Owner.</td>
+    </tr>
+    <tr>
+      <td><strong>What didn’t go well?</strong></td>
+      <td>A list of things that caused the incident to have more impact than it otherwise would have, such as missing checks or unclear documentation. Each item here MUST have at least one corresponding Action Item below and SHOULD provide opportunities for others to ensure they make similar improvements if they haven’t already.</td>
+    </tr>
+    <tr>
+      <td><strong>Where we got lucky?</strong></td>
+      <td>A list of things that went well, but which cannot be relied upon, such as early detection by an external security researcher or limited impact simply due to a small number of requests. Items here SHOULD generally also have corresponding Action Items, so that the CA Owner doesn’t have to rely on luck in the future.</td>
+    </tr>
+    <tr>
+      <td><strong>Other</strong></td>
+      <td>Any other type of “lesson learned” that does not otherwise fit in the above categories, e.g., internal/external circumstances or environmental conditions; discovery of problematic processes, policies, or workflows; communication gaps; resource challenges; task ownership; overlooked warning signs; underutilized tools; etc. Each item mentioned here MUST have at least one corresponding Action Item.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Action Items:</strong> The Action Items section contains a list of remediation items that will be undertaken to ensure that similar incidents do not reoccur in the future. For example, if the Whiteboard field contains ‘revocation-delay’, the Action Items list MUST include steps reasonably calculated to prevent or reduce future revocation delays. Note that it is not sufficient for these action items to simply stop this incident, they MUST create additional protections to prevent future incidents.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Action Item description</strong></td>
+      <td>A detailed description of the action to be taken.</td>
+    </tr>
+    <tr>
+      <td><strong>Kind</strong></td>
+      <td>A classification of whether the action will help <em>Prevent</em> future incidents, <em>Mitigate</em> the impact of future incidents, or <em>Detect</em> future incidents. CA Owners are encouraged to propose action items in all three categories, with an emphasis on Prevent and Mitigate.</td>
+    </tr>
+    <tr>
+      <td><strong>Corresponding Root Cause(s)</strong></td>
+      <td>The specific Root Cause that the Action intends to remediate (i.e., each problem/issue identified in the “Root Cause Analysis” and “What didn’t go well” Sections MUST be mapped to at least one specific action item).</td>
+    </tr>
+    <tr>
+      <td><strong>Evaluation criteria</strong></td>
+      <td>Describe how the CA Owner will measure the effectiveness of the Action Item in addressing the Root Cause. Include how the public can also measure this impact, if applicable. CA Owners SHOULD prioritize objective and publicly measurable evidence (i.e., evidence that can be independently verified by the public, such as through Certificate Transparency log data, audit statements, CA policy documents, and public communications (e.g., website content, surveys, etc.)). While external metrics are preferred, these Guidelines recognize that some Action Items may have limited measurable outcomes. When objective metrics are not readily available, CA Owners SHOULD provide a qualitative assessment of the Action Item’s effectiveness and explain how they will monitor its impact. Even after an Incident Report has been closed, CA Owners are strongly encouraged to provide periodic updates (e.g., 3, 6, and 12 months post-closure, or at other determined appropriate intervals) related to the ongoing efficacy of the Action Item, as measured against the evaluation criteria. This helps demonstrate a continued commitment to improvement and transparency.</td>
+    </tr>
+    <tr>
+      <td><strong>Due date</strong></td>
+      <td>A date by which the action item will be complete.</td>
+    </tr>
+    <tr>
+      <td><strong>Status</strong></td>
+      <td>Describe the status of the action item using either “Ongoing”, “Complete”, “Delayed”, or “Canceled”.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Appendix:</strong> The Appendix section is for all supporting data: log files, graphs and charts, etc. In the case of incidents that directly impact certificates (i.e., not only precertificates), the Appendix MUST disclose details related to the time-valid, including revoked, certificates affected by the incident.</p>
+
+<p>For incidents affecting less than 10,000 certificates, a CA Owner MUST attach a comma separated listing of certificate details including the following fields for each:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Precertificate SHA-256 hash</strong></td>
+      <td>The SHA-256 hash of the DER encoded precertificate.</td>
+    </tr>
+    <tr>
+      <td><strong>Certificate SHA-256 hash</strong></td>
+      <td>The SHA-256 hash of the DER encoded certificate.</td>
+    </tr>
+    <tr>
+      <td><strong>Subject</strong></td>
+      <td>The Subject field of the certificate.</td>
+    </tr>
+    <tr>
+      <td><strong>Issuer</strong></td>
+      <td>The Issuer field of the certificate.</td>
+    </tr>
+    <tr>
+      <td><strong>Not before</strong></td>
+      <td>The notBefore field of the certificate.</td>
+    </tr>
+    <tr>
+      <td><strong>Not after</strong></td>
+      <td>The notAfter field of the certificate.</td>
+    </tr>
+    <tr>
+      <td><strong>Serial #</strong></td>
+      <td>The Serial Number field of the certificate, in hex.</td>
+    </tr>
+    <tr>
+      <td><strong>dNSNames</strong></td>
+      <td>The dNSName appearing in the certificate.</td>
+    </tr>
+    <tr>
+      <td><strong>Is revoked?</strong></td>
+      <td>“Yes”, “Planned”,”Delayed”, or “N/A” (for expired)</td>
+    </tr>
+    <tr>
+      <td><strong>Revocation date</strong></td>
+      <td>Actual Date, Planned Date, or “N/A”</td>
+    </tr>
+    <tr>
+      <td><strong>Revocation reason</strong></td>
+      <td>The reasonCode corresponding with the certificate’s entry on the CRL.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>CA Owners MAY append additional fields to this list to provide further context or data relevant to the incident. However, to ensure automated parsing tools function correctly, the standard fields defined above MUST appear first and in the order listed. Any additional, custom fields MUST be appended as new columns to the right of the “Revocation reason” field.</p>
+
+<p>For incidents affecting 10,000 or more certificates, a CA Owner MAY instead attach a text file where each line is of the form https://crt.sh/?sha256=[sha256 fingerprint of the certificate].</p>
+
+<p>When the incident being reported involves an S/MIME certificate, if disclosure of personally identifiable information in the certificate MAY be contrary to applicable law, please provide at least the certificate serial number and SHA256 hash of the certificate.</p>
+
+<h5 id="incident-closure-summary">Incident Closure Summary</h5>
+
+<p>The Incident Closure Summary allows a CA Owner to signal they believe an incident is ready for closure.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Incident description</strong></td>
+      <td>A few sentences summarizing the incident.</td>
+    </tr>
+    <tr>
+      <td><strong>Incident Root Cause(s)</strong></td>
+      <td>A few sentences summarizing the root cause(s).</td>
+    </tr>
+    <tr>
+      <td><strong>Remediation description</strong></td>
+      <td>A few sentences summarizing the incident’s remediation.</td>
+    </tr>
+    <tr>
+      <td><strong>Commitment summary</strong></td>
+      <td>A list of any ongoing commitments made in response to this incident beyond those described in the Action Items section. Ongoing commitments can be a useful representation of a CA Owner’s continuous improvement efforts and should be considered distinct from, but complementary to Action Items included in the report given a broader scope and long-term or continuous timeframe that would otherwise result in the subject incident report being open for an extended period of time.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="illustrative-practices">Illustrative practices</h3>
+
+<h4 id="are-there-examples-of-good-practices">Are there examples of “good” practices?</h4>
+
+<ol>
+  <li><strong>Be detailed and precise</strong>:
+    <ul>
+      <li>Document, in detail, all findings and steps taken from discovery or initial notification through to remediation.</li>
+      <li>Include precise timestamps, technical data, and decision rationales.</li>
+      <li>Share relevant configurations, code snippets, or settings that were implicated, in compliance with security norms (i.e., do not disclose confidential or sensitive information).</li>
+    </ul>
+  </li>
+  <li><strong>Respond promptly</strong>:
+    <ul>
+      <li>Acknowledge receipt of the incident report quickly.</li>
+      <li>Provide initial assessments and expected timelines for resolution to keep stakeholders informed.</li>
+      <li>Respond to comments or questions within one business day.</li>
+    </ul>
+  </li>
+  <li><strong>Be candid, transparent, and objective</strong>:
+    <ul>
+      <li>Doing so allows community members to better understand report content, while also promoting integrity and transparency.</li>
+    </ul>
+  </li>
+  <li><strong>Rely on comprehensive Root Cause Analysis frameworks</strong>:
+    <ul>
+      <li>Use structured methodologies like the “Five Whys” or fault tree analysis to trace back to underlying issues.</li>
+      <li>Involve diverse teams (security, operations, engineering) to ensure a multi-faceted evaluation.</li>
+    </ul>
+  </li>
+  <li><strong>Be proactive and thorough</strong>:
+    <ul>
+      <li>Implement immediate fixes to mitigate any ongoing risks.</li>
+      <li>Develop long-term solutions that might involve architectural changes or the integration of new security tools and practices.</li>
+    </ul>
+  </li>
+  <li><strong>Engage with the community</strong>:
+    <ul>
+      <li>Participate in Web PKI forums and email distributions (e.g., public@ccadb.org) to both learn from and contribute to community knowledge.</li>
+      <li>Share incident learnings in a way that respects confidentiality but helps other organizations prevent similar issues.</li>
+      <li>Read and adopt best practices found in the <a href="https://bugzilla.mozilla.org/buglist.cgi?product=CA%20Program&amp;component=CA%20Certificate%20Compliance&amp;bug_status=__open__&amp;list_id=17075089">Bugzilla Incident Reports filed by other CA Owners</a>.</li>
+    </ul>
+  </li>
+  <li><strong>Share iterative updates</strong>:
+    <ul>
+      <li>Provide an initial response, followed by regular updates aligned with <a href="#when-should-incident-reports-be-updated">“When should Incident Reports be updated?”</a> as new information becomes available or as fixes are deployed..</li>
+      <li>Close the loop with a final summary once the issue is fully resolved, detailing the lessons learned and future prevention strategies.</li>
+    </ul>
+  </li>
+  <li><strong>Respect external reporter privacy</strong>:
+    <ul>
+      <li>If notified of an incident by an external, third party reporter, please respect their privacy by <em>only</em> disclosing their name if affirmatively approved to do so (e.g. say “we received a report from a community member” instead of explicitly naming individuals).</li>
+    </ul>
+  </li>
+  <li><strong>Use Markdown formatting</strong>:
+    <ul>
+      <li>Markdown formatting (e.g., headers, lists, bolding, italics, etc.) can promote clarity, readability, and accessability. Learn more about Markdown formatting <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">here</a>.</li>
+    </ul>
+  </li>
+</ol>
+
+<h4 id="are-there-examples-of-bad-practices">Are there examples of “bad” practices?</h4>
+
+<ol>
+  <li><strong>Generic or evasive responses</strong>:
+    <ul>
+      <li>Avoid generic statements that do not address specific issues raised in the report or in response to community questions or comments.</li>
+      <li>Refrain from providing non-committal or ambiguous answers that might be interpreted as evasive.</li>
+    </ul>
+  </li>
+  <li><strong>Posturing</strong>:
+    <ul>
+      <li>Avoid blaming others or external factors.</li>
+      <li>Resist downplaying the severity or implications of the incident.</li>
+    </ul>
+  </li>
+  <li><strong>Claims that are subjective, unqualified opinions, speculative, or impossible to substantiate</strong>:
+    <ul>
+      <li>Avoid making claims that are speculative or that cannot be corroborated (e.g. “there is no security impact due to this issue.”)</li>
+    </ul>
+  </li>
+  <li><strong>Non-acknowledgment of responsibility</strong>:
+    <ul>
+      <li>Clearly accept responsibility where and when due, which helps in rebuilding trust and demonstrating accountability.</li>
+    </ul>
+  </li>
+  <li><strong>Superficial Root Cause Analysis</strong>:
+    <ul>
+      <li>Avoid superficial analyses that do not thoroughly explore all contributing factors.</li>
+      <li>Ensure that the analysis is not prematurely concluded, missing deeper systemic issues.</li>
+    </ul>
+  </li>
+  <li><strong>Committing to opaque actions</strong>:
+    <ul>
+      <li>Ensure actions and follow-up work items are detailed and specific.</li>
+      <li>Promote accountability by describing how the success of an action item can be evaluated as having been successful in addressing the root cause.</li>
+    </ul>
+  </li>
+  <li><strong>Inadequate monitoring post-report</strong>:
+    <ul>
+      <li>Establish mechanisms to monitor the long-term effectiveness of implemented changes.</li>
+      <li>Be ready to revisit and revise solutions if subsequent issues indicate that the initial response was not entirely effective.</li>
+    </ul>
+  </li>
+</ol>
+
+<h4 id="are-there-examples-of-good-reports">Are there examples of “good” reports?</h4>
+
+<p>Here are some examples of good practice, where a CA Owner did most or all of the things recommended above:</p>
+
+<ul>
+  <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1900129">Serving invalid or incomplete CRLs</a>
+    <ul>
+      <li>Clear Summary and Impact statements allow readers to quickly understand the scope of the incident</li>
+      <li>Detailed and thorough evaluation of existing safeguards that failed, allowing for an understanding of why the the incident was allowed to take place</li>
+      <li>Comments and questions from the community were responded to promptly.</li>
+    </ul>
+  </li>
+  <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1886876">keyCompromise key blocking deviation from CP/CPS</a>
+    <ul>
+      <li>Clear indication of Preliminary and Full Incident Reports.</li>
+      <li>Detailed timeline that identifies all policy, process, and software changes that contributed to the root cause, and an indication of when the incident began and ended.</li>
+      <li>Detailed Root Cause Analysis that offers background on the various conditions that gave rise to the issue.</li>
+      <li>Timely updates in response to questions posed, continued analysis, and changes to Action Items.</li>
+    </ul>
+  </li>
+  <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1876593">Failure to properly validate IP address</a>
+    <ul>
+      <li>Significant amount of background information that informs the timeline of the incident.</li>
+      <li>Clear identification of the contributing factors that contributed to the incident that notes how many of them avoided detection in the Root Cause Analysis.</li>
+      <li>Action Items that prevent, mitigate, and detect what didn’t go well.</li>
+      <li>Timely and detailed updates conveying Action Item status.</li>
+    </ul>
+  </li>
+</ul>
+
+<p>Upon adoption of the updated report templates described on this page, examples of good practice will be updated.</p>
+
+        </section>
+
+        <footer style="text-align: center">
+            <img src="/images/moz_ms_goog_logos.png">
+Copyright © 2026 The Linux Foundation®. All rights reserved.
+The Linux Foundation has registered trademarks and uses trademarks. For a list of trademarks of The Linux Foundation, please see our <a href="https://www.linuxfoundation.org/legal/trademark-usage">Trademark Usage</a> page. Linux is a registered trademark of Linus Torvalds. 
+          <br>
+          <a href="https://www.linuxfoundation.org/legal/privacy-policy">The Linux Foundation Privacy Policy</a> | <a href="https://www.ccadb.org/privacy">CCADB Privacy Policy Addendum</a> | <a href="https://www.linuxfoundation.org/legal/terms">Terms of Use</a>
+        </footer>
+      </div>
+    </div>
+
+    
+  </body>
+</html>
