@@ -1,0 +1,83 @@
+<main class="paper">
+<p class="id">SECOND MEASUREMENT SM-038</p>
+<h1>Binance&rsquo;s proof of reserves lists the addresses that hold users&rsquo; bitcoin. In 11 of its 14 snapshots this year, one address is credited with 1,200 to 2,000 BTC more than it held; the coins had moved to addresses not on the list. Checked against the list, the bitcoin ratio is below 100% ten times; counting the unlisted addresses too, once</h1>
+<p class="meta"><span>Markovian Protocol</span><span>Measured 2026-12-21</span><span>Status: <span style="color:var(--pend)">draft</span></span></p>
+<p class="plain">Every month Binance publishes a proof of reserves: what its users hold in each coin, what it holds for them, and a file listing the wallet addresses that hold it. The file is the evidence for the reserve side; anyone can look each address up on its blockchain. We looked up every bitcoin row in all 14 of Binance&rsquo;s 2026 snapshots and compared the balances on the chain with the balances in the file.</p>
+
+<div class="short"><b class="k">The short version</b><ul>
+<li>Binance&rsquo;s page: &ldquo;Reserve Ratio &ge; 100% means all user assets fully backed&rdquo; <a href="#r1">[1]</a>. Its published bitcoin ratio was above 100% in all 14 snapshots.</li>
+<li>From 1 April to 1 August the file lists one address at 2,000.069978 BTC. On the chain it held 0.0699781. On 28 March it had sent exactly 2,000 BTC to an address that is not in the file, where the coins stayed until 5 August.</li>
+<li>From 1 September to 1 December a second address is listed at its real balance plus 1,200 BTC (1,800 on 4 November). On 3 August it had sent exactly 1,200 BTC to another address not in the file, where they still are.</li>
+<li>Of the other 1,013 bitcoin rows across the year, 1,009 match the chain to within 0.13 BTC; the other four are one hot wallet listed at its balance one to three blocks early.</li>
+<li><b>Checked against Binance&rsquo;s own list, the bitcoin ratio is below 100% in 10 snapshots</b>, from 99.71% (1 April, 1,815 BTC short) to 99.98% (1 September, 107 BTC short). Adding the two unlisted addresses, which the transfers tie to Binance, brings nine of them back to Binance&rsquo;s published ratio, to within 0.001 of a percentage point. The tenth, 4 November, stays below 100%: that day&rsquo;s file adds 1,800 BTC, and we can find only 1,200.</li>
+<li>This covers bitcoin in the proof only, not Binance&rsquo;s total holdings: Binance says most of its own holdings sit in wallets outside it.</li>
+</ul></div>
+
+<h2>The claim, in their words</h2>
+<p>Binance&rsquo;s Proof of Reserves page: &ldquo;Verify that Binance holds user assets 1:1, plus reserves&rdquo;, and, beside each coin&rsquo;s figure, &ldquo;Reserve Ratio &ge; 100% means all user assets fully backed&rdquo; <a href="#r1">[1]</a>. On the reserve side: &ldquo;For assets that are used to verify reserves, we must ensure that ownership of the wallet belongs to Binance (including cold and hot wallet)&rdquo; <a href="#r1">[1]</a>. The same page says &ldquo;the vast majority of Binance&rsquo;s corporate holdings are stored in wallets that do not form part of the proof-of-reserves calculations&rdquo; <a href="#r1">[1]</a>.</p>
+<p>Binance&rsquo;s FAQ: &ldquo;Binance&rsquo;s proof of reserve will take the user snapshot on the 1st of every month at 00:00:00 (UTC) and the result would be released by the 7th of the same month&rdquo; <a href="#r2">[2]</a>. Users check their own balances against a Merkle tree with a zk-SNARK proof; the reserves are the addresses in the published file.</p>
+
+<h2>What we counted</h2>
+<p>For each of the 14 snapshots of 2026 (the first of each month from January to October; the extra snapshots Binance took after the 29 October hack <a href="#r5">[5]</a>, on 31 October, 4 November and 12 November; and 1 December) we took from Binance&rsquo;s public API the published bitcoin figures &mdash; customer liability, exchange balance, third-party custody and ratio &mdash; and downloaded the wallet-address file the page links to <a href="#r3">[3]</a>. Each file lists, per row, a network, an address, a balance and a block height. For bitcoin there are three kinds of row: addresses on the Bitcoin network, BTCB tokens on BNB Smart Chain and BBTC tokens on Ethereum; rows held by the custodian Ceffu are tagged.</p>
+<p>Each month the file&rsquo;s bitcoin rows add up to Binance&rsquo;s published reserves to within 0.004 BTC, and the Ceffu rows to its published third-party custody to within 0.002 BTC. So the file is the published figure, row by row.</p>
+<p>For every row we read the balance on its own chain at the block the file gives: Bitcoin balances from mempool.space, token balances by calling the token contract at that block on BNB Smart Chain and Ethereum <a href="#r4">[4]</a>. The bitcoin heights are the last block before 00:00 UTC on the snapshot date, and the other chains&rsquo; the last block before midnight, with two exceptions. The 1 August file names bitcoin block 962079, mined on 12 August; every other balance in that file matches block 960481, the last block before 1 August, so we use that block. And for Binance&rsquo;s busiest hot wallet, whose listed balance in four files is its balance one to three blocks before the snapshot block, we use the listed value; the largest effect is 110 BTC, in February, a surplus month.</p>
+
+<h2>What the chain shows</h2>
+<div class="tw"><table>
+<tr><th>Snapshot</th><th class="n">Rows</th><th class="n">Listed but sent away (BTC)</th><th class="n">Published ratio</th><th class="n">From the listed addresses</th><th class="n">Surplus (BTC)</th><th class="n">With the two unlisted addresses</th></tr>
+<tr><td>1 Jan</td><td class="n">61</td><td class="n">&ndash;</td><td class="n">100.060%</td><td class="n">100.060%</td><td class="n">+379</td><td class="n">100.060%</td></tr>
+<tr><td>1 Feb</td><td class="n">60</td><td class="n">&ndash;</td><td class="n">100.069%</td><td class="n">100.069%</td><td class="n">+438</td><td class="n">100.069%</td></tr>
+<tr><td>1 Mar</td><td class="n">63</td><td class="n">&ndash;</td><td class="n">100.053%</td><td class="n">100.053%</td><td class="n">+336</td><td class="n">100.053%</td></tr>
+<tr><td>1 Apr</td><td class="n">68</td><td class="n">2,000</td><td class="n">100.030%</td><td class="n">99.707%</td><td class="n bad">&minus;1,815</td><td class="n">100.030%</td></tr>
+<tr><td>1 May</td><td class="n">71</td><td class="n">2,000</td><td class="n">100.219%</td><td class="n">99.889%</td><td class="n bad">&minus;674</td><td class="n">100.218%</td></tr>
+<tr><td>1 Jun</td><td class="n">73</td><td class="n">2,000</td><td class="n">100.202%</td><td class="n">99.886%</td><td class="n bad">&minus;724</td><td class="n">100.202%</td></tr>
+<tr><td>1 Jul</td><td class="n">73</td><td class="n">2,000</td><td class="n">100.076%</td><td class="n">99.763%</td><td class="n bad">&minus;1,515</td><td class="n">100.076%</td></tr>
+<tr><td>1 Aug</td><td class="n">72</td><td class="n">2,000</td><td class="n">100.251%</td><td class="n">99.947%</td><td class="n bad">&minus;351</td><td class="n">100.251%</td></tr>
+<tr><td>1 Sep</td><td class="n">68</td><td class="n">1,200</td><td class="n">100.160%</td><td class="n">99.984%</td><td class="n bad">&minus;107</td><td class="n">100.160%</td></tr>
+<tr><td>1 Oct</td><td class="n">71</td><td class="n">1,200</td><td class="n">100.353%</td><td class="n">100.179%</td><td class="n">+1,231</td><td class="n">100.353%</td></tr>
+<tr><td>31 Oct</td><td class="n">71</td><td class="n">1,200</td><td class="n">100.044%</td><td class="n">99.870%</td><td class="n bad">&minus;898</td><td class="n">100.044%</td></tr>
+<tr><td>4 Nov</td><td class="n">84</td><td class="n">1,800</td><td class="n">100.030%</td><td class="n">99.768%</td><td class="n bad">&minus;1,592</td><td class="n bad">99.943%</td></tr>
+<tr><td>12 Nov</td><td class="n">88</td><td class="n">1,200</td><td class="n">100.054%</td><td class="n">99.880%</td><td class="n bad">&minus;828</td><td class="n">100.054%</td></tr>
+<tr><td>1 Dec</td><td class="n">101</td><td class="n">1,200</td><td class="n">100.109%</td><td class="n">99.931%</td><td class="n bad">&minus;463</td><td class="n">100.109%</td></tr>
+</table></div>
+<p class="cap">&ldquo;From the listed addresses&rdquo; is reserves rebuilt from on-chain balances of the addresses in Binance&rsquo;s file, at the blocks described above, over Binance&rsquo;s published bitcoin customer liability. Surplus is those reserves minus that liability, in BTC. The last column adds the balances, at the same blocks, of the two unlisted addresses described below.</p>
+
+<h2>Where the coins went</h2>
+<p><span class="o">bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley</span>. On 25 March, 2,000 BTC left <span class="o">3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6</span>, the second-largest bitcoin address in every one of Binance&rsquo;s files, and reached this address on 28 March. Two blocks later it sent exactly 2,000 BTC on to <span class="o">bc1pe2dd6yl4q8uywyx2wd4r3vq2tzzs4ujayzdzmfsky0w743g3rf3qm7cyu8</span> (transaction <span class="o">da886697&hellip;e5f6b1</span>), keeping 0.0699781 BTC. Its peak that day was 2,000.08998423 BTC. The 2,000 BTC sat untouched in <span class="o">bc1pe2dd&hellip;cyu8</span> until 5 August (<span class="o">a5c26eee&hellip;94b424</span>), then came back through two hops to <span class="o">3M219KR</span> on 10 August. The files for 1 April to 1 August list <span class="o">bc1p7x4a&hellip;0wley</span> at 2,000.069978, a balance it never had: 0.0699781 plus 2,000, rounded to six places. <span class="o">bc1pe2dd&hellip;cyu8</span> is in none of the 14 files.</p>
+<p><span class="o">bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en</span>. On 27 July it received 1,200 BTC in a consolidation from several listed Binance wallets. On 3 August it sent exactly 1,200 BTC to <span class="o">bc1pjcruxng04dqwry7szl348ez4u7zhd9vq98cs8edndjeqerkyq2dsqk3tur</span> (<span class="o">d0991bc4&hellip;585c0ccf</span>), which had received a 0.005 BTC test payment from it on 8 July and has never spent anything. The 1 August file lists <span class="o">bc1q9n7j&hellip;l3en</span> correctly, at 1,200.019576. The files from 1 September on list its real balance plus 1,200 (1,300.019572 once 100 BTC arrived on 27 October), and the 4 November file plus 1,800. <span class="o">bc1pjcrux&hellip;3tur</span> is in none of the 14 files.</p>
+<p>In both cases the file keeps crediting the round amount to the address it left from, and the address that actually held it is not listed. On 4 November the file credits 600 BTC more than that. Both unlisted addresses received their coins from Binance wallets, and the 2,000 BTC went back to one; that they belong to Binance is our inference from those transfers, not something the proof shows.</p>
+
+<h2>How sure we are</h2>
+<ul>
+<li>A second count, written separately and using a different explorer (blockstream.info, checked against blockchain.info), found the same 2,000 BTC on <span class="o">bc1p7x4a&hellip;0wley</span> from April to August, the same ratios to the third decimal, and 39 of 40 random other rows matching (the 40th is 0.0033 BTC off) (<a href="sm-038/recount/">sm-038/recount/</a>). It covered April to August; the September to December rows were checked once, and both addresses&rsquo; histories again by hand.</li>
+<li>Controls: the January, February and March files rebuild Binance&rsquo;s published ratio to the third decimal. The method reproduces Binance&rsquo;s own number wherever its file matches the chain.</li>
+<li>Custody: the rows tagged Ceffu hold on the chain what the file says, to within 0.13 BTC. That Ceffu holds them for Binance rests on Binance&rsquo;s label.</li>
+</ul>
+<p>What this does and doesn&rsquo;t show. It shows that the list Binance publishes as evidence of its reserves credited an address with 1,200 to 2,000 BTC more than it held in 11 snapshots, and that the list alone shows less than 100% in 10. It doesn&rsquo;t show that the bitcoin was missing: in nine of those ten it sat in an unlisted address that the transfers tie to Binance. On 4 November the file counts 600 BTC that we can&rsquo;t find in either place.</p>
+<p>Two smaller things. The 1 August snapshot is labelled &ldquo;BTC Block Height 962079&rdquo;; that block was mined on 12 August at 03:16 UTC, and the file&rsquo;s other balances match 1 August. And the release date held: each monthly file&rsquo;s Last-Modified time on Binance&rsquo;s download server is the 6th or 7th from January to October; December&rsquo;s is the 9th.</p>
+<p>Two public address lists already tag <span class="o">bc1p7x4a&hellip;0wley</span> as a Binance wallet, one with Binance&rsquo;s 2,000.07 figure. We found no report that its listed balance is wrong, or of either unlisted address.</p>
+
+<h2>Questions for Binance</h2>
+<ol>
+<li>Why does the wallet file list <span class="o">bc1p7x4a&hellip;0wley</span> at 2,000.069978 BTC from April to August, and <span class="o">bc1q9n7j&hellip;l3en</span> at 1,200 BTC more than it held from September (1,800 on 4 November)?</li>
+<li>Are <span class="o">bc1pe2dd&hellip;cyu8</span> and <span class="o">bc1pjcrux&hellip;3tur</span> Binance&rsquo;s, and why are they not in the file?</li>
+<li>Which wallet held the other 600 BTC counted on 4 November?</li>
+<li>Will Binance correct the published files for those snapshots, and the 1 August block label?</li>
+</ol>
+
+<h2>How this ends</h2>
+<p>It ends when Binance explains or corrects the two rows, or when a snapshot&rsquo;s file matches the chain. We check each new snapshot the week it appears, with the same scripts, and add a row here; an hourly check records when each one goes up.</p>
+
+<h2>Run it yourself</h2>
+<p>Standard-library Python 3. <code>fetch_binance.py</code> downloads Binance&rsquo;s snapshot figures and wallet files; <code>fetch_chain.py</code> reads every balance at its block from public explorers and RPC endpoints (a few hours, mostly the busiest hot wallet); <code>count.py</code> works only from the saved data and writes <code>out/rows.csv</code> and <code>out/summary.json</code> with every number on this page. Binance&rsquo;s wallet files themselves (2.5 GB, mostly other coins) aren&rsquo;t copied here: the bitcoin rows we used are in <code>data/binance/rows/</code>, and each file&rsquo;s SHA-256 as we downloaded it is in <code>data/binance/wallet_files_SHA256.txt</code>. The transfers above, with full transaction IDs: <code>trace.md</code>; <code>unlisted.py</code> reads the two unlisted addresses&rsquo; saved histories (<code>data/chain/unlisted/</code>) and computes the last column of the table into <code>out/unlisted.json</code>. Everything, with checksums: <a href="sm-038/">sm-038/</a>.</p>
+<pre>python3 fetch_binance.py &amp;&amp; python3 fetch_chain.py &amp;&amp; python3 count.py</pre>
+
+<h2>References</h2>
+<ol class="refs">
+<li id="r1">Binance, Proof of Reserves page text (en), from the page&rsquo;s own text bundle bin.bnbstatic.com/api/i18n/-/web/cms/en/proof-ui, read 21 December 2026. Saved: <a href="sm-038/src/binance_proof_ui_en.json">binance_proof_ui_en.json</a>.</li>
+<li id="r2">Binance FAQ, &ldquo;How to Verify Your Account Balance on Binance?&rdquo;, article 815b25f0cb054bdd9d35eccc408fe981, read 21 December 2026. Saved: <a href="sm-038/src/binance_faq_815b25f0.json">binance_faq_815b25f0.json</a>.</li>
+<li id="r3">Binance public API: auditProofSnapshotCondition, userReserveAuditProofSnapshot, por/getDownloadUrl; wallet files public.bnbstatic.com/static/proof-of-reserve/wallet_address_YYYYMMDD.zip, read 21 December 2026. In <a href="sm-038/data/">sm-038/data/</a>.</li>
+<li id="r4">Bitcoin balances: mempool.space API; second count: blockstream.info and blockchain.info. BTCB (BNB Smart Chain) and BBTC (Ethereum) balanceOf at each block via public RPC endpoints. In <a href="sm-038/data/">sm-038/data/</a>.</li>
+<li id="r5">Cointelegraph, &ldquo;Recap: How Binance&rsquo;s record $6.3B hack unfolded&rdquo;, 30 October 2026, cointelegraph.com/news/recap-binances-record-63b-hack-unfolded.</li>
+</ol>
+</main>

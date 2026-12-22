@@ -1,0 +1,20 @@
+{
+ "audit": "PR01JAN26",
+ "btc_rows": 61,
+ "bytes": 98318322,
+ "md5": "6f63238710d153b9b0a51c994fc48d19",
+ "members": [
+  {
+   "mtime": "2026-01-05T06:23:42",
+   "name": "PR01JAN26_Deposit.csv",
+   "size": 280392177
+  },
+  {
+   "mtime": "2026-01-05T06:23:50",
+   "name": "PR01JAN26_HotCold.csv",
+   "size": 104351
+  }
+ ],
+ "sha256": "4f91e5ab25496a22878731a69461d19ec5bb3e546bd5bca5495d0685b01402a9",
+ "zip": "wallet_address_20260101.zip"
+}

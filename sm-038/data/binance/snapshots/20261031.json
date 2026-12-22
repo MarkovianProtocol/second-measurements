@@ -1,0 +1,134 @@
+{
+ "body": {
+  "code": "000000",
+  "data": {
+   "auditDate": "31/10/26",
+   "auditId": "PR31OCT26",
+   "auditor": "zk-SNARKs",
+   "auditorLink": "https://www.binance.com/en/support/faq/815b25f0cb054bdd9d35eccc408fe981",
+   "merkleRootHash": "169dd7e2300fabd4f7a8d11d745fe24f4c31ae1ccac6c4391fbd47b548740ad0",
+   "snapshotDataList": [
+    {
+     "binanceLiability": 692488.864,
+     "coin": "BTC",
+     "customerLiability": 692186.73706092,
+     "customerLiabilityUsdt": 53553636456.71906,
+     "exchangeBalance": 681664.711,
+     "futureInsurance": null,
+     "marginInsurance": null,
+     "ratio": "1.0004360000000000",
+     "thirdPartyCustody": 10824.153
+    },
+    {
+     "binanceLiability": 3654921.842,
+     "coin": "ETH",
+     "customerLiability": 3654919.15035576,
+     "customerLiabilityUsdt": 8207267148.890032,
+     "exchangeBalance": 3593536.483,
+     "futureInsurance": null,
+     "marginInsurance": null,
+     "ratio": "1.0000010000000000",
+     "thirdPartyCustody": 61385.359
+    },
+    {
+     "binanceLiability": 29483062748.463,
+     "coin": "USDT",
+     "customerLiability": 29483062742.4002,
+     "customerLiabilityUsdt": 29483062742.4002,
+     "exchangeBalance": 29169862909.63,
+     "futureInsurance": null,
+     "marginInsurance": null,
+     "ratio": "1.0000000000000000",
+     "thirdPartyCustody": 313199838.833
+    },
+    {
+     "binanceLiability": 43192045.152,
+     "coin": "BNB",
+     "customerLiability": 42638275.56462945,
+     "customerLiabilityUsdt": 30035254073.239075,
+     "exchangeBalance": 42665644.408,
+     "futureInsurance": null,
+     "marginInsurance": null,
+     "ratio": "1.0129880000000000",
+     "thirdPartyCustody": 526400.744
+    },
+    {
+     "binanceLiability": 24636962.108,
+     "coin": "SOL",
+     "customerLiability": 24636959.40917286,
+     "customerLiabilityUsdt": 2374510147.85523,
+     "exchangeBalance": 24249696.437,
+     "futureInsurance": null,
+     "marginInsurance": null,
+     "ratio": "1.0000000000000000",
+     "thirdPartyCustody": 387265.671
+    },
+    {
+     "binanceLiability": 6525162638.928,
+     "coin": "USDC",
+     "customerLiability": 6150945132.288412,
+     "customerLiabilityUsdt": 6160540606.692541,
+     "exchangeBalance": 6494873196.615,
+     "futureInsurance": null,
+     "marginInsurance": null,
+     "ratio": "1.0608390000000000",
+     "thirdPartyCustody": 30289442.313
+    },
+    {
+     "binanceLiability": 2541393612.546,
+     "coin": "XRP",
+     "customerLiability": 2516373182.285573,
+     "customerLiabilityUsdt": 3162326178.178524,
+     "exchangeBalance": 2458677298.071,
+     "futureInsurance": null,
+     "marginInsurance": null,
+     "ratio": "1.0099430000000000",
+     "thirdPartyCustody": 82716314.475
+    },
+    {
+     "binanceLiability": 2439495268.943,
+     "coin": "USD1",
+     "customerLiability": 2438555978.252502,
+     "customerLiabilityUsdt": 2437239158.024269,
+     "exchangeBalance": 2428881714.513,
+     "futureInsurance": null,
+     "marginInsurance": null,
+     "ratio": "1.0003850000000000",
+     "thirdPartyCustody": 10613554.43
+    },
+    {
+     "binanceLiability": 1075208.121,
+     "coin": "ZEC",
+     "customerLiability": 1041540.5459812,
+     "customerLiabilityUsdt": 1322766908.8015437,
+     "exchangeBalance": 1075208.121,
+     "futureInsurance": null,
+     "marginInsurance": null,
+     "ratio": "1.0323250000000000",
+     "thirdPartyCustody": 0.0
+    },
+    {
+     "binanceLiability": 203562524.587,
+     "coin": "RLUSD",
+     "customerLiability": 201892535.91586006,
+     "customerLiabilityUsdt": 202175185.4661382,
+     "exchangeBalance": 202893296.684,
+     "futureInsurance": null,
+     "marginInsurance": null,
+     "ratio": "1.0082720000000000",
+     "thirdPartyCustody": 669227.903
+    }
+   ],
+   "snapshotTime": "31/10/26 00:00:00 UTC"
+  },
+  "message": null,
+  "messageDetail": null,
+  "success": true
+ },
+ "request_body": {
+  "time": "31/10/26 00:00:00 UTC | BTC Block Height 973895"
+ },
+ "retrieved_at": "2026-12-21T14:41:24Z",
+ "status": 200,
+ "url": "https://www.binance.com/bapi/apex/v1/public/apex/market/query/userReserveAuditProofSnapshot"
+}

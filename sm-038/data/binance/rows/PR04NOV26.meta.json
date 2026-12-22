@@ -1,0 +1,40 @@
+{
+ "audit": "PR04NOV26",
+ "btc_rows": 84,
+ "bytes": 178866044,
+ "md5": "6aea05e6ffe6980ddd95d114ee50b219",
+ "members": [
+  {
+   "mtime": "2026-11-04T18:43:04",
+   "name": "wallet_address_20261103/",
+   "size": 0
+  },
+  {
+   "mtime": "2026-11-04T18:43:04",
+   "name": "__MACOSX/._wallet_address_20261103",
+   "size": 312
+  },
+  {
+   "mtime": "2026-11-04T14:23:22",
+   "name": "wallet_address_20261103/PR04NOV26_Deposit.csv",
+   "size": 542307011
+  },
+  {
+   "mtime": "2026-11-04T14:23:22",
+   "name": "__MACOSX/wallet_address_20261103/._PR04NOV26_Deposit.csv",
+   "size": 212
+  },
+  {
+   "mtime": "2026-11-04T14:23:32",
+   "name": "wallet_address_20261103/PR04NOV26_HotCold.csv",
+   "size": 126418
+  },
+  {
+   "mtime": "2026-11-04T14:23:32",
+   "name": "__MACOSX/wallet_address_20261103/._PR04NOV26_HotCold.csv",
+   "size": 212
+  }
+ ],
+ "sha256": "d2e048c5427b2c77b70a7e4a2a8bdc3899204c8f2b9426190ede2098a12c90b2",
+ "zip": "wallet_address_20261103.zip"
+}

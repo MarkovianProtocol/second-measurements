@@ -1,0 +1,267 @@
+btc blocks cached: 601
+evm PR01JAN26 14 rows
+evm PR01FEB26 14 rows
+evm PR01MAR26 14 rows
+evm PR01APR26 14 rows
+evm PR01MAY26 14 rows
+evm PR01JUN26 14 rows
+evm PR01JUL26 14 rows
+evm PR01AUG26 14 rows
+evm PR01SEP26 14 rows
+evm PR01OCT26 14 rows
+btc 1/77 12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN tx_count=1357 pages=1 complete=True reached=777589
+btc 2/77 1DEuKerATHWRfyB14s6QCt4LPkfCTx4zaW tx_count=1113 pages=1 complete=True reached=807425
+btc 3/77 1KuPikhUYtHz3fmSQ2UvotpUuN672NuEcm tx_count=178 pages=1 complete=True reached=793341
+btc 4/77 1PJiGp2yDLvUgqeBsuZVCBADArNsk6XEiw tx_count=227 pages=1 complete=True reached=822203
+btc 5/77 1PPWMe42cywnM61nVatkmiggwdRQYLiCyS tx_count=635 pages=1 complete=True reached=808508
+btc 6/77 1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7 tx_count=593 pages=1 complete=True reached=795034
+btc 7/77 31jUs8yQNVc9p6YuUPctWCkdhH7u8UiUba tx_count=2 pages=1 complete=True reached=944991
+retry 1 https://mempool.space/api/address/32BgTv3NSYbMsBTwDbNNN2GKZPCTJSkqDv <HTTPError 429: 'Too Many Requests'>
+btc 8/77 32BgTv3NSYbMsBTwDbNNN2GKZPCTJSkqDv tx_count=4 pages=1 complete=True reached=893894
+retry 1 https://mempool.space/api/address/32KqbtrRVxC6GLUJgJhVQtFTaCdq4GrgBb/txs/summary <HTTPError 429: 'Too Many Requests'>
+btc 9/77 32KqbtrRVxC6GLUJgJhVQtFTaCdq4GrgBb tx_count=9 pages=1 complete=True reached=837912
+retry 1 https://mempool.space/api/address/32bhzEniykYRFADVaRM5PYswsjC23cxtes <HTTPError 429: 'Too Many Requests'>
+btc blocks cached: 601
+btc 1/77 12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN tx_count=1357 pages=1 complete=True reached=777589
+btc 2/77 1DEuKerATHWRfyB14s6QCt4LPkfCTx4zaW tx_count=1113 pages=1 complete=True reached=807425
+btc 3/77 1KuPikhUYtHz3fmSQ2UvotpUuN672NuEcm tx_count=178 pages=1 complete=True reached=793341
+btc 4/77 1PJiGp2yDLvUgqeBsuZVCBADArNsk6XEiw tx_count=227 pages=1 complete=True reached=822203
+btc 5/77 1PPWMe42cywnM61nVatkmiggwdRQYLiCyS tx_count=635 pages=1 complete=True reached=808508
+btc 6/77 1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7 tx_count=593 pages=1 complete=True reached=795034
+btc 7/77 31jUs8yQNVc9p6YuUPctWCkdhH7u8UiUba tx_count=2 pages=1 complete=True reached=944991
+btc 8/77 32BgTv3NSYbMsBTwDbNNN2GKZPCTJSkqDv tx_count=4 pages=1 complete=True reached=893894
+btc 9/77 32KqbtrRVxC6GLUJgJhVQtFTaCdq4GrgBb tx_count=9 pages=1 complete=True reached=837912
+=== restart Mon Dec 21 15:06:08 UTC 2026
+btc blocks cached: 601
+btc 1/77 12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN tx_count=1357 pages=1 complete=True reached=777589
+btc 2/77 1DEuKerATHWRfyB14s6QCt4LPkfCTx4zaW tx_count=1113 pages=1 complete=True reached=807425
+btc 3/77 1KuPikhUYtHz3fmSQ2UvotpUuN672NuEcm tx_count=178 pages=1 complete=True reached=793341
+btc 4/77 1PJiGp2yDLvUgqeBsuZVCBADArNsk6XEiw tx_count=227 pages=1 complete=True reached=822203
+btc 5/77 1PPWMe42cywnM61nVatkmiggwdRQYLiCyS tx_count=635 pages=1 complete=True reached=808508
+btc 6/77 1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7 tx_count=593 pages=1 complete=True reached=795034
+btc 7/77 31jUs8yQNVc9p6YuUPctWCkdhH7u8UiUba tx_count=2 pages=1 complete=True reached=944991
+btc 8/77 32BgTv3NSYbMsBTwDbNNN2GKZPCTJSkqDv tx_count=4 pages=1 complete=True reached=893894
+btc 9/77 32KqbtrRVxC6GLUJgJhVQtFTaCdq4GrgBb tx_count=9 pages=1 complete=True reached=837912
+btc 10/77 32bhzEniykYRFADVaRM5PYswsjC23cxtes tx_count=10 pages=1 complete=True reached=832191
+btc 11/77 32z4XkTCBMp4QfcoobxaXtJkWngyHqGjHp tx_count=2 pages=1 complete=True reached=968175
+btc 12/77 33TDwJRsFJbtSEwkXGwtJkj3Ey3Gman3TV tx_count=2 pages=1 complete=True reached=968173
+btc 13/77 34HpHYiyQwg69gFmCq2BGHjF1DZnZnBeBP tx_count=68 pages=1 complete=True reached=706210
+btc 14/77 34ryUknRsda7w9yXqzjLhgRPZLPV43rpsd tx_count=4 pages=1 complete=True reached=959826
+btc 15/77 34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo tx_count=5615 pages=1 complete=False reached=685419
+btc 16/77 36BddqksxL9RctZ8D8aFxKRFEbqPnEiDc6 tx_count=2 pages=1 complete=True reached=919043
+retry 1 https://mempool.space/api/address/36oiSkAi1VVuUpfdv8E2V5fZ2EarHRJpis <HTTPError 429: 'Too Many Requests'>
+retry 1 https://mempool.space/api/address/36oiSkAi1VVuUpfdv8E2V5fZ2EarHRJpis <HTTPError 429: 'Too Many Requests'>
+btc 17/77 36oiSkAi1VVuUpfdv8E2V5fZ2EarHRJpis tx_count=4 pages=1 complete=True reached=901486
+retry 1 https://mempool.space/api/address/36yB51gULVXXnvyWmvAoCVjq6igZUiHf3y <HTTPError 429: 'Too Many Requests'>
+btc 18/77 36yB51gULVXXnvyWmvAoCVjq6igZUiHf3y tx_count=2 pages=1 complete=True reached=942174
+=== restart Mon Dec 21 15:12:09 UTC 2026
+btc blocks cached: 601
+btc 1/77 12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN tx_count=1357 pages=1 complete=True reached=777589
+btc 2/77 1DEuKerATHWRfyB14s6QCt4LPkfCTx4zaW tx_count=1113 pages=1 complete=True reached=807425
+btc 3/77 1KuPikhUYtHz3fmSQ2UvotpUuN672NuEcm tx_count=178 pages=1 complete=True reached=793341
+btc 4/77 1PJiGp2yDLvUgqeBsuZVCBADArNsk6XEiw tx_count=227 pages=1 complete=True reached=822203
+btc 5/77 1PPWMe42cywnM61nVatkmiggwdRQYLiCyS tx_count=635 pages=1 complete=True reached=808508
+btc 6/77 1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7 tx_count=593 pages=1 complete=True reached=795034
+btc 7/77 31jUs8yQNVc9p6YuUPctWCkdhH7u8UiUba tx_count=2 pages=1 complete=True reached=944991
+btc 8/77 32BgTv3NSYbMsBTwDbNNN2GKZPCTJSkqDv tx_count=4 pages=1 complete=True reached=893894
+btc 9/77 32KqbtrRVxC6GLUJgJhVQtFTaCdq4GrgBb tx_count=9 pages=1 complete=True reached=837912
+btc 10/77 32bhzEniykYRFADVaRM5PYswsjC23cxtes tx_count=10 pages=1 complete=True reached=832191
+btc 11/77 32z4XkTCBMp4QfcoobxaXtJkWngyHqGjHp tx_count=2 pages=1 complete=True reached=968175
+btc 12/77 33TDwJRsFJbtSEwkXGwtJkj3Ey3Gman3TV tx_count=2 pages=1 complete=True reached=968173
+btc 13/77 34HpHYiyQwg69gFmCq2BGHjF1DZnZnBeBP tx_count=68 pages=1 complete=True reached=706210
+btc 14/77 34ryUknRsda7w9yXqzjLhgRPZLPV43rpsd tx_count=4 pages=1 complete=True reached=959826
+btc 15/77 34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo tx_count=5615 pages=1 complete=False reached=685419
+btc 16/77 36BddqksxL9RctZ8D8aFxKRFEbqPnEiDc6 tx_count=2 pages=1 complete=True reached=919043
+btc 17/77 36oiSkAi1VVuUpfdv8E2V5fZ2EarHRJpis tx_count=4 pages=1 complete=True reached=901486
+btc 18/77 36yB51gULVXXnvyWmvAoCVjq6igZUiHf3y tx_count=2 pages=1 complete=True reached=942174
+btc 19/77 378GLcve92X2Q4UrCyoMFDL5k5QrzeG7JN tx_count=6 pages=1 complete=True reached=871672
+btc 20/77 395vnFScKQ1ay695C6v7gf89UzoFpx3WuJ tx_count=7 pages=1 complete=True reached=712989
+btc 21/77 39884E3j6KZj82FK4vcCrkUvWYL5MQaS3v tx_count=30 pages=1 complete=True reached=795035
+btc 22/77 39CnKMu9KWvFAabLJ5BYghVfSqHgC2VShe tx_count=2 pages=1 complete=True reached=958844
+btc 23/77 3AQ8bAh88TQU7JV1H3ovXrwsuV6s3zYZuN tx_count=7 pages=1 complete=True reached=832242
+retry 1 https://mempool.space/api/address/3AeUiDpPPUrUBS377584sFCpx8KLfpX9Ry/txs/summary <HTTPError 429: 'Too Many Requests'>
+btc 24/77 3AeUiDpPPUrUBS377584sFCpx8KLfpX9Ry tx_count=4 pages=1 complete=True reached=720638
+btc 25/77 3AtnehKDkFPC1bKvdrEVPSRGCtxQH8F1R8 tx_count=12 pages=1 complete=True reached=789058
+btc 26/77 3BzYxZXkdpkrFTWzKkWGRoWXJMuN2Ko621 tx_count=4 pages=1 complete=True reached=945340
+btc 27/77 3CySuFKbBS29M7rE5iJakZRNqb3msMeFoN tx_count=16 pages=1 complete=True reached=794301
+btc 28/77 3E97AjYaCq9QYnfFMtBCYiCEsN956Rvpj2 tx_count=73 pages=1 complete=True reached=833391
+btc 29/77 3EVVc8e2rxwUuERtdJCduWig8DnpsUqyA6 tx_count=11 pages=1 complete=True reached=815970
+retry 1 https://mempool.space/api/address/3F1ZmTDAv6q3xrnT3tpm55DkCDzxhstU2Z/txs/summary <HTTPError 429: 'Too Many Requests'>
+btc 30/77 3F1ZmTDAv6q3xrnT3tpm55DkCDzxhstU2Z tx_count=2 pages=1 complete=True reached=940495
+btc 31/77 3F9CGMu7JSJnMHA8jFM2KgxuH6hhxtvENP tx_count=4 pages=1 complete=True reached=815971
+btc 32/77 3FHNBLobJnbCTFTVakh5TXmEneyf5PT61B tx_count=104 pages=1 complete=True reached=692761
+btc 33/77 3FJ9hQuRtzy7pCqKHjeBGRDcY3fJbhHYXD tx_count=2 pages=1 complete=True reached=934742
+btc 34/77 3GdMytxx7d2b5ERwWmQttBWtKJmS8bjGj9 tx_count=2 pages=1 complete=True reached=942176
+retry 1 https://mempool.space/api/address/3HdGoUTbcztBnS7UzY4vSPYhwr424CiWAA <HTTPError 429: 'Too Many Requests'>
+btc 35/77 3HdGoUTbcztBnS7UzY4vSPYhwr424CiWAA tx_count=5 pages=1 complete=True reached=765053
+btc 36/77 3HkPQSi1xso1Zh1EeqLjkMpura63fr5HRn tx_count=2 pages=1 complete=True reached=932121
+btc 37/77 3HkgC2R5PhqyXy6RVFyemvxN1VuFbQiQ5V tx_count=5 pages=1 complete=True reached=901486
+btc 38/77 3JFJPpH8Chwo7CDbyYQ4XcfgcjEP1FGRMJ tx_count=3 pages=1 complete=True reached=720637
+btc 39/77 3JqPhvKkAPcFB3oLELBT7z2tQdjpnxuDi9 tx_count=4 pages=1 complete=True reached=831383
+btc 40/77 3KRduELtTmxBtqYpZviPysXoJDxdtdxFLZ tx_count=2 pages=1 complete=True reached=940495
+retry 1 https://mempool.space/api/address/3Kyo49ThRZPMukuYqPgqPejYeUpHvkA1EM <HTTPError 429: 'Too Many Requests'>
+btc 41/77 3Kyo49ThRZPMukuYqPgqPejYeUpHvkA1EM tx_count=2 pages=1 complete=True reached=945081
+btc 42/77 3LQUu4v9z6KNch71j7kbj8GPeAGUo1FW6a tx_count=102 pages=1 complete=True reached=706472
+btc 43/77 3LcgLHzTvjLKBixBvkKGiadtiw2GBSKKqH tx_count=6 pages=1 complete=True reached=770774
+btc 44/77 3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6 tx_count=738 pages=1 complete=True reached=549926
+btc 45/77 3M3EtJGx5Dy9nCATLDhyRCrKGc38QC9z2e tx_count=10 pages=1 complete=True reached=871082
+btc 46/77 3NPL82eaehTFh4r3StpHqVQBTnZJFaGsyy tx_count=4 pages=1 complete=True reached=829665
+retry 1 https://mempool.space/api/address/3NXCvmLGz9SxYi6TnjbBQfQMcwiZ1iQETa/txs/summary <HTTPError 429: 'Too Many Requests'>
+btc 47/77 3NXCvmLGz9SxYi6TnjbBQfQMcwiZ1iQETa tx_count=4 pages=1 complete=True reached=795034
+btc 48/77 3NjHh71XgjikBoTNYdWgXiNeZcLaKNThgb tx_count=8 pages=1 complete=True reached=815155
+btc 49/77 3Nm3c4gqVmvCmeP1sYvDchbb1r4QMu6emn tx_count=2 pages=1 complete=True reached=932121
+btc 50/77 3PXBET2GrTwCamkeDzKCx8DeGDyrbuGKoc tx_count=22 pages=1 complete=True reached=858617
+btc 51/77 3Q6ZCgJ3e4shasccLHen1VNUpReZTsjmsR tx_count=2 pages=1 complete=True reached=935469
+btc 52/77 3QK5vQ9hucSg8ZC8Vizq83qEWeHFLAWMud tx_count=6 pages=1 complete=True reached=858617
+retry 1 https://mempool.space/api/address/bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley/txs/summary <HTTPError 429: 'Too Many Requests'>
+btc 53/77 bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley tx_count=6 pages=1 complete=True reached=942439
+btc 54/77 bc1q32lyrhp9zpww22phqjwwmelta0c8a5q990ghs6 tx_count=505 pages=1 complete=True reached=825130
+btc 55/77 bc1q4me3lh923cktf8j0au9gccdmzdnfvgk0x8n078 tx_count=15 pages=1 complete=True reached=955667
+btc 56/77 bc1q5n5dy7jgqhmpnmx44d3780qefzaphjreds0z9y tx_count=653 pages=1 complete=True reached=884432
+btc 57/77 bc1q5qvs2dzzydqt4ygfn0k0ertjnv8ctytgcdz7l0 tx_count=11 pages=1 complete=True reached=867243
+btc 58/77 bc1q5rsc4uscnmemlwru8xsys26k3xgxewqfnf3k7j tx_count=13 pages=1 complete=True reached=880581
+btc 59/77 bc1q78ufzeu8w8fwvxuphrdlg446xhyptf28fkatu5 tx_count=1270 pages=1 complete=True reached=744919
+retry 1 https://mempool.space/api/address/bc1q7qpxct78rz4e2cr7xtz7lqv39m22cfzpr2srcv/txs/summary <HTTPError 429: 'Too Many Requests'>
+btc 60/77 bc1q7qpxct78rz4e2cr7xtz7lqv39m22cfzpr2srcv tx_count=5 pages=1 complete=True reached=950910
+btc 61/77 bc1q7t9fxfaakmtk8pj7tdxjvwsng6y9x76czuaf5h tx_count=77 pages=1 complete=True reached=832662
+btc 62/77 bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en tx_count=7 pages=1 complete=True reached=957142
+btc 63/77 bc1qdplfrfx5flcj06zfx6kg9hzw8md38sm8r8upw2 tx_count=9 pages=1 complete=True reached=942907
+btc 64/77 bc1qdtmav38lca8yu3rrcknnqx5242cckgxqws7m72 tx_count=560 pages=1 complete=True reached=849662
+btc 65/77 bc1qhnkhmyx43k9uewvftqup259yp8h39wj2ewc50h tx_count=30 pages=1 complete=True reached=957888
+retry 1 https://mempool.space/api/address/bc1qhxaqrzg829j9382tratv8kjpau8cqwycph2smk/txs/summary <HTTPError 429: 'Too Many Requests'>
+btc 66/77 bc1qhxaqrzg829j9382tratv8kjpau8cqwycph2smk tx_count=12 pages=1 complete=True reached=948296
+btc 67/77 bc1qkavfgx972fl7w9ekvue7pgf9zet63l4ks63h5j tx_count=18 pages=1 complete=True reached=947055
+btc 68/77 bc1qln7akgkc459psxf6r733y4zqn4pqu26xlrn7qz tx_count=6 pages=1 complete=True reached=954847
+btc 69/77 bc1qlupspe4hp6sxef2fp7n0w9y4x447ysclk4xg30 tx_count=11 pages=1 complete=True reached=944725
+btc 70/77 bc1qq393eyjh8hdjvcchy0mxquhh9wx8h3kzlkchfs tx_count=2909 pages=1 complete=True reached=855643
+btc 71/77 bc1qquax5zzensg9mkejdgq3q3h76v34cug96zk0f6 tx_count=48 pages=1 complete=True reached=876119
+btc 72/77 bc1qv4zmmjfkkg9xp3ulj2jhpjhcczj0hc2er4n9fw tx_count=5 pages=1 complete=True reached=960101
+btc 73/77 bc1qw5l3fuwmu895jl9ctegnkmggfj43jh6f6lvza7 tx_count=9 pages=1 complete=True reached=957264
+retry 1 https://mempool.space/api/address/bc1qwsdengxxuregw83t6d3eahlzs04vdq5m6mjn6k <HTTPError 429: 'Too Many Requests'>
+btc 74/77 bc1qwsdengxxuregw83t6d3eahlzs04vdq5m6mjn6k tx_count=17 pages=1 complete=True reached=942445
+btc 75/77 bc1qwzcyf09xc7prjhfn9jvl8g7wukx8yf5kur22gv tx_count=7 pages=1 complete=True reached=960251
+btc 76/77 bc1qxpee735glswm2wfw68n3wnyg5dr2t8q76evj5w tx_count=12 pages=1 complete=True reached=954997
+    bc1qm34lsc65 page 10 height 965120 rows 50000
+    bc1qm34lsc65 page 20 height 957037 rows 100000
+    bc1qm34lsc65 page 30 height 949105 rows 150000
+    bc1qm34lsc65 page 40 height 940891 rows 200000
+    bc1qm34lsc65 page 50 height 933040 rows 250000
+btc 77/77 bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h tx_count=2366565 pages=54 complete=False reached=929927
+done
+python3 fetch_chain.py  4.13s user 0.52s system 0% cpu 26:39.82 total
+=== post-hack Mon Dec 21 15:41:35 UTC 2026
+btc blocks cached: 601
+evm PR31OCT26 12 rows
+evm PR04NOV26 15 rows
+retry 1 https://eth-mainnet.public.blastapi.io <HTTPError 429: 'Too Many Requests'>
+evm PR12NOV26 28 rows
+retry 1 https://bsc-mainnet.public.blastapi.io <HTTPError 429: 'Too Many Requests'>
+evm PR01DEC26 30 rows
+btc 1/100 12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN tx_count=1357 pages=1 complete=True reached=777589
+btc 2/100 16DPP3CfoefFbKtsZ7kWfryuRc4iLdA24j tx_count=154 pages=1 complete=True reached=739896
+btc 3/100 16ftSEQ4ctQFDtVZiUBusQUjRrGhM3JYwe tx_count=242 pages=1 complete=True reached=498194
+btc 4/100 1DEuKerATHWRfyB14s6QCt4LPkfCTx4zaW tx_count=1113 pages=1 complete=True reached=807425
+btc 5/100 1FoWyxwPXuj4C6abqwhjDWdz6D4PZgYRjA tx_count=1685188 pages=1 complete=False reached=843406
+btc 6/100 1KE38bzdFVF1RG7EMD1N1JVPGhuxuTAFaw tx_count=1813 pages=1 complete=True reached=799116
+btc 7/100 1KbDEg1tDz2ErYgaDbaDhhawnLrSQFaFx5 tx_count=57850 pages=1 complete=False reached=963270
+btc 8/100 1KuPikhUYtHz3fmSQ2UvotpUuN672NuEcm tx_count=178 pages=1 complete=True reached=793341
+btc 9/100 1L22jZ4NhKFfGWytytAVXsW5HfZsoqeuSG tx_count=26 pages=1 complete=True reached=569838
+btc 10/100 1L9NqmCAwruampX7f8Y2dXmWmQ92cdKi8T tx_count=46 pages=1 complete=True reached=772927
+btc 11/100 1NDyJtNTjmwk5xPNhjgAMu4HDHigtobu1s tx_count=1191656 pages=1 complete=False reached=709815
+btc 12/100 1PJiGp2yDLvUgqeBsuZVCBADArNsk6XEiw tx_count=227 pages=1 complete=True reached=822203
+btc 13/100 1PPWMe42cywnM61nVatkmiggwdRQYLiCyS tx_count=635 pages=1 complete=True reached=808508
+btc 14/100 1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7 tx_count=593 pages=1 complete=True reached=795034
+btc 15/100 31jUs8yQNVc9p6YuUPctWCkdhH7u8UiUba tx_count=2 pages=1 complete=True reached=944991
+btc 16/100 32BgTv3NSYbMsBTwDbNNN2GKZPCTJSkqDv tx_count=4 pages=1 complete=True reached=893894
+btc 17/100 32KqbtrRVxC6GLUJgJhVQtFTaCdq4GrgBb tx_count=9 pages=1 complete=True reached=837912
+btc 18/100 32z4XkTCBMp4QfcoobxaXtJkWngyHqGjHp tx_count=2 pages=1 complete=True reached=968175
+btc 19/100 33TDwJRsFJbtSEwkXGwtJkj3Ey3Gman3TV tx_count=2 pages=1 complete=True reached=968173
+btc 20/100 3478JiPd5HDGs3T8WMruvK5S3UGVLgyUUS tx_count=2 pages=1 complete=True reached=974079
+btc 21/100 34HpHYiyQwg69gFmCq2BGHjF1DZnZnBeBP tx_count=68 pages=1 complete=True reached=706210
+btc 22/100 34ryUknRsda7w9yXqzjLhgRPZLPV43rpsd tx_count=4 pages=1 complete=True reached=959826
+btc 23/100 34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo tx_count=5615 pages=1 complete=False reached=685419
+btc 24/100 34yeXcv1tQSQxwNRQXfS5qvFGSKDvk7Yiu tx_count=2 pages=1 complete=True reached=970118
+btc 25/100 362pohtzXJacvqC3tJdyZwjS6MrbXpqGve tx_count=2 pages=1 complete=True reached=974089
+btc 26/100 36ZrC4eXmJvcCMTaQcx1VyJ4tdZZfBNFqV tx_count=2 pages=1 complete=True reached=973526
+btc 27/100 36oiSkAi1VVuUpfdv8E2V5fZ2EarHRJpis tx_count=4 pages=1 complete=True reached=901486
+btc 28/100 36yB51gULVXXnvyWmvAoCVjq6igZUiHf3y tx_count=2 pages=1 complete=True reached=942174
+btc 29/100 378GLcve92X2Q4UrCyoMFDL5k5QrzeG7JN tx_count=6 pages=1 complete=True reached=871672
+retry 1 https://mempool.space/api/address/38hGNADTPqyr4dJXo6cnyPuY9hey47sxSp/txs/summary <HTTPError 429: 'Too Many Requests'>
+btc 30/100 38hGNADTPqyr4dJXo6cnyPuY9hey47sxSp tx_count=2 pages=1 complete=True reached=974130
+btc 31/100 395vnFScKQ1ay695C6v7gf89UzoFpx3WuJ tx_count=7 pages=1 complete=True reached=712989
+btc 32/100 39CnKMu9KWvFAabLJ5BYghVfSqHgC2VShe tx_count=2 pages=1 complete=True reached=958844
+btc 33/100 3AeUiDpPPUrUBS377584sFCpx8KLfpX9Ry tx_count=4 pages=1 complete=True reached=720638
+btc 34/100 3BxwSA55Cb83vC1jz34dgFbm9BsJJw6wUk tx_count=2 pages=1 complete=True reached=974080
+btc 35/100 3BzYxZXkdpkrFTWzKkWGRoWXJMuN2Ko621 tx_count=4 pages=1 complete=True reached=945340
+btc 36/100 3DPPyEADMvWb25Y1nDQJoo83EMdQKVB7U3 tx_count=2 pages=1 complete=True reached=974275
+btc 37/100 3Duy75NDtRi9gN9oYeSKa3s7MBfqxgmLCG tx_count=2 pages=1 complete=True reached=973381
+btc 38/100 3E97AjYaCq9QYnfFMtBCYiCEsN956Rvpj2 tx_count=73 pages=1 complete=True reached=833391
+btc 39/100 3F1ZmTDAv6q3xrnT3tpm55DkCDzxhstU2Z tx_count=2 pages=1 complete=True reached=940495
+btc 40/100 3FHNBLobJnbCTFTVakh5TXmEneyf5PT61B tx_count=104 pages=1 complete=True reached=692761
+btc 41/100 3GWh4CDY8dcpcqSQJt1RMW8CjqrweXeZio tx_count=2 pages=1 complete=True reached=974218
+btc 42/100 3GiBb4f7Snb8GNeSt9Ay1MPANW3hLfevg3 tx_count=2 pages=1 complete=True reached=974158
+retry 1 https://mempool.space/api/address/3HEmptRZc8zqnEpgc4uJT15h25vsoiWTQ5 <HTTPError 429: 'Too Many Requests'>
+btc 43/100 3HEmptRZc8zqnEpgc4uJT15h25vsoiWTQ5 tx_count=3 pages=1 complete=True reached=977149
+btc 44/100 3HHKThVG2VgGRFEbF7U6NCw1MbPRkPK4Jv tx_count=2 pages=1 complete=True reached=974089
+btc 45/100 3HdGoUTbcztBnS7UzY4vSPYhwr424CiWAA tx_count=5 pages=1 complete=True reached=765053
+btc 46/100 3HhbSpPhKsw4t7ond5Mv9oVZBtpQKFu5cx tx_count=2 pages=1 complete=True reached=970118
+btc 47/100 3HkPQSi1xso1Zh1EeqLjkMpura63fr5HRn tx_count=2 pages=1 complete=True reached=932121
+btc 48/100 3HkgC2R5PhqyXy6RVFyemvxN1VuFbQiQ5V tx_count=5 pages=1 complete=True reached=901486
+btc 49/100 3J6tf7fg3B5aWLCwnDqAFFmS72SssK5yeH tx_count=2 pages=1 complete=True reached=970115
+btc 50/100 3JFJPpH8Chwo7CDbyYQ4XcfgcjEP1FGRMJ tx_count=3 pages=1 complete=True reached=720637
+btc 51/100 3JrVfZ3oPjSA9BUJLoB2bDLwYE9f2j3m5y tx_count=4 pages=1 complete=True reached=973654
+btc 52/100 3KRduELtTmxBtqYpZviPysXoJDxdtdxFLZ tx_count=2 pages=1 complete=True reached=940495
+retry 1 https://mempool.space/api/address/3Ka5Nf7uoXPd4zQPd48fGCt97prGBXWydV/txs/summary <HTTPError 429: 'Too Many Requests'>
+btc 53/100 3Ka5Nf7uoXPd4zQPd48fGCt97prGBXWydV tx_count=2 pages=1 complete=True reached=974131
+btc 54/100 3Kyo49ThRZPMukuYqPgqPejYeUpHvkA1EM tx_count=2 pages=1 complete=True reached=945081
+btc 55/100 3L6HLVCbNf6bn98p1q38oUFgddKqyX7itN tx_count=2 pages=1 complete=True reached=975981
+btc 56/100 3LQUu4v9z6KNch71j7kbj8GPeAGUo1FW6a tx_count=102 pages=1 complete=True reached=706472
+btc 57/100 3LcgLHzTvjLKBixBvkKGiadtiw2GBSKKqH tx_count=6 pages=1 complete=True reached=770774
+btc 58/100 3LkWL7a6SWVtVZhsX8MNqxevw2cbnVvvEm tx_count=2 pages=1 complete=True reached=974089
+btc 59/100 3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6 tx_count=738 pages=1 complete=True reached=549926
+btc 60/100 3M3EtJGx5Dy9nCATLDhyRCrKGc38QC9z2e tx_count=10 pages=1 complete=True reached=871082
+btc 61/100 3MRuqfWxUcU4hzxottm5JK7qnMEJxpacTu tx_count=2 pages=1 complete=True reached=975275
+btc 62/100 3NenRtXRW4evJvwDgk1F1hhbDhJKF5KsWW tx_count=2 pages=1 complete=True reached=974366
+btc 63/100 3Ng8QJSMoXTqZxNiECqgFY3UiWC1rnkkqz tx_count=2 pages=1 complete=True reached=976913
+btc 64/100 3Nm3c4gqVmvCmeP1sYvDchbb1r4QMu6emn tx_count=2 pages=1 complete=True reached=932121
+retry 1 https://mempool.space/api/address/3PeWAERHHZtoxVZKcaksEV9LHJirM8JBut/txs/summary <HTTPError 429: 'Too Many Requests'>
+btc 65/100 3PeWAERHHZtoxVZKcaksEV9LHJirM8JBut tx_count=2 pages=1 complete=True reached=974089
+btc 66/100 3Q6ZCgJ3e4shasccLHen1VNUpReZTsjmsR tx_count=2 pages=1 complete=True reached=935469
+btc 67/100 3QK5vQ9hucSg8ZC8Vizq83qEWeHFLAWMud tx_count=6 pages=1 complete=True reached=858617
+btc 68/100 bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley tx_count=6 pages=1 complete=True reached=942439
+btc 69/100 bc1q2st5wzsvwwvpth7s4n96zdrvr5xjwvyzf3dr98 tx_count=4 pages=1 complete=True reached=966708
+btc 70/100 bc1q32lyrhp9zpww22phqjwwmelta0c8a5q990ghs6 tx_count=505 pages=1 complete=True reached=825130
+btc 71/100 bc1q3rmpl50ppalxsd7szg6w3wyu00s6e0c0wme6mz tx_count=3 pages=1 complete=True reached=978902
+btc 72/100 bc1q4lw480q9tm9u9wfg3nds3g4p5xxup487ustsx3 tx_count=2417 pages=1 complete=True reached=820769
+btc 73/100 bc1q4pwed68wvd9xe3kvllumgqeh5t829yyus7fez8 tx_count=4209 pages=1 complete=True reached=852330
+btc 74/100 bc1q59qej22x5r0sxp3ht9dyg5z9mv0dwg03uxe0gm tx_count=1301 pages=1 complete=True reached=971491
+btc 75/100 bc1q5n5dy7jgqhmpnmx44d3780qefzaphjreds0z9y tx_count=653 pages=1 complete=True reached=884432
+btc 76/100 bc1q5qvs2dzzydqt4ygfn0k0ertjnv8ctytgcdz7l0 tx_count=11 pages=1 complete=True reached=867243
+btc 77/100 bc1q5rsc4uscnmemlwru8xsys26k3xgxewqfnf3k7j tx_count=13 pages=1 complete=True reached=880581
+btc 78/100 bc1q70wy90qqr4vh5js7mkull8t27uagvdhxvmaejh tx_count=1 pages=1 complete=True reached=979022
+btc 79/100 bc1q757dcrl8z9ljrzqscpz52l3eywwadald2mt3eg tx_count=4559 pages=1 complete=True reached=821014
+btc 80/100 bc1q78ufzeu8w8fwvxuphrdlg446xhyptf28fkatu5 tx_count=1270 pages=1 complete=True reached=744919
+btc 81/100 bc1q7t9fxfaakmtk8pj7tdxjvwsng6y9x76czuaf5h tx_count=77 pages=1 complete=True reached=832662
+btc 82/100 bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en tx_count=7 pages=1 complete=True reached=957142
+btc 83/100 bc1qa48crqszqflx93ytzhwwr5lnkkjzaq9qg37mdd tx_count=1 pages=1 complete=True reached=979022
+btc 84/100 bc1qa49ctl3tejed67xq7var6vvfjq6cfr54ady55w tx_count=2 pages=1 complete=True reached=978891
+btc 85/100 bc1qcpkpym5d3k4pjgz9dwk3xnasefgshd3nq5js0s tx_count=5 pages=1 complete=True reached=973720
+btc 86/100 bc1qdtmav38lca8yu3rrcknnqx5242cckgxqws7m72 tx_count=560 pages=1 complete=True reached=849662
+retry 1 https://mempool.space/api/address/bc1qgnruq7ggywmjvrhew2vw3drketx5qwcej2tzu4/txs/summary <HTTPError 429: 'Too Many Requests'>
+btc 87/100 bc1qgnruq7ggywmjvrhew2vw3drketx5qwcej2tzu4 tx_count=684 pages=1 complete=True reached=778955
+btc 88/100 bc1qhauqjz4wae4tr4f52pjze5fwsfvq44lm4ajr8y tx_count=2 pages=1 complete=True reached=979023
+btc 89/100 bc1qhp7n555hk5mxlp3pz0347nzah8gazwe7wp5fjj tx_count=44872 pages=9 complete=True reached=973958
+btc 90/100 bc1qjvwl8s36vpd22m7sxjfg7pencmfatspst4tpe5 tx_count=2 pages=1 complete=True reached=979022
+btc 91/100 bc1qmcktr3a5977le0dw632ka3agj53eclxgzhzlu5 tx_count=35 pages=1 complete=True reached=948390
+btc 92/100 bc1qnpzv8j5q0m05s8axksa8z56mgr8h4crgpqz5mc tx_count=1 pages=1 complete=True reached=979024
+btc 93/100 bc1qq393eyjh8hdjvcchy0mxquhh9wx8h3kzlkchfs tx_count=2909 pages=1 complete=True reached=855643
+btc 94/100 bc1qquax5zzensg9mkejdgq3q3h76v34cug96zk0f6 tx_count=48 pages=1 complete=True reached=876119
+btc 95/100 bc1qsylwjhesm58uw9vsp7vwgadq5fqna4e3e8qnpd tx_count=94 pages=1 complete=True reached=958657
+btc 96/100 bc1qsyq87utuvzexlku0sgcycgn4r4ppzgmf47xj6f tx_count=185 pages=1 complete=True reached=974813
+retry 1 https://mempool.space/api/address/bc1qthemhrvrfjprg8jgnph2pxvxl2phkznf3t77ph <HTTPError 429: 'Too Many Requests'>
+btc 97/100 bc1qthemhrvrfjprg8jgnph2pxvxl2phkznf3t77ph tx_count=2 pages=1 complete=True reached=979034
+btc 98/100 bc1qufj6y9n2l7r738n53gydte9j65qar6ja06m33m tx_count=7 pages=1 complete=True reached=979026
+btc 99/100 bc1qvymnhqx5r0w26yklqurxwkf2p34sagtlnnpnkr tx_count=0 pages=1 complete=True reached=None
+btc 100/100 bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h tx_count=2366565 pages=54 complete=False reached=929927
+done
+python3 fetch_chain.py PR31OCT26 PR04NOV26 PR12NOV26 PR01DEC26  3.65s user 0.43s system 0% cpu 20:05.57 total

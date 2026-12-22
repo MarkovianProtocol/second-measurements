@@ -1,0 +1,84 @@
+audit      rows match  mis      on-chain     cust.liab     margin margin_adj pub ratio     recomp recomp_adj     cover   bc1p7x4a   lbl=blk
+PR01JAN26    61    60    1    636913.860    636535.253    378.606    378.913  1.000595   1.000595  1.000595    1.0000          -       yes
+     BTC bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h  file 10262.27116000 on-chain 10261.96467376 (-0.30648624) timing: file = balance at label block -1
+PR01FEB26    60    59    1    639478.151    639149.234    328.917    438.473  1.000686   1.000515  1.000686    1.0000          -       yes
+     BTC bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h  file 13361.45206000 on-chain 13251.89550903 (-109.55655097) timing: file = balance at label block -3
+PR01MAR26*   63    63    0    631480.652    631145.126    335.525    335.525  1.000532   1.000532  1.000532    1.0000          -       yes
+PR01APR26    68    66    2    617136.248    618951.271  -1815.023  -1815.023  1.000299   0.997068  0.997068    1.0000  -2000.000       yes
+     BTC bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley  file 2000.06997800 on-chain 0.06997810 (-1999.99999990) MISSTATED
+     BTC bc1qdplfrfx5flcj06zfx6kg9hzw8md38sm8r8upw2 Ceffu file 499.96308090 on-chain 500.08429376 (+0.12121286) small (<1 BTC)
+PR01MAY26    71    69    2    606067.983    606742.388   -674.405   -674.405  1.002185   0.998888  0.998888    1.0000  -2000.000       yes
+     BTC bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley  file 2000.06997800 on-chain 0.06997810 (-1999.99999990) MISSTATED
+     BTC bc1qlupspe4hp6sxef2fp7n0w9y4x447ysclk4xg30  file 1469.99273200 on-chain 1469.99606436 (+0.00333236) small (<1 BTC)
+PR01JUN26    73    72    1    631856.262    632580.340   -724.079   -724.079  1.002017   0.998855  0.998855    1.0000  -2000.000       yes
+     BTC bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley  file 2000.06997800 on-chain 0.06997810 (-1999.99999990) MISSTATED
+PR01JUL26    73    70    3    638778.433    640295.680  -1517.247  -1515.424  1.000757   0.997630  0.997633    1.0000  -2000.000       yes
+     BTC bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h  file 15137.36303000 on-chain 15135.53981127 (-1.82321873) timing: file = balance at label block -1
+     BTC bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley  file 2000.06997800 on-chain 0.06997810 (-1999.99999990) MISSTATED
+     BTC bc1q4me3lh923cktf8j0au9gccdmzdnfvgk0x8n078  file 2509.99838000 on-chain 2509.99975331 (+0.00137331) small (<1 BTC)
+PR01AUG26    72    69    3    656293.121    656644.187   -351.066   -351.066  1.002511   0.999465  0.999465    1.0000  -2000.000  NO +1598
+     BTC bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley  file 2000.06997800 on-chain 0.06997810 (-1999.99999990) MISSTATED
+     BTC bc1qhnkhmyx43k9uewvftqup259yp8h39wj2ewc50h  file 2499.99000000 on-chain 2499.99447885 (+0.00447885) small (<1 BTC)
+     BTC bc1qw5l3fuwmu895jl9ctegnkmggfj43jh6f6lvza7  file 550.00092490 on-chain 549.99911271 (-0.00181219) small (<1 BTC)
+PR01SEP26*   68    67    1    682248.519    682355.564   -107.046   -107.046  1.001602   0.999843  0.999843    1.0000          -       yes
+     BTC bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en  file 1200.01957200 on-chain 0.01957174 (-1200.00000026) MISSTATED
+PR01OCT26    71    69    2    689802.583    688572.680   1229.903   1230.913  1.003530   1.001786  1.001788    1.0000          -       yes
+     BTC bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en  file 1200.01957200 on-chain 0.01957174 (-1200.00000026) MISSTATED
+     BTC bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h  file 12933.75714000 on-chain 12932.74713591 (-1.01000409) timing: file = balance at label block -1
+PR31OCT26    71    70    1    691288.864    692186.737   -897.873   -897.873  1.000436   0.998703  0.998703    1.0000          -       yes
+     BTC bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en  file 1300.01957200 on-chain 100.01957174 (-1200.00000026) MISSTATED
+PR04NOV26    84    81    3    683932.068    685523.923  -1591.855  -1591.855  1.000304   0.997678  0.997678    1.0000          -       yes
+     BSC 0x1d40c7717b8c43f877644ba86ec353bdc35c03dc  file 228.41000000 on-chain 228.41430274 (+0.00430274) small (<1 BTC)
+     BSC 0x52854a35cf896a57b3a861ba7fbd2171f2445ef2  file 782.28000000 on-chain 782.27798197 (-0.00201803) small (<1 BTC)
+     BTC bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en  file 1900.01957200 on-chain 100.01957174 (-1800.00000026) MISSTATED
+PR12NOV26    88    87    1    687083.654    687912.027   -828.373   -828.373  1.000540   0.998796  0.998796    1.0000          -       yes
+     BTC bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en  file 1300.01957200 on-chain 100.01957174 (-1200.00000026) MISSTATED
+PR01DEC26   101   100    1    674438.804    674902.034   -463.230   -463.230  1.001092   0.999314  0.999314    1.0000          -       yes
+     BTC bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en  file 1300.01957200 on-chain 100.01957174 (-1200.00000026) MISSTATED
+Round-number overstatements PR01APR26: bc1p7x4aaws8 +2000
+Round-number overstatements PR01MAY26: bc1p7x4aaws8 +2000
+Round-number overstatements PR01JUN26: bc1p7x4aaws8 +2000
+Round-number overstatements PR01JUL26: bc1p7x4aaws8 +2000
+Round-number overstatements PR01AUG26: bc1p7x4aaws8 +2000
+Round-number overstatements PR01SEP26: bc1q9n7j6a5w +1200
+Round-number overstatements PR01OCT26: bc1q9n7j6a5w +1200
+Round-number overstatements PR31OCT26: bc1q9n7j6a5w +1200
+Round-number overstatements PR04NOV26: bc1q9n7j6a5w +1800
+Round-number overstatements PR12NOV26: bc1q9n7j6a5w +1200
+Round-number overstatements PR01DEC26: bc1q9n7j6a5w +1200
+* control.  Label-height failures 2024-2026: ['01/08/26 00:00:00 UTC | BTC Block Height 962079', '01/12/25 00:00:00 UTC | BTC Block Height 925938', '01/01/24 00:00:00 UTC | BTC Block Height 823629']
+CDN PR01JAN26  Last-Modified 2026-01-07T09:47:44Z  +6.41 d  by 7th: True
+CDN PR01FEB26  Last-Modified 2026-02-06T09:44:58Z  +5.41 d  by 7th: True
+CDN PR01MAR26  Last-Modified 2026-03-06T11:13:48Z  +5.47 d  by 7th: True
+CDN PR01APR26  Last-Modified 2026-04-07T09:40:56Z  +6.40 d  by 7th: True
+CDN PR01MAY26  Last-Modified 2026-05-07T08:56:51Z  +6.37 d  by 7th: True
+CDN PR01JUN26  Last-Modified 2026-06-06T09:49:11Z  +5.41 d  by 7th: True
+CDN PR01JUL26  Last-Modified 2026-07-07T14:32:36Z  +6.61 d  by 7th: True
+CDN PR01AUG26  Last-Modified 2026-08-07T10:56:32Z  +6.46 d  by 7th: True
+CDN PR01SEP26  Last-Modified 2026-09-07T10:00:47Z  +6.42 d  by 7th: True
+CDN PR01OCT26  Last-Modified 2026-10-06T11:21:13Z  +5.47 d  by 7th: True
+CDN PR31OCT26  Last-Modified 2026-11-01T05:09:05Z  +1.21 d  by 7th: None
+CDN PR04NOV26  Last-Modified 2026-11-04T14:54:21Z  +0.62 d  by 7th: None
+CDN PR12NOV26  Last-Modified 2026-11-23T07:36:29Z  +11.32 d  by 7th: None
+CDN PR01DEC26  Last-Modified 2026-12-09T11:08:57Z  +8.46 d  by 7th: False
+Round-number row bc1p7x4aaws8 across 2026:
+   PR01APR26  file  2000.06997800 on-chain     0.06997810  (-1999.99999990)
+   PR01MAY26  file  2000.06997800 on-chain     0.06997810  (-1999.99999990)
+   PR01JUN26  file  2000.06997800 on-chain     0.06997810  (-1999.99999990)
+   PR01JUL26  file  2000.06997800 on-chain     0.06997810  (-1999.99999990)
+   PR01AUG26  file  2000.06997800 on-chain     0.06997810  (-1999.99999990)
+Round-number row bc1q9n7j6a5w across 2026:
+   PR01AUG26  file  1200.01957600 on-chain  1200.01957616  (+0.00000016)
+   PR01SEP26  file  1200.01957200 on-chain     0.01957174  (-1200.00000026)
+   PR01OCT26  file  1200.01957200 on-chain     0.01957174  (-1200.00000026)
+   PR31OCT26  file  1300.01957200 on-chain   100.01957174  (-1200.00000026)
+   PR04NOV26  file  1900.01957200 on-chain   100.01957174  (-1800.00000026)
+   PR12NOV26  file  1300.01957200 on-chain   100.01957174  (-1200.00000026)
+   PR01DEC26  file  1300.01957200 on-chain   100.01957174  (-1200.00000026)
+bc1p7x4a timeline:
+  942439 2026-03-27T07:41:12Z +0.10000000 -> 0.10000000 cf729fe2e40a
+  942567 2026-03-28T04:10:09Z +1999.98998423 -> 2000.08998423 297d0f04aa85
+  942568 2026-03-28T04:16:51Z -0.02000157 -> 2000.06998266 4a50693e9bfc
+  942569 2026-03-28T04:23:19Z -2000.00000456 -> 0.06997810 da886697def5
+  961876 2026-08-10T12:55:58Z +1999.99990013 -> 2000.06987823 62cddbe345b4
+  961878 2026-08-10T13:21:07Z -2000.06987823 -> 0.00000000 13ea49827fc5

@@ -1,0 +1,135 @@
+{
+ "address": "bc1qkavfgx972fl7w9ekvue7pgf9zet63l4ks63h5j",
+ "chain_stats": {
+  "funded_txo_count": 14,
+  "funded_txo_sum": 458998814630,
+  "spent_txo_count": 14,
+  "spent_txo_sum": 458998814630,
+  "tx_count": 18
+ },
+ "chain_stats_start": {
+  "funded_txo_count": 14,
+  "funded_txo_sum": 458998814630,
+  "spent_txo_count": 14,
+  "spent_txo_sum": 458998814630,
+  "tx_count": 18
+ },
+ "complete_history": true,
+ "history_sum_equals_balance": true,
+ "min_height_needed": 951913,
+ "now_sat": 0,
+ "pages": 1,
+ "reached_height": 947055,
+ "retrieved_at": "2026-12-21T15:27:06Z",
+ "rows": [
+  [
+   947055,
+   "5405534e79fa1976a0494a9ab034c00dc3812c349fb7f30edfb06d6f776e6478",
+   120000,
+   1777400959
+  ],
+  [
+   949063,
+   "aefd2beeccefcd3e074222201097f078219956f40c5309b3ac7f653f8a6f3685",
+   -120000,
+   1778583833
+  ],
+  [
+   950236,
+   "3b6c42f3fa587363637ded7fbe6dd62045016f122ad01675400dc650c8ab9567",
+   64999998500,
+   1779280714
+  ],
+  [
+   950369,
+   "dfb72344ef2aa094c13e50bd656998e0c8967e18cf1e24239848e5b8aa5704ee",
+   -240282,
+   1779367181
+  ],
+  [
+   950394,
+   "247a396dc75cfe16427eed9335fa27f296f4c39394ccfc598130f402b902e789",
+   -157282,
+   1779383011
+  ],
+  [
+   950966,
+   "b0008f2bddb57e34293425abfd857234e8a5da006f183d61e048c7188797a4cd",
+   -200023,
+   1779719901
+  ],
+  [
+   950972,
+   "fee7fa7e1f27b72831d48b376553fdaabd4353111dae59e65e91606d9575413b",
+   199380,
+   1779723895
+  ],
+  [
+   952742,
+   "20c799f3b6cdb37bc98ecd8dbfbde421f032c5e5afdbebd7f9cab550debcdcd3",
+   -120282,
+   1780851371
+  ],
+  [
+   952978,
+   "f753f4f12866c61a240d303e1559d6d4862f0f54d9c2c065367d29c433d02e41",
+   15999998500,
+   1781014480
+  ],
+  [
+   952987,
+   "b9ab725caae564cbd384efc7129a0915bebb38667e5e88b1f4e2dfcf4b5acd75",
+   -110282,
+   1781020105
+  ],
+  [
+   953079,
+   "3cf34cd1f4feb8811b4938f3968897be3f329bccc2fcb9e833b219ead288753e",
+   -114723,
+   1781082047
+  ],
+  [
+   953083,
+   "11bfc07676eb7fdddbe0cac6d2c240dd31b39ea714bc548d6959b079116814c9",
+   -123123,
+   1781083291
+  ],
+  [
+   953263,
+   "df632cea7927681e3dea6ae8767cbaff0dc59edf435cc2df3d7f542f1d61d22f",
+   -80999130383,
+   1781195053
+  ],
+  [
+   955594,
+   "afcba9a5272293f05e843c861d665f86f12ae47e5f807c377e8e7195ce9d154e",
+   134999998500,
+   1782529901
+  ],
+  [
+   955594,
+   "e533de4792aecd623553851f0c12a85d068252cccbcd4722c032e1f1779d18d3",
+   98500,
+   1782529901
+  ],
+  [
+   955667,
+   "24567136586e67050a15a542fca1a6ca1ed18ae8939786e4c5637ed0fc78335b",
+   -135000097000,
+   1782573916
+  ],
+  [
+   957581,
+   "c843e0dc6a908235c9e9ee0035f6c4b83a13c6edaababf01087a38e8649b3706",
+   250000,
+   1783782652
+  ],
+  [
+   957585,
+   "4952e1e5e01ce64768ebeb95288023cf5a28fa2e2ead37d7de359d9ef6913938",
+   -250000,
+   1783786658
+  ]
+ ],
+ "unconfirmed_rows_dropped": 0
+}

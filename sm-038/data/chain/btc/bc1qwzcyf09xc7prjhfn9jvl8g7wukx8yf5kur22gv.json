@@ -1,0 +1,69 @@
+{
+ "address": "bc1qwzcyf09xc7prjhfn9jvl8g7wukx8yf5kur22gv",
+ "chain_stats": {
+  "funded_txo_count": 6,
+  "funded_txo_sum": 437999230180,
+  "spent_txo_count": 6,
+  "spent_txo_sum": 437999230180,
+  "tx_count": 7
+ },
+ "chain_stats_start": {
+  "funded_txo_count": 6,
+  "funded_txo_sum": 437999230180,
+  "spent_txo_count": 6,
+  "spent_txo_sum": 437999230180,
+  "tx_count": 7
+ },
+ "complete_history": true,
+ "history_sum_equals_balance": true,
+ "min_height_needed": 960481,
+ "now_sat": 0,
+ "pages": 1,
+ "reached_height": 960251,
+ "retrieved_at": "2026-12-21T15:29:23Z",
+ "rows": [
+  [
+   960251,
+   "757b52c9eb9e407f5170058ca388f81db6403ecf49a7245522d9aa4e8565d808",
+   98000,
+   1785410932
+  ],
+  [
+   960253,
+   "9eb141bf358c8576ac8412f5a2f5b8852d4f6243e6e46baa1ed2afcadce63330",
+   124999998000,
+   1785412664
+  ],
+  [
+   960281,
+   "99f8ac92b843aa9c3884059b02352a9a1ddfd4d5f60d5d1dc2ff3f292b7b4282",
+   -150426,
+   1785429787
+  ],
+  [
+   960682,
+   "ccd4bc7e21a1f216aa018ca676c5a07f864be486a4227a87cc49aa34a8e3f9a0",
+   -110423,
+   1785650779
+  ],
+  [
+   960871,
+   "f671cb05b7bf63d0fa3c5424178ab767bfb3b150fd815d127351e5e5f6c9a196",
+   31499834939,
+   1785763187
+  ],
+  [
+   961108,
+   "d4ff5f9660925f96f915d27383a5d60ac76ced91f66231527ff614828ad5d87d",
+   -120423,
+   1785899778
+  ],
+  [
+   961446,
+   "a5fe10a1310389d6bb1e8f43172af1ec8c5c198de04b26ad413eb7777e8d86ea",
+   -156499549667,
+   1786114032
+  ]
+ ],
+ "unconfirmed_rows_dropped": 0
+}

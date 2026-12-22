@@ -1,0 +1,39 @@
+{
+ "address": "39CnKMu9KWvFAabLJ5BYghVfSqHgC2VShe",
+ "chain_stats": {
+  "funded_txo_count": 1,
+  "funded_txo_sum": 809251561019,
+  "spent_txo_count": 1,
+  "spent_txo_sum": 809251561019,
+  "tx_count": 2
+ },
+ "chain_stats_start": {
+  "funded_txo_count": 1,
+  "funded_txo_sum": 809251561019,
+  "spent_txo_count": 1,
+  "spent_txo_sum": 809251561019,
+  "tx_count": 2
+ },
+ "complete_history": true,
+ "history_sum_equals_balance": true,
+ "min_height_needed": 960481,
+ "now_sat": 0,
+ "pages": 1,
+ "reached_height": 958844,
+ "retrieved_at": "2026-12-21T15:13:03Z",
+ "rows": [
+  [
+   958844,
+   "779106c3a92cdd28c63e1d3e51c2cb3770b4fa78439c673b4cd1d9d451b8919c",
+   809251561019,
+   1784534459
+  ],
+  [
+   976913,
+   "7843b77409a088b41e43079ddc8881a3f9637b92fc7894fde5840b56cf530f40",
+   -809251561019,
+   1795270696
+  ]
+ ],
+ "unconfirmed_rows_dropped": 0
+}

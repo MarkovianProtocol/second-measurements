@@ -1,0 +1,23 @@
+{
+ "headers": {
+  "accept-ranges": "bytes",
+  "age": "33940",
+  "alt-svc": "h3=\":443\"; ma=86400",
+  "connection": "close",
+  "content-length": "91987430",
+  "content-type": "application/zip",
+  "date": "Mon, 21 Dec 2026 05:16:21 GMT",
+  "etag": "\"a7beef2c4880e9cb2f3dce5d29386044\"",
+  "last-modified": "Fri, 07 Aug 2026 10:56:32 GMT",
+  "server": "AmazonS3",
+  "via": "1.1 c913b0cdc6eda18dcda37ba786f8a1b6.cloudfront.net (CloudFront)",
+  "x-amz-cf-id": "Q-lHbfB9W0RAI5AvOyiIf5xMS34v6KzN2F6p0jWFA66Nk1BpMwNhAA==",
+  "x-amz-cf-pop": "DEN53-P4",
+  "x-amz-server-side-encryption": "AES256",
+  "x-amz-version-id": "jLW1ylP71RZJE1212TUM_5LzY1p4Mmg8",
+  "x-cache": "Hit from cloudfront"
+ },
+ "retrieved_at": "2026-12-21T14:42:01Z",
+ "status": 200,
+ "url": "https://public.bnbstatic.com/static/proof-of-reserve/wallet_address_20260801.zip"
+}

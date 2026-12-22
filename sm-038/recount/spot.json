@@ -1,0 +1,452 @@
+[
+ {
+  "m": "APR",
+  "a": "32KqbtrRVxC6GLUJgJhVQtFTaCdq4GrgBb",
+  "H": 943129,
+  "listed": "0.000023980000000000",
+  "onchain": "0.00002398",
+  "diff": "0E-18",
+  "cust": ""
+ },
+ {
+  "m": "APR",
+  "a": "1KuPikhUYtHz3fmSQ2UvotpUuN672NuEcm",
+  "H": 943129,
+  "listed": "3451.349675000000000000",
+  "onchain": "3451.34967543",
+  "diff": "-4.30000000000E-7",
+  "cust": ""
+ },
+ {
+  "m": "APR",
+  "a": "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7",
+  "H": 943129,
+  "listed": "11045.418850000000000000",
+  "onchain": "11045.41885138",
+  "diff": "-0.000001380000000000",
+  "cust": ""
+ },
+ {
+  "m": "APR",
+  "a": "3JFJPpH8Chwo7CDbyYQ4XcfgcjEP1FGRMJ",
+  "H": 943129,
+  "listed": "193.948495200000000000",
+  "onchain": "193.94849519",
+  "diff": "1.0000000000E-8",
+  "cust": ""
+ },
+ {
+  "m": "APR",
+  "a": "3NjHh71XgjikBoTNYdWgXiNeZcLaKNThgb",
+  "H": 943129,
+  "listed": "0.000011460000000000",
+  "onchain": "0.00001146",
+  "diff": "0E-18",
+  "cust": ""
+ },
+ {
+  "m": "APR",
+  "a": "36oiSkAi1VVuUpfdv8E2V5fZ2EarHRJpis",
+  "H": 943129,
+  "listed": "0.000007770000000000",
+  "onchain": "0.00000777",
+  "diff": "0E-18",
+  "cust": ""
+ },
+ {
+  "m": "APR",
+  "a": "bc1q5qvs2dzzydqt4ygfn0k0ertjnv8ctytgcdz7l0",
+  "H": 943129,
+  "listed": "1731.029918000000000000",
+  "onchain": "1731.02991801",
+  "diff": "-1.0000000000E-8",
+  "cust": ""
+ },
+ {
+  "m": "APR",
+  "a": "bc1qdtmav38lca8yu3rrcknnqx5242cckgxqws7m72",
+  "H": 943129,
+  "listed": "925.780119100000000000",
+  "onchain": "925.7801191",
+  "diff": "0E-18",
+  "cust": ""
+ },
+ {
+  "m": "APR",
+  "a": "bc1q78ufzeu8w8fwvxuphrdlg446xhyptf28fkatu5",
+  "H": 943129,
+  "listed": "0.004937600000000000",
+  "onchain": "0.0049376",
+  "diff": "0E-18",
+  "cust": "Ceffu"
+ },
+ {
+  "m": "APR",
+  "a": "395vnFScKQ1ay695C6v7gf89UzoFpx3WuJ",
+  "H": 943129,
+  "listed": "1758.530399000000000000",
+  "onchain": "1758.53039935",
+  "diff": "-3.50000000000E-7",
+  "cust": ""
+ },
+ {
+  "m": "MAY",
+  "a": "3KRduELtTmxBtqYpZviPysXoJDxdtdxFLZ",
+  "H": 947348,
+  "listed": "626.793036200000000000",
+  "onchain": "626.79303615",
+  "diff": "5.0000000000E-8",
+  "cust": ""
+ },
+ {
+  "m": "MAY",
+  "a": "1PJiGp2yDLvUgqeBsuZVCBADArNsk6XEiw",
+  "H": 947348,
+  "listed": "13904.583300000000000000",
+  "onchain": "13904.58329527",
+  "diff": "0.000004730000000000",
+  "cust": ""
+ },
+ {
+  "m": "MAY",
+  "a": "3NXCvmLGz9SxYi6TnjbBQfQMcwiZ1iQETa",
+  "H": 947348,
+  "listed": "0.000005460000000000",
+  "onchain": "0.00000546",
+  "diff": "0E-18",
+  "cust": ""
+ },
+ {
+  "m": "MAY",
+  "a": "3LQUu4v9z6KNch71j7kbj8GPeAGUo1FW6a",
+  "H": 947348,
+  "listed": "37927.078270000000000000",
+  "onchain": "37927.07827217",
+  "diff": "-0.000002170000000000",
+  "cust": ""
+ },
+ {
+  "m": "MAY",
+  "a": "bc1qlupspe4hp6sxef2fp7n0w9y4x447ysclk4xg30",
+  "H": 947348,
+  "listed": "1469.992732000000000000",
+  "onchain": "1469.99606436",
+  "diff": "-0.003332360000000000",
+  "cust": ""
+ },
+ {
+  "m": "MAY",
+  "a": "3CySuFKbBS29M7rE5iJakZRNqb3msMeFoN",
+  "H": 947348,
+  "listed": "0.000038700000000000",
+  "onchain": "0.0000387",
+  "diff": "0E-18",
+  "cust": ""
+ },
+ {
+  "m": "MAY",
+  "a": "1KuPikhUYtHz3fmSQ2UvotpUuN672NuEcm",
+  "H": 947348,
+  "listed": "4117.349675000000000000",
+  "onchain": "4117.34967543",
+  "diff": "-4.30000000000E-7",
+  "cust": ""
+ },
+ {
+  "m": "MAY",
+  "a": "1DEuKerATHWRfyB14s6QCt4LPkfCTx4zaW",
+  "H": 947348,
+  "listed": "2146.790477000000000000",
+  "onchain": "2146.79047661",
+  "diff": "3.90000000000E-7",
+  "cust": ""
+ },
+ {
+  "m": "MAY",
+  "a": "bc1q32lyrhp9zpww22phqjwwmelta0c8a5q990ghs6",
+  "H": 947348,
+  "listed": "1088.674726000000000000",
+  "onchain": "1088.67472567",
+  "diff": "3.30000000000E-7",
+  "cust": "Ceffu"
+ },
+ {
+  "m": "MAY",
+  "a": "3EVVc8e2rxwUuERtdJCduWig8DnpsUqyA6",
+  "H": 947348,
+  "listed": "0.000021840000000000",
+  "onchain": "0.00002184",
+  "diff": "0E-18",
+  "cust": ""
+ },
+ {
+  "m": "JUN",
+  "a": "bc1q78ufzeu8w8fwvxuphrdlg446xhyptf28fkatu5",
+  "H": 951913,
+  "listed": "0.004937600000000000",
+  "onchain": "0.0049376",
+  "diff": "0E-18",
+  "cust": "Ceffu"
+ },
+ {
+  "m": "JUN",
+  "a": "3Nm3c4gqVmvCmeP1sYvDchbb1r4QMu6emn",
+  "H": 951913,
+  "listed": "23.342987090000000000",
+  "onchain": "23.34298709",
+  "diff": "0E-18",
+  "cust": ""
+ },
+ {
+  "m": "JUN",
+  "a": "3EVVc8e2rxwUuERtdJCduWig8DnpsUqyA6",
+  "H": 951913,
+  "listed": "0.000021840000000000",
+  "onchain": "0.00002184",
+  "diff": "0E-18",
+  "cust": ""
+ },
+ {
+  "m": "JUN",
+  "a": "31jUs8yQNVc9p6YuUPctWCkdhH7u8UiUba",
+  "H": 951913,
+  "listed": "707.111988500000000000",
+  "onchain": "707.11198845",
+  "diff": "5.0000000000E-8",
+  "cust": ""
+ },
+ {
+  "m": "JUN",
+  "a": "3QK5vQ9hucSg8ZC8Vizq83qEWeHFLAWMud",
+  "H": 951913,
+  "listed": "0.000010930000000000",
+  "onchain": "0.00001093",
+  "diff": "0E-18",
+  "cust": ""
+ },
+ {
+  "m": "JUN",
+  "a": "1KuPikhUYtHz3fmSQ2UvotpUuN672NuEcm",
+  "H": 951913,
+  "listed": "4114.349630000000000000",
+  "onchain": "4114.34963003",
+  "diff": "-3.0000000000E-8",
+  "cust": ""
+ },
+ {
+  "m": "JUN",
+  "a": "bc1q5rsc4uscnmemlwru8xsys26k3xgxewqfnf3k7j",
+  "H": 951913,
+  "listed": "500.999924400000000000",
+  "onchain": "500.99992444",
+  "diff": "-4.0000000000E-8",
+  "cust": ""
+ },
+ {
+  "m": "JUN",
+  "a": "bc1qquax5zzensg9mkejdgq3q3h76v34cug96zk0f6",
+  "H": 951913,
+  "listed": "770.300631600000000000",
+  "onchain": "770.30063155",
+  "diff": "5.0000000000E-8",
+  "cust": ""
+ },
+ {
+  "m": "JUN",
+  "a": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+  "H": 951913,
+  "listed": "248597.584800000000000000",
+  "onchain": "248597.58475105",
+  "diff": "0.000048950000000000",
+  "cust": ""
+ },
+ {
+  "m": "JUN",
+  "a": "3LQUu4v9z6KNch71j7kbj8GPeAGUo1FW6a",
+  "H": 951913,
+  "listed": "37927.078330000000000000",
+  "onchain": "37927.07833223",
+  "diff": "-0.000002230000000000",
+  "cust": ""
+ },
+ {
+  "m": "JUL",
+  "a": "bc1qdtmav38lca8yu3rrcknnqx5242cckgxqws7m72",
+  "H": 956140,
+  "listed": "1050.378732000000000000",
+  "onchain": "1050.3787318",
+  "diff": "2.00000000000E-7",
+  "cust": ""
+ },
+ {
+  "m": "JUL",
+  "a": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+  "H": 956140,
+  "listed": "248597.590600000000000000",
+  "onchain": "248597.59056528",
+  "diff": "0.000034720000000000",
+  "cust": ""
+ },
+ {
+  "m": "JUL",
+  "a": "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7",
+  "H": 956140,
+  "listed": "9283.001642000000000000",
+  "onchain": "9283.001642",
+  "diff": "0E-18",
+  "cust": ""
+ },
+ {
+  "m": "JUL",
+  "a": "3NXCvmLGz9SxYi6TnjbBQfQMcwiZ1iQETa",
+  "H": 956140,
+  "listed": "0.000005460000000000",
+  "onchain": "0.00000546",
+  "diff": "0E-18",
+  "cust": ""
+ },
+ {
+  "m": "JUL",
+  "a": "3LQUu4v9z6KNch71j7kbj8GPeAGUo1FW6a",
+  "H": 956140,
+  "listed": "37927.078330000000000000",
+  "onchain": "37927.07833223",
+  "diff": "-0.000002230000000000",
+  "cust": ""
+ },
+ {
+  "m": "JUL",
+  "a": "1DEuKerATHWRfyB14s6QCt4LPkfCTx4zaW",
+  "H": 956140,
+  "listed": "2695.301221000000000000",
+  "onchain": "2695.30122141",
+  "diff": "-4.10000000000E-7",
+  "cust": ""
+ },
+ {
+  "m": "JUL",
+  "a": "3FJ9hQuRtzy7pCqKHjeBGRDcY3fJbhHYXD",
+  "H": 956140,
+  "listed": "177.388116700000000000",
+  "onchain": "177.38811665",
+  "diff": "5.0000000000E-8",
+  "cust": ""
+ },
+ {
+  "m": "JUL",
+  "a": "3HkgC2R5PhqyXy6RVFyemvxN1VuFbQiQ5V",
+  "H": 956140,
+  "listed": "0.000105560000000000",
+  "onchain": "0.00010556",
+  "diff": "0E-18",
+  "cust": ""
+ },
+ {
+  "m": "JUL",
+  "a": "bc1q78ufzeu8w8fwvxuphrdlg446xhyptf28fkatu5",
+  "H": 956140,
+  "listed": "0.004937600000000000",
+  "onchain": "0.0049376",
+  "diff": "0E-18",
+  "cust": "Ceffu"
+ },
+ {
+  "m": "JUL",
+  "a": "3NPL82eaehTFh4r3StpHqVQBTnZJFaGsyy",
+  "H": 956140,
+  "listed": "0.000005460000000000",
+  "onchain": "0.00000546",
+  "diff": "0E-18",
+  "cust": ""
+ },
+ {
+  "m": "AUG",
+  "a": "3Kyo49ThRZPMukuYqPgqPejYeUpHvkA1EM",
+  "H": 962079,
+  "listed": "535.324045400000000000",
+  "onchain": "535.32404544",
+  "diff": "-4.0000000000E-8",
+  "cust": ""
+ },
+ {
+  "m": "AUG",
+  "a": "bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en",
+  "H": 962079,
+  "listed": "1200.019576000000000000",
+  "onchain": "0.01957174",
+  "diff": "1200.000004260000000000",
+  "cust": ""
+ },
+ {
+  "m": "AUG",
+  "a": "bc1qwzcyf09xc7prjhfn9jvl8g7wukx8yf5kur22gv",
+  "H": 962079,
+  "listed": "1250.000000000000000000",
+  "onchain": "0",
+  "diff": "1250.000000000000000000",
+  "cust": ""
+ },
+ {
+  "m": "AUG",
+  "a": "12VuUfQHTGqWDvBzm8TBad1mZBm4hjGEzN",
+  "H": 962079,
+  "listed": "10384.921010000000000000",
+  "onchain": "10394.91547939",
+  "diff": "-9.994469390000000000",
+  "cust": ""
+ },
+ {
+  "m": "AUG",
+  "a": "32bhzEniykYRFADVaRM5PYswsjC23cxtes",
+  "H": 962079,
+  "listed": "0.000027670000000000",
+  "onchain": "0.00002767",
+  "diff": "0E-18",
+  "cust": ""
+ },
+ {
+  "m": "AUG",
+  "a": "bc1q5n5dy7jgqhmpnmx44d3780qefzaphjreds0z9y",
+  "H": 962079,
+  "listed": "159.708050300000000000",
+  "onchain": "159.6842887",
+  "diff": "0.023761600000000000",
+  "cust": ""
+ },
+ {
+  "m": "AUG",
+  "a": "3FJ9hQuRtzy7pCqKHjeBGRDcY3fJbhHYXD",
+  "H": 962079,
+  "listed": "177.388116700000000000",
+  "onchain": "177.38811665",
+  "diff": "5.0000000000E-8",
+  "cust": ""
+ },
+ {
+  "m": "AUG",
+  "a": "bc1qquax5zzensg9mkejdgq3q3h76v34cug96zk0f6",
+  "H": 962079,
+  "listed": "658.190605700000000000",
+  "onchain": "763.06060569",
+  "diff": "-104.869999990000000000",
+  "cust": ""
+ },
+ {
+  "m": "AUG",
+  "a": "3Q6ZCgJ3e4shasccLHen1VNUpReZTsjmsR",
+  "H": 962079,
+  "listed": "179.172982500000000000",
+  "onchain": "179.17298248",
+  "diff": "2.0000000000E-8",
+  "cust": ""
+ },
+ {
+  "m": "AUG",
+  "a": "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7",
+  "H": 962079,
+  "listed": "8938.001602000000000000",
+  "onchain": "8939.00156213",
+  "diff": "-0.999960130000000000",
+  "cust": ""
+ }
+]

@@ -1,0 +1,72 @@
+{
+ "retrieved_at": "2026-12-21T15:38:45Z",
+ "tx": {
+  "fee": 456,
+  "locktime": 0,
+  "sigops": 0,
+  "size": 312,
+  "status": {
+   "block_hash": "00000000000000000001e150ba8d99a2817b6321360d74eba52bd40018f979aa",
+   "block_height": 942569,
+   "block_time": 1774671799,
+   "confirmed": true
+  },
+  "txid": "da886697def5dac3db2903659ad36ff52ed877f179a7dc4886c9fa8ef7e5f6b1",
+  "version": 2,
+  "vin": [
+   {
+    "is_coinbase": false,
+    "prevout": {
+     "scriptpubkey": "5120f1abdeba0759f1bde31c896dc9eb1d923e6d4d7c5f7dfb90d25ab0e1bab63944",
+     "scriptpubkey_address": "bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley",
+     "scriptpubkey_asm": "OP_PUSHNUM_1 OP_PUSHBYTES_32 f1abdeba0759f1bde31c896dc9eb1d923e6d4d7c5f7dfb90d25ab0e1bab63944",
+     "scriptpubkey_type": "v1_p2tr",
+     "value": 199998998423
+    },
+    "scriptsig": "",
+    "scriptsig_asm": "",
+    "sequence": 4294967295,
+    "txid": "297d0f04aa85094c138bc8cf88b6f514cf49336e014cbdeb71c56ca73dca3a61",
+    "vout": 0,
+    "witness": [
+     "c6cb9623beb7ce84be5df7afe3bd26986af51b8f40040fa116f7854b4f1514ba9847a6ba5eecfbf3cc1d5191a09f284caf737d2411814fcbda49a32f064d9cae"
+    ]
+   },
+   {
+    "is_coinbase": false,
+    "prevout": {
+     "scriptpubkey": "5120f1abdeba0759f1bde31c896dc9eb1d923e6d4d7c5f7dfb90d25ab0e1bab63944",
+     "scriptpubkey_address": "bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley",
+     "scriptpubkey_asm": "OP_PUSHNUM_1 OP_PUSHBYTES_32 f1abdeba0759f1bde31c896dc9eb1d923e6d4d7c5f7dfb90d25ab0e1bab63944",
+     "scriptpubkey_type": "v1_p2tr",
+     "value": 7999843
+    },
+    "scriptsig": "",
+    "scriptsig_asm": "",
+    "sequence": 4294967295,
+    "txid": "4a50693e9bfcbdacccafdb987241a5bdf3060753e77ac785f7af3cef306c07d0",
+    "vout": 1,
+    "witness": [
+     "551b6102335554c30ba177559a13cae635729ec1e93636a51a58d823a1c8c91698804b2dc5c364a224ce4c0155bc2cd6d0c63739f979ad5bc56305c9f894ca09"
+    ]
+   }
+  ],
+  "vout": [
+   {
+    "scriptpubkey": "5120ca9add13f501f84710ca736a38b00a58850af25d209a2da61623ddeac5111a62",
+    "scriptpubkey_address": "bc1pe2dd6yl4q8uywyx2wd4r3vq2tzzs4ujayzdzmfsky0w743g3rf3qm7cyu8",
+    "scriptpubkey_asm": "OP_PUSHNUM_1 OP_PUSHBYTES_32 ca9add13f501f84710ca736a38b00a58850af25d209a2da61623ddeac5111a62",
+    "scriptpubkey_type": "v1_p2tr",
+    "value": 200000000000
+   },
+   {
+    "scriptpubkey": "5120f1abdeba0759f1bde31c896dc9eb1d923e6d4d7c5f7dfb90d25ab0e1bab63944",
+    "scriptpubkey_address": "bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley",
+    "scriptpubkey_asm": "OP_PUSHNUM_1 OP_PUSHBYTES_32 f1abdeba0759f1bde31c896dc9eb1d923e6d4d7c5f7dfb90d25ab0e1bab63944",
+    "scriptpubkey_type": "v1_p2tr",
+    "value": 6997810
+   }
+  ],
+  "weight": 846
+ }
+}

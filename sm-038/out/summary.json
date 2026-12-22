@@ -1,0 +1,2260 @@
+{
+ "bc1p7x4a": {
+  "address": "bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley",
+  "complete_history": true,
+  "file_value_by_snapshot": {
+   "PR01APR26": 2000.069978,
+   "PR01AUG26": 2000.069978,
+   "PR01DEC26": null,
+   "PR01FEB26": null,
+   "PR01JAN26": null,
+   "PR01JUL26": 2000.069978,
+   "PR01JUN26": 2000.069978,
+   "PR01MAR26": null,
+   "PR01MAY26": 2000.069978,
+   "PR01OCT26": null,
+   "PR01SEP26": null,
+   "PR04NOV26": null,
+   "PR12NOV26": null,
+   "PR31OCT26": null
+  },
+  "history_sum_equals_balance": true,
+  "retrieved_at": "2026-12-21T15:22:59Z",
+  "timeline": [
+   {
+    "amount_btc": 0.1,
+    "balance_after_btc": 0.1,
+    "counterparties": [
+     "bc1qpr2gwjfccg53cl9ers4rawnpe5g2n22qfvpmu5",
+     "bc1qx037wnypt77x0865t5knyk8vwm6j52c7mjydpy"
+    ],
+    "height": 942439,
+    "time": "2026-03-27T07:41:12Z",
+    "txid": "cf729fe2e40a827d951fd79663a708f7cacc59f007c2956b6d3c7dd5bb5505e0"
+   },
+   {
+    "amount_btc": 1999.98998423,
+    "balance_after_btc": 2000.08998423,
+    "counterparties": [
+     "bc1qrwaedcqyglpf6d8cp002a43xqdejvttgxse7d6"
+    ],
+    "height": 942567,
+    "time": "2026-03-28T04:10:09Z",
+    "txid": "297d0f04aa85094c138bc8cf88b6f514cf49336e014cbdeb71c56ca73dca3a61"
+   },
+   {
+    "amount_btc": -0.02000157,
+    "balance_after_btc": 2000.06998266,
+    "counterparties": [
+     "bc1qx037wnypt77x0865t5knyk8vwm6j52c7mjydpy"
+    ],
+    "height": 942568,
+    "time": "2026-03-28T04:16:51Z",
+    "txid": "4a50693e9bfcbdacccafdb987241a5bdf3060753e77ac785f7af3cef306c07d0"
+   },
+   {
+    "amount_btc": -2000.00000456,
+    "balance_after_btc": 0.0699781,
+    "counterparties": [
+     "bc1pe2dd6yl4q8uywyx2wd4r3vq2tzzs4ujayzdzmfsky0w743g3rf3qm7cyu8"
+    ],
+    "height": 942569,
+    "time": "2026-03-28T04:23:19Z",
+    "txid": "da886697def5dac3db2903659ad36ff52ed877f179a7dc4886c9fa8ef7e5f6b1"
+   },
+   {
+    "amount_btc": 1999.99990013,
+    "balance_after_btc": 2000.06987823,
+    "counterparties": [
+     "bc1pdh0spug4avr26sh7ds500ew0c0uclen6jj860amafxt3ejjm456qnxc4p8"
+    ],
+    "height": 961876,
+    "time": "2026-08-10T12:55:58Z",
+    "txid": "62cddbe345b40fc8ad14d90ab8f6fd8ed26ee49b4c96b8469002f0d494c94d7a"
+   },
+   {
+    "amount_btc": -2000.06987823,
+    "balance_after_btc": 0.0,
+    "counterparties": [
+     "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6"
+    ],
+    "height": 961878,
+    "time": "2026-08-10T13:21:07Z",
+    "txid": "13ea49827fc5f932d623a1ff76659af8f90e3e7a88df523fd1bf5546c8f4a38e"
+   }
+  ],
+  "tx_count": 6
+ },
+ "cdn_last_modified": [
+  {
+   "audit": "PR01JAN26",
+   "btc_rows": 61,
+   "by_7th": true,
+   "bytes": 98318322,
+   "days_after_label": 6.41,
+   "headers_retrieved_at": "2026-12-21T14:42:29Z",
+   "last_modified": "2026-01-07T09:47:44Z",
+   "sha256": "4f91e5ab25496a22878731a69461d19ec5bb3e546bd5bca5495d0685b01402a9",
+   "url": "https://public.bnbstatic.com/static/proof-of-reserve/wallet_address_20260101.zip",
+   "zip_member_mtimes_max": "2026-01-05T06:23:50"
+  },
+  {
+   "audit": "PR01FEB26",
+   "btc_rows": 60,
+   "by_7th": true,
+   "bytes": 59491643,
+   "days_after_label": 5.41,
+   "headers_retrieved_at": "2026-12-21T14:42:27Z",
+   "last_modified": "2026-02-06T09:44:58Z",
+   "sha256": "ba9274cae33f3606fb1be094b644132b539e8e552a94277f1ede39f17b645917",
+   "url": "https://public.bnbstatic.com/static/proof-of-reserve/wallet_address_20260201.zip",
+   "zip_member_mtimes_max": "2026-02-05T13:38:18"
+  },
+  {
+   "audit": "PR01MAR26",
+   "btc_rows": 63,
+   "by_7th": true,
+   "bytes": 209126902,
+   "days_after_label": 5.47,
+   "headers_retrieved_at": "2026-12-21T14:42:19Z",
+   "last_modified": "2026-03-06T11:13:48Z",
+   "sha256": "6b34153504b89ab822525e24389f83c338e07e1bf0463275be2d803e65a22b73",
+   "url": "https://public.bnbstatic.com/static/proof-of-reserve/wallet_address_20260301.zip",
+   "zip_member_mtimes_max": "2026-03-05T10:20:04"
+  },
+  {
+   "audit": "PR01APR26",
+   "btc_rows": 68,
+   "by_7th": true,
+   "bytes": 93946535,
+   "days_after_label": 6.4,
+   "headers_retrieved_at": "2026-12-21T14:42:15Z",
+   "last_modified": "2026-04-07T09:40:56Z",
+   "sha256": "8542f142e3e3dfbe24786c821738a8e434c1f36cf1567c067e0b5cba27e7196f",
+   "url": "https://public.bnbstatic.com/static/proof-of-reserve/wallet_address_20260401.zip",
+   "zip_member_mtimes_max": "2026-04-06T07:11:56"
+  },
+  {
+   "audit": "PR01MAY26",
+   "btc_rows": 71,
+   "by_7th": true,
+   "bytes": 69628427,
+   "days_after_label": 6.37,
+   "headers_retrieved_at": "2026-12-21T14:42:11Z",
+   "last_modified": "2026-05-07T08:56:51Z",
+   "sha256": "6441024de77cd1ca52dfbfbc5f9d2a01a5db12648fc616dbbb76d53e91b1455f",
+   "url": "https://public.bnbstatic.com/static/proof-of-reserve/wallet_address_20260501.zip",
+   "zip_member_mtimes_max": "2026-05-05T04:41:54"
+  },
+  {
+   "audit": "PR01JUN26",
+   "btc_rows": 73,
+   "by_7th": true,
+   "bytes": 60104580,
+   "days_after_label": 5.41,
+   "headers_retrieved_at": "2026-12-21T14:42:09Z",
+   "last_modified": "2026-06-06T09:49:11Z",
+   "sha256": "722466eec2376e28cfeb825eeee1a08a50b7459e640d63f78a506386de65c8b2",
+   "url": "https://public.bnbstatic.com/static/proof-of-reserve/wallet_address_20260601.zip",
+   "zip_member_mtimes_max": "2026-06-04T10:49:34"
+  },
+  {
+   "audit": "PR01JUL26",
+   "btc_rows": 73,
+   "by_7th": true,
+   "bytes": 84698441,
+   "days_after_label": 6.61,
+   "headers_retrieved_at": "2026-12-21T14:42:05Z",
+   "last_modified": "2026-07-07T14:32:36Z",
+   "sha256": "01b8f59d890414e42bdd66091fbd0c0f8a56735c6edd90d7c43ace67e49a3fa0",
+   "url": "https://public.bnbstatic.com/static/proof-of-reserve/wallet_address_20260701.zip",
+   "zip_member_mtimes_max": "2026-07-06T11:46:28"
+  },
+  {
+   "audit": "PR01AUG26",
+   "btc_rows": 72,
+   "by_7th": true,
+   "bytes": 91987430,
+   "days_after_label": 6.46,
+   "headers_retrieved_at": "2026-12-21T14:42:01Z",
+   "last_modified": "2026-08-07T10:56:32Z",
+   "sha256": "9297db70fbfe071bc069f076ea72ec523636058bb5a9526ca1ea5309be5772c8",
+   "url": "https://public.bnbstatic.com/static/proof-of-reserve/wallet_address_20260801.zip",
+   "zip_member_mtimes_max": "2026-08-07T08:05:48"
+  },
+  {
+   "audit": "PR01SEP26",
+   "btc_rows": 68,
+   "by_7th": true,
+   "bytes": 117828828,
+   "days_after_label": 6.42,
+   "headers_retrieved_at": "2026-12-21T14:41:56Z",
+   "last_modified": "2026-09-07T10:00:47Z",
+   "sha256": "4f4777b7cea57165d60563e3c1238ad6bc2e749bb39b684c06fca3971d804b35",
+   "url": "https://public.bnbstatic.com/static/proof-of-reserve/wallet_address_20260901.zip",
+   "zip_member_mtimes_max": "2026-09-04T09:35:36"
+  },
+  {
+   "audit": "PR01OCT26",
+   "btc_rows": 71,
+   "by_7th": true,
+   "bytes": 266270076,
+   "days_after_label": 5.47,
+   "headers_retrieved_at": "2026-12-21T14:41:46Z",
+   "last_modified": "2026-10-06T11:21:13Z",
+   "sha256": "656c334685e45635daabde9f2f446ba01b9d8b2f7a2ba03396327218f43ae685",
+   "url": "https://public.bnbstatic.com/static/proof-of-reserve/wallet_address_20261001.zip",
+   "zip_member_mtimes_max": "2026-10-04T07:23:46"
+  },
+  {
+   "audit": "PR31OCT26",
+   "btc_rows": 71,
+   "by_7th": null,
+   "bytes": 662655426,
+   "days_after_label": 1.21,
+   "headers_retrieved_at": "2026-12-21T14:41:25Z",
+   "last_modified": "2026-11-01T05:09:05Z",
+   "sha256": "f6a7a4afca132caa689409f4f28eab3a51e57be5bd30a0924f3860636f0348ec",
+   "url": "https://public.bnbstatic.com/static/proof-of-reserve/wallet_address_20261031.zip",
+   "zip_member_mtimes_max": "2026-11-01T09:07:52"
+  },
+  {
+   "audit": "PR04NOV26",
+   "btc_rows": 84,
+   "by_7th": null,
+   "bytes": 178866044,
+   "days_after_label": 0.62,
+   "headers_retrieved_at": "2026-12-21T14:41:19Z",
+   "last_modified": "2026-11-04T14:54:21Z",
+   "sha256": "d2e048c5427b2c77b70a7e4a2a8bdc3899204c8f2b9426190ede2098a12c90b2",
+   "url": "https://public.bnbstatic.com/static/proof-of-reserve/wallet_address_20261103.zip",
+   "zip_member_mtimes_max": "2026-11-04T18:43:04"
+  },
+  {
+   "audit": "PR12NOV26",
+   "btc_rows": 88,
+   "by_7th": null,
+   "bytes": 291375876,
+   "days_after_label": 11.32,
+   "headers_retrieved_at": "2026-12-21T14:41:08Z",
+   "last_modified": "2026-11-23T07:36:29Z",
+   "sha256": "f64984440465f8f8ef5501981b923e0bb22dd58b5511c54287b8d904408756d3",
+   "url": "https://public.bnbstatic.com/static/proof-of-reserve/wallet_address_20261111.zip",
+   "zip_member_mtimes_max": "2026-11-23T11:34:54"
+  },
+  {
+   "audit": "PR01DEC26",
+   "btc_rows": 101,
+   "by_7th": false,
+   "bytes": 334997099,
+   "days_after_label": 8.46,
+   "headers_retrieved_at": "2026-12-21T14:40:34Z",
+   "last_modified": "2026-12-09T11:08:57Z",
+   "sha256": "89089c426079494c727b6f076122bfc8a1ff08fd5e04feeecfe897e2410454f4",
+   "url": "https://public.bnbstatic.com/static/proof-of-reserve/wallet_address_20261201.zip",
+   "zip_member_mtimes_max": "2026-12-09T13:42:16"
+  }
+ ],
+ "label_height_check": [
+  {
+   "block_time": "2026-11-30T23:58:21Z",
+   "blocks_off": 0,
+   "label": "01/12/26 00:00:00 UTC | BTC Block Height 978255",
+   "label_height": 978255,
+   "last_block_before_midnight": 978255,
+   "last_block_before_midnight_time": "2026-11-30T23:58:21Z",
+   "next_after_that_time": "2026-12-01T00:05:55Z",
+   "next_block_time": "2026-12-01T00:05:55Z",
+   "ok": true,
+   "seconds_from_label_midnight": -99
+  },
+  {
+   "block_time": "2026-11-11T23:53:26Z",
+   "blocks_off": 0,
+   "label": "12/11/26 00:00:00 UTC | BTC Block Height 975493",
+   "label_height": 975493,
+   "last_block_before_midnight": 975493,
+   "last_block_before_midnight_time": "2026-11-11T23:53:26Z",
+   "next_after_that_time": "2026-11-12T00:02:34Z",
+   "next_block_time": "2026-11-12T00:02:34Z",
+   "ok": true,
+   "seconds_from_label_midnight": -394
+  },
+  {
+   "block_time": "2026-11-03T23:53:06Z",
+   "blocks_off": 0,
+   "label": "04/11/26 00:00:00 UTC | BTC Block Height 974457",
+   "label_height": 974457,
+   "last_block_before_midnight": 974457,
+   "last_block_before_midnight_time": "2026-11-03T23:53:06Z",
+   "next_after_that_time": "2026-11-04T00:00:29Z",
+   "next_block_time": "2026-11-04T00:00:29Z",
+   "ok": true,
+   "seconds_from_label_midnight": -414
+  },
+  {
+   "block_time": "2026-10-30T23:51:38Z",
+   "blocks_off": 0,
+   "label": "31/10/26 00:00:00 UTC | BTC Block Height 973895",
+   "label_height": 973895,
+   "last_block_before_midnight": 973895,
+   "last_block_before_midnight_time": "2026-10-30T23:51:38Z",
+   "next_after_that_time": "2026-10-31T00:03:38Z",
+   "next_block_time": "2026-10-31T00:03:38Z",
+   "ok": true,
+   "seconds_from_label_midnight": -502
+  },
+  {
+   "block_time": "2026-09-30T23:59:38Z",
+   "blocks_off": 0,
+   "label": "01/10/26 00:00:00 UTC | BTC Block Height 969369",
+   "label_height": 969369,
+   "last_block_before_midnight": 969369,
+   "last_block_before_midnight_time": "2026-09-30T23:59:38Z",
+   "next_after_that_time": "2026-10-01T00:40:21Z",
+   "next_block_time": "2026-10-01T00:40:21Z",
+   "ok": true,
+   "seconds_from_label_midnight": -22
+  },
+  {
+   "block_time": "2026-08-31T23:56:27Z",
+   "blocks_off": 0,
+   "label": "01/09/26 00:00:00 UTC | BTC Block Height 964957",
+   "label_height": 964957,
+   "last_block_before_midnight": 964957,
+   "last_block_before_midnight_time": "2026-08-31T23:56:27Z",
+   "next_after_that_time": "2026-09-01T00:07:34Z",
+   "next_block_time": "2026-09-01T00:07:34Z",
+   "ok": true,
+   "seconds_from_label_midnight": -213
+  },
+  {
+   "block_time": "2026-08-12T03:16:44Z",
+   "blocks_off": 1598,
+   "label": "01/08/26 00:00:00 UTC | BTC Block Height 962079",
+   "label_height": 962079,
+   "last_block_before_midnight": 960481,
+   "last_block_before_midnight_time": "2026-07-31T23:51:35Z",
+   "next_after_that_time": "2026-08-01T00:04:19Z",
+   "next_block_time": "2026-08-12T03:24:37Z",
+   "ok": false,
+   "seconds_from_label_midnight": 962204
+  },
+  {
+   "block_time": "2026-06-30T23:58:45Z",
+   "blocks_off": 0,
+   "label": "01/07/26 00:00:00 UTC | BTC Block Height 956140",
+   "label_height": 956140,
+   "last_block_before_midnight": 956140,
+   "last_block_before_midnight_time": "2026-06-30T23:58:45Z",
+   "next_after_that_time": "2026-07-01T00:08:02Z",
+   "next_block_time": "2026-07-01T00:08:02Z",
+   "ok": true,
+   "seconds_from_label_midnight": -75
+  },
+  {
+   "block_time": "2026-05-31T23:37:57Z",
+   "blocks_off": 0,
+   "label": "01/06/26 00:00:00 UTC | BTC Block Height 951913",
+   "label_height": 951913,
+   "last_block_before_midnight": 951913,
+   "last_block_before_midnight_time": "2026-05-31T23:37:57Z",
+   "next_after_that_time": "2026-06-01T00:14:23Z",
+   "next_block_time": "2026-06-01T00:14:23Z",
+   "ok": true,
+   "seconds_from_label_midnight": -1323
+  },
+  {
+   "block_time": "2026-04-30T23:50:25Z",
+   "blocks_off": 0,
+   "label": "01/05/26 00:00:00 UTC | BTC Block Height 947348",
+   "label_height": 947348,
+   "last_block_before_midnight": 947348,
+   "last_block_before_midnight_time": "2026-04-30T23:50:25Z",
+   "next_after_that_time": "2026-05-01T00:02:00Z",
+   "next_block_time": "2026-05-01T00:02:00Z",
+   "ok": true,
+   "seconds_from_label_midnight": -575
+  },
+  {
+   "block_time": "2026-03-31T23:48:14Z",
+   "blocks_off": 0,
+   "label": "01/04/26 00:00:00 UTC | BTC Block Height 943129",
+   "label_height": 943129,
+   "last_block_before_midnight": 943129,
+   "last_block_before_midnight_time": "2026-03-31T23:48:14Z",
+   "next_after_that_time": "2026-04-01T00:07:11Z",
+   "next_block_time": "2026-04-01T00:07:11Z",
+   "ok": true,
+   "seconds_from_label_midnight": -706
+  },
+  {
+   "block_time": "2026-02-28T23:42:12Z",
+   "blocks_off": 0,
+   "label": "01/03/26 00:00:00 UTC | BTC Block Height 938780",
+   "label_height": 938780,
+   "last_block_before_midnight": 938780,
+   "last_block_before_midnight_time": "2026-02-28T23:42:12Z",
+   "next_after_that_time": "2026-03-01T00:01:18Z",
+   "next_block_time": "2026-03-01T00:01:18Z",
+   "ok": true,
+   "seconds_from_label_midnight": -1068
+  },
+  {
+   "block_time": "2026-01-31T23:57:31Z",
+   "blocks_off": 0,
+   "label": "01/02/26 00:00:00 UTC | BTC Block Height 934541",
+   "label_height": 934541,
+   "last_block_before_midnight": 934541,
+   "last_block_before_midnight_time": "2026-01-31T23:57:31Z",
+   "next_after_that_time": "2026-02-01T00:11:34Z",
+   "next_block_time": "2026-02-01T00:11:34Z",
+   "ok": true,
+   "seconds_from_label_midnight": -149
+  },
+  {
+   "block_time": "2025-12-31T23:59:58Z",
+   "blocks_off": 0,
+   "label": "01/01/26 00:00:00 UTC | BTC Block Height 930340",
+   "label_height": 930340,
+   "last_block_before_midnight": 930340,
+   "last_block_before_midnight_time": "2025-12-31T23:59:58Z",
+   "next_after_that_time": "2026-01-01T00:06:10Z",
+   "next_block_time": "2026-01-01T00:06:10Z",
+   "ok": true,
+   "seconds_from_label_midnight": -2
+  },
+  {
+   "block_time": "2025-11-30T23:22:49Z",
+   "blocks_off": -1,
+   "label": "01/12/25 00:00:00 UTC | BTC Block Height 925938",
+   "label_height": 925938,
+   "last_block_before_midnight": 925939,
+   "last_block_before_midnight_time": "2025-11-30T23:56:42Z",
+   "next_after_that_time": "2025-12-01T00:04:53Z",
+   "next_block_time": "2025-11-30T23:56:42Z",
+   "ok": false,
+   "seconds_from_label_midnight": -2231
+  },
+  {
+   "block_time": "2025-10-31T23:56:04Z",
+   "blocks_off": 0,
+   "label": "01/11/25 00:00:00 UTC | BTC Block Height 921682",
+   "label_height": 921682,
+   "last_block_before_midnight": 921682,
+   "last_block_before_midnight_time": "2025-10-31T23:56:04Z",
+   "next_after_that_time": "2025-11-01T00:00:27Z",
+   "next_block_time": "2025-11-01T00:00:27Z",
+   "ok": true,
+   "seconds_from_label_midnight": -236
+  },
+  {
+   "block_time": "2025-09-30T23:53:13Z",
+   "blocks_off": 0,
+   "label": "01/10/25 00:00:00 UTC | BTC Block Height 917148",
+   "label_height": 917148,
+   "last_block_before_midnight": 917148,
+   "last_block_before_midnight_time": "2025-09-30T23:53:13Z",
+   "next_after_that_time": "2025-10-01T00:01:50Z",
+   "next_block_time": "2025-10-01T00:01:50Z",
+   "ok": true,
+   "seconds_from_label_midnight": -407
+  },
+  {
+   "block_time": "2025-08-31T23:41:05Z",
+   "blocks_off": 0,
+   "label": "01/09/25 00:00:00 UTC | BTC Block Height 912616",
+   "label_height": 912616,
+   "last_block_before_midnight": 912616,
+   "last_block_before_midnight_time": "2025-08-31T23:41:05Z",
+   "next_after_that_time": "2025-09-01T00:02:20Z",
+   "next_block_time": "2025-09-01T00:02:20Z",
+   "ok": true,
+   "seconds_from_label_midnight": -1135
+  },
+  {
+   "block_time": "2025-07-31T23:55:01Z",
+   "blocks_off": 0,
+   "label": "01/08/25 00:00:00 UTC | BTC Block Height 908028",
+   "label_height": 908028,
+   "last_block_before_midnight": 908028,
+   "last_block_before_midnight_time": "2025-07-31T23:55:01Z",
+   "next_after_that_time": "2025-08-01T00:02:14Z",
+   "next_block_time": "2025-08-01T00:02:14Z",
+   "ok": true,
+   "seconds_from_label_midnight": -299
+  },
+  {
+   "block_time": "2025-06-30T23:59:25Z",
+   "blocks_off": 0,
+   "label": "01/07/25 00:00:00 UTC | BTC Block Height 903454",
+   "label_height": 903454,
+   "last_block_before_midnight": 903454,
+   "last_block_before_midnight_time": "2025-06-30T23:59:25Z",
+   "next_after_that_time": "2025-07-01T00:13:18Z",
+   "next_block_time": "2025-07-01T00:13:18Z",
+   "ok": true,
+   "seconds_from_label_midnight": -35
+  },
+  {
+   "block_time": "2025-05-31T23:50:48Z",
+   "blocks_off": 0,
+   "label": "01/06/25 00:00:00 UTC | BTC Block Height 899296",
+   "label_height": 899296,
+   "last_block_before_midnight": 899296,
+   "last_block_before_midnight_time": "2025-05-31T23:50:48Z",
+   "next_after_that_time": "2025-06-01T00:03:09Z",
+   "next_block_time": "2025-06-01T00:03:09Z",
+   "ok": true,
+   "seconds_from_label_midnight": -552
+  },
+  {
+   "block_time": "2025-04-30T23:59:31Z",
+   "blocks_off": 0,
+   "label": "01/05/25 00:00:00 UTC | BTC Block Height 894668",
+   "label_height": 894668,
+   "last_block_before_midnight": 894668,
+   "last_block_before_midnight_time": "2025-04-30T23:59:31Z",
+   "next_after_that_time": "2025-05-01T00:13:44Z",
+   "next_block_time": "2025-05-01T00:13:44Z",
+   "ok": true,
+   "seconds_from_label_midnight": -29
+  },
+  {
+   "block_time": "2025-03-31T23:33:50Z",
+   "blocks_off": 0,
+   "label": "01/04/25 00:00:00 UTC | BTC Block Height 890324",
+   "label_height": 890324,
+   "last_block_before_midnight": 890324,
+   "last_block_before_midnight_time": "2025-03-31T23:33:50Z",
+   "next_after_that_time": "2025-04-01T00:07:27Z",
+   "next_block_time": "2025-04-01T00:07:27Z",
+   "ok": true,
+   "seconds_from_label_midnight": -1570
+  },
+  {
+   "block_time": "2025-02-28T23:54:23Z",
+   "blocks_off": 0,
+   "label": "01/03/25 00:00:00 UTC | BTC Block Height 885783",
+   "label_height": 885783,
+   "last_block_before_midnight": 885783,
+   "last_block_before_midnight_time": "2025-02-28T23:54:23Z",
+   "next_after_that_time": "2025-03-01T00:44:33Z",
+   "next_block_time": "2025-03-01T00:44:33Z",
+   "ok": true,
+   "seconds_from_label_midnight": -337
+  },
+  {
+   "block_time": "2025-01-31T23:47:11Z",
+   "blocks_off": 0,
+   "label": "01/02/25 00:00:00 UTC | BTC Block Height 881692",
+   "label_height": 881692,
+   "last_block_before_midnight": 881692,
+   "last_block_before_midnight_time": "2025-01-31T23:47:11Z",
+   "next_after_that_time": "2025-02-01T00:19:32Z",
+   "next_block_time": "2025-02-01T00:19:32Z",
+   "ok": true,
+   "seconds_from_label_midnight": -769
+  },
+  {
+   "block_time": "2024-12-31T23:56:16Z",
+   "blocks_off": 0,
+   "label": "01/01/25 00:00:00 UTC | BTC Block Height 877258",
+   "label_height": 877258,
+   "last_block_before_midnight": 877258,
+   "last_block_before_midnight_time": "2024-12-31T23:56:16Z",
+   "next_after_that_time": "2025-01-01T00:21:15Z",
+   "next_block_time": "2025-01-01T00:21:15Z",
+   "ok": true,
+   "seconds_from_label_midnight": -224
+  },
+  {
+   "block_time": "2024-11-30T23:56:01Z",
+   "blocks_off": 0,
+   "label": "01/12/24 00:00:00 UTC | BTC Block Height 872689",
+   "label_height": 872689,
+   "last_block_before_midnight": 872689,
+   "last_block_before_midnight_time": "2024-11-30T23:56:01Z",
+   "next_after_that_time": "2024-12-01T00:26:14Z",
+   "next_block_time": "2024-12-01T00:26:14Z",
+   "ok": true,
+   "seconds_from_label_midnight": -239
+  },
+  {
+   "block_time": "2024-10-31T23:58:33Z",
+   "blocks_off": 0,
+   "label": "01/11/24 00:00:00 UTC | BTC Block Height 868326",
+   "label_height": 868326,
+   "last_block_before_midnight": 868326,
+   "last_block_before_midnight_time": "2024-10-31T23:58:33Z",
+   "next_after_that_time": "2024-11-01T00:09:10Z",
+   "next_block_time": "2024-11-01T00:09:10Z",
+   "ok": true,
+   "seconds_from_label_midnight": -87
+  },
+  {
+   "block_time": "2024-09-30T23:59:54Z",
+   "blocks_off": 0,
+   "label": "01/10/24 00:00:00 UTC | BTC Block Height 863565",
+   "label_height": 863565,
+   "last_block_before_midnight": 863565,
+   "last_block_before_midnight_time": "2024-09-30T23:59:54Z",
+   "next_after_that_time": "2024-10-01T00:10:05Z",
+   "next_block_time": "2024-10-01T00:10:05Z",
+   "ok": true,
+   "seconds_from_label_midnight": -6
+  },
+  {
+   "block_time": "2024-08-31T23:35:23Z",
+   "blocks_off": 0,
+   "label": "01/09/24 00:00:00 UTC | BTC Block Height 859302",
+   "label_height": 859302,
+   "last_block_before_midnight": 859302,
+   "last_block_before_midnight_time": "2024-08-31T23:35:23Z",
+   "next_after_that_time": "2024-09-01T00:14:07Z",
+   "next_block_time": "2024-09-01T00:14:07Z",
+   "ok": true,
+   "seconds_from_label_midnight": -1477
+  },
+  {
+   "block_time": "2024-07-31T23:52:12Z",
+   "blocks_off": 0,
+   "label": "01/08/24 00:00:00 UTC | BTC Block Height 854872",
+   "label_height": 854872,
+   "last_block_before_midnight": 854872,
+   "last_block_before_midnight_time": "2024-07-31T23:52:12Z",
+   "next_after_that_time": "2024-08-01T00:04:50Z",
+   "next_block_time": "2024-08-01T00:04:50Z",
+   "ok": true,
+   "seconds_from_label_midnight": -468
+  },
+  {
+   "block_time": "2024-06-30T23:59:04Z",
+   "blocks_off": 0,
+   "label": "01/07/24 00:00:00 UTC | BTC Block Height 850160",
+   "label_height": 850160,
+   "last_block_before_midnight": 850160,
+   "last_block_before_midnight_time": "2024-06-30T23:59:04Z",
+   "next_after_that_time": "2024-07-01T00:08:12Z",
+   "next_block_time": "2024-07-01T00:08:12Z",
+   "ok": true,
+   "seconds_from_label_midnight": -56
+  },
+  {
+   "block_time": "2024-05-31T23:42:27Z",
+   "blocks_off": 0,
+   "label": "01/06/24 00:00:00 UTC | BTC Block Height 845981",
+   "label_height": 845981,
+   "last_block_before_midnight": 845981,
+   "last_block_before_midnight_time": "2024-05-31T23:42:27Z",
+   "next_after_that_time": "2024-06-01T00:00:44Z",
+   "next_block_time": "2024-06-01T00:00:44Z",
+   "ok": true,
+   "seconds_from_label_midnight": -1053
+  },
+  {
+   "block_time": "2024-04-30T23:55:22Z",
+   "blocks_off": 0,
+   "label": "01/05/24 00:00:00 UTC | BTC Block Height 841571",
+   "label_height": 841571,
+   "last_block_before_midnight": 841571,
+   "last_block_before_midnight_time": "2024-04-30T23:55:22Z",
+   "next_after_that_time": "2024-05-01T00:01:47Z",
+   "next_block_time": "2024-05-01T00:01:47Z",
+   "ok": true,
+   "seconds_from_label_midnight": -278
+  },
+  {
+   "block_time": "2024-03-31T23:48:17Z",
+   "blocks_off": 0,
+   "label": "01/04/24 00:00:00 UTC | BTC Block Height 837164",
+   "label_height": 837164,
+   "last_block_before_midnight": 837164,
+   "last_block_before_midnight_time": "2024-03-31T23:48:17Z",
+   "next_after_that_time": "2024-04-01T00:03:10Z",
+   "next_block_time": "2024-04-01T00:03:10Z",
+   "ok": true,
+   "seconds_from_label_midnight": -703
+  },
+  {
+   "block_time": "2024-02-29T23:46:28Z",
+   "blocks_off": 0,
+   "label": "01/03/24 00:00:00 UTC | BTC Block Height 832602",
+   "label_height": 832602,
+   "last_block_before_midnight": 832602,
+   "last_block_before_midnight_time": "2024-02-29T23:46:28Z",
+   "next_after_that_time": "2024-03-01T00:03:37Z",
+   "next_block_time": "2024-03-01T00:03:37Z",
+   "ok": true,
+   "seconds_from_label_midnight": -812
+  },
+  {
+   "block_time": "2024-01-31T23:24:03Z",
+   "blocks_off": 0,
+   "label": "01/02/24 00:00:00 UTC | BTC Block Height 828307",
+   "label_height": 828307,
+   "last_block_before_midnight": 828307,
+   "last_block_before_midnight_time": "2024-01-31T23:24:03Z",
+   "next_after_that_time": "2024-02-01T00:07:20Z",
+   "next_block_time": "2024-02-01T00:07:20Z",
+   "ok": true,
+   "seconds_from_label_midnight": -2157
+  },
+  {
+   "block_time": "2023-12-30T23:40:10Z",
+   "blocks_off": -156,
+   "label": "01/01/24 00:00:00 UTC | BTC Block Height 823629",
+   "label_height": 823629,
+   "last_block_before_midnight": 823785,
+   "last_block_before_midnight_time": "2023-12-31T23:46:12Z",
+   "next_after_that_time": "2024-01-01T00:29:38Z",
+   "next_block_time": "2023-12-31T00:08:07Z",
+   "ok": false,
+   "seconds_from_label_midnight": -87590
+  }
+ ],
+ "label_height_check_failures": [
+  "01/08/26 00:00:00 UTC | BTC Block Height 962079",
+  "01/12/25 00:00:00 UTC | BTC Block Height 925938",
+  "01/01/24 00:00:00 UTC | BTC Block Height 823629"
+ ],
+ "method": "Reads data/binance/ and data/chain/ (written by fetch_binance.py and fetch_chain.py) and writes\n  out/rows.csv      one line per BTC row per checked snapshot: file value vs on-chain value\n  out/summary.json  every figure, deterministic (same cache -> byte-identical file)\nand prints a readable table.   Usage: python3 count.py [OUTDIR]   (default: out/)",
+ "months": {
+  "PR01APR26": {
+   "bc1p7x4a": {
+    "diff_onchain_minus_file": -1999.9999999,
+    "file": 2000.069978,
+    "listed": true,
+    "onchain_at_file_height": 0.0699781,
+    "onchain_at_label_block": 0.0699781
+   },
+   "btc_network_rows": 54,
+   "control": false,
+   "coverage_of_file_btc": 1.0,
+   "evm_block_times": {
+    "BSC:89894103": "2026-03-31T23:59:59Z",
+    "BSC:89894104": "2026-04-01T00:00:00Z",
+    "ETH:24781026": "2026-03-31T23:59:59Z",
+    "ETH:24781027": "2026-04-01T00:00:11Z"
+   },
+   "file_ceffu_sum": 8538.562038,
+   "file_heights": {
+    "BSC": [
+     89894103
+    ],
+    "BTC": [
+     943129
+    ],
+    "ETH": [
+     24781026
+    ]
+   },
+   "file_sum": 619136.12719781,
+   "file_sum_minus_binanceLiability": 0.00119781,
+   "label": "01/04/26 00:00:00 UTC",
+   "label_block": 943129,
+   "label_block_time": "2026-03-31T23:48:14Z",
+   "label_btc_height": 943129,
+   "margin_btc": -1815.02289279,
+   "margin_btc_at_file_height": -1815.02289279,
+   "margin_btc_timing_adjusted": -1815.02289279,
+   "matches": 66,
+   "matches_btc_network_at_file_height": 52,
+   "matches_btc_network_at_label_block": 52,
+   "mismatches": [
+    {
+     "address": "bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley",
+     "class": "misstated",
+     "custodian": "",
+     "diff_onchain_minus_file": -1999.9999999,
+     "file": 2000.069978,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 0.0699781
+    },
+    {
+     "address": "bc1qdplfrfx5flcj06zfx6kg9hzw8md38sm8r8upw2",
+     "class": "small",
+     "custodian": "Ceffu",
+     "diff_onchain_minus_file": 0.12121286,
+     "file": 499.9630809,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 500.08429376
+    }
+   ],
+   "mismatches_misstated": 1,
+   "mismatches_small": 1,
+   "mismatches_timing": 0,
+   "misstated_sum_onchain_minus_file": -1999.9999999,
+   "onchain_ceffu": 8538.68325006,
+   "onchain_exchange": 608597.5651579,
+   "onchain_minus_published_exchange": -1999.9988421,
+   "onchain_total": 617136.24840795,
+   "onchain_total_at_file_height": 617136.24840795,
+   "published": {
+    "binanceLiability": 619136.126,
+    "customerLiability": 618951.27130074,
+    "exchangeBalance": 610597.564,
+    "margin": 184.85469926,
+    "merkleRootHash": "1906250e2d94afd82c37d219ef823ff8852cf2321f1be438af07cd18b4f63f48",
+    "ratio": 1.000299,
+    "thirdPartyCustody": 8538.562
+   },
+   "recomputed_ratio": 0.997068,
+   "recomputed_ratio_at_file_height": 0.997068,
+   "recomputed_ratio_timing_adjusted": 0.997068,
+   "round_number_overstatement_total": 2000,
+   "round_number_overstatements": [
+    {
+     "address": "bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley",
+     "file": 2000.069978,
+     "file_minus_onchain": 1999.9999999,
+     "network": "BTC",
+     "onchain": 0.0699781,
+     "round_amount": 2000
+    }
+   ],
+   "rows": 68,
+   "rows_by_network": {
+    "BSC": 8,
+    "BTC": 54,
+    "ETH": 6
+   },
+   "rows_checked": 68,
+   "sampled": false
+  },
+  "PR01AUG26": {
+   "bc1p7x4a": {
+    "diff_onchain_minus_file": -1999.9999999,
+    "file": 2000.069978,
+    "listed": true,
+    "onchain_at_file_height": 0.0,
+    "onchain_at_label_block": 0.0699781
+   },
+   "btc_network_rows": 58,
+   "control": false,
+   "coverage_of_file_btc": 1.0,
+   "evm_block_times": {
+    "BSC:113293987": "2026-07-31T23:59:59Z",
+    "BSC:113293988": "2026-08-01T00:00:00Z",
+    "ETH:25656292": "2026-07-31T23:59:59Z",
+    "ETH:25656293": "2026-08-01T00:00:11Z"
+   },
+   "file_ceffu_sum": 5573.7759204,
+   "file_heights": {
+    "BSC": [
+     113293987
+    ],
+    "BTC": [
+     962079
+    ],
+    "ETH": [
+     25656292
+    ]
+   },
+   "file_sum": 658293.11899335,
+   "file_sum_minus_binanceLiability": -6.65e-06,
+   "label": "01/08/26 00:00:00 UTC",
+   "label_block": 960481,
+   "label_block_time": "2026-07-31T23:51:35Z",
+   "label_btc_height": 962079,
+   "margin_btc": -351.0662945,
+   "margin_btc_at_file_height": 6444.01984201,
+   "margin_btc_timing_adjusted": -351.0662945,
+   "matches": 69,
+   "matches_btc_network_at_file_height": 37,
+   "matches_btc_network_at_label_block": 55,
+   "mismatches": [
+    {
+     "address": "bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley",
+     "class": "misstated",
+     "custodian": "",
+     "diff_onchain_minus_file": -1999.9999999,
+     "file": 2000.069978,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 0.0699781
+    },
+    {
+     "address": "bc1qhnkhmyx43k9uewvftqup259yp8h39wj2ewc50h",
+     "class": "small",
+     "custodian": "",
+     "diff_onchain_minus_file": 0.00447885,
+     "file": 2499.99,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 2499.99447885
+    },
+    {
+     "address": "bc1qw5l3fuwmu895jl9ctegnkmggfj43jh6f6lvza7",
+     "class": "small",
+     "custodian": "",
+     "diff_onchain_minus_file": -0.00181219,
+     "file": 550.0009249,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 549.99911271
+    }
+   ],
+   "mismatches_misstated": 1,
+   "mismatches_small": 2,
+   "mismatches_timing": 0,
+   "misstated_sum_onchain_minus_file": -1999.9999999,
+   "onchain_ceffu": 5573.77592021,
+   "onchain_exchange": 650719.3451934,
+   "onchain_minus_published_exchange": -1999.9968066,
+   "onchain_total": 656293.12111361,
+   "onchain_total_at_file_height": 663088.20725012,
+   "published": {
+    "binanceLiability": 658293.119,
+    "customerLiability": 656644.18740811,
+    "exchangeBalance": 652719.342,
+    "margin": 1648.93159189,
+    "merkleRootHash": "14b8970ff08bf6410b10dc01782fb8dd4996ef18adfa735f6b90137f051760ae",
+    "ratio": 1.002511,
+    "thirdPartyCustody": 5573.777
+   },
+   "recomputed_ratio": 0.999465,
+   "recomputed_ratio_at_file_height": 1.009814,
+   "recomputed_ratio_timing_adjusted": 0.999465,
+   "round_number_overstatement_total": 2000,
+   "round_number_overstatements": [
+    {
+     "address": "bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley",
+     "file": 2000.069978,
+     "file_minus_onchain": 1999.9999999,
+     "network": "BTC",
+     "onchain": 0.0699781,
+     "round_amount": 2000
+    }
+   ],
+   "rows": 72,
+   "rows_by_network": {
+    "BSC": 8,
+    "BTC": 58,
+    "ETH": 6
+   },
+   "rows_checked": 72,
+   "sampled": false
+  },
+  "PR01DEC26": {
+   "bc1p7x4a": {
+    "file": null,
+    "listed": false,
+    "onchain_at_label_block": 0.0
+   },
+   "btc_network_rows": 71,
+   "control": false,
+   "coverage_of_file_btc": 1.0,
+   "evm_block_times": {
+    "BSC:136706446": "2026-11-30T23:59:59Z",
+    "BSC:136706447": "2026-12-01T00:00:00Z",
+    "ETH:26531541": "2026-11-30T23:59:59Z",
+    "ETH:26531542": "2026-12-01T00:00:11Z"
+   },
+   "file_ceffu_sum": 7245.58465399,
+   "file_heights": {
+    "BSC": [
+     136706446
+    ],
+    "BTC": [
+     978255
+    ],
+    "ETH": [
+     26531541
+    ]
+   },
+   "file_sum": 675638.80422699,
+   "file_sum_minus_binanceLiability": 0.00022699,
+   "label": "01/12/26 00:00:00 UTC",
+   "label_block": 978255,
+   "label_block_time": "2026-11-30T23:58:21Z",
+   "label_btc_height": 978255,
+   "margin_btc": -463.23016679,
+   "margin_btc_at_file_height": -463.23016679,
+   "margin_btc_timing_adjusted": -463.23016679,
+   "matches": 100,
+   "matches_btc_network_at_file_height": 70,
+   "matches_btc_network_at_label_block": 70,
+   "mismatches": [
+    {
+     "address": "bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en",
+     "class": "misstated",
+     "custodian": "",
+     "diff_onchain_minus_file": -1200.00000026,
+     "file": 1300.019572,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 100.01957174
+    }
+   ],
+   "mismatches_misstated": 1,
+   "mismatches_small": 0,
+   "mismatches_timing": 0,
+   "misstated_sum_onchain_minus_file": -1200.00000026,
+   "onchain_ceffu": 7245.58465342,
+   "onchain_exchange": 667193.21943164,
+   "onchain_minus_published_exchange": -1199.99956836,
+   "onchain_total": 674438.80408506,
+   "onchain_total_at_file_height": 674438.80408506,
+   "published": {
+    "binanceLiability": 675638.804,
+    "customerLiability": 674902.03425185,
+    "exchangeBalance": 668393.219,
+    "margin": 736.76974815,
+    "merkleRootHash": "03ccd8acf1d5bdbf6c41a21c8e9ed514f30132e8cf106e34f19c274a56732f9d",
+    "ratio": 1.001092,
+    "thirdPartyCustody": 7245.585
+   },
+   "recomputed_ratio": 0.999314,
+   "recomputed_ratio_at_file_height": 0.999314,
+   "recomputed_ratio_timing_adjusted": 0.999314,
+   "round_number_overstatement_total": 1200,
+   "round_number_overstatements": [
+    {
+     "address": "bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en",
+     "file": 1300.019572,
+     "file_minus_onchain": 1200.00000026,
+     "network": "BTC",
+     "onchain": 100.01957174,
+     "round_amount": 1200
+    }
+   ],
+   "rows": 101,
+   "rows_by_network": {
+    "BSC": 23,
+    "BTC": 71,
+    "ETH": 7
+   },
+   "rows_checked": 101,
+   "sampled": false
+  },
+  "PR01FEB26": {
+   "bc1p7x4a": {
+    "file": null,
+    "listed": false,
+    "onchain_at_label_block": 0.0
+   },
+   "btc_network_rows": 46,
+   "control": false,
+   "coverage_of_file_btc": 1.0,
+   "evm_block_times": {
+    "BSC:78574633": "2026-01-31T23:59:59Z",
+    "BSC:78574634": "2026-02-01T00:00:00Z",
+    "ETH:24358292": "2026-01-31T23:59:59Z",
+    "ETH:24358293": "2026-02-01T00:00:11Z"
+   },
+   "file_ceffu_sum": 20452.7135515,
+   "file_heights": {
+    "BSC": [
+     78574633
+    ],
+    "BTC": [
+     934541
+    ],
+    "ETH": [
+     24358292
+    ]
+   },
+   "file_sum": 639587.70751564,
+   "file_sum_minus_binanceLiability": -0.00048436,
+   "label": "01/02/26 00:00:00 UTC",
+   "label_block": 934541,
+   "label_block_time": "2026-01-31T23:57:31Z",
+   "label_btc_height": 934541,
+   "margin_btc": 328.91691283,
+   "margin_btc_at_file_height": 328.91691283,
+   "margin_btc_timing_adjusted": 438.4734638,
+   "matches": 59,
+   "matches_btc_network_at_file_height": 45,
+   "matches_btc_network_at_label_block": 45,
+   "mismatches": [
+    {
+     "address": "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h",
+     "class": "timing",
+     "custodian": "",
+     "diff_onchain_minus_file": -109.55655097,
+     "file": 13361.45206,
+     "matches_at_block_offset": -3,
+     "network": "BTC",
+     "onchain": 13251.89550903
+    }
+   ],
+   "mismatches_misstated": 0,
+   "mismatches_small": 0,
+   "mismatches_timing": 1,
+   "misstated_sum_onchain_minus_file": 0.0,
+   "onchain_ceffu": 20452.71355154,
+   "onchain_exchange": 619025.43739626,
+   "onchain_minus_published_exchange": -109.55660374,
+   "onchain_total": 639478.1509478,
+   "onchain_total_at_file_height": 639478.1509478,
+   "published": {
+    "binanceLiability": 639587.708,
+    "customerLiability": 639149.23403497,
+    "exchangeBalance": 619134.994,
+    "margin": 438.47396503,
+    "merkleRootHash": "189be19efa2eb2cbcb1a0c38ef7c9a7f46744c352e449a2821a431187c500bc2",
+    "ratio": 1.000686,
+    "thirdPartyCustody": 20452.714
+   },
+   "recomputed_ratio": 1.000515,
+   "recomputed_ratio_at_file_height": 1.000515,
+   "recomputed_ratio_timing_adjusted": 1.000686,
+   "round_number_overstatement_total": 0,
+   "round_number_overstatements": [],
+   "rows": 60,
+   "rows_by_network": {
+    "BSC": 8,
+    "BTC": 46,
+    "ETH": 6
+   },
+   "rows_checked": 60,
+   "sampled": false
+  },
+  "PR01JAN26": {
+   "bc1p7x4a": {
+    "file": null,
+    "listed": false,
+    "onchain_at_label_block": 0.0
+   },
+   "btc_network_rows": 47,
+   "control": false,
+   "coverage_of_file_btc": 1.0,
+   "evm_block_times": {
+    "BSC:73631158": "2025-12-31T23:59:59Z",
+    "BSC:73631159": "2026-01-01T00:00:00Z",
+    "ETH:24136052": "2025-12-31T23:59:59Z",
+    "ETH:24136053": "2026-01-01T00:00:11Z"
+   },
+   "file_ceffu_sum": 18218.2385217,
+   "file_heights": {
+    "BSC": [
+     73631158
+    ],
+    "BTC": [
+     930340
+    ],
+    "ETH": [
+     24136052
+    ]
+   },
+   "file_sum": 636914.16639814,
+   "file_sum_minus_binanceLiability": 0.00339814,
+   "label": "01/01/26 00:00:00 UTC",
+   "label_block": 930340,
+   "label_block_time": "2025-12-31T23:59:58Z",
+   "label_btc_height": 930340,
+   "margin_btc": 378.6064598,
+   "margin_btc_at_file_height": 378.6064598,
+   "margin_btc_timing_adjusted": 378.91294604,
+   "matches": 60,
+   "matches_btc_network_at_file_height": 46,
+   "matches_btc_network_at_label_block": 46,
+   "mismatches": [
+    {
+     "address": "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h",
+     "class": "timing",
+     "custodian": "",
+     "diff_onchain_minus_file": -0.30648624,
+     "file": 10262.27116,
+     "matches_at_block_offset": -1,
+     "network": "BTC",
+     "onchain": 10261.96467376
+    }
+   ],
+   "mismatches_misstated": 0,
+   "mismatches_small": 0,
+   "mismatches_timing": 1,
+   "misstated_sum_onchain_minus_file": 0.0,
+   "onchain_ceffu": 18218.23851727,
+   "onchain_exchange": 618695.62132447,
+   "onchain_minus_published_exchange": -0.30267553,
+   "onchain_total": 636913.85984174,
+   "onchain_total_at_file_height": 636913.85984174,
+   "published": {
+    "binanceLiability": 636914.163,
+    "customerLiability": 636535.25338194,
+    "exchangeBalance": 618695.924,
+    "margin": 378.90961806,
+    "merkleRootHash": "05c3e80174620444e6e0b39a3a00edfe09ad8e0cdc78eeb12c2ec92eca0dba1f",
+    "ratio": 1.000595,
+    "thirdPartyCustody": 18218.239
+   },
+   "recomputed_ratio": 1.000595,
+   "recomputed_ratio_at_file_height": 1.000595,
+   "recomputed_ratio_timing_adjusted": 1.000595,
+   "round_number_overstatement_total": 0,
+   "round_number_overstatements": [],
+   "rows": 61,
+   "rows_by_network": {
+    "BSC": 8,
+    "BTC": 47,
+    "ETH": 6
+   },
+   "rows_checked": 61,
+   "sampled": false
+  },
+  "PR01JUL26": {
+   "bc1p7x4a": {
+    "diff_onchain_minus_file": -1999.9999999,
+    "file": 2000.069978,
+    "listed": true,
+    "onchain_at_file_height": 0.0699781,
+    "onchain_at_label_block": 0.0699781
+   },
+   "btc_network_rows": 59,
+   "control": false,
+   "coverage_of_file_btc": 1.0,
+   "evm_block_times": {
+    "BSC:107345136": "2026-06-30T23:59:59Z",
+    "BSC:107345137": "2026-07-01T00:00:00Z",
+    "ETH:25433938": "2026-06-30T23:59:59Z",
+    "ETH:25433939": "2026-07-01T00:00:11Z"
+   },
+   "file_ceffu_sum": 3574.4625081,
+   "file_heights": {
+    "BSC": [
+     107345136
+    ],
+    "BTC": [
+     956140
+    ],
+    "ETH": [
+     25433938
+    ]
+   },
+   "file_sum": 640780.25473171,
+   "file_sum_minus_binanceLiability": -0.00026829,
+   "label": "01/07/26 00:00:00 UTC",
+   "label_block": 956140,
+   "label_block_time": "2026-06-30T23:58:45Z",
+   "label_btc_height": 956140,
+   "margin_btc": -1517.24745841,
+   "margin_btc_at_file_height": -1517.24745841,
+   "margin_btc_timing_adjusted": -1515.42423968,
+   "matches": 70,
+   "matches_btc_network_at_file_height": 56,
+   "matches_btc_network_at_label_block": 56,
+   "mismatches": [
+    {
+     "address": "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h",
+     "class": "timing",
+     "custodian": "",
+     "diff_onchain_minus_file": -1.82321873,
+     "file": 15137.36303,
+     "matches_at_block_offset": -1,
+     "network": "BTC",
+     "onchain": 15135.53981127
+    },
+    {
+     "address": "bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley",
+     "class": "misstated",
+     "custodian": "",
+     "diff_onchain_minus_file": -1999.9999999,
+     "file": 2000.069978,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 0.0699781
+    },
+    {
+     "address": "bc1q4me3lh923cktf8j0au9gccdmzdnfvgk0x8n078",
+     "class": "small",
+     "custodian": "",
+     "diff_onchain_minus_file": 0.00137331,
+     "file": 2509.99838,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 2509.99975331
+    }
+   ],
+   "mismatches_misstated": 1,
+   "mismatches_small": 1,
+   "mismatches_timing": 1,
+   "misstated_sum_onchain_minus_file": -1999.9999999,
+   "onchain_ceffu": 3574.46250787,
+   "onchain_exchange": 635203.97031731,
+   "onchain_minus_published_exchange": -2001.82168269,
+   "onchain_total": 638778.43282518,
+   "onchain_total_at_file_height": 638778.43282518,
+   "published": {
+    "binanceLiability": 640780.255,
+    "customerLiability": 640295.68028359,
+    "exchangeBalance": 637205.792,
+    "margin": 484.57471641,
+    "merkleRootHash": "056aeaf4564e6826f69696e6b79c4bb8a471cdbd529a31b55e969c0aa0b08b92",
+    "ratio": 1.000757,
+    "thirdPartyCustody": 3574.463
+   },
+   "recomputed_ratio": 0.99763,
+   "recomputed_ratio_at_file_height": 0.99763,
+   "recomputed_ratio_timing_adjusted": 0.997633,
+   "round_number_overstatement_total": 2000,
+   "round_number_overstatements": [
+    {
+     "address": "bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley",
+     "file": 2000.069978,
+     "file_minus_onchain": 1999.9999999,
+     "network": "BTC",
+     "onchain": 0.0699781,
+     "round_amount": 2000
+    }
+   ],
+   "rows": 73,
+   "rows_by_network": {
+    "BSC": 8,
+    "BTC": 59,
+    "ETH": 6
+   },
+   "rows_checked": 73,
+   "sampled": false
+  },
+  "PR01JUN26": {
+   "bc1p7x4a": {
+    "diff_onchain_minus_file": -1999.9999999,
+    "file": 2000.069978,
+    "listed": true,
+    "onchain_at_file_height": 0.0699781,
+    "onchain_at_label_block": 0.0699781
+   },
+   "btc_network_rows": 59,
+   "control": false,
+   "coverage_of_file_btc": 1.0,
+   "evm_block_times": {
+    "BSC:101590091": "2026-05-31T23:59:59Z",
+    "BSC:101590092": "2026-06-01T00:00:00Z",
+    "ETH:25218797": "2026-05-31T23:59:59Z",
+    "ETH:25218798": "2026-06-01T00:00:11Z"
+   },
+   "file_ceffu_sum": 5832.76091782,
+   "file_heights": {
+    "BSC": [
+     101590091
+    ],
+    "BTC": [
+     951913
+    ],
+    "ETH": [
+     25218797
+    ]
+   },
+   "file_sum": 633856.26162511,
+   "file_sum_minus_binanceLiability": 0.00162511,
+   "label": "01/06/26 00:00:00 UTC",
+   "label_block": 951913,
+   "label_block_time": "2026-05-31T23:37:57Z",
+   "label_btc_height": 951913,
+   "margin_btc": -724.07867704,
+   "margin_btc_at_file_height": -724.07867704,
+   "margin_btc_timing_adjusted": -724.07867704,
+   "matches": 72,
+   "matches_btc_network_at_file_height": 58,
+   "matches_btc_network_at_label_block": 58,
+   "mismatches": [
+    {
+     "address": "bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley",
+     "class": "misstated",
+     "custodian": "",
+     "diff_onchain_minus_file": -1999.9999999,
+     "file": 2000.069978,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 0.0699781
+    }
+   ],
+   "mismatches_misstated": 1,
+   "mismatches_small": 0,
+   "mismatches_timing": 0,
+   "misstated_sum_onchain_minus_file": -1999.9999999,
+   "onchain_ceffu": 5832.76091728,
+   "onchain_exchange": 626023.50062637,
+   "onchain_minus_published_exchange": -1999.99837363,
+   "onchain_total": 631856.26154365,
+   "onchain_total_at_file_height": 631856.26154365,
+   "published": {
+    "binanceLiability": 633856.26,
+    "customerLiability": 632580.34022069,
+    "exchangeBalance": 628023.499,
+    "margin": 1275.91977931,
+    "merkleRootHash": "250e0c4ab441780d7276bd63a7e2bfb098213dd6bd9de89265923d8e3c11c2d1",
+    "ratio": 1.002017,
+    "thirdPartyCustody": 5832.761
+   },
+   "recomputed_ratio": 0.998855,
+   "recomputed_ratio_at_file_height": 0.998855,
+   "recomputed_ratio_timing_adjusted": 0.998855,
+   "round_number_overstatement_total": 2000,
+   "round_number_overstatements": [
+    {
+     "address": "bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley",
+     "file": 2000.069978,
+     "file_minus_onchain": 1999.9999999,
+     "network": "BTC",
+     "onchain": 0.0699781,
+     "round_amount": 2000
+    }
+   ],
+   "rows": 73,
+   "rows_by_network": {
+    "BSC": 8,
+    "BTC": 59,
+    "ETH": 6
+   },
+   "rows_checked": 73,
+   "sampled": false
+  },
+  "PR01MAR26": {
+   "bc1p7x4a": {
+    "file": null,
+    "listed": false,
+    "onchain_at_label_block": 0.0
+   },
+   "btc_network_rows": 49,
+   "control": true,
+   "coverage_of_file_btc": 1.0,
+   "evm_block_times": {
+    "BSC:83949246": "2026-02-28T23:59:59Z",
+    "BSC:83949247": "2026-03-01T00:00:00Z",
+    "ETH:24558867": "2026-02-28T23:59:59Z",
+    "ETH:24558868": "2026-03-01T00:00:11Z"
+   },
+   "file_ceffu_sum": 11360.7308787,
+   "file_heights": {
+    "BSC": [
+     83949246
+    ],
+    "BTC": [
+     938780
+    ],
+    "ETH": [
+     24558867
+    ]
+   },
+   "file_sum": 631480.65171224,
+   "file_sum_minus_binanceLiability": 0.00071224,
+   "label": "01/03/26 00:00:00 UTC",
+   "label_block": 938780,
+   "label_block_time": "2026-02-28T23:42:12Z",
+   "label_btc_height": 938780,
+   "margin_btc": 335.52539861,
+   "margin_btc_at_file_height": 335.52539861,
+   "margin_btc_timing_adjusted": 335.52539861,
+   "matches": 63,
+   "matches_btc_network_at_file_height": 49,
+   "matches_btc_network_at_label_block": 49,
+   "mismatches": [],
+   "mismatches_misstated": 0,
+   "mismatches_small": 0,
+   "mismatches_timing": 0,
+   "misstated_sum_onchain_minus_file": 0.0,
+   "onchain_ceffu": 11360.73087877,
+   "onchain_exchange": 620119.92089986,
+   "onchain_minus_published_exchange": 0.00089986,
+   "onchain_total": 631480.65177864,
+   "onchain_total_at_file_height": 631480.65177864,
+   "published": {
+    "binanceLiability": 631480.651,
+    "customerLiability": 631145.12638003,
+    "exchangeBalance": 620119.92,
+    "margin": 335.52461997,
+    "merkleRootHash": "2557b307f9f061450b80573384d8300932974f5e3f55a44bbfb7725b5caa44e1",
+    "ratio": 1.000532,
+    "thirdPartyCustody": 11360.731
+   },
+   "recomputed_ratio": 1.000532,
+   "recomputed_ratio_at_file_height": 1.000532,
+   "recomputed_ratio_timing_adjusted": 1.000532,
+   "round_number_overstatement_total": 0,
+   "round_number_overstatements": [],
+   "rows": 63,
+   "rows_by_network": {
+    "BSC": 8,
+    "BTC": 49,
+    "ETH": 6
+   },
+   "rows_checked": 63,
+   "sampled": false
+  },
+  "PR01MAY26": {
+   "bc1p7x4a": {
+    "diff_onchain_minus_file": -1999.9999999,
+    "file": 2000.069978,
+    "listed": true,
+    "onchain_at_file_height": 0.0699781,
+    "onchain_at_label_block": 0.0699781
+   },
+   "btc_network_rows": 57,
+   "control": false,
+   "coverage_of_file_btc": 1.0,
+   "evm_block_times": {
+    "BSC:95646251": "2026-04-30T23:59:59Z",
+    "BSC:95646252": "2026-05-01T00:00:00Z",
+    "ETH:24996367": "2026-04-30T23:59:59Z",
+    "ETH:24996368": "2026-05-01T00:00:11Z"
+   },
+   "file_ceffu_sum": 3469.8947172,
+   "file_heights": {
+    "BSC": [
+     95646251
+    ],
+    "BTC": [
+     947348
+    ],
+    "ETH": [
+     24996367
+    ]
+   },
+   "file_sum": 608067.97994138,
+   "file_sum_minus_binanceLiability": 0.00094138,
+   "label": "01/05/26 00:00:00 UTC",
+   "label_block": 947348,
+   "label_block_time": "2026-04-30T23:50:25Z",
+   "label_btc_height": 947348,
+   "margin_btc": -674.40482395,
+   "margin_btc_at_file_height": -674.40482395,
+   "margin_btc_timing_adjusted": -674.40482395,
+   "matches": 69,
+   "matches_btc_network_at_file_height": 55,
+   "matches_btc_network_at_label_block": 55,
+   "mismatches": [
+    {
+     "address": "bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley",
+     "class": "misstated",
+     "custodian": "",
+     "diff_onchain_minus_file": -1999.9999999,
+     "file": 2000.069978,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 0.0699781
+    },
+    {
+     "address": "bc1qlupspe4hp6sxef2fp7n0w9y4x447ysclk4xg30",
+     "class": "small",
+     "custodian": "",
+     "diff_onchain_minus_file": 0.00333236,
+     "file": 1469.992732,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 1469.99606436
+    }
+   ],
+   "mismatches_misstated": 1,
+   "mismatches_small": 1,
+   "mismatches_timing": 0,
+   "misstated_sum_onchain_minus_file": -1999.9999999,
+   "onchain_ceffu": 3469.89471666,
+   "onchain_exchange": 602598.08854915,
+   "onchain_minus_published_exchange": -1999.99545085,
+   "onchain_total": 606067.98326581,
+   "onchain_total_at_file_height": 606067.98326581,
+   "published": {
+    "binanceLiability": 608067.979,
+    "customerLiability": 606742.38808976,
+    "exchangeBalance": 604598.084,
+    "margin": 1325.59091024,
+    "merkleRootHash": "2d0e4cbbac5dc735ab61268d57c5654ab2917d19b2c2515d2a20855935e5b2ed",
+    "ratio": 1.002185,
+    "thirdPartyCustody": 3469.895
+   },
+   "recomputed_ratio": 0.998888,
+   "recomputed_ratio_at_file_height": 0.998888,
+   "recomputed_ratio_timing_adjusted": 0.998888,
+   "round_number_overstatement_total": 2000,
+   "round_number_overstatements": [
+    {
+     "address": "bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley",
+     "file": 2000.069978,
+     "file_minus_onchain": 1999.9999999,
+     "network": "BTC",
+     "onchain": 0.0699781,
+     "round_amount": 2000
+    }
+   ],
+   "rows": 71,
+   "rows_by_network": {
+    "BSC": 8,
+    "BTC": 57,
+    "ETH": 6
+   },
+   "rows_checked": 71,
+   "sampled": false
+  },
+  "PR01OCT26": {
+   "bc1p7x4a": {
+    "file": null,
+    "listed": false,
+    "onchain_at_label_block": 0.0
+   },
+   "btc_network_rows": 57,
+   "control": false,
+   "coverage_of_file_btc": 1.0,
+   "evm_block_times": {
+    "BSC:125000754": "2026-09-30T23:59:59Z",
+    "BSC:125000755": "2026-10-01T00:00:00Z",
+    "ETH:26093737": "2026-09-30T23:59:59Z",
+    "ETH:26093738": "2026-10-01T00:00:11Z"
+   },
+   "file_ceffu_sum": 11453.4690212,
+   "file_heights": {
+    "BSC": [
+     125000754
+    ],
+    "BTC": [
+     969369
+    ],
+    "ETH": [
+     26093737
+    ]
+   },
+   "file_sum": 691003.59321395,
+   "file_sum_minus_binanceLiability": 0.00021395,
+   "label": "01/10/26 00:00:00 UTC",
+   "label_block": 969369,
+   "label_block_time": "2026-09-30T23:59:38Z",
+   "label_btc_height": 969369,
+   "margin_btc": 1229.90327581,
+   "margin_btc_at_file_height": 1229.90327581,
+   "margin_btc_timing_adjusted": 1230.9132799,
+   "matches": 69,
+   "matches_btc_network_at_file_height": 55,
+   "matches_btc_network_at_label_block": 55,
+   "mismatches": [
+    {
+     "address": "bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en",
+     "class": "misstated",
+     "custodian": "",
+     "diff_onchain_minus_file": -1200.00000026,
+     "file": 1200.019572,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 0.01957174
+    },
+    {
+     "address": "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h",
+     "class": "timing",
+     "custodian": "",
+     "diff_onchain_minus_file": -1.01000409,
+     "file": 12933.75714,
+     "matches_at_block_offset": -1,
+     "network": "BTC",
+     "onchain": 12932.74713591
+    }
+   ],
+   "mismatches_misstated": 1,
+   "mismatches_small": 0,
+   "mismatches_timing": 1,
+   "misstated_sum_onchain_minus_file": -1200.00000026,
+   "onchain_ceffu": 11453.46902087,
+   "onchain_exchange": 678349.11419586,
+   "onchain_minus_published_exchange": -1201.00980414,
+   "onchain_total": 689802.58321674,
+   "onchain_total_at_file_height": 689802.58321674,
+   "published": {
+    "binanceLiability": 691003.593,
+    "customerLiability": 688572.67994093,
+    "exchangeBalance": 679550.124,
+    "margin": 2430.91305907,
+    "merkleRootHash": "0f69d534f0d2519d3aea38d8daee35e01a508581021067cb8948635e5d55f800",
+    "ratio": 1.00353,
+    "thirdPartyCustody": 11453.469
+   },
+   "recomputed_ratio": 1.001786,
+   "recomputed_ratio_at_file_height": 1.001786,
+   "recomputed_ratio_timing_adjusted": 1.001788,
+   "round_number_overstatement_total": 1200,
+   "round_number_overstatements": [
+    {
+     "address": "bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en",
+     "file": 1200.019572,
+     "file_minus_onchain": 1200.00000026,
+     "network": "BTC",
+     "onchain": 0.01957174,
+     "round_amount": 1200
+    }
+   ],
+   "rows": 71,
+   "rows_by_network": {
+    "BSC": 8,
+    "BTC": 57,
+    "ETH": 6
+   },
+   "rows_checked": 71,
+   "sampled": false
+  },
+  "PR01SEP26": {
+   "bc1p7x4a": {
+    "file": null,
+    "listed": false,
+    "onchain_at_label_block": 0.0
+   },
+   "btc_network_rows": 54,
+   "control": true,
+   "coverage_of_file_btc": 1.0,
+   "evm_block_times": {
+    "BSC:119243645": "2026-08-31T23:59:59Z",
+    "BSC:119243646": "2026-09-01T00:00:00Z",
+    "ETH:25878704": "2026-08-31T23:59:59Z",
+    "ETH:25878705": "2026-09-01T00:00:11Z"
+   },
+   "file_ceffu_sum": 9771.7097844,
+   "file_heights": {
+    "BSC": [
+     119243645
+    ],
+    "BTC": [
+     964957
+    ],
+    "ETH": [
+     25878704
+    ]
+   },
+   "file_sum": 683448.51869438,
+   "file_sum_minus_binanceLiability": 0.00069438,
+   "label": "01/09/26 00:00:00 UTC",
+   "label_block": 964957,
+   "label_block_time": "2026-08-31T23:56:27Z",
+   "label_btc_height": 964957,
+   "margin_btc": -107.04562524,
+   "margin_btc_at_file_height": -107.04562524,
+   "margin_btc_timing_adjusted": -107.04562524,
+   "matches": 67,
+   "matches_btc_network_at_file_height": 53,
+   "matches_btc_network_at_label_block": 53,
+   "mismatches": [
+    {
+     "address": "bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en",
+     "class": "misstated",
+     "custodian": "",
+     "diff_onchain_minus_file": -1200.00000026,
+     "file": 1200.019572,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 0.01957174
+    }
+   ],
+   "mismatches_misstated": 1,
+   "mismatches_small": 0,
+   "mismatches_timing": 0,
+   "misstated_sum_onchain_minus_file": -1200.00000026,
+   "onchain_ceffu": 9771.70978385,
+   "onchain_exchange": 672476.80885202,
+   "onchain_minus_published_exchange": -1199.99814798,
+   "onchain_total": 682248.51863587,
+   "onchain_total_at_file_height": 682248.51863587,
+   "published": {
+    "binanceLiability": 683448.518,
+    "customerLiability": 682355.56426111,
+    "exchangeBalance": 673676.807,
+    "margin": 1092.95373889,
+    "merkleRootHash": "126c4cc56981e9f7a8acab364719fca183e75996864b0b13d30fb3c1836be53d",
+    "ratio": 1.001602,
+    "thirdPartyCustody": 9771.711
+   },
+   "recomputed_ratio": 0.999843,
+   "recomputed_ratio_at_file_height": 0.999843,
+   "recomputed_ratio_timing_adjusted": 0.999843,
+   "round_number_overstatement_total": 1200,
+   "round_number_overstatements": [
+    {
+     "address": "bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en",
+     "file": 1200.019572,
+     "file_minus_onchain": 1200.00000026,
+     "network": "BTC",
+     "onchain": 0.01957174,
+     "round_amount": 1200
+    }
+   ],
+   "rows": 68,
+   "rows_by_network": {
+    "BSC": 8,
+    "BTC": 54,
+    "ETH": 6
+   },
+   "rows_checked": 68,
+   "sampled": false
+  },
+  "PR04NOV26": {
+   "bc1p7x4a": {
+    "file": null,
+    "listed": false,
+    "onchain_at_label_block": 0.0
+   },
+   "btc_network_rows": 69,
+   "control": false,
+   "coverage_of_file_btc": 1.0,
+   "evm_block_times": {
+    "BSC:131525096": "2026-11-03T23:59:59Z",
+    "BSC:131525097": "2026-11-04T00:00:00Z",
+    "ETH:26337722": "2026-11-03T23:59:59Z",
+    "ETH:26337723": "2026-11-04T00:00:11Z"
+   },
+   "file_ceffu_sum": 8324.17218879,
+   "file_heights": {
+    "BSC": [
+     131525096
+    ],
+    "BTC": [
+     974457
+    ],
+    "ETH": [
+     26337722
+    ]
+   },
+   "file_sum": 685732.06569593,
+   "file_sum_minus_binanceLiability": -0.00030407,
+   "label": "04/11/26 00:00:00 UTC",
+   "label_block": 974457,
+   "label_block_time": "2026-11-03T23:53:06Z",
+   "label_btc_height": 974457,
+   "margin_btc": -1591.85528023,
+   "margin_btc_at_file_height": -1591.85528023,
+   "margin_btc_timing_adjusted": -1591.85528023,
+   "matches": 81,
+   "matches_btc_network_at_file_height": 68,
+   "matches_btc_network_at_label_block": 68,
+   "mismatches": [
+    {
+     "address": "0x1d40c7717b8c43f877644ba86ec353bdc35c03dc",
+     "class": "small",
+     "custodian": "",
+     "diff_onchain_minus_file": 0.00430274,
+     "file": 228.41,
+     "matches_at_block_offset": null,
+     "network": "BSC",
+     "onchain": 228.41430274
+    },
+    {
+     "address": "0x52854a35cf896a57b3a861ba7fbd2171f2445ef2",
+     "class": "small",
+     "custodian": "",
+     "diff_onchain_minus_file": -0.00201803,
+     "file": 782.28,
+     "matches_at_block_offset": null,
+     "network": "BSC",
+     "onchain": 782.27798197
+    },
+    {
+     "address": "bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en",
+     "class": "misstated",
+     "custodian": "",
+     "diff_onchain_minus_file": -1800.00000026,
+     "file": 1900.019572,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 100.01957174
+    }
+   ],
+   "mismatches_misstated": 1,
+   "mismatches_small": 2,
+   "mismatches_timing": 0,
+   "misstated_sum_onchain_minus_file": -1800.00000026,
+   "onchain_ceffu": 8324.17218882,
+   "onchain_exchange": 675607.89576147,
+   "onchain_minus_published_exchange": -1799.99823853,
+   "onchain_total": 683932.06795029,
+   "onchain_total_at_file_height": 683932.06795029,
+   "published": {
+    "binanceLiability": 685732.066,
+    "customerLiability": 685523.92323052,
+    "exchangeBalance": 677407.894,
+    "margin": 208.14276948,
+    "merkleRootHash": "12e5018c365c05cbb906372a2b7ae94cc4508cbc8d45031bf932aab46aa98bcd",
+    "ratio": 1.000304,
+    "thirdPartyCustody": 8324.172
+   },
+   "recomputed_ratio": 0.997678,
+   "recomputed_ratio_at_file_height": 0.997678,
+   "recomputed_ratio_timing_adjusted": 0.997678,
+   "round_number_overstatement_total": 1800,
+   "round_number_overstatements": [
+    {
+     "address": "bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en",
+     "file": 1900.019572,
+     "file_minus_onchain": 1800.00000026,
+     "network": "BTC",
+     "onchain": 100.01957174,
+     "round_amount": 1800
+    }
+   ],
+   "rows": 84,
+   "rows_by_network": {
+    "BSC": 10,
+    "BTC": 69,
+    "ETH": 5
+   },
+   "rows_checked": 84,
+   "sampled": false
+  },
+  "PR12NOV26": {
+   "bc1p7x4a": {
+    "file": null,
+    "listed": false,
+    "onchain_at_label_block": 0.0
+   },
+   "btc_network_rows": 60,
+   "control": false,
+   "coverage_of_file_btc": 1.0,
+   "evm_block_times": {
+    "BSC:133060467": "2026-11-11T23:59:59Z",
+    "BSC:133060468": "2026-11-12T00:00:00Z",
+    "ETH:26395133": "2026-11-11T23:59:59Z",
+    "ETH:26395134": "2026-11-12T00:00:11Z"
+   },
+   "file_ceffu_sum": 10539.64516419,
+   "file_heights": {
+    "BSC": [
+     133060467
+    ],
+    "BTC": [
+     975493
+    ],
+    "ETH": [
+     26395133
+    ]
+   },
+   "file_sum": 688283.65396793,
+   "file_sum_minus_binanceLiability": -3.207e-05,
+   "label": "12/11/26 00:00:00 UTC",
+   "label_block": 975493,
+   "label_block_time": "2026-11-11T23:53:26Z",
+   "label_btc_height": 975493,
+   "margin_btc": -828.37286616,
+   "margin_btc_at_file_height": -828.37286616,
+   "margin_btc_timing_adjusted": -828.37286616,
+   "matches": 87,
+   "matches_btc_network_at_file_height": 59,
+   "matches_btc_network_at_label_block": 59,
+   "mismatches": [
+    {
+     "address": "bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en",
+     "class": "misstated",
+     "custodian": "",
+     "diff_onchain_minus_file": -1200.00000026,
+     "file": 1300.019572,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 100.01957174
+    }
+   ],
+   "mismatches_misstated": 1,
+   "mismatches_small": 0,
+   "mismatches_timing": 0,
+   "misstated_sum_onchain_minus_file": -1200.00000026,
+   "onchain_ceffu": 10539.64516377,
+   "onchain_exchange": 676544.00879248,
+   "onchain_minus_published_exchange": -1200.00020752,
+   "onchain_total": 687083.65395625,
+   "onchain_total_at_file_height": 687083.65395625,
+   "published": {
+    "binanceLiability": 688283.654,
+    "customerLiability": 687912.02682241,
+    "exchangeBalance": 677744.009,
+    "margin": 371.62717759,
+    "merkleRootHash": "05f2f72a91280ef26d3970d94b0c60d7f949aeae5a15bd5f4ddc279987e96cce",
+    "ratio": 1.00054,
+    "thirdPartyCustody": 10539.645
+   },
+   "recomputed_ratio": 0.998796,
+   "recomputed_ratio_at_file_height": 0.998796,
+   "recomputed_ratio_timing_adjusted": 0.998796,
+   "round_number_overstatement_total": 1200,
+   "round_number_overstatements": [
+    {
+     "address": "bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en",
+     "file": 1300.019572,
+     "file_minus_onchain": 1200.00000026,
+     "network": "BTC",
+     "onchain": 100.01957174,
+     "round_amount": 1200
+    }
+   ],
+   "rows": 88,
+   "rows_by_network": {
+    "BSC": 21,
+    "BTC": 60,
+    "ETH": 7
+   },
+   "rows_checked": 88,
+   "sampled": false
+  },
+  "PR31OCT26": {
+   "bc1p7x4a": {
+    "file": null,
+    "listed": false,
+    "onchain_at_label_block": 0.0
+   },
+   "btc_network_rows": 59,
+   "control": false,
+   "coverage_of_file_btc": 1.0,
+   "evm_block_times": {
+    "BSC:130757300": "2026-10-30T23:59:59Z",
+    "BSC:130757301": "2026-10-31T00:00:00Z",
+    "ETH:26309019": "2026-10-30T23:59:59Z",
+    "ETH:26309020": "2026-10-31T00:00:11Z"
+   },
+   "file_ceffu_sum": 10824.15329179,
+   "file_heights": {
+    "BSC": [
+     130757300
+    ],
+    "BTC": [
+     973895
+    ],
+    "ETH": [
+     26309019
+    ]
+   },
+   "file_sum": 692488.86383577,
+   "file_sum_minus_binanceLiability": -0.00016423,
+   "label": "31/10/26 00:00:00 UTC",
+   "label_block": 973895,
+   "label_block_time": "2026-10-30T23:51:38Z",
+   "label_btc_height": 973895,
+   "margin_btc": -897.87325441,
+   "margin_btc_at_file_height": -897.87325441,
+   "margin_btc_timing_adjusted": -897.87325441,
+   "matches": 70,
+   "matches_btc_network_at_file_height": 58,
+   "matches_btc_network_at_label_block": 58,
+   "mismatches": [
+    {
+     "address": "bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en",
+     "class": "misstated",
+     "custodian": "",
+     "diff_onchain_minus_file": -1200.00000026,
+     "file": 1300.019572,
+     "matches_at_block_offset": null,
+     "network": "BTC",
+     "onchain": 100.01957174
+    }
+   ],
+   "mismatches_misstated": 1,
+   "mismatches_small": 0,
+   "mismatches_timing": 0,
+   "misstated_sum_onchain_minus_file": -1200.00000026,
+   "onchain_ceffu": 10824.15329215,
+   "onchain_exchange": 680464.71051437,
+   "onchain_minus_published_exchange": -1200.00048563,
+   "onchain_total": 691288.86380651,
+   "onchain_total_at_file_height": 691288.86380651,
+   "published": {
+    "binanceLiability": 692488.864,
+    "customerLiability": 692186.73706092,
+    "exchangeBalance": 681664.711,
+    "margin": 302.12693908,
+    "merkleRootHash": "169dd7e2300fabd4f7a8d11d745fe24f4c31ae1ccac6c4391fbd47b548740ad0",
+    "ratio": 1.000436,
+    "thirdPartyCustody": 10824.153
+   },
+   "recomputed_ratio": 0.998703,
+   "recomputed_ratio_at_file_height": 0.998703,
+   "recomputed_ratio_timing_adjusted": 0.998703,
+   "round_number_overstatement_total": 1200,
+   "round_number_overstatements": [
+    {
+     "address": "bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en",
+     "file": 1300.019572,
+     "file_minus_onchain": 1200.00000026,
+     "network": "BTC",
+     "onchain": 100.01957174,
+     "round_amount": 1200
+    }
+   ],
+   "rows": 71,
+   "rows_by_network": {
+    "BSC": 7,
+    "BTC": 59,
+    "ETH": 5
+   },
+   "rows_checked": 71,
+   "sampled": false
+  }
+ },
+ "round_number_rows_all_2026": {
+  "bc1p7x4aaws8t8cmmccu39kun6cajglx6ntuta7lhyxjt2cwrw4k89zqn0wley": {
+   "by_snapshot": {
+    "PR01APR26": {
+     "file": 2000.069978,
+     "label_block": 943129,
+     "onchain": 0.0699781,
+     "onchain_minus_file": -1999.9999999
+    },
+    "PR01AUG26": {
+     "file": 2000.069978,
+     "label_block": 960481,
+     "onchain": 0.0699781,
+     "onchain_minus_file": -1999.9999999
+    },
+    "PR01DEC26": {
+     "file": null,
+     "label_block": 978255,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    },
+    "PR01FEB26": {
+     "file": null,
+     "label_block": 934541,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    },
+    "PR01JAN26": {
+     "file": null,
+     "label_block": 930340,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    },
+    "PR01JUL26": {
+     "file": 2000.069978,
+     "label_block": 956140,
+     "onchain": 0.0699781,
+     "onchain_minus_file": -1999.9999999
+    },
+    "PR01JUN26": {
+     "file": 2000.069978,
+     "label_block": 951913,
+     "onchain": 0.0699781,
+     "onchain_minus_file": -1999.9999999
+    },
+    "PR01MAR26": {
+     "file": null,
+     "label_block": 938780,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    },
+    "PR01MAY26": {
+     "file": 2000.069978,
+     "label_block": 947348,
+     "onchain": 0.0699781,
+     "onchain_minus_file": -1999.9999999
+    },
+    "PR01OCT26": {
+     "file": null,
+     "label_block": 969369,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    },
+    "PR01SEP26": {
+     "file": null,
+     "label_block": 964957,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    },
+    "PR04NOV26": {
+     "file": null,
+     "label_block": 974457,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    },
+    "PR12NOV26": {
+     "file": null,
+     "label_block": 975493,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    },
+    "PR31OCT26": {
+     "file": null,
+     "label_block": 973895,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    }
+   },
+   "complete_history": true
+  },
+  "bc1q9n7j6a5wwru6tad9xrlncnagresvyjt96pl3en": {
+   "by_snapshot": {
+    "PR01APR26": {
+     "file": null,
+     "label_block": 943129,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    },
+    "PR01AUG26": {
+     "file": 1200.019576,
+     "label_block": 960481,
+     "onchain": 1200.01957616,
+     "onchain_minus_file": 1.6e-07
+    },
+    "PR01DEC26": {
+     "file": 1300.019572,
+     "label_block": 978255,
+     "onchain": 100.01957174,
+     "onchain_minus_file": -1200.00000026
+    },
+    "PR01FEB26": {
+     "file": null,
+     "label_block": 934541,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    },
+    "PR01JAN26": {
+     "file": null,
+     "label_block": 930340,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    },
+    "PR01JUL26": {
+     "file": null,
+     "label_block": 956140,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    },
+    "PR01JUN26": {
+     "file": null,
+     "label_block": 951913,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    },
+    "PR01MAR26": {
+     "file": null,
+     "label_block": 938780,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    },
+    "PR01MAY26": {
+     "file": null,
+     "label_block": 947348,
+     "onchain": 0.0,
+     "onchain_minus_file": null
+    },
+    "PR01OCT26": {
+     "file": 1200.019572,
+     "label_block": 969369,
+     "onchain": 0.01957174,
+     "onchain_minus_file": -1200.00000026
+    },
+    "PR01SEP26": {
+     "file": 1200.019572,
+     "label_block": 964957,
+     "onchain": 0.01957174,
+     "onchain_minus_file": -1200.00000026
+    },
+    "PR04NOV26": {
+     "file": 1900.019572,
+     "label_block": 974457,
+     "onchain": 100.01957174,
+     "onchain_minus_file": -1800.00000026
+    },
+    "PR12NOV26": {
+     "file": 1300.019572,
+     "label_block": 975493,
+     "onchain": 100.01957174,
+     "onchain_minus_file": -1200.00000026
+    },
+    "PR31OCT26": {
+     "file": 1300.019572,
+     "label_block": 973895,
+     "onchain": 100.01957174,
+     "onchain_minus_file": -1200.00000026
+    }
+   },
+   "complete_history": true
+  }
+ },
+ "sm": "SM-038",
+ "sources": {
+  "binance_condition_retrieved_at": "2026-12-21T14:40:32Z",
+  "chain_btc_blocks_retrieved_at": "2026-12-21T14:49:31Z"
+ },
+ "tolerance_btc": 0.001
+}

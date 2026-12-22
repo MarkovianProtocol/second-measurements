@@ -1,0 +1,26 @@
+{
+ "address": "bc1qvymnhqx5r0w26yklqurxwkf2p34sagtlnnpnkr",
+ "chain_stats": {
+  "funded_txo_count": 0,
+  "funded_txo_sum": 0,
+  "spent_txo_count": 0,
+  "spent_txo_sum": 0,
+  "tx_count": 0
+ },
+ "chain_stats_start": {
+  "funded_txo_count": 0,
+  "funded_txo_sum": 0,
+  "spent_txo_count": 0,
+  "spent_txo_sum": 0,
+  "tx_count": 0
+ },
+ "complete_history": true,
+ "history_sum_equals_balance": true,
+ "min_height_needed": 978255,
+ "now_sat": 0,
+ "pages": 1,
+ "reached_height": null,
+ "retrieved_at": "2026-12-21T16:01:40Z",
+ "rows": [],
+ "unconfirmed_rows_dropped": 0
+}

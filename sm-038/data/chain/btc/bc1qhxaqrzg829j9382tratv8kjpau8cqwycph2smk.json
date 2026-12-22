@@ -1,0 +1,99 @@
+{
+ "address": "bc1qhxaqrzg829j9382tratv8kjpau8cqwycph2smk",
+ "chain_stats": {
+  "funded_txo_count": 11,
+  "funded_txo_sum": 347998965206,
+  "spent_txo_count": 11,
+  "spent_txo_sum": 347998965206,
+  "tx_count": 12
+ },
+ "chain_stats_start": {
+  "funded_txo_count": 11,
+  "funded_txo_sum": 347998965206,
+  "spent_txo_count": 11,
+  "spent_txo_sum": 347998965206,
+  "tx_count": 12
+ },
+ "complete_history": true,
+ "history_sum_equals_balance": true,
+ "min_height_needed": 951913,
+ "now_sat": 0,
+ "pages": 1,
+ "reached_height": 948296,
+ "retrieved_at": "2026-12-21T15:26:59Z",
+ "rows": [
+  [
+   948296,
+   "69a76ac0f09b80b57b305c060b3c6cc0ab7580513b632cad07fae32fd2500e91",
+   97000,
+   1778145990
+  ],
+  [
+   948300,
+   "fe05ceade3cc4e84f2043b42cf5433924b7b348fb2c05be217da4959cfd400a6",
+   25000000000,
+   1778147502
+  ],
+  [
+   948302,
+   "32393d1c20b8252aa9431130b4f84bb3dae93d40f888e17b0b6f66d609dc0f88",
+   224999998500,
+   1778148715
+  ],
+  [
+   948306,
+   "83a62a57e8db757929e9985635f79927a75a300a173bb4063132908780c6beba",
+   -171282,
+   1778152416
+  ],
+  [
+   948332,
+   "922d3c58cd49f4394fd9691654b29b4f0527ba96b0381dc3cc596af0eb15f0a3",
+   -171282,
+   1778169695
+  ],
+  [
+   948440,
+   "d933905a8d8fdad02b5210d195e8bf9119e9ff839133a372b940108e265d930e",
+   170780,
+   1778232144
+  ],
+  [
+   952176,
+   "3a2eb5a258087a5ff6b448852db3ef97a41e5ab4f26f04567acac2912f1c5def",
+   -2500016282,
+   1780460060
+  ],
+  [
+   952358,
+   "0d3fac9f2bd84737d77d739a44593613ea382bb05b79272447a17709cf875b68",
+   -1000016423,
+   1780586319
+  ],
+  [
+   952486,
+   "4b714c5c9527dca882355fd1973955c86227cd3758dc05f528c4494c14011213",
+   2500015670,
+   1780668682
+  ],
+  [
+   952996,
+   "9e4508952f997628441bf814c2f80e1945f8e7e9efc807d090967b6e3a18209a",
+   -2000100123,
+   1781027427
+  ],
+  [
+   953196,
+   "7594e215445a5f7663246d9182ce5cd91cb3b6616d45d2d33a9830307a6df912",
+   1000015670,
+   1781158674
+  ],
+  [
+   954842,
+   "a8a04f3f7d7250f152cd5539e41e7ab02d09f30e88d8538046d43607c2851a95",
+   -247999822228,
+   1782132359
+  ]
+ ],
+ "unconfirmed_rows_dropped": 0
+}
