@@ -1,0 +1,11 @@
+{
+ "repo": "timescale/timescaledb",
+ "http": 200,
+ "retrieved_at": "2026-12-23T06:59:00+00:00",
+ "spdx_id": "NOASSERTION",
+ "key": "other",
+ "name": "Other",
+ "path": "LICENSE",
+ "html_url": "https://github.com/timescale/timescaledb/blob/main/LICENSE",
+ "text_head": "Source code in this repository is variously licensed under the Apache License\nVersion 2.0, an Apache compatible license, or the Timescale License.\n\nAll source code should have information at the beginning of its respective file\nwhich specifies its licensing information.\n\n* Outside of the \"tsl\" directory, source code in a given file is licensed\n  under the Apache License Version 2.0, unless otherwise noted (e.g., an\n  Apache-compatible license).\n\n* Within the \"tsl\" folder, source code in a given file is licensed under the\n  Timescale License, unless otherwise noted.\n\nWhen built, separate shared object files are generated for the Apache-licensed\nsource code and the Timescale-licensed source code. The shared object binaries\nthat contain `-tsl` in their name are licensed under the Timescale License.\n"
+}

@@ -1,0 +1,35 @@
+repo,spdx_ids,oss,open_core,note
+agentclientprotocol/codex-acp,Apache-2.0,yes,no,LICENSE text is Apache 2.0 (API: NOASSERTION)
+anthropics/claude-code,LicenseRef-Anthropic-Commercial-Terms,no,no,LICENSE.md: (c) Anthropic PBC. All rights reserved; use subject to Commercial Terms (API 404 = licence not recognised)
+apigee-internal/microgateway,MIT,yes,no,LICENSE is the MIT permission text (API: NOASSERTION)
+berriai/litellm,MIT;LicenseRef-litellm-enterprise,yes,yes,open-core: MIT outside litellm/enterprise/
+certbot/certbot,Apache-2.0,yes,no,LICENSE.txt: Apache 2.0 (plus third-party notices)
+elastic/beats,Apache-2.0;Elastic-2.0,yes,yes,open-core: Apache 2.0 outside x-pack/ (-oss binaries); default binaries include Elastic-licensed x-pack
+elastic/cloud-on-k8s,Elastic-2.0,no,no,Elastic License 2.0 only
+elastic/elasticsearch,AGPL-3.0-only;SSPL-1.0;Elastic-2.0,yes,yes,triple licence with an OSI option (AGPL-3.0-only)
+elastic/kibana,AGPL-3.0-only;SSPL-1.0;Elastic-2.0,yes,yes,triple licence with an OSI option (AGPL-3.0-only)
+elastic/logstash,Apache-2.0;Elastic-2.0,yes,yes,open-core: Apache 2.0 outside x-pack/ (-oss binaries); default binaries include Elastic-licensed x-pack
+frrouting/frr,GPL-2.0-or-later;LGPL-2.1-or-later,yes,no,per-file SPDX ids; GPL/LGPL family
+github/copilot-cli,LicenseRef-GitHub-Copilot-CLI,no,no,proprietary GitHub Copilot CLI License
+hashicorp/consul,BUSL-1.1,no,no,Business Source License 1.1
+hashicorp/terraform,BUSL-1.1,no,no,Business Source License 1.1
+hashicorp/vault,BUSL-1.1,no,no,Business Source License 1.1 (Vault 1.15.0 or later)
+hashicorp/vault-csi-provider,BUSL-1.1,no,no,Business Source License 1.1
+jupyterhub/zero-to-jupyterhub-k8s,BSD-3-Clause,yes,no,LICENSE is BSD 3-Clause
+langfuse/langfuse,MIT;LicenseRef-langfuse-ee,yes,yes,open-core: MIT outside ee/ directories
+launchdarkly/ld-relay,Apache-2.0,yes,no,LICENSE.txt: Apache 2.0
+liquibase/liquibase,FSL-1.1-ALv2,no,no,Functional Source License 1.1 (converts to Apache 2.0 after two years; not OSI)
+localstack/localstack,Apache-2.0,yes,no,LICENSE.txt: Apache 2.0
+meilisearch/meilisearch,MIT;OpenLDAP;BUSL-1.1,yes,yes,open-core: MIT AND OpenLDAP; Enterprise Edition parts BUSL-1.1
+modelcontextprotocol/servers,MIT;Apache-2.0,yes,no,MIT moving to Apache 2.0
+mongodb/mongodb-kubernetes,Apache-2.0;LicenseRef-MongoDB-Customer-Agreement,yes,yes,dual licence with an OSI option (Apache 2.0 for Community clusters)
+nodejs/node,MIT,yes,no,LICENSE: MIT (plus bundled third-party licences)
+nousresearch/hermes-agent,MIT,yes,no,LICENSE: MIT
+oven-sh/bun,MIT;LGPL-2.0,yes,no,Bun MIT; statically links LGPL JavaScriptCore
+percona/percona-server-mongodb-operator,Apache-2.0,yes,no,LICENSE: Apache 2.0
+pytorch/pytorch,BSD-3-Clause,yes,no,LICENSE: BSD-style (3-clause)
+rabbitmq/rabbitmq-server,MPL-2.0,yes,no,MPL 2.0 core and tier-1 plugins
+redis/redis,RSALv2;SSPL-1.0;AGPL-3.0-only,yes,yes,Redis 8+ tri-licence with an OSI option (AGPL-3.0)
+redis/redisinsight,SSPL-1.0,no,no,Server Side Public License v1 only
+timescale/timescaledb,Apache-2.0;LicenseRef-Timescale,yes,yes,open-core: Apache 2.0 outside tsl/; tsl binaries Timescale License
+varnish/varnish,BSD-2-Clause,yes,no,LICENSE: 2-clause BSD terms

@@ -1,0 +1,54 @@
+{
+ "advisories/": {
+  "retrieved_at": "2026-12-23T07:02:17+00:00",
+  "source": "https://api.github.com/repos/{repo}/security-advisories"
+ },
+ "calib.tsv": {
+  "retrieved_at": "2026-12-23T05:48:57+00:00",
+  "source": "adopted; https://api.github.com/repos/pytorch/pytorch/actions/runs"
+ },
+ "gadv/": {
+  "retrieved_at": "2026-12-23T07:03:58+00:00",
+  "source": "https://api.github.com/advisories"
+ },
+ "license/": {
+  "retrieved_at": "2026-12-23T06:59:14+00:00",
+  "source": "https://api.github.com/repos/{repo}/license"
+ },
+ "log": {
+  "retrieved_at": "2026-12-23T06:54:54+00:00",
+  "source": "https://github.com/docker-hardened-images/log",
+  "head": "d67cd60784fd5d441063be128084961f1d0848c3"
+ },
+ "recount/": {
+  "retrieved_at": "2026-12-23T06:38:05+00:00",
+  "source": "copied from second-measurements/dhi_recount (independent 25-image recount, 23 Dec 2026)"
+ },
+ "releases/": {
+  "retrieved_at": "2026-12-23T05:24:23+00:00 .. 2026-12-23T05:39:36+00:00",
+  "source": "adopted from /Users/colinwinter/second-measurements/dhi/raw/releases",
+  "files": 557
+ },
+ "src/docker-docs@4649f6e__content__manuals__dhi___index.md": {
+  "retrieved_at": "2026-12-23T05:17:33+00:00",
+  "source": "https://github.com/docker/docs/blob/4649f6eccc5aa3c59bbf729ae828c4e64eaa2a58/content/manuals/dhi/_index.md"
+ },
+ "src/docker-docs@4649f6e__content__manuals__dhi__explore__build-process.md": {
+  "retrieved_at": "2026-12-23T05:17:33+00:00",
+  "source": "https://github.com/docker/docs/blob/4649f6eccc5aa3c59bbf729ae828c4e64eaa2a58/content/manuals/dhi/explore/build-process.md"
+ },
+ "src/docker-docs@4649f6e__content__manuals__dhi__how-to__mirror.md": {
+  "retrieved_at": "2026-12-23T05:17:33+00:00",
+  "source": "https://github.com/docker/docs/blob/4649f6eccc5aa3c59bbf729ae828c4e64eaa2a58/content/manuals/dhi/how-to/mirror.md"
+ },
+ "src/docker_dhi_sla.pdf": {
+  "retrieved_at": "2026-12-23T05:51:46+00:00",
+  "source": "https://www.docker.com/static/support-service-level-agreement-for-dhi.pdf",
+  "last_modified": "Mon, 08 Dec 2025 17:51:55 GMT",
+  "sha256": "1de53789d215a4ba66431217c1131ba332c4e95124e72b8ab689a82545512ce9"
+ },
+ "vex/": {
+  "retrieved_at": "2026-12-23T07:03:59+00:00",
+  "source": "https://github.com/docker-hardened-images/advisories/tree/main/vex"
+ }
+}

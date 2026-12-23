@@ -1,0 +1,11 @@
+{
+ "repo": "varnish/varnish",
+ "http": 200,
+ "retrieved_at": "2026-12-23T06:59:05+00:00",
+ "spdx_id": "NOASSERTION",
+ "key": "other",
+ "name": "Other",
+ "path": "LICENSE",
+ "html_url": "https://github.com/varnish/varnish/blob/main/LICENSE",
+ "text_head": "The compilation of software known as \"Vinyl Cache\" is distributed\nunder the following terms:\n\nCopyright (c) 2006 Verdens Gang AS\nCopyright (c) 2006-2021 Varnish Software AS\nCopyright (c) 2026 The Vinyl Cache Project\nAll rights reserved.\n\nSPDX-License-Identifier: BSD-2-Clause\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions\nare met:\n1. Redistributions of source code must retain the above copyright\n   notice, this list of conditions and the following disclaimer.\n2. Redistributions in binary form must reproduce the above copyright\n   notice, this list of conditions and the following disclaimer in the\n   documentation and/or other materials provided with the distribution.\n\nTHIS SOFTWARE IS PROVIDED BY THE AUTHOR AND CONTRIBUTORS ``AS IS'' AND\nANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED.  IN NO EVENT SHALL AUTHOR OR CONTRIBUTORS BE LIABLE\nFOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\nDAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS\nOR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)\nHOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT\nLIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY\nOUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF\nSUCH DAMAGE.\n"
+}

@@ -1,0 +1,11 @@
+{
+ "repo": "liquibase/liquibase",
+ "http": 200,
+ "retrieved_at": "2026-12-23T06:57:41+00:00",
+ "spdx_id": "NOASSERTION",
+ "key": "other",
+ "name": "Other",
+ "path": "LICENSE.txt",
+ "html_url": "https://github.com/liquibase/liquibase/blob/main/LICENSE.txt",
+ "text_head": "Functional Source License, Version 1.1, ALv2 Future License\n\nAbbreviation\nFSL-1.1-ALv2\n\nNotice\n\nCopyright \u00a9 2025 Liquibase Inc.\n\nTerms and Conditions\n\nLicensor (\"We\")\n\nThe party offering the Software under these Terms and Conditions.\n\nThe Software\n\nThe \"Software\" is each version of the software that we make available under these Terms and Conditions, as indicated by our inclusion of these Terms and Conditions with the Software.\n\nLicense Grant\n\nSubject to your compliance with this License Grant and the Patents, Redistribution and Trademark clauses below, we hereby grant you the right to use, copy, modify, create derivative works, publicly perform, publicly display and redistribute the Software for any Permitted Purpose identified below.\n\nPermitted Purpose\n\nA Permitted Purpose is any purpose other than a Competing Use. A Competing Use means making the Software available to others in a commercial product or service that:\n1. substitutes for the Software;\n2. substitutes for any other product or service we offer using the Software that exists as of the date we make the Software available; or\n3. offers the same or substantially similar functionality as the Software.\n\nPermitted Purposes specifically include using the Software:\n1. for your internal use and access;\n2. for non-commercial education;\n3. for non-commercial research; and\n4. in connection with professional services that you provide to a licensee using the Software in accordance with these Terms and Conditions.\n\nPatents\n\nTo t"
+}

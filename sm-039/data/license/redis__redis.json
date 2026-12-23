@@ -1,0 +1,11 @@
+{
+ "repo": "redis/redis",
+ "http": 200,
+ "retrieved_at": "2026-12-23T06:58:38+00:00",
+ "spdx_id": "NOASSERTION",
+ "key": "other",
+ "name": "Other",
+ "path": "LICENSE.txt",
+ "html_url": "https://github.com/redis/redis/blob/unstable/LICENSE.txt",
+ "text_head": "Starting with Redis 8, Redis Open Source is moving to a tri-licensing model with all new Redis code\ncontributions governed by the updated Redis Software Grant and Contributor License Agreement.\nAfter this release, contributions are subject to your choice of: (a) the Redis Source Available License v2\n(RSALv2);or (b) the Server Side Public License v1 (SSPLv1); or (c) the GNU Affero General Public License v3 (AGPLv3).\nRedis Open Source 7.2 and prior releases remain subject to the BSDv3 clause license as referenced\nin the REDISCONTRIBUTIONS.txt file.\n\nThe licensing structure for Redis 8.0 and subsequent releases is as follows:\n\n\n1. Redis Source Available License 2.0 (RSALv2) Agreement\n========================================================\n\nLast Update: December 30, 2023\n\nAcceptance\n----------\n\nThis Agreement sets forth the terms and conditions on which the Licensor\nmakes available the Software. By installing, downloading, accessing,\nUsing, or distributing any of the Software, You agree to all of the\nterms and conditions of this Agreement.\n\nIf You are receiving the Software on behalf of Your Company, You\nrepresent and warrant that You have the authority to agree to this\nAgreement on behalf of such entity.\n\nThe Licensor reserves the right to update this Agreement from time to\ntime.\n\nThe terms below have the meanings set forth below for purposes of this\nAgreement:\n\nDefinitions\n-----------\n\nAgreement: this Redis Source Available License 2.0 Agreement.\n\nControl: ownership, directly "
+}

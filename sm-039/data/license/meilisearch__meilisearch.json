@@ -1,0 +1,11 @@
+{
+ "repo": "meilisearch/meilisearch",
+ "http": 200,
+ "retrieved_at": "2026-12-23T06:57:44+00:00",
+ "spdx_id": "NOASSERTION",
+ "key": "other",
+ "name": "Other",
+ "path": "LICENSE",
+ "html_url": "https://github.com/meilisearch/meilisearch/blob/main/LICENSE",
+ "text_head": "# License\n\nCopyright (c) 2019-2025 Meili SAS\n\nPart of this work fall under the Meilisearch Enterprise Edition (EE) and are licensed under the Business Source License 1.1, please refer to [LICENSE-EE](./LICENSE-EE) for details.\n\nThe other parts of this work are licensed under the [MIT license](./LICENSE-MIT) and the LMDB connector (heed) is licensed with an additional [OpenLDAP license](./LICENSE-OPENLDAP).\n\n`SPDX-License-Identifier: MIT AND OpenLDAP AND BUSL-1.1`\n"
+}

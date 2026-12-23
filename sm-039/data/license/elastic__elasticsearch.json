@@ -1,0 +1,11 @@
+{
+ "repo": "elastic/elasticsearch",
+ "http": 200,
+ "retrieved_at": "2026-12-23T06:56:13+00:00",
+ "spdx_id": "NOASSERTION",
+ "key": "other",
+ "name": "Other",
+ "path": "LICENSE.txt",
+ "html_url": "https://github.com/elastic/elasticsearch/blob/main/LICENSE.txt",
+ "text_head": "Source code in this repository is covered by (i) a triple license under the \"GNU\nAffero General Public License v3.0 only\", \"the Server Side Public License, v 1\",\nand the \"Elastic License 2.0\", or (ii) an \"Apache License 2.0\" compatible\nlicense or (iii) solely under the \"Elastic License 2.0\", in each case, as noted\nin the applicable header. The default throughout the repository is a triple\nlicense under the \"GNU Affero General Public License v3.0 only\", \"the Server\nSide Public License, v 1\", and the \"Elastic License 2.0\", unless the header\nspecifies another license. Code that is licensed solely under the \"Elastic\nLicense 2.0\" is found only in the x-pack folder.\n"
+}

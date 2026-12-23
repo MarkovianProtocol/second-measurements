@@ -1,0 +1,11 @@
+{
+ "repo": "rabbitmq/rabbitmq-server",
+ "http": 200,
+ "retrieved_at": "2026-12-23T06:58:32+00:00",
+ "spdx_id": "NOASSERTION",
+ "key": "other",
+ "name": "Other",
+ "path": "LICENSE",
+ "html_url": "https://github.com/rabbitmq/rabbitmq-server/blob/main/LICENSE",
+ "text_head": "RabbitMQ server and its tier 1 (core) plugins source code is licensed under the MPL 2.0. For\nthe MPL2, please see LICENSE-MPL-RabbitMQ.\n\nSome RabbitMQ server OCF files are licensed under the Apache Software License 2.0.\nFor the ASL2, please see LICENSE-APACHE2.\n\nIf you have any questions regarding licensing, please contact us at\nrabbitmq-core@groups.vmware.com.\n"
+}

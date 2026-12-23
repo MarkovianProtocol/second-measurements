@@ -1,0 +1,11 @@
+{
+ "repo": "elastic/logstash",
+ "http": 200,
+ "retrieved_at": "2026-12-23T06:56:14+00:00",
+ "spdx_id": "NOASSERTION",
+ "key": "other",
+ "name": "Other",
+ "path": "LICENSE.txt",
+ "html_url": "https://github.com/elastic/logstash/blob/main/LICENSE.txt",
+ "text_head": "Source code in this repository is variously licensed under the Apache License\nVersion 2.0, an Apache compatible license, or the Elastic License. Outside of\nthe \"x-pack\" folder, source code in a given file is licensed under the Apache\nLicense Version 2.0, unless otherwise noted at the beginning of the file or a\nLICENSE file present in the directory subtree declares a separate license.\nWithin the \"x-pack\" folder, source code in a given file is licensed under the\nElastic License, unless otherwise noted at the beginning of the file or a\nLICENSE file present in the directory subtree declares a separate license.\n\nThe build produces two sets of binaries - one set that falls under the Elastic\nLicense and another set that falls under Apache License Version 2.0. The\nbinaries that contain `-oss` in the artifact name are licensed under the Apache\nLicense Version 2.0.\n"
+}

@@ -1,0 +1,11 @@
+{
+ "repo": "frrouting/frr",
+ "http": 200,
+ "retrieved_at": "2026-12-23T06:56:31+00:00",
+ "spdx_id": "NOASSERTION",
+ "key": "other",
+ "name": "Other",
+ "path": "COPYING",
+ "html_url": "https://github.com/FRRouting/frr/blob/master/COPYING",
+ "text_head": "The FRRouting project consists of parts with various licenses.  Any particular\nfile's license should be indicated at the top of the file with an SPDX License\nidentifier.\n\nThe full text of all licenses used can be found in doc/licenses.\n\nThe composite work (binary) resulting from compiling FRR is thought to always\nbe distributable under GPLv2 or later.  However, please note that this is\nsimply an expression of the community's best-effort understanding, it is not a\nlegal statement, guarantee, or advice of any kind.  If necessary, please\nfamiliarize yourself with the specifics and/or consult a lawyer.\n\nAlso please be advised that FRR's documentation is, for historical reasons,\nlicensed under a custom (but relatively permissive) license.  This license\ndates back to the GNU Zebra project and cannot easily be changed into something\nmore common, short of rewriting the entire documentation.\n"
+}

@@ -1,0 +1,11 @@
+{
+ "repo": "mongodb/mongodb-kubernetes",
+ "http": 200,
+ "retrieved_at": "2026-12-23T06:57:50+00:00",
+ "spdx_id": "NOASSERTION",
+ "key": "other",
+ "name": "Other",
+ "path": "LICENSE-MCK",
+ "html_url": "https://github.com/mongodb/mongodb-kubernetes/blob/master/LICENSE-MCK",
+ "text_head": "The MongoDB Kubernetes Controller is dual-licensed, meaning that a different license applies depending on your use case:\n\nApache 2.0\nTo manage MongoDB Community database clusters, you can use, modify, and distribute this software under the terms of the Apache 2.0 license.\n\nPlease refer to the license text below.\n\nCustomer Agreement\nYou may use and reproduce the software under the terms of the the Customer Agreement available at https://www.mongodb.com/customer-agreement either:\n(a) for evaluation and development purposes as described in the Customer Agreement; or\n(b) if you have purchased a Subscription (as defined in the Customer Agreement) from MongoDB, to manage MongoDB database clusters covered by your Subscription.\n\nFor more details or to acquire a commercial license, visit https://www.mongodb.com/company/contact.\n\n\n   Copyright 2025 MongoDB, Inc.\n\n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an \"AS IS\" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n\n"
+}

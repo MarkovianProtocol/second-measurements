@@ -1,0 +1,11 @@
+{
+ "repo": "redis/redisinsight",
+ "http": 200,
+ "retrieved_at": "2026-12-23T06:58:39+00:00",
+ "spdx_id": "NOASSERTION",
+ "key": "other",
+ "name": "Other",
+ "path": "LICENSE",
+ "html_url": "https://github.com/redis/RedisInsight/blob/main/LICENSE",
+ "text_head": "                     Server Side Public License\n                     VERSION 1, OCTOBER 16, 2018\n\n                    Copyright \u00a9 2018 MongoDB, Inc.\n\n  Everyone is permitted to copy and distribute verbatim copies of this\n  license document, but changing it is not allowed.\n\n                       TERMS AND CONDITIONS\n\n  0. Definitions.\n\n  \u201cThis License\u201d refers to Server Side Public License.\n\n  \u201cCopyright\u201d also means copyright-like laws that apply to other kinds of\n  works, such as semiconductor masks.\n\n  \u201cThe Program\u201d refers to any copyrightable work licensed under this\n  License.  Each licensee is addressed as \u201cyou\u201d. \u201cLicensees\u201d and\n  \u201crecipients\u201d may be individuals or organizations.\n\n  To \u201cmodify\u201d a work means to copy from or adapt all or part of the work in\n  a fashion requiring copyright permission, other than the making of an\n  exact copy. The resulting work is called a \u201cmodified version\u201d of the\n  earlier work or a work \u201cbased on\u201d the earlier work.\n\n  A \u201ccovered work\u201d means either the unmodified Program or a work based on\n  the Program.\n\n  To \u201cpropagate\u201d a work means to do anything with it that, without\n  permission, would make you directly or secondarily liable for\n  infringement under applicable copyright law, except executing it on a\n  computer or modifying a private copy. Propagation includes copying,\n  distribution (with or without modification), making available to the\n  public, and in some countries other activities as well.\n\n  To \u201cconvey\u201d a work means any kind of "
+}

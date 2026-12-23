@@ -1,0 +1,11 @@
+{
+ "repo": "hashicorp/vault",
+ "http": 200,
+ "retrieved_at": "2026-12-23T06:56:51+00:00",
+ "spdx_id": "NOASSERTION",
+ "key": "other",
+ "name": "Other",
+ "path": "LICENSE",
+ "html_url": "https://github.com/hashicorp/vault/blob/main/LICENSE",
+ "text_head": "License text copyright (c) 2020 MariaDB Corporation Ab, All Rights Reserved.\n\"Business Source License\" is a trademark of MariaDB Corporation Ab.\n\nParameters\n\nLicensor:             International Business Machines Corporation (IBM)\nLicensed Work:        Vault Version 1.15.0 or later. The Licensed Work is (c) 2024\n                      IBM Corp.\nAdditional Use Grant: You may make production use of the Licensed Work, provided\n                      Your use does not include offering the Licensed Work to third\n                      parties on a hosted or embedded basis in order to compete with \n                      IBM Corp's paid version(s) of the Licensed Work. For purposes \n                      of this license:\n\n                      A \"competitive offering\" is a Product that is offered to third\n                      parties on a paid basis, including through paid support \n                      arrangements, that significantly overlaps with the capabilities \n                      of IBM Corp's paid version(s) of the Licensed Work. If Your \n                      Product is not a competitive offering when You first make it \n                      generally available, it will not become a competitive offering\n                      later due to IBM Corp releasing a new version of the Licensed \n                      Work with additional capabilities. In addition, Products that \n                      are not provided on a paid basis are not competitive.\n\n                      \"Produc"
+}

@@ -1,0 +1,82 @@
+<main class="paper">
+<p class="id">SECOND MEASUREMENT SM-039</p>
+<h1>Docker promises paying customers new upstream versions in its Hardened Images within 2 business days for a minor release and 7 for a major. Since January, 161 of 1,163 open-source minor releases took longer than 2, and 2 of 14 majors took longer than 7</h1>
+<p class="meta"><span>Markovian Protocol</span><span>Measured 2026-12-23</span><span>Status: <span style="color:var(--pend)">published 2026-12-23</span></span><span>DOI: 10.5281/zenodo.25565227</span></p>
+<p class="plain">Docker Hardened Images are container images of mostly open-source software that Docker rebuilds and maintains, sold with a support agreement. One of its promises is speed: when the upstream project releases a new version, Docker makes it available within a set number of business days. Docker publishes a public log of every image tag it pushes. We matched each new upstream release since 1 January 2026 to the first time Docker pushed that version.</p>
+
+<div class="short"><b class="k">The short version</b><ul>
+<li>Docker&rsquo;s support agreement, under &ldquo;Version Type&rdquo;: &ldquo;Major &mdash; Within 7 business days; Minor &mdash; Within 2 business days&rdquo; for &ldquo;upstream open source packages used in DHIs&rdquo; <a href="#r1">[1]</a>. It does not define Major or Minor; we read them as version numbers, x.0.0 and x.y.0.</li>
+<li><b>161 of 1,163 minor releases of open-source projects (13.8%) first reached a Hardened Image more than 2 business days after the upstream release</b>; 48 took more than 7. Median: 1 business day.</li>
+<li>2 of 14 open-source major releases took more than 7 business days: druid 38.0.0 (31) and strimzi-kafka-bridge 1.0.0 (20).</li>
+<li>23 minor releases and 2 major releases had no Hardened Image at all past the deadline on 22 December.</li>
+<li>Making every Docker-favourable timing choice at once still leaves 128 of 1,163 (11.0%) late.</li>
+</ul></div>
+
+<h2>The claim, in their words</h2>
+<p>The Support Service Level Agreement for Docker Hardened Images, section 5.1, &ldquo;Version Updates for Open Source Components&rdquo;: &ldquo;Docker shall provide updates for upstream open source packages used in DHIs according to the following schedule&rdquo;, a two-row table headed &ldquo;Version Type&rdquo; and &ldquo;Update Availability&rdquo;: &ldquo;Major &mdash; Within 7 business days; Minor &mdash; Within 2 business days&rdquo;. Then: &ldquo;Docker will only adhere to the above schedule if the update does not introduce any new and unfixed vulnerabilities&rdquo; <a href="#r1">[1]</a>. Docker&rsquo;s documentation lists &ldquo;SLA-backed security updates&rdquo; among what a DHI Select or Enterprise subscription gets <a href="#r2">[2]</a>.</p>
+<p>The agreement does not say when the clock starts, what a business day is, or what Major and Minor mean. We read it the plain way: the clock starts when the upstream project publishes the release; business days are Monday to Friday; Major and Minor are the first and second numbers of the version. The agreement covers every open-source package in an image. We measured only each image&rsquo;s main program, which is one of those packages.</p>
+
+<h2>What we counted</h2>
+<p>Docker publishes a log of its Hardened Images on GitHub, one file per image tag, with a commit each time it pushes one <a href="#r3">[3]</a>. For each version we took the first commit of any tag carrying it, including FIPS and development variants. The commit comes after the push: comparing it with the start of Docker&rsquo;s build run, estimated from GitHub run numbers for 4,686 of the 5,504 first tags, the median gap is 0.4 hours and the largest 27. We report the effect of moving every tag back to its run&rsquo;s start below.</p>
+<p>Docker&rsquo;s catalog lists 913 images. We matched 481 to an upstream project that publishes GitHub releases, requiring a matching release since 2025 (the matching table is in the folder); 474 had releases in the window, from 327 projects, 318 of them open source. Nine projects whose licence is not open source are left out of the headline: Vault, Terraform, Consul and vault-csi-provider (Business Source License), RedisInsight (SSPL), ECK (Elastic License 2.0), Liquibase (Functional Source License), and claude-code and copilot-cli (proprietary). For each image we took every non-draft, non-prerelease release from 1 January to 22 December 2026 and its publication time <a href="#r4">[4]</a>. A release counts only if the image already carried that version line: a minor only if the image had that major version before, a major only if it had an earlier major. Business days are weekdays after the upstream publication date up to and including the date of Docker&rsquo;s first tag, both in UTC.</p>
+<p>Several images can carry the same project (kyverno has seven), so we count each upstream release once, as shipped at the first image that tagged it.</p>
+<div class="tw"><table>
+<tr><th>Open-source releases</th><th class="n">Limit</th><th class="n">Reached a Hardened Image</th><th class="n">Later than the limit</th><th class="n">More than 7 bd</th><th class="n">No image past the limit</th></tr>
+<tr><td>Major (x.0.0)</td><td class="n">7 bd</td><td class="n">14</td><td class="n">2</td><td class="n">2</td><td class="n">2</td></tr>
+<tr><td>Minor (x.y.0)</td><td class="n">2 bd</td><td class="n">1,163</td><td class="n"><b>161 (13.8%)</b></td><td class="n">48</td><td class="n">23</td></tr>
+</table></div>
+<p class="cap">Counted per image instead (one row for each image that carries the project): 258 of 1,544 open-source minor releases late (16.7%), 3 of 17 majors. With the nine other projects included: 164 of 1,171 distinct minor releases (14.0%); Vault 2.0.0 took 16 business days.</p>
+<p>Not counted as late: releases Docker skipped because it shipped a later version of the same line instead. That happened to 258 minor releases; in 119 of them Docker&rsquo;s first tag on that line came more than 2 business days after the skipped release.</p>
+<p>The share fell in the second half: 66 of 408 (16.2%) from January to June, 95 of 755 (12.6%) from July. Ten projects we count as open source also sell a non-open edition (Elastic, Redis, LiteLLM, Langfuse and others); without them, 147 of 1,036 (14.2%).</p>
+
+<h2>How late</h2>
+<p>The 161 late minor releases: 3 business days, 50; 4 to 5, 39; 6 to 10, 41; more than 10, 31. The longest, at the first image that shipped them: livenessprobe 2.18.0, 61 business days (13 February to 11 May); envoy 1.37.0, 33; csi-external-health-monitor-controller 0.19.0, 29; kibana 9.3.0, jmx-exporter 1.6.0 and pytorch 2.11.0, 28; pytorch 2.10.0, 27; litellm 1.84.0 and coredns 1.15.0, 25; opensearch 3.9.0, 24.</p>
+<p>Still not in any Hardened Image on 22 December, on images Docker pushed to in the previous 30 days: rancher-agent 2.16.0 (16 business days), kube-api-auth 0.16.0 (21), adc 0.33.0 (12), cloudnative-pg 1.31.0 (8), litellm 1.111.0 and 1.113.0 in litellm-database (19 and 10; both are covered by advisories published 16 December with fixes in later versions, and the litellm image moved straight to later versions), temporalio 1.33.0 (3), and renovate 45.0.0, a major release (18). The other 16 missing minor releases are on images with no push in 30 days. A fresh read of the log on 23 December at 06:54 UTC found none of them added.</p>
+
+<h2>The exception</h2>
+<p>Docker keeps the schedule only if the update &ldquo;does not introduce any new and unfixed vulnerabilities&rdquo;. For each late or missing release we looked for an advisory, published by the time Docker shipped (or by 22 December for missing ones), covering that exact version, with a later fixed version on the same line (version ranges as GitHub shows them today): GitHub&rsquo;s security advisories for the upstream repository, and GitHub&rsquo;s reviewed advisory database for Go modules.</p>
+<div class="tw"><table>
+<tr><th>Late or missing open-source minor release</th><th class="n">Late, then shipped</th><th class="n">Missing</th></tr>
+<tr><td>A published advisory covers the version, fixed in a later one</td><td class="n">1</td><td class="n">2</td></tr>
+<tr><td>The project has advisories; none covers the version</td><td class="n">106</td><td class="n">8</td></tr>
+<tr><td>Both sources returned no advisories for the project</td><td class="n">54</td><td class="n">13</td></tr>
+</table></div>
+<p>The late one is istio 1.31.0. An advisory first published 27 August, before 1.31.0 came out, now lists 1.31.0 as affected and fixed in 1.31.1; we can&rsquo;t tell when that entry was added. Docker shipped 1.31.0 on 11 to 17 September, before 1.31.1 existed. Docker also publishes VEX statements for its images; they describe the images as they are now, not at each release date, so we did not use them. This can&rsquo;t rule out a vulnerability Docker knew of that nobody published. It shows that for 160 of the 161 late releases no published advisory supports the exception.</p>
+
+<h2>How sure we are</h2>
+<ul>
+<li>A second count, written separately, took 25 images at random, found their upstream projects and releases itself, and got 16 of 81 minor releases late (19.8%; 95% interval 12.5&ndash;29.7%). On the 71 releases both counts share, the business-day counts agree on 70 under our rule and on all 71 with US holidays removed, as that count did. It found 12 minor releases we don&rsquo;t count: 8 our matching missed, 2 Helm-chart releases and 1 without a GitHub release, which we leave out by design, and 1 not yet shipped. Of the 11 Docker had shipped, 4 were late, all from the matching misses (<a href="sm-039/recount/">sm-039/recount/</a>).</li>
+<li>Our clock choices mostly lean toward Docker: the clock starts at GitHub publication, which in 40 late releases drawn at random came at or after the upstream tag every time, often days after (<code>data/clock_start_check.tsv</code>); we take the earliest tag of any variant; and we count calendar days, not hours. Each remaining choice on its own: US holidays removed, 155 late of 1,163; dates in Pacific time, 159; every tag moved back to its build run&rsquo;s start, 157; 0.y.0 releases given the 7-day limit, 138. All of them at once: 128 (11.0%). Counting only the plain x.y.z tag: 156 of 1,119.</li>
+<li>The other way: counting elapsed hours (more than 48 weekday hours) instead of calendar days, 206 of 1,163 (17.7%) are late.</li>
+<li>If patch releases (x.y.z) also fall under the 2-day row, 368 of 3,744 non-major releases are late (9.8%).</li>
+</ul>
+<p>What this can&rsquo;t see: the other open-source packages inside each image, which the agreement also covers; the 432 catalog images we couldn&rsquo;t match to an upstream release feed; what subscribers&rsquo; mirrors received and when; and anything Docker agreed privately with a customer. The agreement&rsquo;s only stated remedy for a missed schedule is a root-cause analysis and &ldquo;reasonable corrective action&rdquo;.</p>
+<p>We found no earlier measurement of Docker Hardened Images&rsquo; update times.</p>
+
+<h2>Questions for Docker</h2>
+<ol>
+<li>What do Major and Minor mean in section 5.1, and when does the clock start?</li>
+<li>Does Docker measure how often it meets the 2- and 7-business-day schedule? If so, what does it find?</li>
+<li>For the 160 late releases in our data with no published advisory covering them, was the exception applied, and on what grounds?</li>
+<li>When will rancher-agent 2.16.0, cloudnative-pg 1.31.0 and renovate 45.0.0 be available?</li>
+</ol>
+
+<h2>How this ends</h2>
+<p>It ends when Docker defines the terms or answers, or when the late share falls. We recount every quarter from the same log with the same scripts and add a row here.</p>
+<div class="tw"><table>
+<tr><th>Read</th><th>Upstream releases</th><th class="n">Open-source minor releases shipped</th><th class="n">Later than 2 business days</th><th class="n">Majors later than 7</th></tr>
+<!--recount--><tr><td>23 Dec 2026</td><td>1 Jan to 22 Dec 2026</td><td class="n">1,163</td><td class="n">161 (13.8%)</td><td class="n">2 of 14</td></tr><!--/recount-->
+</table></div>
+
+<h2>Run it yourself</h2>
+<p>Standard-library Python 3 and git. <code>fetch.py</code> clones Docker&rsquo;s log, reads each upstream project&rsquo;s releases, licence and advisories, and saves the agreement and documentation (about half an hour); <code>count.py</code> works only from the saved data and writes <code>out/rows.csv</code> and <code>out/summary.json</code> with every number on this page. <code>mapping.csv</code> is the image-to-project table and <code>license_review.csv</code> the licence decisions. Everything, with checksums: <a href="sm-039/">sm-039/</a>.</p>
+<pre>python3 fetch.py &amp;&amp; python3 count.py</pre>
+
+<h2>References</h2>
+<ol class="refs">
+<li id="r1">Docker, Support Service Level Agreement for Docker Hardened Images, section 5.1 (PDF, served with Last-Modified 8 December 2025), linked from docs.docker.com/go/dhi-sla. Saved: <a href="sm-039/src/docker_dhi_sla.pdf">docker_dhi_sla.pdf</a>.</li>
+<li id="r2">Docker documentation, &ldquo;Mirror a Docker Hardened Image repository&rdquo;. Saved: <a href="sm-039/src/">sm-039/src/</a>.</li>
+<li id="r3">github.com/docker-hardened-images/log, read 23 December 2026 at commits 5f04e39 and d67cd60. In <a href="sm-039/data/">sm-039/data/</a>.</li>
+<li id="r4">Each upstream project&rsquo;s GitHub releases and licence, GitHub repository security advisories and the reviewed Go advisory database, read 23 December 2026. In <a href="sm-039/data/">sm-039/data/</a>.</li>
+</ol>
+</main>

@@ -1,0 +1,12 @@
+{
+ "source": "https://github.com/docker-hardened-images/log",
+ "head": "d67cd60784fd5d441063be128084961f1d0848c3",
+ "head_time": "2026-12-23T06:54:43Z",
+ "cutoff": "2026-12-23T05:18:44Z",
+ "commits": 750101,
+ "push_commits": 750098,
+ "other_commits": 3,
+ "exact_version_firsts": 23300,
+ "images": 3346,
+ "cutoff_commit": "5f04e3910fe38b367b70df880870564628426014"
+}
