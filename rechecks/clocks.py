@@ -8,6 +8,9 @@ d = json.load(open(J)); N = d.get("clock_days", 30); today = dt.datetime.now(dt.
 H = html.escape
 def row(r):
     link = f'<a href="{H(r["page"])}">{H(r["paper"])}</a>'
+    if r.get("closed") and not r.get("reply"):   # closed with no answer (23 Dec 2026)
+        sc0 = f'{r["sent"]}; followed up {r["followup"]}' if r.get("followup") else (r["sent"] or "")
+        return f'<tr><td class="o">{link}</td><td>{H(r["asked"])}</td><td>{H(sc0)}</td><td style="color:var(--bad)">closed unanswered</td><td>{H(r["closed"])}</td></tr>'
     if r.get("closed"):
         days = (dt.date.fromisoformat(r["reply"]) - dt.date.fromisoformat(r["sent"])).days if r.get("reply") and r.get("sent") else None
         when = f"replied in {days} day{'s' if days != 1 else ''}" if days is not None and days >= 1 else ("replied the same day" if days == 0 else "replied")

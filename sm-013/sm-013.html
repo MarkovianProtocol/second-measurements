@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://markovianprotocol.com/measurements/sm-013.html">
+<title>SM-013 In 2018 the White House withdrew its DNSSEC mandate because agencies “already should have” done it. One in six executive-branch domains still has no DNSSEC, and the NSA signs with SHA-1 — Markovian Protocol</title>
+<meta name="description" content="OMB told agencies in 2008 to have DNSSEC deployed and operational by December 2009, and in 2018 rescinded the memo because agencies “already should have implemented these security protections”. We checked every one of the 1,316 federal domains in CISA’s own registry. 183 of 1,169 executive-branch domains have no DNSSEC chain, 129 of them domains that answer with an address, including get.gov, the registrar itself. 13 are signed so badly that Google’s and Cloudflare’s resolvers refuse to answer for them. 63 zones, nsa.gov, defense.gov, sec.gov, healthcare.gov and all eight Supreme Court domains among them, sign with SHA-1, which NIST’s own DNS guide told agencies in 2013 to move away from by 2015 and its 2026 guide no longer lists.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Markovian Protocol">
+<meta property="og:title" content="SM-013 In 2018 the White House withdrew its DNSSEC mandate because agencies “already should have” done it. One in six executive-branch domains still has no DNSSEC, and the NSA signs with SHA-1">
+<meta property="og:description" content="OMB told agencies in 2008 to have DNSSEC deployed and operational by December 2009, and in 2018 rescinded the memo because agencies “already should have implemented these security protections”. We checked every one of the 1,316 federal domains in CISA’s own registry. 183 of 1,169 executive-branch domains have no DNSSEC chain, 129 of them domains that answer with an address, including get.gov, the registrar itself. 13 are signed so badly that Google’s and Cloudflare’s resolvers refuse to answer for them. 63 zones, nsa.gov, defense.gov, sec.gov, healthcare.gov and all eight Supreme Court domains among them, sign with SHA-1, which NIST’s own DNS guide told agencies in 2013 to move away from by 2015 and its 2026 guide no longer lists.">
+<meta property="og:url" content="https://markovianprotocol.com/measurements/sm-013.html">
+<meta property="og:image" content="https://markovianprotocol.com/measurements/cards/sm-013.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@MarkovProtocol">
+<meta name="twitter:title" content="SM-013 In 2018 the White House withdrew its DNSSEC mandate because agencies “already should have” done it. One in six executive-branch domains still has no DNSSEC, and the NSA signs with SHA-1">
+<meta name="twitter:description" content="OMB told agencies in 2008 to have DNSSEC deployed and operational by December 2009, and in 2018 rescinded the memo because agencies “already should have implemented these security protections”. We checked every one of the 1,316 federal domains in CISA’s own registry. 183 of 1,169 executive-branch domains have no DNSSEC chain, 129 of them domains that answer with an address, including get.gov, the registrar itself. 13 are signed so badly that Google’s and Cloudflare’s resolvers refuse to answer for them. 63 zones, nsa.gov, defense.gov, sec.gov, healthcare.gov and all eight Supreme Court domains among them, sign with SHA-1, which NIST’s own DNS guide told agencies in 2013 to move away from by 2015 and its 2026 guide no longer lists.">
+<meta name="twitter:image" content="https://markovianprotocol.com/measurements/cards/sm-013.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='.5' y='.5' width='63' height='63' rx='18' fill='%23fff' stroke='%23d2d2d7'/%3E%3Cpolyline points='14,46 14,19 32,39 50,19 50,46' fill='none' stroke='%231d1d1f' stroke-width='6.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cline x1='11' y1='54' x2='53' y2='54' stroke='%231d1d1f' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E" type="image/svg+xml">
+<style>
+  :root{
+    --ink:#1d1d1f; --sub:#6e6e73; --faint:#86868b; --line:#d2d2d7;
+    --grey:#f5f5f7; --white:#ffffff; --blue:#0066cc;
+    --good:#1d8a4e; --pend:#b26a00; --bad:#c62828;
+    --sans:Charter,"Iowan Old Style",Georgia,"Times New Roman",serif;
+    --mono:"SF Mono","IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--white);color:var(--ink);font-family:var(--sans);
+    -webkit-font-smoothing:antialiased;line-height:1.55;font-size:17px}
+  a{color:var(--blue);text-decoration:none}
+  a:hover{text-decoration:underline}
+  nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.72);
+    backdrop-filter:saturate(1.8) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:46px;
+    max-width:1000px;margin:0 auto;padding:0 22px}
+  .nav .b{font-weight:600;font-size:15px;letter-spacing:-.01em;display:flex;align-items:center;gap:8px;color:var(--ink)}
+  .nav .b:hover{text-decoration:none}
+  .nav .m{display:flex;gap:30px;font-size:12.5px;opacity:.85}
+  .nav .m a{color:var(--ink)}
+  @media(max-width:640px){.nav .m{gap:16px;font-size:11.5px}}
+  .paper{max-width:720px;margin:0 auto;padding:0 22px;overflow-wrap:anywhere}
+  .id{font-family:var(--mono);font-size:12px;color:var(--faint);margin:56px 0 0;letter-spacing:.02em}
+  h1{font-size:clamp(28px,4.4vw,38px);font-weight:600;letter-spacing:-.02em;line-height:1.15;margin:10px 0 0}
+  .meta{font-size:14px;color:var(--sub);margin:14px 0 0;display:flex;flex-wrap:wrap;gap:4px 14px}
+  .meta>span{white-space:nowrap}
+  @media(max-width:640px){.meta>span{white-space:normal}}
+  .plain{font-size:19px;line-height:1.5;margin:24px 0 0}
+  .abstract p:last-child{margin-bottom:0}
+  ul.lim{margin:0 0 14px 22px}
+  ul.lim li{margin:0 0 8px;padding-left:4px}
+  .abstract{background:var(--grey);border-radius:12px;padding:18px 22px;margin:28px 0 0;font-size:16px}
+  .abstract b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--sub);margin-bottom:6px}
+  h2{font-size:21px;font-weight:600;letter-spacing:-.012em;margin:44px 0 12px}
+  h3{font-size:17px;font-weight:600;margin:26px 0 8px}
+  p{margin:0 0 14px}
+  blockquote{border-left:3px solid var(--line);padding:2px 0 2px 16px;margin:0 0 14px;color:var(--sub)}
+  code,.o{font-family:var(--mono);font-size:13px}
+  .o{word-break:break-all;color:var(--sub)}
+  pre{font-family:var(--mono);font-size:12.5px;background:var(--grey);border-radius:10px;padding:14px 16px;overflow-x:auto;margin:0 0 14px;line-height:1.5}
+  .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;margin:0 0 8px}
+  .tw table{width:auto;min-width:100%}
+  .tw th,.tw td{overflow-wrap:normal}
+@media(max-width:640px){th,td{padding:6px 8px;font-size:15px}.tw th:first-child,.tw td:first-child{white-space:normal}}
+  table{border-collapse:collapse;width:100%;font-size:14.5px}
+  th{font-weight:600;text-align:left;background:var(--grey);color:var(--sub);font-size:12.5px}
+  th,td{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:last-child td{border-bottom:0}
+  .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .cap{font-size:13.5px;color:var(--sub);margin:0 0 18px}
+  .bad{color:var(--bad);font-weight:600}
+  .ok{color:var(--good)}
+  ol.refs{font-size:14.5px;margin:0 0 0 22px}
+  ol.refs li{margin:0 0 8px;padding-left:4px}
+  sup a{font-size:11px;padding:0 1px}
+  footer{padding:40px 22px;border-top:1px solid var(--line);color:var(--faint);font-size:12px;margin-top:56px}
+  footer .fw{max-width:1000px;margin:0 auto;display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+  footer a{color:var(--sub)}
+  footer .cp{margin-left:auto}
+  .short{border:2px solid var(--ink);border-radius:12px;padding:16px 22px 6px;margin:26px 0 0}
+  .short b.k{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--sub);margin-bottom:8px}
+  .short ul{margin:0 0 10px 20px}.short li{margin:0 0 8px}
+  .exhibit{border-left:4px solid var(--ink);background:var(--grey);border-radius:0 10px 10px 0;padding:14px 18px;margin:0 0 16px}
+  .exhibit .x{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:var(--sub);text-transform:uppercase;margin:0 0 6px}
+  .exhibit blockquote{border:0;padding:0;margin:0 0 8px;color:var(--ink);font-size:16.5px}
+  .exhibit mark{background:#ffe58a;padding:0 2px}
+  .exhibit pre{background:#fff;margin:6px 0 8px}
+  .exhibit .src{font-size:12.5px;color:var(--sub);word-break:break-all}
+  ol.qs{margin:0 0 14px 22px}ol.qs li{margin:0 0 8px;padding-left:4px}
+  .score{border:1px dashed var(--line);border-radius:12px;padding:12px 18px;margin:0 0 14px;color:var(--sub)}
+  .disc{font-size:13.5px;color:var(--sub);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0;margin:18px 0 0}
+  .tl td:first-child{white-space:nowrap;font-family:var(--mono);font-size:12.5px;color:var(--sub)}
+  .waiting{font-size:15px;margin:8px 0 14px}.waiting b{font-variant-numeric:tabular-nums}
+</style>
+<link rel="stylesheet" href="paper.css">
+<script src="latest.js" defer></script>
+</head>
+<body>
+<nav><div class="nav">
+  <a class="b" href="https://markovianprotocol.com"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="2.1" fill="currentColor"/><ellipse cx="10" cy="10" rx="8.4" ry="3.15" stroke="currentColor" stroke-width="1.25"/><ellipse cx="10" cy="10" rx="8.4" ry="3.15" stroke="currentColor" stroke-width="1.25" transform="rotate(60 10 10)"/><ellipse cx="10" cy="10" rx="8.4" ry="3.15" stroke="currentColor" stroke-width="1.25" transform="rotate(120 10 10)"/></svg>Markovian</a>
+  <div class="m"><a href="https://markovianprotocol.com/measurements/">Measurements</a><a href="https://markovianprotocol.com/log.html">Log</a><a href="https://markovianprotocol.com/monitor.html">Monitor</a></div>
+</div></nav>
+
+<main class="paper">
+<p class="id">SECOND MEASUREMENT SM-013</p>
+<h1>In 2018 the White House withdrew its DNSSEC mandate because agencies &ldquo;already should have&rdquo; done it. One in six executive-branch domains still has no DNSSEC, and the NSA signs with SHA-1</h1>
+<p class="meta"><span>Markovian Protocol</span><span>Measured 2026-10-03</span><span>Status: <span style="color:var(--pend)">published 2026-10-23; questions sent 2026-10-23</span></span><span>DOI: 10.5281/zenodo.23608524</span></p>
+<!--glance--><div class="glance" style="border:1px solid var(--line,#d2d2d7);border-radius:10px;padding:12px 16px;margin:16px 0;font-size:15px;line-height:1.5"><p style="margin:0 0 6px"><b>The claim:</b> Federal DNSSEC: OMB withdrew its 2008 mandate in 2018 because agencies “already should have” done it; 183 of 1,169 executive-branch domains are still unsigned, and 63 zones sign only with SHA-1</p><p style="margin:0 0 6px"><b>What we found:</b> 1,105 of 1,316 federal domains have a DNSSEC chain (84.0%); executive branch 986 of 1,169. 129 of the 183 unsigned answer with an address (grants.gov, sam.gov, get.gov). 13 refused by Google and Cloudflare resolvers; 63 SHA-1-only zones incl. nsa.gov and the Supreme Court. Rechecked 23 Oct: unchanged.</p><p style="margin:0"><b>Status:</b> <span class="glance-status" data-paper="SM-013">Published 23 Oct; reviewed before publication by Kaveh Ranjbar; questions sent 23 Oct to CISA’s .gov program and OMB</span></p></div><script>(function(){var e=document.querySelector(".glance-status");if(!e||!window.fetch)return;fetch("statuses.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){var v=d[e.dataset.paper];if(v&&v.long)e.textContent=v.long;}).catch(function(){});})();</script><!--/glance-->
+<p class="plain">The Domain Name System is the phone book that turns a name like irs.gov into an address your computer can connect to. DNSSEC is the signature on each page of the book, so that a forged entry handed to you on the way can be caught. In August 2008 the White House budget office told every federal agency to have DNSSEC &ldquo;deployed and operational by December 2009&rdquo;. In August 2018 it withdrew that memo on the grounds that the requirement was outdated, since agencies &ldquo;already should have implemented these security protections&rdquo;. We took the government&rsquo;s own list of federal domains, all 1,316 of them, published by CISA,<sup><a href="#r7">7</a></sup> and asked the .gov zone which of them are signed. In the executive branch, 986 of 1,169 are. The other 183 are not, and 129 of those answer with an address: grants.gov, passport.gov, foia.gov, health.gov, headstart.gov, cloud.gov, sam.gov, and get.gov, which is where agencies go to register a .gov domain. Thirteen more are signed with mistakes serious enough that Google&rsquo;s and Cloudflare&rsquo;s public resolvers refuse to answer for them at all; one of them is clinicaltrial.gov. And 63 zones sign with SHA-1, an algorithm NIST&rsquo;s own DNS guide told agencies in 2013 to move away from by September 2015, and that its March 2026 guide no longer lists. They include nsa.gov, defense.gov, sec.gov, fcc.gov, usps.gov, healthcare.gov, medicare.gov, cyber.gov, and all eight domains of the Supreme Court.</p>
+<div class="short"><b class="k">The short version</b><ul><li>OMB M-08-23 (2008): &ldquo;<b>Appropriate DNSSEC capabilities must be deployed and operational by December 2009.</b>&rdquo; OMB M-18-23 (2018) rescinds it: &ldquo;agencies <b>already should have implemented</b> these security protections.&rdquo; NIST SP 800-53 control SC-20, which is DNSSEC signing, sits in the Low baseline that M-08-23 applied to all FISMA systems. The memos bind executive agencies; the courts&rsquo; and Congress&rsquo;s domains appear here because they are on the registry&rsquo;s list, not because the mandate reached them.</li><li>CISA&rsquo;s registry lists 1,316 federal domains. <b>1,105 have a DNSSEC chain (84.0%)</b>. Executive branch <b>986 of 1,169 (84.3%)</b>, Legislative 108 of 121, Judicial 9 of 24.</li><li>Of the 183 unsigned executive domains, <b>129 answer with an address record at the apex</b>, 24 only take mail, 19 are only delegated, 11 have nothing behind them. 73 of 121 executive organisations are fully signed; the General Services Administration (32 of 90 unsigned), the Executive Office of the President (19 of 69), Defense (18 of 41), HHS (17 of 122) and Justice (13 of 62) carry most of the rest.</li><li><b>25 zones sign without a DS in .gov</b>: they serve DNSKEY records with no DS in .gov, so to every validator they are unsigned. We asked each of the 25 on 11 October whether it is telling the parent anything (islands_cds_2026-10-11.json): treasury.gov and iwtsd.gov publish the CDS delete signal, an explicit request for no DS; ficor.gov, projectsafeneighborhoods.gov and nmb.gov publish a CDS asking for a DS that .gov has not picked up; arctic.gov and sac.gov have since got their DS; the other 18, cio.gov, digital.gov, airnow.gov and cbo.gov among them, publish no CDS at all.</li><li><b>13 domains fail validation</b> at Google&rsquo;s and Cloudflare&rsquo;s resolvers (the count is specific to those two validators): clinicaltrial.gov (HHS) rolled its keys without updating the parent; childreninadversity.gov and neglecteddiseases.gov (State), abd.gov and nds.gov (White House) have a DS in .gov and no keys in the zone; mortgagetranslations.gov&rsquo;s signatures expired on 8 July 2026; adf.gov and five Capitol gift-shop domains point at keys they don&rsquo;t serve. 17 more domains don&rsquo;t answer at all.</li><li><b>63 zones sign only with RSA/SHA-1</b> (70 carry at least one such key). NIST SP 800-131A: SHA-1 &ldquo;shall not be used for digital signature generation after December 31, 2013&rdquo;, except where NIST&rsquo;s protocol-specific guidance allows it, which its 2013 DNS guide did with a migration date of 30 September 2015; the guide as revised in March 2026 lists five permitted signing algorithms and SHA-1 is not among them; RFC 8624 marks it NOT RECOMMENDED. On the list: nsa.gov, defense.gov, cyber.gov and cybersecurity.gov (DHS), sec.gov, fcc.gov, fec.gov, gao.gov, usps.gov, healthcare.gov, medicare.gov, medicaid.gov, cms.gov, six Energy Department zones, three national laboratories among them, and every Supreme Court domain.</li><li>Two full runs five minutes apart gave the same 1,105 signed domains; ten rows differ, three domains that flip between answering and failing and seven whose DNSKEY flag flips, and none changes the 1,105, 183, 25, 13 or 63; the three flips move Exhibit 3&rsquo;s validating and SERVFAIL tallies by one.</li></ul></div>
+<p class="disc"><b>Disclosure:</b> Markovian Protocol holds no financial position in any organisation named here, was paid by no one for this work, and showed it to no one before publication except one named reviewer; the organisations measured get the questions on publication. <a href="index.html#how">How we work</a>.</p>
+<div class="abstract"><b>Details</b>
+<p>CISA, which runs the .gov top-level domain, publishes the full list of federal domains with the branch and organisation behind each one (current-federal.csv, 1,316 rows on 2 October 2026). For every domain we asked Google&rsquo;s public resolver for the DS record, which is the parent zone&rsquo;s pointer to the child&rsquo;s key and the only thing that makes a signature count; a domain with no DS was asked again through Cloudflare&rsquo;s before being called unsigned. We also fetched each zone&rsquo;s DNSKEY set, and asked for the zone&rsquo;s SOA record with validation on, recording whether the resolver set the &ldquo;authenticated data&rdquo; flag or refused with SERVFAIL. Every SERVFAIL was re-asked through both resolvers with checking disabled: a domain that answers with checking disabled and refuses with it on is signed wrongly; one that fails both ways is simply down. For the failing ones we computed the key tags of the keys the zone serves and compared them with the tags in the parent&rsquo;s DS records, and read the expiry dates off the signatures. Signing algorithm comes from the DS record (RSA/SHA-1 is algorithm 5 or 7). One domain, medlineplus.gov, has an apex CNAME, and Google&rsquo;s resolver answered the DS query with the CNAME target, so the census recorded a DS with no algorithm; its DS at a.ns.gov is RSA/SHA-256, added to the DS table by hand and noted in INPUTS.txt. The whole run is 1,316 domains and about four DNS queries each, twenty seconds; we did it twice.</p>
+</div>
+
+<h2>What they said, what we found</h2>
+<div class="tw"><table>
+<tr><th>The rule</th><th>We found</th></tr>
+<tr><td>NIST&rsquo;s USGv6 and DNSSEC deployment monitor publishes a per-domain DNSSEC grade for the same 1,316 federal domains. On 3 October 2026: 1,077 Good, 186 unsigned, 25 signed islands with no record in .gov, 28 in error, of 1,316.<sup><a href="#r8">8</a></sup></td><td>Our census reproduces NIST&rsquo;s split exactly (1,105 with a DS record, 211 without, 25 of those islands). What NIST&rsquo;s page does not carry: which of the 211 are live sites, which signed zones are broken and why, the 63 zones signing with SHA-1 against NIST&rsquo;s own 2015 migration date, and the 2009 deadline the whole table was supposed to meet.</td></tr>
+<tr><td>OMB M-08-23, 22 August 2008: &ldquo;Your agency must now develop a plan of action and milestones for the deployment of DNSSEC to all applicable information systems. Appropriate DNSSEC capabilities must be deployed and operational by December 2009.&rdquo;<sup><a href="#r1">1</a></sup></td><td>Eighteen years after the memo, and sixteen after its deadline, 183 of 1,169 executive-branch domains (15.7%) have no DNSSEC chain. 129 of them answer with an address.</td></tr>
+<tr><td>OMB M-18-23, 27 August 2018, rescinding M-08-23: &ldquo;The requirements in this memorandum are outdated; agencies already should have implemented these security protections.&rdquo;<sup><a href="#r2">2</a></sup></td><td>48 of 121 executive organisations have at least one unsigned domain. The registrar&rsquo;s own site, get.gov, is one of them.</td></tr>
+<tr><td>NIST SP 800-53 rev. 5, SC-20: provide &ldquo;data origin authentication and integrity verification artifacts along with the authoritative name resolution data the system returns&rdquo;; in the Low baseline.<sup><a href="#r3">3</a></sup></td><td>25 zones do sign, but published no DS record in .gov, so no validator can use the signatures. 13 are signed in a way that makes Google&rsquo;s and Cloudflare&rsquo;s validating resolvers refuse them; a refusal depends on the validator&rsquo;s algorithm policy as much as on the zone, so that count is specific to those two.</td></tr>
+<tr><td>NIST SP 800-131A (2011): &ldquo;SHA-1 shall not be used for digital signature generation after December 31, 2013&rdquo;; rev. 2 (2019): &ldquo;SHA-1 is disallowed for digital signature generation&rdquo; except where NIST protocol-specific guidance allows it.<sup><a href="#r4">4</a></sup> NIST SP 800-81r3, March 2026, Table 1 lists RSA/SHA-256, ECDSA P-256, ECDSA P-384, Ed25519 and Ed448.<sup><a href="#r5">5</a></sup></td><td>63 federal zones sign only with RSA/SHA-1, nsa.gov among them. hc.gov&rsquo;s only DS record uses a SHA-1 digest, which RFC 8624 says MUST NOT be used to generate new DS records.</td></tr>
+</table></div>
+
+<h2>Who is signed and who isn&rsquo;t</h2>
+<p>The headline domains are fine. whitehouse.gov, cisa.gov, dhs.gov, irs.gov, ssa.gov, va.gov, usa.gov, login.gov, vote.gov, cia.gov, fbi.gov, state.gov, omb.gov: all signed, all validating. The gaps are one layer down, in the services agencies run rather than the front doors they show.</p>
+<div class="tw"><table>
+<tr><th>Branch</th><th class="n">Domains</th><th class="n">With a DS in .gov</th><th class="n">Validating</th><th class="n">Signed, no DS</th></tr>
+<tr><td>Executive</td><td class="n">1,169</td><td class="n">986 (84.3%)</td><td class="n">967</td><td class="n">23</td></tr>
+<tr><td>Legislative</td><td class="n">121</td><td class="n">108 (89.3%)</td><td class="n">103</td><td class="n">2</td></tr>
+<tr><td>Judicial</td><td class="n">24</td><td class="n">9 (37.5%)</td><td class="n">9</td><td class="n">0</td></tr>
+<tr><td>Unassigned (Smithsonian)</td><td class="n">2</td><td class="n">2</td><td class="n">2</td><td class="n">0</td></tr>
+<tr><td>All federal</td><td class="n">1,316</td><td class="n">1,105 (84.0%)</td><td class="n">1,081</td><td class="n">25</td></tr>
+</table></div>
+<p>Which of the 183 matter most is a question of who visits them. Against the Tranco list of the million most-visited domains, 59 of the 183 appear, 22 inside the top 100,000, and the two busiest are faa.gov (rank 2,810) and treasury.gov (2,834): the Federal Aviation Administration&rsquo;s home and the Treasury&rsquo;s, each with more traffic than any other unsigned federal name, and in Treasury&rsquo;s case signed but with no DS in the parent, so the signatures count for nothing. Then health.gov, ojp.gov, llnl.gov, aviationweather.gov, sam.gov, digitalgov.gov, cloud.gov, airnow.gov and womenshealth.gov, all inside the top 20,000.</p>
+<p>The judicial branch is the odd one. The Supreme Court signs all eight of its domains. The Administrative Office of the U.S. Courts, which runs the systems lawyers and litigants actually use, signs one of its 13: uscavc.gov. uscourts.gov, pacer.gov, bankruptcy.gov, federalcourts.gov, federalrules.gov and usprobation.gov are unsigned, and so are the Tax Court&rsquo;s ustaxcourt.gov and the Sentencing Commission&rsquo;s ussc.gov.</p>
+<div class="tw"><table>
+<tr><th>Executive organisation</th><th class="n">Unsigned</th><th class="n">Of</th><th>Among them</th></tr>
+<tr><td>General Services Administration</td><td class="n">32</td><td class="n">90</td><td>sam.gov, cloud.gov, search.gov, 18f.gov, benefits.gov, code.gov, cio.gov, digital.gov, plainlanguage.gov, usability.gov, gsaauctions.gov, fleet.gov</td></tr>
+<tr><td>Executive Office of the President</td><td class="n">19</td><td class="n">69</td><td>transparency.gov, fraud.gov, launch.gov, saveamerica.gov, bebest.gov, trumptv.gov, onlyfarms.gov</td></tr>
+<tr><td>Department of Defense</td><td class="n">18</td><td class="n">41</td><td>adlnet.gov, aftac.gov, cmts.gov, fehrm.gov, nsep.gov, tswg.gov, iwtsd.gov, doddns.gov</td></tr>
+<tr><td>Department of Health and Human Services</td><td class="n">17</td><td class="n">122</td><td>health.gov, healthit.gov, headstart.gov, ihs.gov, findtreatment.gov, womenshealth.gov, usphs.gov, aspr.gov, grants.gov</td></tr>
+<tr><td>.gov Administration (CISA)</td><td class="n">17</td><td class="n">21</td><td>dns.gov, dnsops.gov, domainops.gov, example.gov, igorville.gov (names held by CISA; 11 of the 17 carry mail and delegation records, four only a delegation, two nothing)</td></tr>
+<tr><td>Department of Justice</td><td class="n">13</td><td class="n">62</td><td>foia.gov, interpol.gov, ojp.gov, nsopw.gov, namus.gov, bop.gov, ncirc.gov, fara.gov</td></tr>
+<tr><td>Department of Homeland Security</td><td class="n">2</td><td class="n">40</td><td>get.gov, the .gov registrar</td></tr>
+<tr><td>Department of the Treasury</td><td class="n">2</td><td class="n">87</td><td>treasury.gov serves signing keys but published no DS, so it validates as unsigned</td></tr>
+</table></div>
+
+<h2>Signed, but broken</h2>
+<p>An unsigned domain still works. A wrongly signed one doesn&rsquo;t: a validating resolver, and Google&rsquo;s and Cloudflare&rsquo;s both validate, answers SERVFAIL and the user sees nothing. Thirteen federal domains are in that state today, and the parent zone shows why for eleven of them; the twelfth, mortgagetranslations.gov, is explained by its own expired signatures, and pmi.gov is unexplained.</p>
+<div class="tw"><table>
+<tr><th>Domain</th><th>Organisation</th><th>What is wrong</th></tr>
+<tr><td>clinicaltrial.gov</td><td>Health and Human Services</td><td>.gov holds DS records for key tags 43789 and 58792; the zone serves keys 28576 and 55833. The keys were rolled and the parent never updated.</td></tr>
+<tr><td>childreninadversity.gov, neglecteddiseases.gov</td><td>State</td><td>A DS in .gov; Cloudflare, asked with checking disabled, returns no DNSKEY for the zone, and Google refuses it even with checking disabled. The zone was unsigned without removing the DS.</td></tr>
+<tr><td>abd.gov, nds.gov</td><td>Executive Office of the President</td><td>Same: DS for key tag 2371 in .gov, no DNSKEY returned with checking disabled.</td></tr>
+<tr><td>mortgagetranslations.gov</td><td>Federal Housing Finance Agency</td><td>Every signature in the zone expired on 8 July 2026. Nothing has re-signed it in three months.</td></tr>
+<tr><td>adf.gov</td><td>U.S. African Development Foundation</td><td>Five DS records, all RSA/SHA-1 (algorithms 5 and 7), for key tags 16281, 51142 and 56043; the zone serves 5940, 32903, 47000 and 55875. None matches.</td></tr>
+<tr><td>capitalgiftshop.gov, capitolgiftshop.gov, uscapitalgiftshop.gov, uscapitolgiftshop.gov, uscapitolgiftstore.gov</td><td>Architect of the Capitol</td><td>Each has two DS records (a SHA-256 and a SHA-1 digest of one key tag); none matches any of the four or five keys the zone serves.</td></tr>
+<tr><td>pmi.gov</td><td>State</td><td>The DS matches a served key and the signatures are current, yet both resolvers refuse it with checking on. We couldn&rsquo;t pin the cause from outside.</td></tr>
+</table></div>
+<p>Seventeen more domains don&rsquo;t answer through either resolver with checking on or off, and four fail on one resolver only (250.gov, explore.gov and transparency.gov, unsigned White House names Google won&rsquo;t resolve, and poolsafely.gov in the first run only). Among the seventeen: notify.gov (GSA), osde.gov (CIA), givecfc.gov (OPM), opic.gov, and two Federal Reserve domains. They are in the registry; they are not on the internet.</p>
+
+<h2>SHA-1</h2>
+<p>NIST&rsquo;s general rule, SP 800-131A, disallowed SHA-1 for new signatures after 2013 except where its own protocol-specific guidance allows it, and for DNSSEC that guidance did, for a while. The DNSSEC algorithms that use it, RSASHA1 and RSASHA1-NSEC3-SHA1, were marked NOT RECOMMENDED for signing by the IETF in 2019, and when NIST rewrote its DNS deployment guide in March 2026 its table of signing algorithms has five entries and none of them is SHA-1. The 2013 edition of that guide had said RSA with SHA-1 was the only algorithm both mandatory to implement and approved for federal use, adding that it would be phased out for RSA/SHA-256, and set a date: &ldquo;The migration path for USG DNSSEC operation will be to ECDSA (or similar) from RSA/SHA-1 and RSA/SHA-256 before September 30th, 2015.&rdquo;<sup><a href="#r9">9</a></sup> That is the protocol-specific allowance 800-131A refers to; it carried its own expiry, and the 2026 edition no longer carries it at all.</p>
+<p>63 of the 1,316 federal zones, across all three branches, have no DS record for anything but an RSA/SHA-1 key: 54 executive, 8 judicial (the Supreme Court&rsquo;s eight), 1 legislative (gao.gov). Seven more (nsf.gov, research.gov, sss.gov, ssab.gov and three Postal Service names) carried a SHA-1 DS beside a modern one on 3 October (nsf.gov&rsquo;s was gone by 11 October); a validator that supports the modern algorithm uses it, so we count them separately. Counting any SHA-1 DS gives 70.</p>
+<p>One zone is in a different class. lps.gov, a Defense Department domain, has five DS records in .gov, two of them typed as DSA (algorithm 3) with SHA-1 digests. The zone serves no DSA key: its four DNSKEYs are all RSA/SHA-256, and the two DSA-typed records carry the key tags of its RSA key-signing keys, so they are mistyped entries that validators ignore while the matching RSA records carry the chain (live_spotchecks_2026-10-11.json). RFC 8624 marks DSA MUST NOT either way; the record that matters is the SHA-1 digest, which RFC 8624 says MUST NOT be used to generate new DS records while validators MUST still accept it. 73 of the 1,105 signed federal domains have at least one DS with a SHA-1 digest, 90 records in all; for hc.gov it is the only DS. SHA-1 as a signing algorithm is NOT RECOMMENDED, not forbidden. By RFC 8624&rsquo;s own words the MUST-level items in the set are the SHA-1-digest DS records, 73 domains&rsquo; worth, which .gov publishes; the signing algorithm is a NOT RECOMMENDED.<sup><a href="#r6">6</a></sup></p><p>Three of the 63 carry algorithm-5 (RSASHA1) DS records: tvaoig.gov, nwtrb.gov and adf.gov, which also carries algorithm 7 and serves only algorithm-7 keys. Algorithm 5 cannot do NSEC3, so tvaoig.gov and nwtrb.gov answer non-existence with plain NSEC and can be walked name by name; NIST&rsquo;s 2026 guide prefers NSEC anyway, so this is enumeration by design, not a fault by NIST&rsquo;s book. We checked: both serve NSEC. For those two the algorithm choice and zone enumeration are the same decision.</p>
+<div class="tw"><table>
+<tr><th>Organisation</th><th>Zones signing only with RSA/SHA-1</th></tr>
+<tr><td>Supreme Court of the United States</td><td>supremecourt.gov, supremecourtus.gov, supreme-court.gov, scus.gov, sc-us.gov, scuspd.gov, scinet.gov, scinet-test.gov (all eight)</td></tr>
+<tr><td>Health and Human Services</td><td>healthcare.gov, medicare.gov, medicaid.gov, cms.gov, insurekidsnow.gov, cuidadodesalud.gov, hc.gov</td></tr>
+<tr><td>Energy</td><td>pnnl.gov, pnl.gov, bnl.gov, pppl.gov, unnpp.gov, energycodes.gov</td></tr>
+<tr><td>Postal Service</td><td>usps.gov, uspis.gov, mail.gov, postoffice.gov, changeofaddress.gov, purchasing.gov</td></tr>
+<tr><td>Defense</td><td>nsa.gov, defense.gov, cap.gov, capnhq.gov</td></tr>
+<tr><td>Homeland Security</td><td>cyber.gov, cybersecurity.gov</td></tr>
+<tr><td>Other organisations, one to three each (Commerce&rsquo;s trade.gov and export.gov and the legislative GAO among them)</td><td>sec.gov, investor.gov, fcc.gov, fec.gov, gao.gov, nlrb.gov, oge.gov, ncua.gov, mycreditunion.gov, fca.gov, stb.gov, nea.gov, neh.gov, humanities.gov, voa.gov, bbg.gov, ibb.gov, trade.gov, export.gov, presidio.gov and 10 more</td></tr>
+</table></div>
+<p>None of this is a vulnerability you can use today; no public collision attack produces a forged DNSSEC signature. It is a configuration NIST&rsquo;s own DNS guide said to leave behind by 2015, running on the zone of the agency that writes the cryptographic requirements for national security systems.</p>
+
+<h2>How this ends</h2>
+<p>It ends one agency at a time, and the <a href="rechecks.html">weekly recheck</a> counts them: a DS record appears in .gov for a domain and it leaves the 183; a zone is re-signed or its stale DS withdrawn and it leaves the 13; a key is rolled off RSA/SHA-1 and it leaves the 63. CISA runs the registry and holds a security contact for most of these domains; the field is blank for 59 of the 258 domains in the three counts above (unsigned executive, SHA-1-only, broken), all eight Supreme Court domains among them. The shortest path to the end still runs through its own list.</p>
+<h2>The evidence</h2>
+<p>Every quote below was copied from the source and checked against a saved copy, fetched 2026-10-03. The registry file, both census runs, every DS record, the memos, the NIST publications and the scripts (<a href='sm-013/census.py'>census.py</a>, <a href='sm-013/analyze.py'>analyze.py</a>, <a href='sm-013/auth_denial.py'>auth_denial.py</a>) are published next to this page; the derived tables (DS records, SHA-1 list, broken zones, resolver detail, in-use flags, Tranco ranks) came from the census and live DS queries through code we have not yet published as a script, which is a publish-day task (<a href="sm-013/exhibits/SHA256SUMS">SHA256SUMS</a>).</p>
+<div class="exhibit"><p class="x">Exhibit 1 · The order</p><blockquote>&ldquo;Your agency must now develop a plan of action and milestones for the deployment of DNSSEC to all applicable information systems. <mark>Appropriate DNSSEC capabilities must be deployed and operational by December 2009.</mark>&rdquo;</blockquote><p class="src">OMB Memorandum M-08-23, 22 August 2008, section B · saved copy <a href='sm-013/exhibits/m08-23.pdf'>m08-23.pdf</a></p></div>
+<div class="exhibit"><p class="x">Exhibit 2 · The order withdrawn</p><blockquote>&ldquo;OMB is rescinding memorandum M-08-23, which provides additional guidance on the Domain Name System (DNS), specifically focusing on new security protections for the Federal DNS. The requirements in this memorandum are outdated; <mark>agencies already should have implemented these security protections</mark>.&rdquo;</blockquote><p class="src">OMB Memorandum M-18-23, 27 August 2018, page 12 · saved copy <a href='sm-013/exhibits/m18-23.pdf'>m18-23.pdf</a></p></div>
+<div class="exhibit"><p class="x">Exhibit 3 · The registry and the census</p><pre>cisagov/dotgov-data current-federal.csv, commit 67a8ae94 (2026-10-02T12:07Z): 1,316 rows
+  Federal - Executive 1,169   Federal - Legislative 121   Federal - Judicial 24   Federal 2
+
+Run 1 03:33Z   DS 1,105   validating 1,081   SERVFAIL 34
+Run 2 03:38Z   DS 1,105   validating 1,080   SERVFAIL 35   (poolsafely.gov, supportfan.gov, gpodev.gov flip)
+
+get.gov        Department of Homeland Security   DS: none   DNSKEY: none   A: yes
+treasury.gov   Department of the Treasury        DS: none   DNSKEY: <mark>served</mark>   AD: no
+clinicaltrial.gov  DS tags 43789, 58792   DNSKEY tags 28576, 55833 (asked with checking disabled)   <mark>no match</mark>
+mortgagetranslations.gov   RRSIG expiration <mark>20260708</mark>
+nsa.gov        DS algorithm 7, digest type 2   algorithm 7 = <mark>RSASHA1-NSEC3-SHA1</mark></pre><p class="src"><a href='sm-013/exhibits/current-federal.csv'>current-federal.csv</a> · <a href='sm-013/exhibits/unsigned_exec_tranco.json'>unsigned_exec_tranco.json</a> (Tranco ranks of the unsigned executive domains) · <a href='sm-013/exhibits/broken_zones.json'>broken_zones.json</a> (DS tags, served keys, signature expiries for the 13) · <a href='sm-013/exhibits/census.jsonl'>census.jsonl</a>, <a href='sm-013/exhibits/census_rerun.jsonl'>census_rerun.jsonl</a> · <a href='sm-013/exhibits/authoritative_denial.json'>authoritative_denial.json</a> (all 211 no-DS names re-asked at a.ns.gov on 4 October, each negative validated to the root anchor; script auth_denial.py) · <a href='sm-013/exhibits/ds_records.json'>ds_records.json</a> · <a href='sm-013/exhibits/servfail_detail.json'>servfail_detail.json</a> · <a href='sm-013/exhibits/tables.json'>tables.json</a></p></div>
+<div class="exhibit"><p class="x">Exhibit 4 · SHA-1</p><blockquote>&ldquo;<mark>SHA-1 shall not be used for digital signature generation after December 31, 2013.</mark>&rdquo; (2011) &hellip; &ldquo;SHA-1 may only be used for digital signature generation where specifically allowed by NIST protocol-specific guidance. For all other applications, <mark>SHA-1 is disallowed for digital signature generation</mark>.&rdquo; (2019)</blockquote><p class="src">NIST SP 800-131A, January 2011, section 9 <a href='sm-013/exhibits/sp800-131a_2011.pdf'>sp800-131a_2011.pdf</a> · NIST SP 800-131A rev. 2, March 2019, section 9 <a href='sm-013/exhibits/sp800-131Ar2.pdf'>sp800-131Ar2.pdf</a> · NIST SP 800-81r3, March 2026, Table 1 (&ldquo;DNSSEC key parameters based on algorithm&rdquo;: RSA with SHA-256, ECDSA P-256 with SHA-256, ECDSA P-384 with SHA-384, Ed25519, Ed448) <a href='sm-013/exhibits/sp800-81r3.pdf'>sp800-81r3.pdf</a> · RFC 8624 section 3.1, algorithms 5 and 7 &ldquo;NOT RECOMMENDED&rdquo; for signing; section 3.3, DS digest type 1 &ldquo;MUST NOT&rdquo; <a href='sm-013/exhibits/rfc8624.txt'>rfc8624.txt</a></p></div>
+
+<h2 id="questions">Our questions</h2>
+<p>Sent on 23 October to CISA&rsquo;s .gov program, which runs the registry and get.gov (<!--email_off-->help@get.gov<!--/email_off-->: questions 1, 3, 4 and 6), and to OMB&rsquo;s Office of the Federal Chief Information Officer, which wrote both memos (<!--email_off-->ofcio@omb.eop.gov<!--/email_off-->: questions 2 and 5). Answers will be printed here as written.</p>
+<ol class="qs"><li>The registry records who owns each federal domain. Does CISA track whether each one is signed, and would it publish that column?</li><li>Is there a current, binding requirement that federal domains be DNSSEC-signed, now that M-08-23 is rescinded, beyond SC-20 in the SP 800-53 baseline? If so, where is it written, and what is the plan for the 183?</li><li>get.gov, the site agencies use to obtain a .gov domain, is unsigned. Is that intended?</li><li>Thirteen domains, listed above, are signed in a way that makes Google&rsquo;s and Cloudflare&rsquo;s validating resolvers refuse them, one for three months. Does anyone monitor federal zones for validation failures, and were the owners told?</li><li>Is RSA/SHA-1 signing permitted for federal zones under any current NIST or OMB guidance? If not, is there a date by which nsa.gov, defense.gov, sec.gov, healthcare.gov and the others move off it?</li><li>Treasury: treasury.gov serves DNSSEC keys and publishes the CDS delete signal, an explicit request for no DS in .gov. Is running the zone signed but unchained a deliberate choice, and if so why?</li></ol>
+<h2 id="reply">Their reply, scored</h2>
+<p class="seal" style="margin:0 0 12px"><a href="seals/sm-013.svg"><img src="seals/sm-013.svg" alt="Second Measurement seal: answered by CISA's .gov registry" width="120" height="120" style="float:right;margin:0 0 8px 16px"></a><b>CISA&rsquo;s .gov registry answered all four of its questions</b>, on 23 November, the day after our follow-up. The reply, from Cameron at the .gov Registry, is printed in full in the <a href="sm-013/exhibits/cisa_reply_2026-11-23.txt">saved copy</a>; their numbering 1 to 4 is our 1, 3, 4 and 6.</p>
+<div class="tw"><table>
+<tr><th>Question</th><th>Their answer</th><th>Scored</th></tr>
+<tr><td>1. Does CISA track whether each federal domain is signed, and would it publish that column?</td><td>&ldquo;This information is in https://get.gov/about/data/#gov-zone-file. We do not plan to publish it in other data sets.&rdquo;</td><td>Answered. The zone file that page links to (<a href="sm-013/exhibits/gov_zone_file_2026-11-23.txt">saved, 23 Nov</a>) carries a DS record for each signed domain: 2,274 of 17,131 .gov delegations on 23 November. Matching it to the federal list gives the column; no separate column is planned.</td></tr>
+<tr><td>3. get.gov is unsigned. Is that intended?</td><td>&ldquo;Yes.&rdquo;</td><td>Answered.</td></tr>
+<tr><td>4. Does anyone monitor federal zones for validation failures, and were the owners told?</td><td>&ldquo;We do not monitor federal zones for DNSSEC validation failures.&rdquo; And: &ldquo;Note that DNSSEC is not a requirement for most executive branch systems; see M-18-23, which rescinded the DNSSEC requirements of M-08-23.&rdquo;</td><td>Partly answered: no monitoring; whether the owners of the 13 were told isn&rsquo;t said.</td></tr>
+<tr><td>6. treasury.gov publishes the CDS delete signal. Is running it signed but unchained deliberate?</td><td>&ldquo;We do not offer CDS/CDNSKEY support, though we plan to in the future.&rdquo;</td><td>Answered for the registry: .gov doesn&rsquo;t read CDS yet, so Treasury&rsquo;s delete signal has nothing to act on. Whether Treasury means to stay unchained is Treasury&rsquo;s to say.</td></tr>
+</table></div>
+<div class="score">Questions 2 and 5 went to OMB&rsquo;s Office of the Federal CIO. It did not reply to them, to our follow-up of 22 November, or to a last note on 23 December, and they closed unanswered on 23 December. Any later answer goes here as written. CISA&rsquo;s note on M-18-23 bears on question 2.</div>
+<h2>Disclosure timeline</h2>
+<div class="tw"><table class="tl"><tr><td>3 Oct</td><td>Measured twice; draft sent to Kaveh Ranjbar (whisper.online; formerly CIO of RIPE NCC) for review before publication.</td></tr><tr><td>4 Oct</td><td>Measurement method reviewed before publication by Kaveh Ranjbar, who reran the census independently from CISA&rsquo;s list and reproduced 1,316 / 183 / 63. His review is of the arithmetic and the DNS, not of any conclusion about an agency. Changes from it: the 63 now names its denominator (three branches); lps.gov&rsquo;s DSA DS stated as the only MUST-level failure; the 13 labelled as specific to Google and Cloudflare; RFC 8624 and the IANA registry cited for SHA-1 alongside the NIST pair; the algorithm-5 NSEC note added.</td></tr>
+<tr><td>11 Oct</td><td>A four-lens review before publication. Corrected here: the title no longer turns M-18-23&rsquo;s &ldquo;should have&rdquo; into a claim that every agency had; SHA-1 is framed by NIST&rsquo;s own 2015 migration date rather than a 2013 ban its DNS guide contradicts; lps.gov&rsquo;s two DSA-typed DS records are mistyped entries for RSA keys, and the MUST-level item is the 73 domains with SHA-1-digest DS records; the 25 islands were asked for CDS, two publish the delete signal; nsf.gov&rsquo;s SHA-1 DS was gone by 11 October; digitalgov.gov for grants.gov in the Tranco list; the CISA row&rsquo;s 11/4/2 split; the runs were five minutes apart, ten rows differ; 59 of the 258 domains in the three main counts have a blank security contact; SC-20&rsquo;s scope stated.</td></tr><tr><td>23 Oct</td><td>Rechecked on publication day with the same script against CISA&rsquo;s current list (<a href="sm-013/exhibits/census_2026-10-23.jsonl">census_2026-10-23.jsonl</a>): 1,321 federal names, 1,110 with a DNSSEC chain; in the executive branch 183 of 1,174 still unsigned; 63 zones still sign only with SHA-1. Since 3 October arctic.gov, airnow.gov and sac.gov were signed, nrelhub.gov, betobaccofree.gov, tobacco.gov and distraction.gov lost their DS, and six names were added. Published, and the questions sent to CISA&rsquo;s .gov program and OMB&rsquo;s Office of the Federal CIO.</td></tr><tr><td>22 Nov</td><td>No reply from either office after 30 days; one follow-up each, same questions.</td></tr><tr><td>23 Nov</td><td>CISA&rsquo;s .gov Registry answers all four of its questions (<a href="#reply">scored above</a>). OMB has not replied.</td></tr><tr><td>23 Dec</td><td>A last note to OMB&rsquo;s Office of the Federal CIO, the questions made answerable with one digit; with no reply in 30 days since the follow-up, its two questions close unanswered.</td></tr></table></div>
+<h2>What we can&rsquo;t be sure of</h2>
+<ul class="lim">
+<li>We measured the registered domain only. An agency can leave the apex unsigned and sign the zones it actually uses underneath, or the reverse. &ldquo;All applicable information systems&rdquo; is broader than 1,316 names and we did not go below them.</li><li>Two public resolvers from one vantage point, twice in five minutes. For the DS census the vantage point does not matter, the DS lives in the parent and the answer is the same everywhere; for the 13 refusals it does, because a refusal is a property of the validator&rsquo;s algorithm policy as much as of the zone. The three domains that flipped between runs show how much noise that carries; the 1,105 and 183 did not move.</li><li>A DS record is the test, because without one no validator anywhere treats the zone as signed. Absence is the unambiguous direction; presence is not, since a DS can point at a key the zone no longer serves, which is what the 13 catch, so the two tests are complements. On 4 October we re-asked every one of the 211 no-DS domains at .gov&rsquo;s own authoritative server (a.ns.gov) rather than a resolver: all 211 negatives are authenticated denials, an NSEC record owned by the name with no DS in its type list, signed by the .gov zone key, which we validated up to the root trust anchor (auth_denial.py, authoritative_denial.json). Treasury&rsquo;s zone publishes the delete signal, so its missing DS is a choice, not a rollover in progress; the sixth question asks why.</li><li>Whether SHA-1 signing is still permitted for federal DNS depends on reading SP 800-131A&rsquo;s exception against SP 800-81. The 2013 guide allowed it in effect; the 2026 guide&rsquo;s table doesn&rsquo;t include it. We have put that reading to CISA and OMB rather than assert it.</li><li>The registry is CISA&rsquo;s view of who owns what. Names held by CISA&rsquo;s &ldquo;.gov Administration&rdquo; (example.gov, igorville.gov) count as unsigned here because they are in the list; 17 of the 183 are those.</li>
+</ul>
+
+<h2>Run it yourself</h2>
+<p>Python 3 standard library plus <code>dig</code>. One 160&nbsp;KB download from GitHub, about 5,000 DNS queries, twenty seconds on twenty threads.</p>
+<pre>curl -sLO https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-federal.csv
+python3 census.py       # DS, DNSKEY, AD flag per domain -> census.jsonl
+python3 analyze.py      # branch and agency tables, validation failures, algorithms -> tables.json</pre>
+<p class="rerun cap">Ran it? Send the number you got and the date to <!--email_off--><a href="mailto:hello@markovianprotocol.com?subject=Rerun%20SM-013">hello@markovianprotocol.com</a><!--/email_off-->, subject &ldquo;Rerun SM-013&rdquo;. We print it on the <a href="track-record.html#reproduction">track record</a> with your name, or just the date if you prefer, and the first outside rerun of each paper gets the same seal the operators get.</p>
+
+<h2>References</h2>
+<ol class="refs">
+<li id="r1">Office of Management and Budget. <i>Memorandum M-08-23, Securing the Federal Government&rsquo;s Domain Name System Infrastructure</i>, 22 August 2008. <a href="https://obamawhitehouse.archives.gov/sites/default/files/omb/memoranda/fy2008/m08-23.pdf">obamawhitehouse.archives.gov</a>.</li>
+<li id="r2">Office of Management and Budget. <i>Memorandum M-18-23, Shifting From Low-Value to High-Value Work</i>, 27 August 2018, p. 12. <a href="https://www.whitehouse.gov/wp-content/uploads/2018/08/M-18-23.pdf">whitehouse.gov</a>.</li>
+<li id="r3">NIST. <i>SP 800-53 rev. 5, Security and Privacy Controls</i>, SC-20; <i>Low baseline</i>. <a href="https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-53/rev5">usnistgov/oscal-content</a>.</li>
+<li id="r4">NIST. <i>SP 800-131A, Transitions: Recommendation for Transitioning the Use of Cryptographic Algorithms and Key Lengths</i>, January 2011 (withdrawn 2015), and <i>SP 800-131A rev. 2</i>, March 2019. <a href="https://doi.org/10.6028/NIST.SP.800-131Ar2">doi.org/10.6028/NIST.SP.800-131Ar2</a>.</li>
+<li id="r5">S. Rose, C. Liu, R. Gibson. <i>NIST SP 800-81r3, Secure Domain Name System (DNS) Deployment Guide</i>, March 2026. <a href="https://doi.org/10.6028/NIST.SP.800-81r3">doi.org/10.6028/NIST.SP.800-81r3</a>.</li>
+<li id="r6">P. Wouters, O. Sury. <i>Algorithm Implementation Requirements and Usage Guidance for DNSSEC</i>, RFC 8624, June 2019. <a href="https://www.rfc-editor.org/rfc/rfc8624">rfc-editor.org/rfc/rfc8624</a>. RFC 9157 (2021) moved the live table to the IANA DNS Security Algorithm Numbers registry, <a href="https://www.iana.org/assignments/dns-sec-alg-numbers">iana.org/assignments/dns-sec-alg-numbers</a>, which we checked on 4 October 2026: DSA (3) MUST NOT sign, MUST NOT validate; RSASHA1 (5) and RSASHA1-NSEC3-SHA1 (7) NOT RECOMMENDED to sign, MUST validate.</li>
+<li id="r7">CISA. <i>dotgov-data, current-federal.csv</i>. <a href="https://github.com/cisagov/dotgov-data">github.com/cisagov/dotgov-data</a>.</li>
+<li id="r8">NIST. <i>Estimating USG IPv6 &amp; DNSSEC External Service Deployment Status</i>, USG table of 3 October 2026. <a href="https://usgv6-deploymon.nist.gov/">usgv6-deploymon.nist.gov</a>. Saved copy <a href="sm-013/exhibits/nist_usgv6_gov_2026-10-03.html">nist_usgv6_gov_2026-10-03.html</a>.</li>
+<li id="r9">R. Chandramouli, S. Rose. <i>SP 800-81-2, Secure Domain Name System (DNS) Deployment Guide</i>, NIST, September 2013 (withdrawn March 2026). Saved copy <a href="sm-013/exhibits/sp800-81-2.pdf">sp800-81-2.pdf</a>.</li>
+</ol>
+<h2>Cite as</h2>
+<pre>@misc{markovian-sm013,
+  author = {{Markovian Protocol}},
+  title  = {DNSSEC on federal .gov domains, October 2026},
+  number = {SM-013},
+  year   = {2026},
+  month  = oct,
+  url    = {https://markovianprotocol.com/measurements/sm-013.html}
+}</pre>
+</main>
+
+<footer><div class="fw">
+  <a href="https://markovianprotocol.com/">Home</a>
+  <a href="https://markovianprotocol.com/log.html">Log</a>
+  <a href="https://witness.markovianprotocol.com/about">Witness</a>
+  <a href="https://markovianprotocol.com/bt/index.html">Vendor logs</a>
+  <a href="https://markovianprotocol.com/measurements/">Measurements</a>
+  <a href="https://github.com/MarkovianProtocol">GitHub</a>
+  <!--email_off--><a href="mailto:hello@markovianprotocol.com">Contact</a><!--/email_off-->
+  <span class="cp">Markovian Protocol · SigmaSynth LLC © 2026</span>
+</div></footer>
+</body>
+</html>
