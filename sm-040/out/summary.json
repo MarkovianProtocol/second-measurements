@@ -1,0 +1,582 @@
+{
+ "meta": {
+  "period": "2025-01-01 to 2026-12-23",
+  "promise": "\"Images are re-built within 12 hours of any updates to their base images (e.g. ubuntu:noble, windows/nanoserver:ltsc2025, etc.)\" \u2014 https://github.com/dotnet/dotnet-docker#image-update-policy",
+  "unit": "base update event = one new digest published for one upstream base tag (e.g. debian:bookworm-slim, alpine:3.23, azurelinux/base/core:3.0, ubuntu 24.04). Lag = hours from publication to the moment every GA .NET image in the four core repos (runtime-deps, runtime, aspnet, sdk) on that base had been rebuilt on it or a newer digest. Events superseded by a newer digest within 12 h are dropped (their successor carries the obligation).",
+  "clocks": {
+   "dockerhub": "docker-library/repo-info commit time (upper bound on availability, so lags are minimums); alternatives: newest layer Last-Modified on Docker Hub (push time) and docker-library/official-images merge commit",
+   "mcr": "MCR catalog API createdDate of the dated tag (Azure Linux, CBL-Mariner, Windows). Where a dated tag was overwritten (lastModifiedDate != createdDate; in the period only azurelinux/base/core 3.0.20261120), the replacement digest is a separate base update clocked at lastModifiedDate, and .NET builds on the original digest are credited to the original publication at createdDate",
+   "ubuntu": "ubuntu.azurecr.io ACR metadata API manifest createdTime of the image index"
+  },
+  "rebuild_time": "image-info \"created\" of each platform in dotnet/versions build-info/docker/image-info.dotnet-dotnet-docker-main.json history"
+ },
+ "headline_linux": {
+  "n_events": 273,
+  "late_12h": 45,
+  "late_24h": 26,
+  "late_48h": 15,
+  "median_h": 3.13,
+  "p90_h": 22.9,
+  "max_h": 273.2,
+  "share_late_12h": 0.165
+ },
+ "by_class_Debian": {
+  "n_events": 35,
+  "late_12h": 7,
+  "late_24h": 3,
+  "late_48h": 1,
+  "median_h": -0.25,
+  "p90_h": 22.2,
+  "max_h": 253.9,
+  "share_late_12h": 0.2
+ },
+ "by_class_Alpine": {
+  "n_events": 18,
+  "late_12h": 3,
+  "late_24h": 3,
+  "late_48h": 3,
+  "median_h": 1.38,
+  "p90_h": 67.6,
+  "max_h": 67.6,
+  "share_late_12h": 0.167
+ },
+ "by_class_Ubuntu": {
+  "n_events": 92,
+  "late_12h": 9,
+  "late_24h": 7,
+  "late_48h": 4,
+  "median_h": 3.34,
+  "p90_h": 11.1,
+  "max_h": 273.2,
+  "share_late_12h": 0.098
+ },
+ "by_class_Azure_Linux": {
+  "n_events": 95,
+  "late_12h": 21,
+  "late_24h": 10,
+  "late_48h": 6,
+  "median_h": 3.43,
+  "p90_h": 42.4,
+  "max_h": 131.6,
+  "share_late_12h": 0.221
+ },
+ "by_class_CBL-Mariner": {
+  "n_events": 33,
+  "late_12h": 5,
+  "late_24h": 3,
+  "late_48h": 1,
+  "median_h": 3.47,
+  "p90_h": 19.7,
+  "max_h": 91.5,
+  "share_late_12h": 0.152
+ },
+ "by_class_Windows": {
+  "n_events": 162,
+  "late_12h": 10,
+  "late_24h": 9,
+  "late_48h": 9,
+  "median_h": 3.12,
+  "p90_h": 6.8,
+  "max_h": 365.0,
+  "share_late_12h": 0.062
+ },
+ "sens": {
+  "first_rebuild": {
+   "n_events": 273,
+   "late_12h": 44,
+   "late_24h": 23,
+   "late_48h": 15,
+   "median_h": 3.03,
+   "p90_h": 21.9,
+   "max_h": 273.2,
+   "share_late_12h": 0.161
+  },
+  "include_preview_images": {
+   "n_events": 300,
+   "late_12h": 60,
+   "late_24h": 41,
+   "late_48h": 28,
+   "median_h": 3.3,
+   "p90_h": 45.1,
+   "max_h": 1051.5,
+   "share_late_12h": 0.2
+  },
+  "exclude_announced_windows": {
+   "n_events": 260,
+   "late_12h": 34,
+   "late_24h": 16,
+   "late_48h": 10,
+   "median_h": 3.01,
+   "p90_h": 19.7,
+   "max_h": 253.9,
+   "share_late_12h": 0.131
+  },
+  "keep_superseded": {
+   "n_events": 284,
+   "late_12h": 45,
+   "late_24h": 26,
+   "late_48h": 15,
+   "median_h": 3.11,
+   "p90_h": 22.8,
+   "max_h": 273.2,
+   "share_late_12h": 0.158
+  },
+  "include_monitor_aspire_yarp": {
+   "n_events": 273,
+   "late_12h": 46,
+   "late_24h": 27,
+   "late_48h": 16,
+   "median_h": 3.17,
+   "p90_h": 23.4,
+   "max_h": 273.2,
+   "share_late_12h": 0.168
+  },
+  "include_monitor_aspire_and_previews": {
+   "n_events": 300,
+   "late_12h": 61,
+   "late_24h": 42,
+   "late_48h": 29,
+   "median_h": 3.32,
+   "p90_h": 47.6,
+   "max_h": 1051.5,
+   "share_late_12h": 0.203
+  },
+  "hub_only_repoinfo_clock": {
+   "n_events": 53,
+   "late_12h": 10,
+   "late_24h": 6,
+   "late_48h": 4,
+   "median_h": 0.49,
+   "p90_h": 31.5,
+   "max_h": 253.9,
+   "share_late_12h": 0.189
+  },
+  "hub_only_push_clock": {
+   "n_events": 51,
+   "late_12h": 10,
+   "late_24h": 7,
+   "late_48h": 4,
+   "median_h": 4.26,
+   "p90_h": 36.9,
+   "max_h": 257.6,
+   "share_late_12h": 0.196
+  },
+  "hub_only_merge_clock": {
+   "n_events": 51,
+   "late_12h": 10,
+   "late_24h": 7,
+   "late_48h": 4,
+   "median_h": 4.37,
+   "p90_h": 37.1,
+   "max_h": 257.9,
+   "share_late_12h": 0.196
+  },
+  "mcr_and_acr_only": {
+   "n_events": 220,
+   "late_12h": 35,
+   "late_24h": 20,
+   "late_48h": 11,
+   "median_h": 3.42,
+   "p90_h": 22.9,
+   "max_h": 273.2,
+   "share_late_12h": 0.159
+  },
+  "microsoft_favourable_sequence": {
+   "steps": [
+    {
+     "step": "as_counted",
+     "n_events": 273,
+     "late_12h": 45,
+     "late_24h": 26,
+     "late_48h": 15,
+     "median_h": 3.13,
+     "max_h": 273.2,
+     "share_late_12h": 0.165,
+     "episodes": 21
+    },
+    {
+     "step": "drop_no_package_change_repushes",
+     "n_events": 257,
+     "late_12h": 43,
+     "late_24h": 25,
+     "late_48h": 15,
+     "median_h": 3.3,
+     "max_h": 273.2,
+     "share_late_12h": 0.167,
+     "episodes": 20
+    },
+    {
+     "step": "drop_release_marker_only",
+     "n_events": 246,
+     "late_12h": 32,
+     "late_24h": 20,
+     "late_48h": 13,
+     "median_h": 3.11,
+     "max_h": 273.2,
+     "share_late_12h": 0.13,
+     "episodes": 19
+    },
+    {
+     "step": "drop_azurelinux_4",
+     "n_events": 230,
+     "late_12h": 26,
+     "late_24h": 16,
+     "late_48h": 9,
+     "median_h": 2.97,
+     "max_h": 273.2,
+     "share_late_12h": 0.113,
+     "episodes": 17
+    },
+    {
+     "step": "drop_announced_outage_windows",
+     "n_events": 223,
+     "late_12h": 21,
+     "late_24h": 11,
+     "late_48h": 6,
+     "median_h": 2.92,
+     "max_h": 253.9,
+     "share_late_12h": 0.094,
+     "episodes": 14
+    }
+   ],
+   "note": "Cumulative. Biased toward Microsoft: the package check covered only late MCR/ACR events, so marker-only on-time events stay in the denominator. Announced windows: #6527, #7233, #7258."
+  },
+  "without_azurelinux_4": {
+   "n_events": 257,
+   "late_12h": 39,
+   "late_24h": 22,
+   "late_48h": 11,
+   "median_h": 2.97,
+   "p90_h": 22.2,
+   "max_h": 273.2,
+   "share_late_12h": 0.152
+  },
+  "azurelinux_4_scope_note": ".NET 11 GA (11.0.0) images on azurelinux/core:4 were first built 10 Nov 2026; earlier AL4 images were RC builds and are out of scope. Azure Linux 4.0 images carry no rpm database, so package change is unknown.",
+  "snapshot_provable": {
+   "late_events": 45,
+   "provable_some_image_stale": 10,
+   "provable_every_image_stale": 10,
+   "events_every_image_stale": [
+    {
+     "family": "azurelinux/base/core:3.0",
+     "t": "2025-04-08T20:49:17+00:00",
+     "lag_h": 19.8
+    },
+    {
+     "family": "azurelinux/distroless/minimal:3.0",
+     "t": "2025-04-08T20:50:25+00:00",
+     "lag_h": 19.7
+    },
+    {
+     "family": "azurelinux/distroless/minimal:3.0",
+     "t": "2025-07-08T22:06:42+00:00",
+     "lag_h": 42.4
+    },
+    {
+     "family": "azurelinux/base/core:3.0",
+     "t": "2025-07-08T22:07:57+00:00",
+     "lag_h": 42.4
+    },
+    {
+     "family": "cbl-mariner/distroless/minimal:2.0",
+     "t": "2025-07-09T00:48:18+00:00",
+     "lag_h": 39.7
+    },
+    {
+     "family": "cbl-mariner/base/core:2.0",
+     "t": "2025-07-09T00:51:01+00:00",
+     "lag_h": 39.7
+    },
+    {
+     "family": "ubuntu.azurecr.io/ubuntu:26.04",
+     "t": "2026-06-27T11:19:49.416140+00:00",
+     "lag_h": 273.2
+    },
+    {
+     "family": "ubuntu.azurecr.io/ubuntu:22.04",
+     "t": "2026-06-29T11:30:01.098128+00:00",
+     "lag_h": 225.0
+    },
+    {
+     "family": "debian:bookworm-slim",
+     "t": "2026-07-14T03:57:04+00:00",
+     "lag_h": 253.9
+    },
+    {
+     "family": "ubuntu.azurecr.io/ubuntu:24.04",
+     "t": "2026-11-10T20:13:11.311295+00:00",
+     "lag_h": 188.3
+    }
+   ],
+   "events_some_image_stale_only": [],
+   "note": "Provable from snapshots alone: a dotnet/versions image-info commit taken more than 12 h after the base update still lists in-scope images whose qualifying rebuild had not yet appeared. The remaining late events rely on no build being overwritten between snapshot commits; an overwrite could only make a lag look longer."
+  }
+ },
+ "windows_note": "Automatic base-image rebuilds are not enabled for Windows images on main (dotnet/dotnet-docker#5062, open since 2023-12-14); Windows images are rebuilt manually on the Patch Tuesday schedule. Timings reported for reference, not counted as failures of the automatic promise.",
+ "announced_windows": [
+  [
+   "2025-04-09T00:00:00+00:00",
+   "2025-04-24T23:59:00+00:00",
+   "Windows only",
+   "https://github.com/dotnet/dotnet-docker/discussions/6367"
+  ],
+  [
+   "2025-07-08T00:00:00+00:00",
+   "2025-07-10T16:00:00+00:00",
+   "all",
+   "https://github.com/dotnet/dotnet-docker/discussions/6527"
+  ],
+  [
+   "2026-06-09T00:00:00+00:00",
+   "2026-06-10T06:00:00+00:00",
+   "all",
+   "https://github.com/dotnet/dotnet-docker/discussions/7233"
+  ],
+  [
+   "2026-06-22T00:00:00+00:00",
+   "2026-06-28T23:59:00+00:00",
+   "all",
+   "https://github.com/dotnet/dotnet-docker/issues/7258"
+  ]
+ ],
+ "kill_check": {
+  "late_events": 45,
+  "hub_late": 10,
+  "hub_late_with_package_change": 8,
+  "hub_late_no_package_change": 2,
+  "hub_late_unknown": 0,
+  "all_late_with_package_change": 37,
+  "all_late_no_package_change": 2,
+  "all_late_unknown": 6,
+  "late_change_is_release_marker_only": 11,
+  "unknown_note": "Azure Linux 4.0 images carry no rpm database or rpmmanifest; layers differ from the previous digest in every case",
+  "method": "Docker Hub: repo-info local/<tag>.md package lists keyed by amd64 Image ID before/after; MCR/ACR: amd64 layers pulled and dpkg status / rpmdb.sqlite / rpmmanifest diffed against the previous digest in the family",
+  "late_with_real_package_update": 26,
+  "late_release_marker_only": 11,
+  "late_no_package_change": 2,
+  "late_unknown_azurelinux4": 6,
+  "late_unknown_other": 0,
+  "one_sided_note": "The package diff was run only on late MCR/ACR events (Docker Hub families have package lists for every event). Dropping marker-only events therefore shrinks the late count but not the total."
+ },
+ "secondary_unit_event_x_image_family": {
+  "n": 2796,
+  "late_12h": 521,
+  "late_24h": 290,
+  "late_48h": 180
+ },
+ "lag_distribution_linux": {
+  "<0 h (rebuilt before repo-info/registry clock)": 23,
+  "0-3 h": 109,
+  "3-6 h": 80,
+  "6-12 h": 16,
+  "12-24 h": 19,
+  "24-48 h": 11,
+  "2-7 days": 11,
+  ">7 days": 4
+ },
+ "lag_distribution_windows": {
+  "<0 h (rebuilt before repo-info/registry clock)": 3,
+  "0-3 h": 74,
+  "3-6 h": 58,
+  "6-12 h": 17,
+  "12-24 h": 1,
+  "24-48 h": 0,
+  "2-7 days": 4,
+  ">7 days": 5
+ },
+ "issue_7448_check": {
+  "events": [
+   {
+    "base_update": "2026-10-21T23:57:10+00:00",
+    "composite_images": 6,
+    "max_lag_h": 2.7
+   },
+   {
+    "base_update": "2026-11-05T20:54:31+00:00",
+    "composite_images": 6,
+    "max_lag_h": 2.1
+   }
+  ],
+  "note": "The floating shared tag 10.0-alpine-composite is absent from every image-info snapshot from at least 26 Aug 2026 until 6 Nov 2026, while the alpine3.24-composite platform images kept being rebuilt. #7448 is a tag-mapping/publishing defect, not a late rebuild, so it does not appear in the build-log count."
+ },
+ "late_episodes_linux": {
+  "n": 21,
+  "episodes": [
+   {
+    "start": "2025-04-08T03:50:50+00:00",
+    "families": [
+     "azurelinux/base/core:3.0",
+     "azurelinux/distroless/minimal:3.0",
+     "debian:bookworm-slim"
+    ],
+    "max_lag_h": 19.8
+   },
+   {
+    "start": "2025-07-08T22:06:42+00:00",
+    "families": [
+     "azurelinux/base/core:3.0",
+     "azurelinux/distroless/minimal:3.0",
+     "cbl-mariner/base/core:2.0",
+     "cbl-mariner/distroless/minimal:2.0"
+    ],
+    "max_lag_h": 42.4
+   },
+   {
+    "start": "2026-01-28T04:57:40+00:00",
+    "families": [
+     "alpine:3.22",
+     "alpine:3.23"
+    ],
+    "max_lag_h": 67.6
+   },
+   {
+    "start": "2026-03-09T19:31:14+00:00",
+    "families": [
+     "cbl-mariner/base/core:2.0",
+     "cbl-mariner/distroless/minimal:2.0"
+    ],
+    "max_lag_h": 19.7
+   },
+   {
+    "start": "2026-03-11T20:04:05+00:00",
+    "families": [
+     "azurelinux/base/core:3.0",
+     "azurelinux/distroless/minimal:3.0"
+    ],
+    "max_lag_h": 22.9
+   },
+   {
+    "start": "2026-03-12T21:00:35+00:00",
+    "families": [
+     "cbl-mariner/base/core:2.0"
+    ],
+    "max_lag_h": 91.5
+   },
+   {
+    "start": "2026-04-06T23:37:29+00:00",
+    "families": [
+     "azurelinux/base/core:3.0",
+     "azurelinux/distroless/minimal:3.0",
+     "debian:bookworm-slim"
+    ],
+    "max_lag_h": 45.1
+   },
+   {
+    "start": "2026-05-13T03:29:15+00:00",
+    "families": [
+     "azurelinux/base/core:3.0",
+     "azurelinux/distroless/minimal:3.0"
+    ],
+    "max_lag_h": 17.8
+   },
+   {
+    "start": "2026-05-19T23:07:03+00:00",
+    "families": [
+     "azurelinux/base/core:3.0",
+     "azurelinux/distroless/minimal:3.0",
+     "debian:bookworm-slim",
+     "ubuntu.azurecr.io/ubuntu:24.04"
+    ],
+    "max_lag_h": 21.4
+   },
+   {
+    "start": "2026-06-11T03:53:40+00:00",
+    "families": [
+     "debian:bookworm-slim"
+    ],
+    "max_lag_h": 32.6
+   },
+   {
+    "start": "2026-06-22T14:22:28.097346+00:00",
+    "families": [
+     "alpine:3.23",
+     "azurelinux/base/core:3.0",
+     "azurelinux/distroless/minimal:3.0",
+     "ubuntu.azurecr.io/ubuntu:22.04",
+     "ubuntu.azurecr.io/ubuntu:24.04"
+    ],
+    "max_lag_h": 58.9
+   },
+   {
+    "start": "2026-06-24T02:57:45+00:00",
+    "families": [
+     "debian:bookworm-slim"
+    ],
+    "max_lag_h": 22.2
+   },
+   {
+    "start": "2026-06-27T11:19:49.416140+00:00",
+    "families": [
+     "ubuntu.azurecr.io/ubuntu:26.04"
+    ],
+    "max_lag_h": 273.2
+   },
+   {
+    "start": "2026-06-29T11:30:01.098128+00:00",
+    "families": [
+     "ubuntu.azurecr.io/ubuntu:22.04"
+    ],
+    "max_lag_h": 225.0
+   },
+   {
+    "start": "2026-07-14T03:57:04+00:00",
+    "families": [
+     "debian:bookworm-slim"
+    ],
+    "max_lag_h": 253.9
+   },
+   {
+    "start": "2026-07-23T00:21:27+00:00",
+    "families": [
+     "azurelinux/base/core:3.0"
+    ],
+    "max_lag_h": 18.0
+   },
+   {
+    "start": "2026-11-04T09:15:16.490159+00:00",
+    "families": [
+     "debian:bookworm-slim",
+     "ubuntu.azurecr.io/ubuntu:22.04"
+    ],
+    "max_lag_h": 37.8
+   },
+   {
+    "start": "2026-11-09T12:55:58.822946+00:00",
+    "families": [
+     "ubuntu.azurecr.io/ubuntu:22.04",
+     "ubuntu.azurecr.io/ubuntu:24.04"
+    ],
+    "max_lag_h": 27.1
+   },
+   {
+    "start": "2026-11-10T20:13:11.311295+00:00",
+    "families": [
+     "azurelinux/core:4-distroless-minimal",
+     "ubuntu.azurecr.io/ubuntu:24.04"
+    ],
+    "max_lag_h": 188.3
+   },
+   {
+    "start": "2026-11-13T16:44:59+00:00",
+    "families": [
+     "azurelinux/core:4",
+     "azurelinux/core:4-distroless-minimal"
+    ],
+    "max_lag_h": 83.8
+   },
+   {
+    "start": "2026-11-17T18:32:11+00:00",
+    "families": [
+     "azurelinux/core:4",
+     "azurelinux/core:4-distroless-minimal"
+    ],
+    "max_lag_h": 22.0
+   }
+  ]
+ },
+ "acknowledged": {
+  "n_late": 45,
+  "n_acknowledged_specifically": 1,
+  "n_in_announced_window": 11
+ }
+}

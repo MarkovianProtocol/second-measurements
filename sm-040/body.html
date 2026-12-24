@@ -1,0 +1,100 @@
+<main class="paper">
+<p class="id">SECOND MEASUREMENT SM-040</p>
+<h1>45 of 273 Linux base-image updates since January 2025 were not rebuilt into Microsoft&rsquo;s .NET container images within the 12 hours its image update policy states. The median rebuild took 3.1 hours</h1>
+<p class="meta"><span>Markovian Protocol</span><span>Measured 2026-12-23</span><span>Status: <span style="color:var(--pend)">published 2026-12-24</span></span><span>DOI: 10.5281/zenodo.25587421</span></p>
+<p class="plain">Microsoft publishes the official .NET container images (runtime-deps, runtime, aspnet and sdk) on top of operating-system images it does not build itself: Debian, Alpine, Ubuntu, Azure Linux, CBL-Mariner and Windows Server. When one of those base images is republished, usually with package fixes, the .NET images built on it are stale until Microsoft rebuilds them. Microsoft states a 12-hour limit for that rebuild. Microsoft also commits the build time and base-image digest of every .NET image to a public git repository. We matched each base-image update from 1 January 2025 to 23 December 2026 against the first .NET build on it.</p>
+
+<div class="short"><b class="k">The short version</b><ul>
+<li>Microsoft&rsquo;s published image update policy: &ldquo;Images are re-built within 12 hours of any updates to their base images (e.g. ubuntu:noble, windows/nanoserver:ltsc2025, etc.)&rdquo; <a href="#r1">[1]</a>.</li>
+<li><b>45 of 273 Linux base updates (16.5%) were not fully rebuilt within 12 hours.</b> 26 took more than 24 hours, 15 more than 48. Median: 3.1 hours. Grouped by misses within 24 hours of each other, the 45 are 21 separate episodes.</li>
+<li>The worst: Ubuntu 26.04, 273 hours (27 June to 8 July 2026); Debian bookworm-slim, 254 hours (14 to 24 July 2026).</li>
+<li>26 of the 45 late updates changed real packages, including xz-utils, perl and OpenSSL.</li>
+<li>Making every Microsoft-favourable choice at once still leaves 21 of 223 (9.4%) late.</li>
+<li>Windows images are not rebuilt automatically, by Microsoft&rsquo;s own account, although the policy names a Windows image as its example. They are reported separately.</li>
+</ul></div>
+
+<h2>The claim, in their words</h2>
+<p>The README of the dotnet/dotnet-docker repository, under &ldquo;Image Update Policy&rdquo;: &ldquo;Base Image Updates: Images are re-built within 12 hours of any updates to their base images (e.g. ubuntu:noble, windows/nanoserver:ltsc2025, etc.).&rdquo; <a href="#r1">[1]</a>. In June 2026 a user cited it in an issue about a late Alpine rebuild; the maintainer apologised and rebuilt the images <a href="#r6">[6]</a>.</p>
+<p>The policy does not say what counts as an update or when the 12 hours start. We read it the plain way: an update is a new digest published under a base tag that .NET builds on, and the clock starts when that digest is published.</p>
+
+<h2>What we counted</h2>
+<p>A base update is one new digest for one upstream tag, such as <code>debian:bookworm-slim</code>, <code>alpine:3.23</code>, <code>azurelinux/base/core:3.0</code> or Ubuntu 24.04. Its lag runs from publication until every in-scope .NET image on that base has a build on that digest or a newer one. In scope: the GA, in-support images of runtime-deps, runtime, aspnet and sdk, every .NET version and architecture. Out: preview and RC images; .NET versions past end of support (.NET 8 and 9 from 10 November 2026); images introduced after the update; updates superseded by a newer digest within 12 hours, whose successor carries the obligation. Images still not rebuilt count at their age so far.</p>
+<p>Microsoft&rsquo;s build time is the <code>created</code> field of each image in the git history of <code>image-info.dotnet-dotnet-docker-main.json</code> in dotnet/versions: 287 commits since November 2024, 26,351 build records <a href="#r2">[2]</a>. That is when the image was built. Publication to the registry comes later, so every lag here is shorter than what a user pulling the image would see.</p>
+<p>The base publication time depends on where the base lives.</p>
+<ul>
+<li>Debian and Alpine, from Docker Hub: the commit in docker-library/repo-info that records the new digest <a href="#r5">[5]</a>. That commit comes after the push, so these lags are minimums.</li>
+<li>Azure Linux, CBL-Mariner and Windows: the <code>createdDate</code> of the dated tag in the Microsoft Container Registry catalog API <a href="#r3">[3]</a>. One dated tag in the period was overwritten: <code>azurelinux/base/core:3.0.20261120</code>, created 20 November 2026 and replaced 22 November. We count the original and the replacement as two updates, each from its own publication time. Both were rebuilt within 5 hours.</li>
+<li>Ubuntu: the <code>createdTime</code> of each image index in Canonical&rsquo;s registry at ubuntu.azurecr.io, which answers anonymous metadata requests <a href="#r4">[4]</a>.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Base</th><th class="n">Updates</th><th class="n">Over 12 h</th><th class="n">Over 24 h</th><th class="n">Over 48 h</th><th class="n">Median h</th><th class="n">Max h</th></tr>
+<tr><td>Debian bookworm-slim</td><td class="n">35</td><td class="n">7</td><td class="n">3</td><td class="n">1</td><td class="n">&minus;0.3</td><td class="n">253.9</td></tr>
+<tr><td>Alpine 3.20&ndash;3.25</td><td class="n">18</td><td class="n">3</td><td class="n">3</td><td class="n">3</td><td class="n">1.4</td><td class="n">67.6</td></tr>
+<tr><td>Ubuntu 22.04, 24.04, 26.04</td><td class="n">92</td><td class="n">9</td><td class="n">7</td><td class="n">4</td><td class="n">3.3</td><td class="n">273.2</td></tr>
+<tr><td>Azure Linux 3.0, 4.0</td><td class="n">95</td><td class="n">21</td><td class="n">10</td><td class="n">6</td><td class="n">3.4</td><td class="n">131.6</td></tr>
+<tr><td>CBL-Mariner 2.0</td><td class="n">33</td><td class="n">5</td><td class="n">3</td><td class="n">1</td><td class="n">3.5</td><td class="n">91.5</td></tr>
+<tr><td><b>All Linux</b></td><td class="n"><b>273</b></td><td class="n"><b>45 (16.5%)</b></td><td class="n"><b>26</b></td><td class="n"><b>15</b></td><td class="n"><b>3.1</b></td><td class="n"><b>273.2</b></td></tr>
+</table></div>
+<p class="cap">A negative median means the repo-info commit often lands after .NET has already rebuilt. On Docker Hub&rsquo;s own push time the Debian and Alpine count is the same: 10 late.</p>
+
+<h2>How late</h2>
+<p>Of the 45: 19 took 12 to 24 hours, 11 took 24 to 48, 11 took 2 to 7 days, and 4 took more than 7 days. In 44 of them every in-scope image was late, not one straggler. The exception is Debian bookworm-slim on 7 April 2026, where amd64 was rebuilt in 7 hours and arm32 and arm64 in 31.</p>
+<p>Among the longest, with the package versions the new base brought:</p>
+<ul>
+<li>Ubuntu 26.04, published 27 June 2026 11:19 UTC, rebuilt 8 July 20:31: 273 hours. perl-base 5.40.1-7ubuntu0.1, tar 1.35+dfsg-4ubuntu0.1.</li>
+<li>Debian bookworm-slim, 14 July 2026 03:57, rebuilt 24 July 17:53: 254 hours. xz-utils 5.4.1-1+deb12u1.</li>
+<li>Ubuntu 22.04, 29 June 2026 11:30, rebuilt 8 July 20:30: 225 hours. perl-base 5.34.0-3ubuntu1.7, tar.</li>
+<li>Ubuntu 24.04, 10 November 2026 20:13, rebuilt 18 November 16:30: 188 hours. perl-base 5.38.2-3.2ubuntu0.7.</li>
+<li>Azure Linux 4.0 distroless, 11 November 2026, rebuilt 17 November 04:34: 132 hours. Package change unknown; see below.</li>
+<li>CBL-Mariner 2.0, 12 March 2026 21:00, rebuilt 16 March 16:30: 92 hours. OpenSSL 1.1.1k-39.</li>
+<li>Alpine 3.22 and 3.23, 28 January 2026 04:57, rebuilt 31 January 00:34: 68 hours. OpenSSL (libssl3 and libcrypto3 3.5.5).</li>
+</ul>
+<p>Microsoft acknowledged one of the 45 in public: Alpine 3.23 on 22 June 2026, 51 hours, which the maintainer said was missed &ldquo;in the middle of migrating to a new system for tracking base image versions&rdquo; <a href="#r6">[6]</a>. Ten others fall inside the announced or acknowledged problem windows described below, among them the Ubuntu 26.04 update of 27 June, though no issue names it. We found no issue or announcement covering the Ubuntu 22.04 update of 29 June, the Debian update of 14 July or the Ubuntu 24.04 update of 10 November.</p>
+<p>Not every update is a security fix. 26 of the 45 late updates changed real packages. 11, all Azure Linux or CBL-Mariner, changed only the <code>*-release</code> marker package that records the image date. 2, both Debian bookworm-slim re-pushes, changed nothing. 6, all Azure Linux 4.0, are unknown, because those images carry no package database. We compared the amd64 package lists of each late digest with the digest before it.</p>
+
+<h2>Windows</h2>
+<p>The policy&rsquo;s own example is <code>windows/nanoserver:ltsc2025</code>. But automatic base-image rebuilds are not enabled for Windows images: dotnet/dotnet-docker#5062, open since 14 December 2023, says the infrastructure &ldquo;is not enabled for Windows images on the .NET Docker main branch&rdquo;, and the maintainers&rsquo; triage comments, the last in January 2025, leave it open <a href="#r6">[6]</a>. Windows images are rebuilt by hand on the Patch Tuesday schedule.</p>
+<p>We leave Windows out of the headline, which favours Microsoft. Of 162 Windows base updates, 10 were not rebuilt within 12 hours. Six were the April 2025 Windows update, which the Windows team rolled back and Microsoft announced (discussion #6367); the longest of those took 365 hours. Four were the 13 November 2026 Windows release, rebuilt 118 hours later.</p>
+
+<h2>How sure we are</h2>
+<ul>
+<li>A second count, written without reading ours, covered five base families (Debian bookworm-slim, Alpine, Ubuntu 24.04, Azure Linux 3.0 base and distroless) from the amd64 runtime-deps images. After reconciling, it found 29 updates over 12 hours and 15 over 24; ours finds 29 and 14 on the same families. The one difference is Debian bookworm-slim on 24 June 2026: 24.7 hours on its Docker Hub push clock, 22.2 on our repo-info clock. That count also found the overwritten Azure Linux tag, which our first run had timed from the wrong date and counted as a 56-hour miss. It is fixed above.</li>
+<li>Most clock choices lean toward Microsoft. The Docker Hub clock starts after the push; build time comes before publication. On the other Docker Hub clocks, push time and the docker-library/official-images merge, Debian and Alpine have 10 late of 51, as on ours.</li>
+<li>The Microsoft-favourable count, each step applied on top of the last: drop the 16 re-pushes that changed no package (2 of them late), 43 of 257; drop the 11 marker-only updates, 32 of 246; drop Azure Linux 4.0, 26 of 230; drop updates in Microsoft&rsquo;s announced or acknowledged problem windows (#6527, a registry publishing fault in July 2025; #7233, a publishing delay on 9&ndash;10 June 2026; and the #7258 migration week, 22&ndash;28 June 2026), <b>21 of 223 (9.4%)</b>, worst 254 hours. This leans further toward Microsoft than it looks: we checked packages only for late Ubuntu, Azure Linux and CBL-Mariner updates, so on-time marker-only updates stay in the total.</li>
+<li>For 10 of the 45, a commit to dotnet/versions made more than 12 hours after the base update still lists every in-scope image without its rebuild. Those 10, which include the four longest Linux cases, are proven by the snapshots alone. The other 35 depend on one more assumption: that no build was overwritten between commits. Commits follow each publish run, a median of 2.1 hours after the build. An overwritten build could only make a lag look longer.</li>
+<li>Azure Linux 4.0 entered scope on 10 November 2026, when .NET 11 GA images were first built on it; before that they were release candidates. Its 6 late updates fall between 11 and 17 November, and four were closed by one build. Without Azure Linux 4.0: 39 of 257.</li>
+</ul>
+<p>What this can&rsquo;t see: when images reached the registry, as opposed to when they were built; the history of floating tags, which the registries don&rsquo;t publish, so for Azure Linux, CBL-Mariner and Ubuntu we take the dated tag or index time as the moment the floating tag moved (checked for current tags only); azurelinux-beta, which has no public timestamps; chiseled Ubuntu images, which have no base image; packages Microsoft installs on top of the base, which fall under a separate CVE policy; and stale floating tags whose underlying images were rebuilt on time, such as <code>aspnet:10.0-alpine-composite</code> in October 2026 (#7448), which a build log cannot show.</p>
+
+<h2>Earlier work</h2>
+<p>Tekin and others (IEEE Symposium on Security and Privacy, 2026) measured how long Docker Official Images take to rebuild after their base image is republished: median 1 day, mean 3.7 days, over 640,527 updates <a href="#r7">[7]</a>. The .NET images are not in their data. By that baseline the .NET median of 3.1 hours is fast. We found no earlier measurement of the .NET 12-hour policy.</p>
+
+<h2>Questions for Microsoft</h2>
+<ol>
+<li>Does the 12-hour policy apply to Windows images, given #5062?</li>
+<li>Does the rebuild pipeline record when it detects a base update, and does Microsoft track how often it rebuilds within 12 hours?</li>
+<li>Were the Ubuntu 26.04 and 22.04 updates of 27 and 29 June 2026 and the Debian bookworm-slim update of 14 July 2026 missed by the base-image tracking change described in #7258?</li>
+</ol>
+
+<h2>How this ends</h2>
+<p>It ends when Microsoft answers, or on 23 January 2027, 30 days after publication. Then we rerun the same scripts on the same sources and add a row here.</p>
+<div class="tw"><table>
+<tr><th>Read</th><th>Base updates</th><th class="n">Linux updates</th><th class="n">Not rebuilt within 12 h</th><th class="n">Over 48 h</th></tr>
+<!--recount--><tr><td>23 Dec 2026</td><td>1 Jan 2025 to 23 Dec 2026</td><td class="n">273</td><td class="n">45 (16.5%)</td><td class="n">15</td></tr><!--/recount-->
+</table></div>
+
+<h2>Run it yourself</h2>
+<p>Python 3 and git. The fetch scripts read the dotnet/versions history, docker-library/repo-info and official-images, the registry catalog APIs and Canonical&rsquo;s registry; <code>fetch_pkgs.py</code> pulls the amd64 layers for the package comparison (about 1.2 GB, cached). <code>analyze.py</code> works only from the saved data and writes <code>out/rows.csv</code>, one row per base update, and <code>out/summary.json</code> with every count on this page. Everything, with checksums: <a href="sm-040/">sm-040/</a>.</p>
+<pre>python3 -I scripts/analyze.py .</pre>
+
+<h2>References</h2>
+<ol class="refs">
+<li id="r1">dotnet/dotnet-docker, README.md, &ldquo;Image Update Policy&rdquo;, github.com/dotnet/dotnet-docker#image-update-policy, read 23 December 2026.</li>
+<li id="r2">dotnet/versions, build-info/docker/image-info.dotnet-dotnet-docker-main.json, git history November 2024 to 22 December 2026. In <a href="sm-040/data/">sm-040/data/</a>.</li>
+<li id="r3">Microsoft Container Registry catalog API, mcr.microsoft.com/api/v1/catalog/&lt;repository&gt;/tags, for azurelinux, cbl-mariner and windows repositories, read 23 December 2026. In <a href="sm-040/data/mcr/">sm-040/data/mcr/</a>.</li>
+<li id="r4">ubuntu.azurecr.io registry metadata, /acr/v1/ubuntu/_manifests, read 23 December 2026. In <a href="sm-040/data/mcr/">sm-040/data/mcr/</a>.</li>
+<li id="r5">github.com/docker-library/repo-info and github.com/docker-library/official-images, git history. In <a href="sm-040/data/">sm-040/data/</a>.</li>
+<li id="r6">dotnet/dotnet-docker issues #5062, #7258 and #7448, and discussions #6367, #6527 and #7233, read 23 December 2026. In <a href="sm-040/data/gh/">sm-040/data/gh/</a>.</li>
+<li id="r7">Tekin, Suciu, Kwag, Kwon and Dumitra&#537;, &ldquo;Death Is Not the End: A Longitudinal Study on the Impact of Automatic Updates on Container Vulnerability Lifespans&rdquo;, IEEE Symposium on Security and Privacy, 2026. obj.umiacs.umd.edu/security-paper/docker_patching_sp26.pdf.</li>
+</ol>
+</main>
