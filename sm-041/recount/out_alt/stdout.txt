@@ -1,0 +1,66 @@
+== deployed {'weeks': 1026, 'empty_weeks': 332, 'versions': 760, 'gaps_gt14': 120, 'gaps_gt28': 15}
+   {'image': 'ubuntu20', 'family': 'Ubuntu', 'weeks': 3, 'empty_weeks': 1, 'versions': 3, 'gaps_gt14': 2, 'gaps_gt28': 0, 'max_gap': 20.9, 'trailing_days': 2.51, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'ubuntu22', 'family': 'Ubuntu', 'weeks': 88, 'empty_weeks': 26, 'versions': 68, 'gaps_gt14': 12, 'gaps_gt28': 1, 'max_gap': 30.83, 'trailing_days': 5.65, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'ubuntu24', 'family': 'Ubuntu', 'weeks': 102, 'empty_weeks': 27, 'versions': 78, 'gaps_gt14': 12, 'gaps_gt28': 2, 'max_gap': 29.03, 'trailing_days': 19.49, 'trailing_kind': 'live'}
+   {'image': 'ubuntu22-arm64', 'family': 'Ubuntu', 'weeks': 14, 'empty_weeks': 2, 'versions': 13, 'gaps_gt14': 1, 'gaps_gt28': 0, 'max_gap': 21.04, 'trailing_days': 5.65, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'ubuntu24-arm64', 'family': 'Ubuntu', 'weeks': 28, 'empty_weeks': 5, 'versions': 26, 'gaps_gt14': 2, 'gaps_gt28': 0, 'max_gap': 20.99, 'trailing_days': 5.52, 'trailing_kind': 'live'}
+   {'image': 'ubuntu26', 'family': 'Ubuntu', 'weeks': 13, 'empty_weeks': 2, 'versions': 11, 'gaps_gt14': 0, 'gaps_gt28': 0, 'max_gap': 13.94, 'trailing_days': 5.52, 'trailing_kind': 'live'}
+   {'image': 'ubuntu26-arm64', 'family': 'Ubuntu', 'weeks': 13, 'empty_weeks': 2, 'versions': 13, 'gaps_gt14': 0, 'gaps_gt28': 0, 'max_gap': 13.88, 'trailing_days': 5.52, 'trailing_kind': 'live'}
+   {'image': 'ubuntu-slim', 'family': 'Ubuntu', 'weeks': 20, 'empty_weeks': 6, 'versions': 15, 'gaps_gt14': 1, 'gaps_gt28': 1, 'max_gap': 49.98, 'trailing_days': 6.36, 'trailing_kind': 'live'}
+   {'image': 'win19', 'family': 'Windows', 'weeks': 20, 'empty_weeks': 5, 'versions': 15, 'gaps_gt14': 3, 'gaps_gt28': 0, 'max_gap': 21.17, 'trailing_days': 17.49, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'win22', 'family': 'Windows', 'weeks': 102, 'empty_weeks': 28, 'versions': 83, 'gaps_gt14': 11, 'gaps_gt28': 0, 'max_gap': 24.3, 'trailing_days': 5.52, 'trailing_kind': 'live'}
+   {'image': 'win25', 'family': 'Windows', 'weeks': 60, 'empty_weeks': 17, 'versions': 47, 'gaps_gt14': 8, 'gaps_gt28': 0, 'max_gap': 24.3, 'trailing_days': 9.4, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'win25-vs2026', 'family': 'Windows', 'weeks': 32, 'empty_weeks': 11, 'versions': 24, 'gaps_gt14': 2, 'gaps_gt28': 0, 'max_gap': 23.87, 'trailing_days': 5.52, 'trailing_kind': 'live'}
+   {'image': 'win11-arm64', 'family': 'Windows', 'weeks': 21, 'empty_weeks': 4, 'versions': 19, 'gaps_gt14': 1, 'gaps_gt28': 0, 'max_gap': 15.8, 'trailing_days': 1.51, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'win11-vs2026-arm64', 'family': 'Windows', 'weeks': 17, 'empty_weeks': 3, 'versions': 19, 'gaps_gt14': 0, 'gaps_gt28': 0, 'max_gap': 9.99, 'trailing_days': 5.52, 'trailing_kind': 'live'}
+   {'image': 'macos-13', 'family': 'macOS', 'weeks': 37, 'empty_weeks': 5, 'versions': 32, 'gaps_gt14': 2, 'gaps_gt28': 0, 'max_gap': 26.17, 'trailing_days': 9.7, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'macos-13-arm64', 'family': 'macOS', 'weeks': 37, 'empty_weeks': 6, 'versions': 32, 'gaps_gt14': 3, 'gaps_gt28': 2, 'max_gap': 30.07, 'trailing_days': 9.7, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'macos-14', 'family': 'macOS', 'weeks': 78, 'empty_weeks': 28, 'versions': 51, 'gaps_gt14': 12, 'gaps_gt28': 2, 'max_gap': 41.18, 'trailing_days': 2.37, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'macos-14-arm64', 'family': 'macOS', 'weeks': 78, 'empty_weeks': 28, 'versions': 55, 'gaps_gt14': 10, 'gaps_gt28': 1, 'max_gap': 48.04, 'trailing_days': 2.38, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'macos-15', 'family': 'macOS', 'weeks': 88, 'empty_weeks': 39, 'versions': 53, 'gaps_gt14': 11, 'gaps_gt28': 1, 'max_gap': 108.1, 'trailing_days': 2.69, 'trailing_kind': 'live'}
+   {'image': 'macos-15-arm64', 'family': 'macOS', 'weeks': 88, 'empty_weeks': 38, 'versions': 59, 'gaps_gt14': 14, 'gaps_gt28': 2, 'max_gap': 49.22, 'trailing_days': 2.75, 'trailing_kind': 'live'}
+   {'image': 'macos-26', 'family': 'macOS', 'weeks': 42, 'empty_weeks': 27, 'versions': 16, 'gaps_gt14': 7, 'gaps_gt28': 1, 'max_gap': 108.1, 'trailing_days': 2.75, 'trailing_kind': 'live'}
+   {'image': 'macos-26-arm64', 'family': 'macOS', 'weeks': 42, 'empty_weeks': 20, 'versions': 26, 'gaps_gt14': 5, 'gaps_gt28': 2, 'max_gap': 38.0, 'trailing_days': 2.75, 'trailing_kind': 'live'}
+   {'image': 'xcode-27-arm64', 'family': 'macOS', 'weeks': 3, 'empty_weeks': 2, 'versions': 2, 'gaps_gt14': 1, 'gaps_gt28': 0, 'max_gap': 19.84, 'trailing_days': 6.38, 'trailing_kind': 'live'}
+  top:
+    macos-15 2026-08-28T08:09 -> 2026-12-14T10:29 108.1
+    macos-26 2026-08-28T08:09 -> 2026-12-14T10:35 108.1
+    ubuntu-slim 2026-08-04T17:44 -> 2026-09-23T17:21 49.98
+    macos-15-arm64 2026-09-11T09:40 -> 2026-10-30T14:53 49.22
+    macos-14-arm64 2025-01-22T17:57 -> 2025-03-11T19:01 48.04
+    macos-14 2025-01-29T13:47 -> 2025-03-11T18:04 41.18
+    macos-26-arm64 2026-09-11T08:28 -> 2026-10-19T08:22 38.0
+    macos-15-arm64 2026-07-31T18:50 -> 2026-09-07T09:03 37.59
+== release {'weeks': 1026, 'empty_weeks': 268, 'versions': 770, 'gaps_gt14': 116, 'gaps_gt28': 17}
+   {'image': 'ubuntu20', 'family': 'Ubuntu', 'weeks': 3, 'empty_weeks': 0, 'versions': 4, 'gaps_gt14': 1, 'gaps_gt28': 0, 'max_gap': 20.68, 'trailing_days': 4.6, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'ubuntu22', 'family': 'Ubuntu', 'weeks': 88, 'empty_weeks': 19, 'versions': 70, 'gaps_gt14': 10, 'gaps_gt28': 1, 'max_gap': 29.26, 'trailing_days': 8.6, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'ubuntu24', 'family': 'Ubuntu', 'weeks': 102, 'empty_weeks': 22, 'versions': 80, 'gaps_gt14': 10, 'gaps_gt28': 2, 'max_gap': 30.24, 'trailing_days': 23.3, 'trailing_kind': 'live'}
+   {'image': 'ubuntu22-arm64', 'family': 'Ubuntu', 'weeks': 14, 'empty_weeks': 2, 'versions': 13, 'gaps_gt14': 1, 'gaps_gt28': 0, 'max_gap': 21.81, 'trailing_days': 8.6, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'ubuntu24-arm64', 'family': 'Ubuntu', 'weeks': 28, 'empty_weeks': 3, 'versions': 26, 'gaps_gt14': 1, 'gaps_gt28': 0, 'max_gap': 21.81, 'trailing_days': 9.41, 'trailing_kind': 'live'}
+   {'image': 'ubuntu26', 'family': 'Ubuntu', 'weeks': 13, 'empty_weeks': 2, 'versions': 11, 'gaps_gt14': 2, 'gaps_gt28': 0, 'max_gap': 14.77, 'trailing_days': 8.52, 'trailing_kind': 'live'}
+   {'image': 'ubuntu26-arm64', 'family': 'Ubuntu', 'weeks': 13, 'empty_weeks': 1, 'versions': 13, 'gaps_gt14': 1, 'gaps_gt28': 0, 'max_gap': 14.66, 'trailing_days': 9.4, 'trailing_kind': 'live'}
+   {'image': 'ubuntu-slim', 'family': 'Ubuntu', 'weeks': 20, 'empty_weeks': 7, 'versions': 15, 'gaps_gt14': 1, 'gaps_gt28': 1, 'max_gap': 54.97, 'trailing_days': 9.38, 'trailing_kind': 'live'}
+   {'image': 'win19', 'family': 'Windows', 'weeks': 20, 'empty_weeks': 4, 'versions': 16, 'gaps_gt14': 4, 'gaps_gt28': 0, 'max_gap': 21.16, 'trailing_days': 19.41, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'win22', 'family': 'Windows', 'weeks': 102, 'empty_weeks': 19, 'versions': 84, 'gaps_gt14': 12, 'gaps_gt28': 0, 'max_gap': 23.16, 'trailing_days': 9.4, 'trailing_kind': 'live'}
+   {'image': 'win25', 'family': 'Windows', 'weeks': 60, 'empty_weeks': 14, 'versions': 46, 'gaps_gt14': 7, 'gaps_gt28': 0, 'max_gap': 23.16, 'trailing_days': 12.37, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'win25-vs2026', 'family': 'Windows', 'weeks': 32, 'empty_weeks': 7, 'versions': 25, 'gaps_gt14': 5, 'gaps_gt28': 0, 'max_gap': 15.65, 'trailing_days': 9.4, 'trailing_kind': 'live'}
+   {'image': 'win11-arm64', 'family': 'Windows', 'weeks': 21, 'empty_weeks': 3, 'versions': 19, 'gaps_gt14': 1, 'gaps_gt28': 0, 'max_gap': 14.04, 'trailing_days': 5.36, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'win11-vs2026-arm64', 'family': 'Windows', 'weeks': 17, 'empty_weeks': 0, 'versions': 18, 'gaps_gt14': 0, 'gaps_gt28': 0, 'max_gap': 10.76, 'trailing_days': 9.4, 'trailing_kind': 'live'}
+   {'image': 'macos-13', 'family': 'macOS', 'weeks': 37, 'empty_weeks': 5, 'versions': 32, 'gaps_gt14': 2, 'gaps_gt28': 0, 'max_gap': 26.74, 'trailing_days': 13.4, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'macos-13-arm64', 'family': 'macOS', 'weeks': 37, 'empty_weeks': 5, 'versions': 32, 'gaps_gt14': 3, 'gaps_gt28': 1, 'max_gap': 29.09, 'trailing_days': 13.54, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'macos-14', 'family': 'macOS', 'weeks': 78, 'empty_weeks': 25, 'versions': 53, 'gaps_gt14': 10, 'gaps_gt28': 2, 'max_gap': 35.86, 'trailing_days': 6.47, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'macos-14-arm64', 'family': 'macOS', 'weeks': 78, 'empty_weeks': 21, 'versions': 57, 'gaps_gt14': 9, 'gaps_gt28': 1, 'max_gap': 29.71, 'trailing_days': 5.65, 'trailing_kind': 'terminal (to GA-list removal)'}
+   {'image': 'macos-15', 'family': 'macOS', 'weeks': 88, 'empty_weeks': 36, 'versions': 52, 'gaps_gt14': 12, 'gaps_gt28': 3, 'max_gap': 105.93, 'trailing_days': 8.26, 'trailing_kind': 'live'}
+   {'image': 'macos-15-arm64', 'family': 'macOS', 'weeks': 88, 'empty_weeks': 30, 'versions': 59, 'gaps_gt14': 10, 'gaps_gt28': 3, 'max_gap': 49.73, 'trailing_days': 8.26, 'trailing_kind': 'live'}
+   {'image': 'macos-26', 'family': 'macOS', 'weeks': 42, 'empty_weeks': 26, 'versions': 16, 'gaps_gt14': 7, 'gaps_gt28': 1, 'max_gap': 105.84, 'trailing_days': 7.31, 'trailing_kind': 'live'}
+   {'image': 'macos-26-arm64', 'family': 'macOS', 'weeks': 42, 'empty_weeks': 15, 'versions': 27, 'gaps_gt14': 6, 'gaps_gt28': 2, 'max_gap': 34.91, 'trailing_days': 8.18, 'trailing_kind': 'live'}
+   {'image': 'xcode-27-arm64', 'family': 'macOS', 'weeks': 3, 'empty_weeks': 2, 'versions': 2, 'gaps_gt14': 1, 'gaps_gt28': 0, 'max_gap': 22.3, 'trailing_days': 7.25, 'trailing_kind': 'live'}
+  top:
+    macos-15 2026-08-24T14:32 -> 2026-12-08T12:52 105.93
+    macos-26 2026-08-24T16:45 -> 2026-12-08T12:50 105.84
+    ubuntu-slim 2026-07-29T13:42 -> 2026-09-22T13:03 54.97
+    macos-15-arm64 2026-09-08T18:38 -> 2026-10-28T12:02 49.73
+    macos-15-arm64 2026-07-27T13:41 -> 2026-09-01T10:57 35.89
+    macos-14 2025-09-29T15:26 -> 2025-11-04T12:09 35.86
+    macos-26-arm64 2026-09-08T16:03 -> 2026-10-13T13:47 34.91
+    macos-26-arm64 2026-07-28T13:52 -> 2026-09-01T11:17 34.89

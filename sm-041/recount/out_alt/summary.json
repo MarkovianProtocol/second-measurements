@@ -1,0 +1,1859 @@
+{
+ "deployed": {
+  "totals": {
+   "weeks": 1026,
+   "empty_weeks": 332,
+   "versions": 760,
+   "gaps_gt14": 120,
+   "gaps_gt28": 15
+  },
+  "per_image": [
+   {
+    "image": "ubuntu20",
+    "family": "Ubuntu",
+    "weeks": 3,
+    "empty_weeks": 1,
+    "versions": 3,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap": 20.9,
+    "trailing_days": 2.51,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "ubuntu22",
+    "family": "Ubuntu",
+    "weeks": 88,
+    "empty_weeks": 26,
+    "versions": 68,
+    "gaps_gt14": 12,
+    "gaps_gt28": 1,
+    "max_gap": 30.83,
+    "trailing_days": 5.65,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "ubuntu24",
+    "family": "Ubuntu",
+    "weeks": 102,
+    "empty_weeks": 27,
+    "versions": 78,
+    "gaps_gt14": 12,
+    "gaps_gt28": 2,
+    "max_gap": 29.03,
+    "trailing_days": 19.49,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "ubuntu22-arm64",
+    "family": "Ubuntu",
+    "weeks": 14,
+    "empty_weeks": 2,
+    "versions": 13,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap": 21.04,
+    "trailing_days": 5.65,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "family": "Ubuntu",
+    "weeks": 28,
+    "empty_weeks": 5,
+    "versions": 26,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap": 20.99,
+    "trailing_days": 5.52,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "ubuntu26",
+    "family": "Ubuntu",
+    "weeks": 13,
+    "empty_weeks": 2,
+    "versions": 11,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap": 13.94,
+    "trailing_days": 5.52,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "ubuntu26-arm64",
+    "family": "Ubuntu",
+    "weeks": 13,
+    "empty_weeks": 2,
+    "versions": 13,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap": 13.88,
+    "trailing_days": 5.52,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "ubuntu-slim",
+    "family": "Ubuntu",
+    "weeks": 20,
+    "empty_weeks": 6,
+    "versions": 15,
+    "gaps_gt14": 1,
+    "gaps_gt28": 1,
+    "max_gap": 49.98,
+    "trailing_days": 6.36,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "win19",
+    "family": "Windows",
+    "weeks": 20,
+    "empty_weeks": 5,
+    "versions": 15,
+    "gaps_gt14": 3,
+    "gaps_gt28": 0,
+    "max_gap": 21.17,
+    "trailing_days": 17.49,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "win22",
+    "family": "Windows",
+    "weeks": 102,
+    "empty_weeks": 28,
+    "versions": 83,
+    "gaps_gt14": 11,
+    "gaps_gt28": 0,
+    "max_gap": 24.3,
+    "trailing_days": 5.52,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "win25",
+    "family": "Windows",
+    "weeks": 60,
+    "empty_weeks": 17,
+    "versions": 47,
+    "gaps_gt14": 8,
+    "gaps_gt28": 0,
+    "max_gap": 24.3,
+    "trailing_days": 9.4,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "win25-vs2026",
+    "family": "Windows",
+    "weeks": 32,
+    "empty_weeks": 11,
+    "versions": 24,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap": 23.87,
+    "trailing_days": 5.52,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "win11-arm64",
+    "family": "Windows",
+    "weeks": 21,
+    "empty_weeks": 4,
+    "versions": 19,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap": 15.8,
+    "trailing_days": 1.51,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "win11-vs2026-arm64",
+    "family": "Windows",
+    "weeks": 17,
+    "empty_weeks": 3,
+    "versions": 19,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap": 9.99,
+    "trailing_days": 5.52,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "macos-13",
+    "family": "macOS",
+    "weeks": 37,
+    "empty_weeks": 5,
+    "versions": 32,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap": 26.17,
+    "trailing_days": 9.7,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-13-arm64",
+    "family": "macOS",
+    "weeks": 37,
+    "empty_weeks": 6,
+    "versions": 32,
+    "gaps_gt14": 3,
+    "gaps_gt28": 2,
+    "max_gap": 30.07,
+    "trailing_days": 9.7,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-14",
+    "family": "macOS",
+    "weeks": 78,
+    "empty_weeks": 28,
+    "versions": 51,
+    "gaps_gt14": 12,
+    "gaps_gt28": 2,
+    "max_gap": 41.18,
+    "trailing_days": 2.37,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-14-arm64",
+    "family": "macOS",
+    "weeks": 78,
+    "empty_weeks": 28,
+    "versions": 55,
+    "gaps_gt14": 10,
+    "gaps_gt28": 1,
+    "max_gap": 48.04,
+    "trailing_days": 2.38,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-15",
+    "family": "macOS",
+    "weeks": 88,
+    "empty_weeks": 39,
+    "versions": 53,
+    "gaps_gt14": 11,
+    "gaps_gt28": 1,
+    "max_gap": 108.1,
+    "trailing_days": 2.69,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "macos-15-arm64",
+    "family": "macOS",
+    "weeks": 88,
+    "empty_weeks": 38,
+    "versions": 59,
+    "gaps_gt14": 14,
+    "gaps_gt28": 2,
+    "max_gap": 49.22,
+    "trailing_days": 2.75,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "macos-26",
+    "family": "macOS",
+    "weeks": 42,
+    "empty_weeks": 27,
+    "versions": 16,
+    "gaps_gt14": 7,
+    "gaps_gt28": 1,
+    "max_gap": 108.1,
+    "trailing_days": 2.75,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "macos-26-arm64",
+    "family": "macOS",
+    "weeks": 42,
+    "empty_weeks": 20,
+    "versions": 26,
+    "gaps_gt14": 5,
+    "gaps_gt28": 2,
+    "max_gap": 38.0,
+    "trailing_days": 2.75,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "xcode-27-arm64",
+    "family": "macOS",
+    "weeks": 3,
+    "empty_weeks": 2,
+    "versions": 2,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap": 19.84,
+    "trailing_days": 6.38,
+    "trailing_kind": "live"
+   }
+  ],
+  "top_gaps": [
+   {
+    "image": "macos-15",
+    "clock": "deployed",
+    "from_version": "20260824.482",
+    "to_version": "20261207.896",
+    "from": "2026-08-28T08:09:32+00:00",
+    "to": "2026-12-14T10:29:56+00:00",
+    "days": 108.1,
+    "from_url": "https://github.com/actions/runner-images/commit/07cc2190cd4d100d9f69478219017720c02c40f6",
+    "to_url": "https://github.com/actions/runner-images/commit/37e7e2d0e511494b4a6d715bede306ad4e7f3d60"
+   },
+   {
+    "image": "macos-26",
+    "clock": "deployed",
+    "from_version": "20260824.517",
+    "to_version": "20261208.923",
+    "from": "2026-08-28T08:09:42+00:00",
+    "to": "2026-12-14T10:35:01+00:00",
+    "days": 108.1,
+    "from_url": "https://github.com/actions/runner-images/commit/3b5e6b447abb7eadff4a19ac472e806b1e063f42",
+    "to_url": "https://github.com/actions/runner-images/commit/55a0dc593cc39a9e2f82530372ef884eaabbccd0"
+   },
+   {
+    "image": "ubuntu-slim",
+    "clock": "deployed",
+    "from_version": "20260728.2",
+    "to_version": "20260922.6",
+    "from": "2026-08-04T17:44:18+00:00",
+    "to": "2026-09-23T17:21:51+00:00",
+    "days": 49.98,
+    "from_url": "https://github.com/actions/runner-images/commit/066b3201a74f4551f70c221a71c49746d02c0864",
+    "to_url": "https://github.com/actions/runner-images/commit/ebade26c60adcb867918b31c8f8caa37343a3d39"
+   },
+   {
+    "image": "macos-15-arm64",
+    "clock": "deployed",
+    "from_version": "20260907.337",
+    "to_version": "20261028.489",
+    "from": "2026-09-11T09:40:21+00:00",
+    "to": "2026-10-30T14:53:57+00:00",
+    "days": 49.22,
+    "from_url": "https://github.com/actions/runner-images/commit/f95c0c791f690fa64eaf9788bea06643a4176db5",
+    "to_url": "https://github.com/actions/runner-images/commit/4da2307112a0fad2fd2ecaca8ba7d08683b8c581"
+   },
+   {
+    "image": "macos-14-arm64",
+    "clock": "deployed",
+    "from_version": "20250120.774",
+    "to_version": "20250304.1018",
+    "from": "2025-01-22T17:57:32+00:00",
+    "to": "2025-03-11T19:01:04+00:00",
+    "days": 48.04,
+    "from_url": "https://github.com/actions/runner-images/commit/f12b993a3aac70db2c9f881e7e904c0a045e9175",
+    "to_url": "https://github.com/actions/runner-images/commit/5f43149423da18cc574ff21a6a850840469905d6"
+   },
+   {
+    "image": "macos-14",
+    "clock": "deployed",
+    "from_version": "20250127.727",
+    "to_version": "20250304.890",
+    "from": "2025-01-29T13:47:04+00:00",
+    "to": "2025-03-11T18:04:03+00:00",
+    "days": 41.18,
+    "from_url": "https://github.com/actions/runner-images/commit/d97acc5bf3b942f6a0e8e74bd958bd0da4251932",
+    "to_url": "https://github.com/actions/runner-images/commit/6f0d16bb03b8ab2de94842069dc97893a4483ced"
+   },
+   {
+    "image": "macos-26-arm64",
+    "clock": "deployed",
+    "from_version": "20260907.351",
+    "to_version": "20261013.424",
+    "from": "2026-09-11T08:28:11+00:00",
+    "to": "2026-10-19T08:22:52+00:00",
+    "days": 38.0,
+    "from_url": "https://github.com/actions/runner-images/commit/0af81b6d930d02b52941d584bee9214c4bc228c6",
+    "to_url": "https://github.com/actions/runner-images/commit/d490982abb0217949a4cca2950c8d9903137280a"
+   },
+   {
+    "image": "macos-15-arm64",
+    "clock": "deployed",
+    "from_version": "20260727.256",
+    "to_version": "20260829.321",
+    "from": "2026-07-31T18:50:33+00:00",
+    "to": "2026-09-07T09:03:50+00:00",
+    "days": 37.59,
+    "from_url": "https://github.com/actions/runner-images/commit/1fe6f11765eedf01d0f944f935fda7fa94389510",
+    "to_url": "https://github.com/actions/runner-images/commit/b3f8da29e4eecf94200523e31be621984c1bdb6e"
+   }
+  ],
+  "trailing": [
+   {
+    "image": "ubuntu20",
+    "last_version": "20250126.1",
+    "last": "2025-01-29T11:48:07+00:00",
+    "url": "https://github.com/actions/runner-images/commit/5a534e1f86b06f9bf88d3b193340061c001d37a9",
+    "to": "2025-02-01T00:00:00+00:00",
+    "days": 2.51,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "ubuntu22",
+    "last_version": "20260907.292",
+    "last": "2026-09-11T08:25:28+00:00",
+    "url": "https://github.com/actions/runner-images/commit/447cb43f71185c500949f3d4a2354f6c5652313b",
+    "to": "2026-09-17T00:00:00+00:00",
+    "days": 5.65,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "ubuntu24",
+    "last_version": "20261129.29",
+    "last": "2026-12-04T12:17:15+00:00",
+    "url": "https://github.com/actions/runner-images/commit/ab6736e9343b4ca60ed9b56f1b08e19b70508e2b",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 19.49,
+    "kind": "live"
+   },
+   {
+    "image": "ubuntu22-arm64",
+    "last_version": "20260907.126",
+    "last": "2026-09-11T08:26:00+00:00",
+    "url": "https://github.com/actions/runner-images/commit/55713bfa552a7dde7928e52236761d89ae67f3dd",
+    "to": "2026-09-17T00:00:00+00:00",
+    "days": 5.65,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "last_version": "20261213.212",
+    "last": "2026-12-18T11:32:03+00:00",
+    "url": "https://github.com/actions/runner-images/commit/ae8ef8f65eb5ab5aa7a33ee45a621877761cbc80",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 5.52,
+    "kind": "live"
+   },
+   {
+    "image": "ubuntu26",
+    "last_version": "20261214.36",
+    "last": "2026-12-18T11:32:51+00:00",
+    "url": "https://github.com/actions/runner-images/commit/b288ab71f5a5b67604265d08fd03c7167b96f87a",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 5.52,
+    "kind": "live"
+   },
+   {
+    "image": "ubuntu26-arm64",
+    "last_version": "20261213.214",
+    "last": "2026-12-18T11:32:21+00:00",
+    "url": "https://github.com/actions/runner-images/commit/7fab3cffe973204fa977b37270513b2235adb9c4",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 5.52,
+    "kind": "live"
+   },
+   {
+    "image": "ubuntu-slim",
+    "last_version": "20261213.83",
+    "last": "2026-12-17T15:23:21+00:00",
+    "url": "https://github.com/actions/runner-images/commit/fcb8dfea3825c8b71bc5a8a9a3a553f2ead7a319",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 6.36,
+    "kind": "live"
+   },
+   {
+    "image": "win19",
+    "last_version": "20250511.1",
+    "last": "2025-05-14T12:11:27+00:00",
+    "url": "https://github.com/actions/runner-images/commit/8170cce30716c98401fb06855e4f1ca197f41ea8",
+    "to": "2025-06-01T00:00:00+00:00",
+    "days": 17.49,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "win22",
+    "last_version": "20261213.394",
+    "last": "2026-12-18T11:32:59+00:00",
+    "url": "https://github.com/actions/runner-images/commit/402571479596a1a5a7340c513ac0472e48e2e581",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 5.52,
+    "kind": "live"
+   },
+   {
+    "image": "win25",
+    "last_version": "20260525.149",
+    "last": "2026-05-29T14:22:30+00:00",
+    "url": "https://github.com/actions/runner-images/commit/4613b842b88a751ab35ac4271c44cbb56154f87b",
+    "to": "2026-06-08T00:00:00+00:00",
+    "days": 9.4,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "win25-vs2026",
+    "last_version": "20261213.340",
+    "last": "2026-12-18T11:33:29+00:00",
+    "url": "https://github.com/actions/runner-images/commit/464981ccc11008dcea77d2bf75829a07c3460304",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 5.52,
+    "kind": "live"
+   },
+   {
+    "image": "win11-arm64",
+    "last_version": "20260914.169",
+    "last": "2026-09-19T11:41:35+00:00",
+    "url": "https://github.com/actions/runner-images/commit/797bb98f363996c767a58af3d6d2eed81b436b7b",
+    "to": "2026-09-21T00:00:00+00:00",
+    "days": 1.51,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "win11-vs2026-arm64",
+    "last_version": "20261213.244",
+    "last": "2026-12-18T11:32:34+00:00",
+    "url": "https://github.com/actions/runner-images/commit/051df147fec314a6b4a3f5c68cb0e25f342ecdd8",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 5.52,
+    "kind": "live"
+   },
+   {
+    "image": "macos-13",
+    "last_version": "20250908.1476",
+    "last": "2025-09-12T07:09:48+00:00",
+    "url": "https://github.com/actions/runner-images/commit/c7e4bb37d17f5b535294d7abf8a523e2c8767d7e",
+    "to": "2025-09-22T00:00:00+00:00",
+    "days": 9.7,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-13-arm64",
+    "last_version": "20250908.1545",
+    "last": "2025-09-12T07:18:00+00:00",
+    "url": "https://github.com/actions/runner-images/commit/68033e9bfdb1489777964e802166d0e22b3018f6",
+    "to": "2025-09-22T00:00:00+00:00",
+    "days": 9.7,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-14",
+    "last_version": "20260629.276",
+    "last": "2026-07-03T15:04:59+00:00",
+    "url": "https://github.com/actions/runner-images/commit/0c2111e0614b2b18d4670f48702aafa180a02247",
+    "to": "2026-07-06T00:00:00+00:00",
+    "days": 2.37,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-14-arm64",
+    "last_version": "20260629.180",
+    "last": "2026-07-03T14:52:27+00:00",
+    "url": "https://github.com/actions/runner-images/commit/1ba8a97c29950272cd3be535f0f33e6a0ef8ba6c",
+    "to": "2026-07-06T00:00:00+00:00",
+    "days": 2.38,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-15",
+    "last_version": "20261215.925",
+    "last": "2026-12-21T07:27:29+00:00",
+    "url": "https://github.com/actions/runner-images/commit/4031638d0d6329156a4b7531719dd95b2b926fc0",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 2.69,
+    "kind": "live"
+   },
+   {
+    "image": "macos-15-arm64",
+    "last_version": "20261215.602",
+    "last": "2026-12-21T06:04:50+00:00",
+    "url": "https://github.com/actions/runner-images/commit/3cf07b808566894ddeaa57a7ee021045a32a7412",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 2.75,
+    "kind": "live"
+   },
+   {
+    "image": "macos-26",
+    "last_version": "20261215.952",
+    "last": "2026-12-21T06:04:58+00:00",
+    "url": "https://github.com/actions/runner-images/commit/a7325e68438dd3d8a783ed6ea09b8596770c7694",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 2.75,
+    "kind": "live"
+   },
+   {
+    "image": "macos-26-arm64",
+    "last_version": "20261215.569",
+    "last": "2026-12-21T06:05:02+00:00",
+    "url": "https://github.com/actions/runner-images/commit/1636eb0bb7fdfea903e4a2897d5ebb2871ac5f39",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 2.75,
+    "kind": "live"
+   },
+   {
+    "image": "xcode-27-arm64",
+    "last_version": "20261216.451",
+    "last": "2026-12-17T14:48:22+00:00",
+    "url": "https://github.com/actions/runner-images/commit/f4a4cde3482c9e05ed4015515fbce0767e404fa9",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 6.38,
+    "kind": "live"
+   }
+  ]
+ },
+ "release": {
+  "totals": {
+   "weeks": 1026,
+   "empty_weeks": 268,
+   "versions": 770,
+   "gaps_gt14": 116,
+   "gaps_gt28": 17
+  },
+  "per_image": [
+   {
+    "image": "ubuntu20",
+    "family": "Ubuntu",
+    "weeks": 3,
+    "empty_weeks": 0,
+    "versions": 4,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap": 20.68,
+    "trailing_days": 4.6,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "ubuntu22",
+    "family": "Ubuntu",
+    "weeks": 88,
+    "empty_weeks": 19,
+    "versions": 70,
+    "gaps_gt14": 10,
+    "gaps_gt28": 1,
+    "max_gap": 29.26,
+    "trailing_days": 8.6,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "ubuntu24",
+    "family": "Ubuntu",
+    "weeks": 102,
+    "empty_weeks": 22,
+    "versions": 80,
+    "gaps_gt14": 10,
+    "gaps_gt28": 2,
+    "max_gap": 30.24,
+    "trailing_days": 23.3,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "ubuntu22-arm64",
+    "family": "Ubuntu",
+    "weeks": 14,
+    "empty_weeks": 2,
+    "versions": 13,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap": 21.81,
+    "trailing_days": 8.6,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "family": "Ubuntu",
+    "weeks": 28,
+    "empty_weeks": 3,
+    "versions": 26,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap": 21.81,
+    "trailing_days": 9.41,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "ubuntu26",
+    "family": "Ubuntu",
+    "weeks": 13,
+    "empty_weeks": 2,
+    "versions": 11,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap": 14.77,
+    "trailing_days": 8.52,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "ubuntu26-arm64",
+    "family": "Ubuntu",
+    "weeks": 13,
+    "empty_weeks": 1,
+    "versions": 13,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap": 14.66,
+    "trailing_days": 9.4,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "ubuntu-slim",
+    "family": "Ubuntu",
+    "weeks": 20,
+    "empty_weeks": 7,
+    "versions": 15,
+    "gaps_gt14": 1,
+    "gaps_gt28": 1,
+    "max_gap": 54.97,
+    "trailing_days": 9.38,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "win19",
+    "family": "Windows",
+    "weeks": 20,
+    "empty_weeks": 4,
+    "versions": 16,
+    "gaps_gt14": 4,
+    "gaps_gt28": 0,
+    "max_gap": 21.16,
+    "trailing_days": 19.41,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "win22",
+    "family": "Windows",
+    "weeks": 102,
+    "empty_weeks": 19,
+    "versions": 84,
+    "gaps_gt14": 12,
+    "gaps_gt28": 0,
+    "max_gap": 23.16,
+    "trailing_days": 9.4,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "win25",
+    "family": "Windows",
+    "weeks": 60,
+    "empty_weeks": 14,
+    "versions": 46,
+    "gaps_gt14": 7,
+    "gaps_gt28": 0,
+    "max_gap": 23.16,
+    "trailing_days": 12.37,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "win25-vs2026",
+    "family": "Windows",
+    "weeks": 32,
+    "empty_weeks": 7,
+    "versions": 25,
+    "gaps_gt14": 5,
+    "gaps_gt28": 0,
+    "max_gap": 15.65,
+    "trailing_days": 9.4,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "win11-arm64",
+    "family": "Windows",
+    "weeks": 21,
+    "empty_weeks": 3,
+    "versions": 19,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap": 14.04,
+    "trailing_days": 5.36,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "win11-vs2026-arm64",
+    "family": "Windows",
+    "weeks": 17,
+    "empty_weeks": 0,
+    "versions": 18,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap": 10.76,
+    "trailing_days": 9.4,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "macos-13",
+    "family": "macOS",
+    "weeks": 37,
+    "empty_weeks": 5,
+    "versions": 32,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap": 26.74,
+    "trailing_days": 13.4,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-13-arm64",
+    "family": "macOS",
+    "weeks": 37,
+    "empty_weeks": 5,
+    "versions": 32,
+    "gaps_gt14": 3,
+    "gaps_gt28": 1,
+    "max_gap": 29.09,
+    "trailing_days": 13.54,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-14",
+    "family": "macOS",
+    "weeks": 78,
+    "empty_weeks": 25,
+    "versions": 53,
+    "gaps_gt14": 10,
+    "gaps_gt28": 2,
+    "max_gap": 35.86,
+    "trailing_days": 6.47,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-14-arm64",
+    "family": "macOS",
+    "weeks": 78,
+    "empty_weeks": 21,
+    "versions": 57,
+    "gaps_gt14": 9,
+    "gaps_gt28": 1,
+    "max_gap": 29.71,
+    "trailing_days": 5.65,
+    "trailing_kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-15",
+    "family": "macOS",
+    "weeks": 88,
+    "empty_weeks": 36,
+    "versions": 52,
+    "gaps_gt14": 12,
+    "gaps_gt28": 3,
+    "max_gap": 105.93,
+    "trailing_days": 8.26,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "macos-15-arm64",
+    "family": "macOS",
+    "weeks": 88,
+    "empty_weeks": 30,
+    "versions": 59,
+    "gaps_gt14": 10,
+    "gaps_gt28": 3,
+    "max_gap": 49.73,
+    "trailing_days": 8.26,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "macos-26",
+    "family": "macOS",
+    "weeks": 42,
+    "empty_weeks": 26,
+    "versions": 16,
+    "gaps_gt14": 7,
+    "gaps_gt28": 1,
+    "max_gap": 105.84,
+    "trailing_days": 7.31,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "macos-26-arm64",
+    "family": "macOS",
+    "weeks": 42,
+    "empty_weeks": 15,
+    "versions": 27,
+    "gaps_gt14": 6,
+    "gaps_gt28": 2,
+    "max_gap": 34.91,
+    "trailing_days": 8.18,
+    "trailing_kind": "live"
+   },
+   {
+    "image": "xcode-27-arm64",
+    "family": "macOS",
+    "weeks": 3,
+    "empty_weeks": 2,
+    "versions": 2,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap": 22.3,
+    "trailing_days": 7.25,
+    "trailing_kind": "live"
+   }
+  ],
+  "top_gaps": [
+   {
+    "image": "macos-15",
+    "clock": "release",
+    "from_version": "20260824.482",
+    "to_version": "20261207.896",
+    "from": "2026-08-24T14:32:53+00:00",
+    "to": "2026-12-08T12:52:15+00:00",
+    "days": 105.93,
+    "from_url": "https://github.com/actions/runner-images/releases/tag/macos-15/20260824.0482",
+    "to_url": "https://github.com/actions/runner-images/releases/tag/macos-15/20261207.0896"
+   },
+   {
+    "image": "macos-26",
+    "clock": "release",
+    "from_version": "20260824.517",
+    "to_version": "20261208.923",
+    "from": "2026-08-24T16:45:40+00:00",
+    "to": "2026-12-08T12:50:36+00:00",
+    "days": 105.84,
+    "from_url": "https://github.com/actions/runner-images/releases/tag/macos-26/20260824.0517",
+    "to_url": "https://github.com/actions/runner-images/releases/tag/macos-26/20261208.0923"
+   },
+   {
+    "image": "ubuntu-slim",
+    "clock": "release",
+    "from_version": "20260728.2",
+    "to_version": "20260922.6",
+    "from": "2026-07-29T13:42:58+00:00",
+    "to": "2026-09-22T13:03:59+00:00",
+    "days": 54.97,
+    "from_url": "https://github.com/actions/runner-images/releases/tag/ubuntu-slim/20260728.2",
+    "to_url": "https://github.com/actions/runner-images/releases/tag/ubuntu-slim/20260922.6"
+   },
+   {
+    "image": "macos-15-arm64",
+    "clock": "release",
+    "from_version": "20260907.337",
+    "to_version": "20261028.489",
+    "from": "2026-09-08T18:38:25+00:00",
+    "to": "2026-10-28T12:02:51+00:00",
+    "days": 49.73,
+    "from_url": "https://github.com/actions/runner-images/releases/tag/macos-15-arm64/20260907.0337",
+    "to_url": "https://github.com/actions/runner-images/releases/tag/macos-15-arm64/20261028.0489"
+   },
+   {
+    "image": "macos-15-arm64",
+    "clock": "release",
+    "from_version": "20260727.256",
+    "to_version": "20260829.321",
+    "from": "2026-07-27T13:41:04+00:00",
+    "to": "2026-09-01T10:57:59+00:00",
+    "days": 35.89,
+    "from_url": "https://github.com/actions/runner-images/releases/tag/macos-15-arm64/20260727.0256",
+    "to_url": "https://github.com/actions/runner-images/releases/tag/macos-15-arm64/20260829.0321"
+   },
+   {
+    "image": "macos-14",
+    "clock": "release",
+    "from_version": "20250928.1654",
+    "to_version": "20251104.148",
+    "from": "2025-09-29T15:26:42+00:00",
+    "to": "2025-11-04T12:09:06+00:00",
+    "days": 35.86,
+    "from_url": "https://github.com/actions/runner-images/releases/tag/macos-14/20250928.1654",
+    "to_url": "https://github.com/actions/runner-images/releases/tag/macos-14/20251104.0148"
+   },
+   {
+    "image": "macos-26-arm64",
+    "clock": "release",
+    "from_version": "20260907.351",
+    "to_version": "20261013.424",
+    "from": "2026-09-08T16:03:38+00:00",
+    "to": "2026-10-13T13:47:25+00:00",
+    "days": 34.91,
+    "from_url": "https://github.com/actions/runner-images/releases/tag/macos-26-arm64/20260907.0351",
+    "to_url": "https://github.com/actions/runner-images/releases/tag/macos-26-arm64/20261013.0424"
+   },
+   {
+    "image": "macos-26-arm64",
+    "clock": "release",
+    "from_version": "20260728.273",
+    "to_version": "20260831.337",
+    "from": "2026-07-28T13:52:56+00:00",
+    "to": "2026-09-01T11:17:55+00:00",
+    "days": 34.89,
+    "from_url": "https://github.com/actions/runner-images/releases/tag/macos-26-arm64/20260728.0273",
+    "to_url": "https://github.com/actions/runner-images/releases/tag/macos-26-arm64/20260831.0337"
+   }
+  ],
+  "trailing": [
+   {
+    "image": "ubuntu20",
+    "last_version": "20250126.1",
+    "last": "2025-01-27T09:40:12+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/ubuntu20/20250126.1",
+    "to": "2025-02-01T00:00:00+00:00",
+    "days": 4.6,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "ubuntu22",
+    "last_version": "20260907.292",
+    "last": "2026-09-08T09:28:59+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/ubuntu22/20260907.292",
+    "to": "2026-09-17T00:00:00+00:00",
+    "days": 8.6,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "ubuntu24",
+    "last_version": "20261129.29",
+    "last": "2026-11-30T16:48:56+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/ubuntu24/20261129.29",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 23.3,
+    "kind": "live"
+   },
+   {
+    "image": "ubuntu22-arm64",
+    "last_version": "20260907.126",
+    "last": "2026-09-08T09:37:25+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/ubuntu22-arm64/20260907.126",
+    "to": "2026-09-17T00:00:00+00:00",
+    "days": 8.6,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "last_version": "20261213.212",
+    "last": "2026-12-14T14:16:43+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/ubuntu24-arm64/20261213.212",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 9.41,
+    "kind": "live"
+   },
+   {
+    "image": "ubuntu26",
+    "last_version": "20261214.36",
+    "last": "2026-12-15T11:25:28+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/ubuntu26/20261214.36",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 8.52,
+    "kind": "live"
+   },
+   {
+    "image": "ubuntu26-arm64",
+    "last_version": "20261213.214",
+    "last": "2026-12-14T14:19:04+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/ubuntu26-arm64/20261213.214",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 9.4,
+    "kind": "live"
+   },
+   {
+    "image": "ubuntu-slim",
+    "last_version": "20261213.83",
+    "last": "2026-12-14T14:53:01+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/ubuntu-slim/20261213.83",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 9.38,
+    "kind": "live"
+   },
+   {
+    "image": "win19",
+    "last_version": "20250511.1",
+    "last": "2025-05-12T14:04:53+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/win19/20250511.1",
+    "to": "2025-06-01T00:00:00+00:00",
+    "days": 19.41,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "win22",
+    "last_version": "20261213.394",
+    "last": "2026-12-14T14:25:11+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/win22/20261213.394",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 9.4,
+    "kind": "live"
+   },
+   {
+    "image": "win25",
+    "last_version": "20260525.149",
+    "last": "2026-05-26T15:01:00+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/win25/20260525.149",
+    "to": "2026-06-08T00:00:00+00:00",
+    "days": 12.37,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "win25-vs2026",
+    "last_version": "20261213.340",
+    "last": "2026-12-14T14:27:19+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/win25-vs2026/20261213.340",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 9.4,
+    "kind": "live"
+   },
+   {
+    "image": "win11-arm64",
+    "last_version": "20260914.169",
+    "last": "2026-09-15T15:22:13+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/win11-arm64/20260914.169",
+    "to": "2026-09-21T00:00:00+00:00",
+    "days": 5.36,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "win11-vs2026-arm64",
+    "last_version": "20261213.244",
+    "last": "2026-12-14T14:29:04+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/win11-vs2026-arm64/20261213.244",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 9.4,
+    "kind": "live"
+   },
+   {
+    "image": "macos-13",
+    "last_version": "20250908.1476",
+    "last": "2025-09-08T14:29:19+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/macos-13/20250908.1476",
+    "to": "2025-09-22T00:00:00+00:00",
+    "days": 13.4,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-13-arm64",
+    "last_version": "20250908.1545",
+    "last": "2025-09-08T10:55:35+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/macos-13-arm64/20250908.1545",
+    "to": "2025-09-22T00:00:00+00:00",
+    "days": 13.54,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-14",
+    "last_version": "20260629.276",
+    "last": "2026-06-29T12:36:11+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/macos-14/20260629.0276",
+    "to": "2026-07-06T00:00:00+00:00",
+    "days": 6.47,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-14-arm64",
+    "last_version": "20260629.180",
+    "last": "2026-06-30T08:26:16+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/macos-14-arm64/20260629.0180",
+    "to": "2026-07-06T00:00:00+00:00",
+    "days": 5.65,
+    "kind": "terminal (to GA-list removal)"
+   },
+   {
+    "image": "macos-15",
+    "last_version": "20261215.925",
+    "last": "2026-12-15T17:42:16+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/macos-15/20261215.0925",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 8.26,
+    "kind": "live"
+   },
+   {
+    "image": "macos-15-arm64",
+    "last_version": "20261215.602",
+    "last": "2026-12-15T17:41:16+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/macos-15-arm64/20261215.0602",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 8.26,
+    "kind": "live"
+   },
+   {
+    "image": "macos-26",
+    "last_version": "20261215.952",
+    "last": "2026-12-16T16:27:59+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/macos-26/20261215.0952",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 7.31,
+    "kind": "live"
+   },
+   {
+    "image": "macos-26-arm64",
+    "last_version": "20261215.569",
+    "last": "2026-12-15T19:41:06+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/macos-26-arm64/20261215.0569",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 8.18,
+    "kind": "live"
+   },
+   {
+    "image": "xcode-27-arm64",
+    "last_version": "20261216.451",
+    "last": "2026-12-16T18:04:43+00:00",
+    "url": "https://github.com/actions/runner-images/releases/tag/xcode-27-arm64/20261216.0451",
+    "to": "2026-12-24T00:00:00+00:00",
+    "days": 7.25,
+    "kind": "live"
+   }
+  ]
+ },
+ "deployed_deprecated_phase_excluded": {
+  "win19": {
+   "weeks": 20,
+   "empty": 5
+  },
+  "macos-13": {
+   "weeks": 37,
+   "empty": 5
+  },
+  "macos-13-arm64": {
+   "weeks": 37,
+   "empty": 6
+  },
+  "macos-14": {
+   "weeks": 78,
+   "empty": 28
+  },
+  "macos-14-arm64": {
+   "weeks": 78,
+   "empty": 28
+  }
+ },
+ "release_deprecated_phase_excluded": {
+  "win19": {
+   "weeks": 20,
+   "empty": 4
+  },
+  "macos-13": {
+   "weeks": 37,
+   "empty": 5
+  },
+  "macos-13-arm64": {
+   "weeks": 37,
+   "empty": 5
+  },
+  "macos-14": {
+   "weeks": 78,
+   "empty": 25
+  },
+  "macos-14-arm64": {
+   "weeks": 78,
+   "empty": 21
+  }
+ },
+ "clock_version_agreement": {
+  "ubuntu20": {
+   "readme_only": [],
+   "release_only": [
+    "20240922.1",
+    "20241020.1",
+    "20250113.1",
+    "20250323.1",
+    "20250330.1"
+   ],
+   "n_readme": 18,
+   "n_release": 217
+  },
+  "ubuntu22": {
+   "readme_only": [],
+   "release_only": [
+    "20240922.1",
+    "20241020.1",
+    "20241209.1",
+    "20250113.1",
+    "20250330.1"
+   ],
+   "n_readme": 90,
+   "n_release": 202
+  },
+  "ubuntu24": {
+   "readme_only": [],
+   "release_only": [
+    "20240908.1",
+    "20240915.1",
+    "20240922.1",
+    "20250113.1",
+    "20250330.1"
+   ],
+   "n_readme": 87,
+   "n_release": 108
+  },
+  "ubuntu22-arm64": {
+   "readme_only": [],
+   "release_only": [],
+   "n_readme": 26,
+   "n_release": 26
+  },
+  "ubuntu24-arm64": {
+   "readme_only": [],
+   "release_only": [],
+   "n_readme": 26,
+   "n_release": 26
+  },
+  "ubuntu26": {
+   "readme_only": [],
+   "release_only": [
+    "20260726.86"
+   ],
+   "n_readme": 24,
+   "n_release": 25
+  },
+  "ubuntu26-arm64": {
+   "readme_only": [],
+   "release_only": [
+    "20260726.74"
+   ],
+   "n_readme": 26,
+   "n_release": 27
+  },
+  "ubuntu-slim": {
+   "readme_only": [],
+   "release_only": [],
+   "n_readme": 16,
+   "n_release": 16
+  },
+  "win19": {
+   "readme_only": [],
+   "release_only": [
+    "20240915.1",
+    "20240922.1",
+    "20250324.2",
+    "20250623.1",
+    "20250630.1"
+   ],
+   "n_readme": 28,
+   "n_release": 226
+  },
+  "win22": {
+   "readme_only": [],
+   "release_only": [
+    "20240908.1",
+    "20240912.1",
+    "20240915.1",
+    "20240922.1",
+    "20250324.3"
+   ],
+   "n_readme": 92,
+   "n_release": 228
+  },
+  "win25": {
+   "readme_only": [],
+   "release_only": [
+    "20250324.2",
+    "20250330.1"
+   ],
+   "n_readme": 83,
+   "n_release": 85
+  },
+  "win25-vs2026": {
+   "readme_only": [],
+   "release_only": [
+    "20260728.188"
+   ],
+   "n_readme": 34,
+   "n_release": 35
+  },
+  "win11-arm64": {
+   "readme_only": [],
+   "release_only": [],
+   "n_readme": 23,
+   "n_release": 23
+  },
+  "win11-vs2026-arm64": {
+   "readme_only": [],
+   "release_only": [
+    "20260727.110"
+   ],
+   "n_readme": 27,
+   "n_release": 28
+  },
+  "macos-12": {
+   "readme_only": [],
+   "release_only": [
+    "20240825.1",
+    "20240901.2",
+    "20240908.1",
+    "20240916.115",
+    "20240926.174"
+   ],
+   "n_readme": 0,
+   "n_release": 17
+  },
+  "macos-13": {
+   "readme_only": [],
+   "release_only": [
+    "20240908.1",
+    "20240916.98",
+    "20240923.120",
+    "20241107.313",
+    "20241111.329"
+   ],
+   "n_readme": 40,
+   "n_release": 85
+  },
+  "macos-13-arm64": {
+   "readme_only": [],
+   "release_only": [
+    "20240909.59",
+    "20240916.74",
+    "20240923.116",
+    "20241107.356",
+    "20241111.372"
+   ],
+   "n_readme": 41,
+   "n_release": 77
+  },
+  "macos-14": {
+   "readme_only": [],
+   "release_only": [
+    "20240923.101",
+    "20241021.245",
+    "20241106.300",
+    "20250224.833",
+    "20260311.286"
+   ],
+   "n_readme": 61,
+   "n_release": 93
+  },
+  "macos-14-arm64": {
+   "readme_only": [],
+   "release_only": [
+    "20240922.1",
+    "20241106.410",
+    "20241119.505",
+    "20250127.794",
+    "20250225.952"
+   ],
+   "n_readme": 65,
+   "n_release": 96
+  },
+  "macos-15": {
+   "readme_only": [],
+   "release_only": [
+    "20240923.103",
+    "20241021.237",
+    "20241106.316",
+    "20250226.755",
+    "20250312.936"
+   ],
+   "n_readme": 65,
+   "n_release": 70
+  },
+  "macos-15-arm64": {
+   "readme_only": [],
+   "release_only": [
+    "20241021.239",
+    "20250127.616",
+    "20250226.766",
+    "20250312.1001",
+    "20261112.539"
+   ],
+   "n_readme": 72,
+   "n_release": 78
+  },
+  "macos-26": {
+   "readme_only": [],
+   "release_only": [],
+   "n_readme": 20,
+   "n_release": 20
+  },
+  "macos-26-arm64": {
+   "readme_only": [],
+   "release_only": [
+    "20261021.445",
+    "20261112.504"
+   ],
+   "n_readme": 43,
+   "n_release": 45
+  },
+  "xcode-27-arm64": {
+   "readme_only": [],
+   "release_only": [
+    "20260728.60",
+    "20261119.378"
+   ],
+   "n_readme": 15,
+   "n_release": 17
+  }
+ },
+ "reverted_readme_versions_excluded": {
+  "macos-14": [
+   "20250224.833",
+   "20260311.286"
+  ],
+  "ubuntu22": [
+   "20260209.31"
+  ],
+  "ubuntu24": [
+   "20251014.76",
+   "20260209.23"
+  ],
+  "macos-15-arm64": [
+   "20250127.616",
+   "20250210.664",
+   "20250226.766",
+   "20250312.1001"
+  ],
+  "macos-15": [
+   "20250226.755",
+   "20250312.936"
+  ],
+  "macos-14-arm64": [
+   "20250225.952"
+  ]
+ },
+ "empty_week_lists_deployed": {
+  "ubuntu20": [
+   "2025-01-13"
+  ],
+  "ubuntu22": [
+   "2025-01-13",
+   "2025-02-17",
+   "2025-03-24",
+   "2025-05-19",
+   "2025-07-28",
+   "2025-09-15",
+   "2025-10-06",
+   "2025-10-13",
+   "2025-10-27",
+   "2025-11-03",
+   "2025-11-24",
+   "2025-12-22",
+   "2025-12-29",
+   "2026-02-09",
+   "2026-02-16",
+   "2026-03-09",
+   "2026-03-30",
+   "2026-04-20",
+   "2026-04-27",
+   "2026-05-04",
+   "2026-05-11",
+   "2026-06-01",
+   "2026-06-15",
+   "2026-07-20",
+   "2026-08-03",
+   "2026-08-31"
+  ],
+  "ubuntu24": [
+   "2025-01-13",
+   "2025-02-17",
+   "2025-03-24",
+   "2025-05-19",
+   "2025-07-28",
+   "2025-09-15",
+   "2025-10-06",
+   "2025-10-13",
+   "2025-10-20",
+   "2025-10-27",
+   "2025-11-24",
+   "2025-12-22",
+   "2025-12-29",
+   "2026-02-09",
+   "2026-02-16",
+   "2026-03-09",
+   "2026-03-23",
+   "2026-04-27",
+   "2026-05-04",
+   "2026-05-11",
+   "2026-06-01",
+   "2026-07-20",
+   "2026-08-03",
+   "2026-08-31",
+   "2026-09-14",
+   "2026-12-07",
+   "2026-12-14"
+  ],
+  "ubuntu22-arm64": [
+   "2026-07-27",
+   "2026-08-03"
+  ],
+  "ubuntu24-arm64": [
+   "2026-07-27",
+   "2026-08-03",
+   "2026-09-14",
+   "2026-10-12",
+   "2026-12-07"
+  ],
+  "ubuntu26": [
+   "2026-10-05",
+   "2026-11-30"
+  ],
+  "ubuntu26-arm64": [
+   "2026-10-05",
+   "2026-12-07"
+  ],
+  "ubuntu-slim": [
+   "2026-08-10",
+   "2026-08-17",
+   "2026-08-24",
+   "2026-08-31",
+   "2026-09-07",
+   "2026-09-14"
+  ],
+  "win19": [
+   "2025-02-17",
+   "2025-03-17",
+   "2025-03-24",
+   "2025-04-14",
+   "2025-05-19"
+  ],
+  "win22": [
+   "2025-02-17",
+   "2025-03-17",
+   "2025-03-24",
+   "2025-04-14",
+   "2025-05-19",
+   "2025-09-15",
+   "2025-10-06",
+   "2025-10-13",
+   "2025-10-27",
+   "2025-11-03",
+   "2025-11-17",
+   "2025-11-24",
+   "2025-12-08",
+   "2025-12-22",
+   "2025-12-29",
+   "2026-02-09",
+   "2026-02-23",
+   "2026-03-09",
+   "2026-03-16",
+   "2026-03-30",
+   "2026-04-27",
+   "2026-06-01",
+   "2026-06-15",
+   "2026-07-27",
+   "2026-08-31",
+   "2026-09-14",
+   "2026-11-09",
+   "2026-11-30"
+  ],
+  "win25": [
+   "2025-05-19",
+   "2025-09-15",
+   "2025-10-06",
+   "2025-10-13",
+   "2025-10-27",
+   "2025-11-03",
+   "2025-11-17",
+   "2025-11-24",
+   "2025-12-22",
+   "2025-12-29",
+   "2026-02-09",
+   "2026-02-23",
+   "2026-03-09",
+   "2026-03-16",
+   "2026-03-30",
+   "2026-04-27",
+   "2026-06-01"
+  ],
+  "win25-vs2026": [
+   "2026-06-01",
+   "2026-07-06",
+   "2026-07-20",
+   "2026-07-27",
+   "2026-08-03",
+   "2026-08-31",
+   "2026-09-14",
+   "2026-09-21",
+   "2026-10-05",
+   "2026-10-19",
+   "2026-11-30"
+  ],
+  "win11-arm64": [
+   "2026-04-27",
+   "2026-06-01",
+   "2026-08-03",
+   "2026-08-17"
+  ],
+  "win11-vs2026-arm64": [
+   "2026-10-19",
+   "2026-11-09",
+   "2026-11-30"
+  ],
+  "macos-13": [
+   "2025-01-27",
+   "2025-02-10",
+   "2025-02-17",
+   "2025-05-19",
+   "2025-09-15"
+  ],
+  "macos-13-arm64": [
+   "2025-01-06",
+   "2025-02-03",
+   "2025-02-10",
+   "2025-02-17",
+   "2025-05-19",
+   "2025-09-15"
+  ],
+  "macos-14": [
+   "2025-01-13",
+   "2025-01-20",
+   "2025-02-03",
+   "2025-02-10",
+   "2025-02-17",
+   "2025-02-24",
+   "2025-03-03",
+   "2025-04-07",
+   "2025-04-14",
+   "2025-05-19",
+   "2025-09-22",
+   "2025-10-06",
+   "2025-10-13",
+   "2025-10-20",
+   "2025-10-27",
+   "2025-11-10",
+   "2025-12-01",
+   "2025-12-22",
+   "2025-12-29",
+   "2026-02-02",
+   "2026-03-09",
+   "2026-03-16",
+   "2026-04-20",
+   "2026-05-11",
+   "2026-05-25",
+   "2026-06-01",
+   "2026-06-08",
+   "2026-06-22"
+  ],
+  "macos-14-arm64": [
+   "2025-01-27",
+   "2025-02-03",
+   "2025-02-10",
+   "2025-02-17",
+   "2025-02-24",
+   "2025-03-03",
+   "2025-04-07",
+   "2025-04-14",
+   "2025-05-12",
+   "2025-05-19",
+   "2025-05-26",
+   "2025-07-21",
+   "2025-09-08",
+   "2025-09-22",
+   "2025-10-06",
+   "2025-10-13",
+   "2025-10-27",
+   "2025-11-10",
+   "2025-12-01",
+   "2025-12-22",
+   "2025-12-29",
+   "2026-03-09",
+   "2026-03-16",
+   "2026-04-27",
+   "2026-05-11",
+   "2026-06-01",
+   "2026-06-15",
+   "2026-06-22"
+  ],
+  "macos-15": [
+   "2025-05-12",
+   "2025-05-19",
+   "2025-09-15",
+   "2025-10-06",
+   "2025-10-13",
+   "2025-10-27",
+   "2025-11-10",
+   "2025-11-17",
+   "2025-12-01",
+   "2025-12-22",
+   "2025-12-29",
+   "2026-02-02",
+   "2026-02-16",
+   "2026-03-09",
+   "2026-03-16",
+   "2026-04-27",
+   "2026-05-11",
+   "2026-05-18",
+   "2026-06-01",
+   "2026-06-15",
+   "2026-07-06",
+   "2026-07-20",
+   "2026-08-10",
+   "2026-08-17",
+   "2026-08-31",
+   "2026-09-07",
+   "2026-09-14",
+   "2026-09-21",
+   "2026-09-28",
+   "2026-10-05",
+   "2026-10-12",
+   "2026-10-19",
+   "2026-10-26",
+   "2026-11-02",
+   "2026-11-09",
+   "2026-11-16",
+   "2026-11-23",
+   "2026-11-30",
+   "2026-12-07"
+  ],
+  "macos-15-arm64": [
+   "2025-05-12",
+   "2025-05-19",
+   "2025-07-21",
+   "2025-07-28",
+   "2025-09-22",
+   "2025-10-06",
+   "2025-10-13",
+   "2025-10-27",
+   "2025-11-03",
+   "2025-11-17",
+   "2025-12-01",
+   "2025-12-22",
+   "2025-12-29",
+   "2026-01-19",
+   "2026-02-02",
+   "2026-02-09",
+   "2026-03-09",
+   "2026-03-16",
+   "2026-03-23",
+   "2026-04-27",
+   "2026-05-11",
+   "2026-05-18",
+   "2026-06-08",
+   "2026-07-06",
+   "2026-07-20",
+   "2026-08-03",
+   "2026-08-10",
+   "2026-08-17",
+   "2026-08-24",
+   "2026-08-31",
+   "2026-09-14",
+   "2026-09-21",
+   "2026-09-28",
+   "2026-10-05",
+   "2026-10-12",
+   "2026-10-19",
+   "2026-11-02",
+   "2026-12-07"
+  ],
+  "macos-26": [
+   "2026-03-09",
+   "2026-03-16",
+   "2026-03-30",
+   "2026-04-27",
+   "2026-05-11",
+   "2026-06-01",
+   "2026-06-15",
+   "2026-07-06",
+   "2026-07-13",
+   "2026-07-27",
+   "2026-08-10",
+   "2026-08-17",
+   "2026-08-31",
+   "2026-09-07",
+   "2026-09-14",
+   "2026-09-21",
+   "2026-09-28",
+   "2026-10-05",
+   "2026-10-12",
+   "2026-10-19",
+   "2026-10-26",
+   "2026-11-02",
+   "2026-11-09",
+   "2026-11-16",
+   "2026-11-23",
+   "2026-11-30",
+   "2026-12-07"
+  ],
+  "macos-26-arm64": [
+   "2026-03-09",
+   "2026-03-16",
+   "2026-04-27",
+   "2026-05-11",
+   "2026-06-01",
+   "2026-06-08",
+   "2026-07-06",
+   "2026-07-20",
+   "2026-08-03",
+   "2026-08-10",
+   "2026-08-17",
+   "2026-08-24",
+   "2026-08-31",
+   "2026-09-14",
+   "2026-09-21",
+   "2026-09-28",
+   "2026-10-05",
+   "2026-10-12",
+   "2026-11-02",
+   "2026-12-07"
+  ],
+  "xcode-27-arm64": [
+   "2026-11-30",
+   "2026-12-07"
+  ]
+ }
+}

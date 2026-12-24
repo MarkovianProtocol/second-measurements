@@ -1,0 +1,2680 @@
+{
+ "generated": "2026-12-24T12:00:00+00:00",
+ "analysis_window": "2025-01-01..2026-12-23 (ISO weeks fully inside)",
+ "ga_windows": {
+  "ubuntu20": {
+   "start": "2025-01-01",
+   "end": "2025-02-01",
+   "source": "#11101 deprecation begins 2025-02-01"
+  },
+  "ubuntu22": {
+   "start": "2025-01-01",
+   "end": "2026-09-17",
+   "source": "#14254 deprecation begins 2026-09-17"
+  },
+  "ubuntu24": {
+   "start": "2025-01-01",
+   "end": null,
+   "source": ""
+  },
+  "ubuntu26": {
+   "start": "2026-09-17",
+   "end": null,
+   "source": "#14747 GA 2026-09-17 (preview from 2026-06-11)"
+  },
+  "ubuntu22-arm64": {
+   "start": "2026-06-03",
+   "end": "2026-09-17",
+   "source": "first in-repo release after #14100 migration; #14254"
+  },
+  "ubuntu24-arm64": {
+   "start": "2026-06-03",
+   "end": null,
+   "source": "first in-repo release after #14100 migration"
+  },
+  "ubuntu26-arm64": {
+   "start": "2026-09-17",
+   "end": null,
+   "source": "#14747"
+  },
+  "ubuntu-slim": {
+   "start": "2026-07-29",
+   "end": null,
+   "source": "GA per README from 2026-05-26 (55441172), but #14413 shows untracked deployments (20260629.59.1 served, no release/readme) before 2026-07-29; start at first tracked release"
+  },
+  "win19": {
+   "start": "2025-01-01",
+   "end": "2025-06-01",
+   "source": "#12045 deprecation begins 2025-06-01"
+  },
+  "win22": {
+   "start": "2025-01-01",
+   "end": null,
+   "source": ""
+  },
+  "win25": {
+   "start": "2025-04-08",
+   "end": "2026-06-08",
+   "source": "#11742 GA; #14017 windows-2025 label moved to VS2026 image from 2026-06-08 (#14461: 'deprecated VS 2022 image')"
+  },
+  "win25-vs2026": {
+   "start": "2026-05-07",
+   "end": null,
+   "source": "#14016 GA; backs windows-latest/windows-2025 per README"
+  },
+  "win11-arm64": {
+   "start": "2026-04-22",
+   "end": "2026-09-21",
+   "source": "first in-repo release; #14602 label move begins 2026-09-21"
+  },
+  "win11-vs2026-arm64": {
+   "start": "2026-08-19",
+   "end": null,
+   "source": "#14592 GA; backs windows-11-arm per README"
+  },
+  "macos-13": {
+   "start": "2025-01-01",
+   "end": "2025-09-22",
+   "source": "#13046"
+  },
+  "macos-13-arm64": {
+   "start": "2025-01-01",
+   "end": "2025-09-22",
+   "source": "#13046"
+  },
+  "macos-14": {
+   "start": "2025-01-01",
+   "end": "2026-07-06",
+   "source": "#13518 deprecation began 2026-07-06"
+  },
+  "macos-14-arm64": {
+   "start": "2025-01-01",
+   "end": "2026-07-06",
+   "source": "#13518"
+  },
+  "macos-15": {
+   "start": "2025-04-10",
+   "end": null,
+   "source": "#11486 GA (Intel; macos-15-intel label #13045)"
+  },
+  "macos-15-arm64": {
+   "start": "2025-04-10",
+   "end": null,
+   "source": "#11486 GA"
+  },
+  "macos-26": {
+   "start": "2026-02-26",
+   "end": null,
+   "source": "#13739 GA (Intel; beta from 2026-02-06 #13637)"
+  },
+  "macos-26-arm64": {
+   "start": "2026-02-26",
+   "end": null,
+   "source": "#13739 GA (beta from 2025-09-11 #13008)"
+  },
+  "xcode-27-arm64": {
+   "start": "2026-11-23",
+   "end": null,
+   "source": "#15397 GA (preview from 2026-07-16 #14404)"
+  }
+ },
+ "deploy_finish_readme/ga": {
+  "image_weeks": 1027,
+  "missed_weeks": 326,
+  "missed_share": 0.317,
+  "gaps_total": 775,
+  "gaps_closed": 752,
+  "gaps_gt7": 464,
+  "gaps_gt10": 184,
+  "gaps_gt10_share": 0.237,
+  "gaps_gt14": 120,
+  "gaps_gt14_closed": 118,
+  "gaps_gt14_open": 2,
+  "gaps_gt14_open_list": [
+   {
+    "image": "ubuntu24",
+    "from_version": "20261129.29",
+    "from_time": "2026-12-04T12:17:15+00:00",
+    "kind": "open_live",
+    "days": 20.0
+   },
+   {
+    "image": "win19",
+    "from_version": "20250511.1",
+    "from_time": "2025-05-14T12:11:27+00:00",
+    "kind": "open_to_window_end",
+    "days": 17.5
+   }
+  ],
+  "gaps_gt28": 14,
+  "gaps_gt28_closed": 14,
+  "stale_image_days_gt10": {
+   "days": 7330,
+   "stale": 1525,
+   "share": 0.208
+  },
+  "sens_excl_announced": {
+   "weeks": 1027,
+   "missed": 326,
+   "share": 0.317
+  },
+  "sens_excl_announced_and_comment_freezes": {
+   "weeks": 991,
+   "missed": 305,
+   "share": 0.308
+  },
+  "sens_excl_holiday_weeks": {
+   "weeks": 990,
+   "missed": 304,
+   "share": 0.307
+  },
+  "gaps_gt14_excl_announced": 120,
+  "gaps_gt14_excl_announced_and_comment_freezes": 104,
+  "gaps_gt14_closed_overlapping_comment_freezes": 16,
+  "gaps_gt14_announced": 0,
+  "by_family": {
+   "macos": {
+    "weeks": 494,
+    "missed": 190,
+    "share": 0.385
+   },
+   "ubuntu": {
+    "weeks": 281,
+    "missed": 68,
+    "share": 0.242
+   },
+   "windows": {
+    "weeks": 252,
+    "missed": 68,
+    "share": 0.27
+   }
+  },
+  "per_image": {
+   "macos-13": {
+    "weeks": 37,
+    "missed": 5,
+    "gaps_gt7": 19,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 26.2
+   },
+   "macos-13-arm64": {
+    "weeks": 37,
+    "missed": 6,
+    "gaps_gt7": 17,
+    "gaps_gt14": 3,
+    "gaps_gt28": 2,
+    "max_gap_days": 30.1
+   },
+   "macos-14": {
+    "weeks": 78,
+    "missed": 26,
+    "gaps_gt7": 38,
+    "gaps_gt14": 12,
+    "gaps_gt28": 2,
+    "max_gap_days": 33.2
+   },
+   "macos-14-arm64": {
+    "weeks": 78,
+    "missed": 27,
+    "gaps_gt7": 34,
+    "gaps_gt14": 10,
+    "gaps_gt28": 1,
+    "max_gap_days": 37.0
+   },
+   "macos-15": {
+    "weeks": 88,
+    "missed": 39,
+    "gaps_gt7": 34,
+    "gaps_gt14": 11,
+    "gaps_gt28": 1,
+    "max_gap_days": 108.1
+   },
+   "macos-15-arm64": {
+    "weeks": 88,
+    "missed": 38,
+    "gaps_gt7": 38,
+    "gaps_gt14": 14,
+    "gaps_gt28": 2,
+    "max_gap_days": 49.2
+   },
+   "macos-26": {
+    "weeks": 42,
+    "missed": 27,
+    "gaps_gt7": 13,
+    "gaps_gt14": 7,
+    "gaps_gt28": 1,
+    "max_gap_days": 108.1
+   },
+   "macos-26-arm64": {
+    "weeks": 42,
+    "missed": 20,
+    "gaps_gt7": 18,
+    "gaps_gt14": 5,
+    "gaps_gt28": 2,
+    "max_gap_days": 38.0
+   },
+   "ubuntu-slim": {
+    "weeks": 20,
+    "missed": 6,
+    "gaps_gt7": 7,
+    "gaps_gt14": 1,
+    "gaps_gt28": 1,
+    "max_gap_days": 50.0
+   },
+   "ubuntu20": {
+    "weeks": 3,
+    "missed": 1,
+    "gaps_gt7": 2,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 20.9
+   },
+   "ubuntu22": {
+    "weeks": 88,
+    "missed": 25,
+    "gaps_gt7": 41,
+    "gaps_gt14": 11,
+    "gaps_gt28": 1,
+    "max_gap_days": 30.8
+   },
+   "ubuntu22-arm64": {
+    "weeks": 14,
+    "missed": 2,
+    "gaps_gt7": 7,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.0
+   },
+   "ubuntu24": {
+    "weeks": 102,
+    "missed": 25,
+    "gaps_gt7": 47,
+    "gaps_gt14": 12,
+    "gaps_gt28": 1,
+    "max_gap_days": 28.0
+   },
+   "ubuntu24-arm64": {
+    "weeks": 28,
+    "missed": 5,
+    "gaps_gt7": 14,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.0
+   },
+   "ubuntu26": {
+    "weeks": 13,
+    "missed": 2,
+    "gaps_gt7": 7,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap_days": 13.9
+   },
+   "ubuntu26-arm64": {
+    "weeks": 13,
+    "missed": 2,
+    "gaps_gt7": 6,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap_days": 13.9
+   },
+   "win11-arm64": {
+    "weeks": 21,
+    "missed": 4,
+    "gaps_gt7": 11,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap_days": 14.0
+   },
+   "win11-vs2026-arm64": {
+    "weeks": 17,
+    "missed": 3,
+    "gaps_gt7": 9,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap_days": 10.0
+   },
+   "win19": {
+    "weeks": 20,
+    "missed": 5,
+    "gaps_gt7": 10,
+    "gaps_gt14": 5,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.2
+   },
+   "win22": {
+    "weeks": 102,
+    "missed": 28,
+    "gaps_gt7": 49,
+    "gaps_gt14": 11,
+    "gaps_gt28": 0,
+    "max_gap_days": 24.3
+   },
+   "win25": {
+    "weeks": 60,
+    "missed": 17,
+    "gaps_gt7": 28,
+    "gaps_gt14": 8,
+    "gaps_gt28": 0,
+    "max_gap_days": 24.3
+   },
+   "win25-vs2026": {
+    "weeks": 32,
+    "missed": 11,
+    "gaps_gt7": 14,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 23.9
+   },
+   "xcode-27-arm64": {
+    "weeks": 4,
+    "missed": 2,
+    "gaps_gt7": 1,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 19.8
+   }
+  },
+  "github_favourable_floor": {
+   "weeks": 924,
+   "missed": 154,
+   "share": 0.167
+  }
+ },
+ "deploy_finish_readme/all": {
+  "image_weeks": 1323,
+  "missed_weeks": 472,
+  "missed_share": 0.357,
+  "gaps_total": 947,
+  "gaps_closed": 923,
+  "gaps_gt7": 569,
+  "gaps_gt10": 230,
+  "gaps_gt10_share": 0.243,
+  "gaps_gt14": 156,
+  "gaps_gt14_closed": 150,
+  "gaps_gt14_open": 6,
+  "gaps_gt14_open_list": [
+   {
+    "image": "macos-13",
+    "from_version": "20250908.1476",
+    "from_time": "2025-09-12T07:09:48+00:00",
+    "kind": "open_to_window_end",
+    "days": 82.7
+   },
+   {
+    "image": "macos-13-arm64",
+    "from_version": "20250908.1545",
+    "from_time": "2025-09-12T07:18:00+00:00",
+    "kind": "open_to_window_end",
+    "days": 82.7
+   },
+   {
+    "image": "macos-14",
+    "from_version": "20260629.0276",
+    "from_time": "2026-07-03T15:04:59+00:00",
+    "kind": "open_to_window_end",
+    "days": 121.4
+   },
+   {
+    "image": "macos-14-arm64",
+    "from_version": "20260831.0302",
+    "from_time": "2026-09-07T07:13:14+00:00",
+    "kind": "open_to_window_end",
+    "days": 55.7
+   },
+   {
+    "image": "ubuntu24",
+    "from_version": "20261129.29",
+    "from_time": "2026-12-04T12:17:15+00:00",
+    "kind": "open_live",
+    "days": 20.0
+   },
+   {
+    "image": "win11-arm64",
+    "from_version": "20261006.188",
+    "from_time": "2026-10-16T09:30:29+00:00",
+    "kind": "open_to_window_end",
+    "days": 17.6
+   }
+  ],
+  "gaps_gt28": 22,
+  "gaps_gt28_closed": 18,
+  "stale_image_days_gt10": {
+   "days": 9390,
+   "stale": 2341,
+   "share": 0.249
+  },
+  "sens_excl_announced": {
+   "weeks": 1323,
+   "missed": 472,
+   "share": 0.357
+  },
+  "sens_excl_announced_and_comment_freezes": {
+   "weeks": 1285,
+   "missed": 449,
+   "share": 0.349
+  },
+  "sens_excl_holiday_weeks": {
+   "weeks": 1278,
+   "missed": 446,
+   "share": 0.349
+  },
+  "gaps_gt14_excl_announced": 156,
+  "gaps_gt14_excl_announced_and_comment_freezes": 136,
+  "gaps_gt14_closed_overlapping_comment_freezes": 20,
+  "gaps_gt14_announced": 0,
+  "by_family": {
+   "macos": {
+    "weeks": 621,
+    "missed": 273,
+    "share": 0.44
+   },
+   "ubuntu": {
+    "weeks": 375,
+    "missed": 109,
+    "share": 0.291
+   },
+   "windows": {
+    "weeks": 327,
+    "missed": 90,
+    "share": 0.275
+   }
+  },
+  "per_image": {
+   "macos-13": {
+    "weeks": 47,
+    "missed": 15,
+    "gaps_gt7": 19,
+    "gaps_gt14": 3,
+    "gaps_gt28": 1,
+    "max_gap_days": 82.7
+   },
+   "macos-13-arm64": {
+    "weeks": 47,
+    "missed": 16,
+    "gaps_gt7": 17,
+    "gaps_gt14": 4,
+    "gaps_gt28": 3,
+    "max_gap_days": 82.7
+   },
+   "macos-14": {
+    "weeks": 95,
+    "missed": 43,
+    "gaps_gt7": 39,
+    "gaps_gt14": 13,
+    "gaps_gt28": 3,
+    "max_gap_days": 121.4
+   },
+   "macos-14-arm64": {
+    "weeks": 95,
+    "missed": 43,
+    "gaps_gt7": 36,
+    "gaps_gt14": 12,
+    "gaps_gt28": 3,
+    "max_gap_days": 65.7
+   },
+   "macos-15": {
+    "weeks": 102,
+    "missed": 47,
+    "gaps_gt7": 40,
+    "gaps_gt14": 15,
+    "gaps_gt28": 2,
+    "max_gap_days": 108.1
+   },
+   "macos-15-arm64": {
+    "weeks": 102,
+    "missed": 45,
+    "gaps_gt7": 45,
+    "gaps_gt14": 19,
+    "gaps_gt28": 2,
+    "max_gap_days": 49.2
+   },
+   "macos-26": {
+    "weeks": 44,
+    "missed": 27,
+    "gaps_gt7": 14,
+    "gaps_gt14": 7,
+    "gaps_gt28": 1,
+    "max_gap_days": 108.1
+   },
+   "macos-26-arm64": {
+    "weeks": 66,
+    "missed": 29,
+    "gaps_gt7": 29,
+    "gaps_gt14": 9,
+    "gaps_gt28": 2,
+    "max_gap_days": 38.0
+   },
+   "ubuntu-slim": {
+    "weeks": 47,
+    "missed": 33,
+    "gaps_gt7": 8,
+    "gaps_gt14": 2,
+    "gaps_gt28": 2,
+    "max_gap_days": 195.0
+   },
+   "ubuntu20": {
+    "weeks": 14,
+    "missed": 4,
+    "gaps_gt7": 6,
+    "gaps_gt14": 3,
+    "gaps_gt28": 0,
+    "max_gap_days": 22.6
+   },
+   "ubuntu22": {
+    "weeks": 102,
+    "missed": 27,
+    "gaps_gt7": 51,
+    "gaps_gt14": 12,
+    "gaps_gt28": 1,
+    "max_gap_days": 30.8
+   },
+   "ubuntu22-arm64": {
+    "weeks": 28,
+    "missed": 4,
+    "gaps_gt7": 15,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.0
+   },
+   "ubuntu24": {
+    "weeks": 102,
+    "missed": 25,
+    "gaps_gt7": 47,
+    "gaps_gt14": 12,
+    "gaps_gt28": 1,
+    "max_gap_days": 28.0
+   },
+   "ubuntu24-arm64": {
+    "weeks": 28,
+    "missed": 5,
+    "gaps_gt7": 14,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.0
+   },
+   "ubuntu26": {
+    "weeks": 27,
+    "missed": 6,
+    "gaps_gt7": 14,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 16.6
+   },
+   "ubuntu26-arm64": {
+    "weeks": 27,
+    "missed": 5,
+    "gaps_gt7": 13,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 16.8
+   },
+   "win11-arm64": {
+    "weeks": 27,
+    "missed": 6,
+    "gaps_gt7": 14,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 17.6
+   },
+   "win11-vs2026-arm64": {
+    "weeks": 27,
+    "missed": 6,
+    "gaps_gt7": 13,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 23.9
+   },
+   "win19": {
+    "weeks": 25,
+    "missed": 7,
+    "gaps_gt7": 11,
+    "gaps_gt14": 6,
+    "gaps_gt28": 0,
+    "max_gap_days": 22.4
+   },
+   "win22": {
+    "weeks": 102,
+    "missed": 28,
+    "gaps_gt7": 49,
+    "gaps_gt14": 11,
+    "gaps_gt28": 0,
+    "max_gap_days": 24.3
+   },
+   "win25": {
+    "weeks": 102,
+    "missed": 27,
+    "gaps_gt7": 46,
+    "gaps_gt14": 11,
+    "gaps_gt28": 1,
+    "max_gap_days": 28.3
+   },
+   "win25-vs2026": {
+    "weeks": 44,
+    "missed": 16,
+    "gaps_gt7": 19,
+    "gaps_gt14": 4,
+    "gaps_gt28": 0,
+    "max_gap_days": 23.9
+   },
+   "xcode-27": {
+    "weeks": 1,
+    "missed": 0,
+    "gaps_gt7": 1,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap_days": 9.2
+   },
+   "xcode-27-arm64": {
+    "weeks": 22,
+    "missed": 8,
+    "gaps_gt7": 9,
+    "gaps_gt14": 3,
+    "gaps_gt28": 0,
+    "max_gap_days": 20.8
+   }
+  },
+  "github_favourable_floor": {
+   "weeks": 1210,
+   "missed": 267,
+   "share": 0.221
+  }
+ },
+ "release_publish/ga": {
+  "image_weeks": 1027,
+  "missed_weeks": 278,
+  "missed_share": 0.271,
+  "gaps_total": 768,
+  "gaps_closed": 745,
+  "gaps_gt7": 444,
+  "gaps_gt10": 181,
+  "gaps_gt10_share": 0.236,
+  "gaps_gt14": 123,
+  "gaps_gt14_closed": 121,
+  "gaps_gt14_open": 2,
+  "gaps_gt14_open_list": [
+   {
+    "image": "ubuntu24",
+    "from_version": "20261129.29",
+    "from_time": "2026-11-30T16:48:56+00:00",
+    "kind": "open_live",
+    "days": 23.8
+   },
+   {
+    "image": "win19",
+    "from_version": "20250511.1",
+    "from_time": "2025-05-12T14:04:53+00:00",
+    "kind": "open_to_window_end",
+    "days": 19.4
+   }
+  ],
+  "gaps_gt28": 17,
+  "gaps_gt28_closed": 17,
+  "stale_image_days_gt10": {
+   "days": 7334,
+   "stale": 1549,
+   "share": 0.211
+  },
+  "sens_excl_announced": {
+   "weeks": 1027,
+   "missed": 278,
+   "share": 0.271
+  },
+  "sens_excl_announced_and_comment_freezes": {
+   "weeks": 991,
+   "missed": 256,
+   "share": 0.258
+  },
+  "sens_excl_holiday_weeks": {
+   "weeks": 990,
+   "missed": 259,
+   "share": 0.262
+  },
+  "gaps_gt14_excl_announced": 123,
+  "gaps_gt14_excl_announced_and_comment_freezes": 107,
+  "gaps_gt14_closed_overlapping_comment_freezes": 16,
+  "gaps_gt14_announced": 0,
+  "by_family": {
+   "macos": {
+    "weeks": 494,
+    "missed": 168,
+    "share": 0.34
+   },
+   "ubuntu": {
+    "weeks": 281,
+    "missed": 61,
+    "share": 0.217
+   },
+   "windows": {
+    "weeks": 252,
+    "missed": 49,
+    "share": 0.194
+   }
+  },
+  "per_image": {
+   "macos-13": {
+    "weeks": 37,
+    "missed": 5,
+    "gaps_gt7": 19,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 26.7
+   },
+   "macos-13-arm64": {
+    "weeks": 37,
+    "missed": 5,
+    "gaps_gt7": 18,
+    "gaps_gt14": 3,
+    "gaps_gt28": 1,
+    "max_gap_days": 29.1
+   },
+   "macos-14": {
+    "weeks": 78,
+    "missed": 25,
+    "gaps_gt7": 31,
+    "gaps_gt14": 10,
+    "gaps_gt28": 2,
+    "max_gap_days": 35.9
+   },
+   "macos-14-arm64": {
+    "weeks": 78,
+    "missed": 22,
+    "gaps_gt7": 32,
+    "gaps_gt14": 10,
+    "gaps_gt28": 1,
+    "max_gap_days": 36.9
+   },
+   "macos-15": {
+    "weeks": 88,
+    "missed": 36,
+    "gaps_gt7": 31,
+    "gaps_gt14": 12,
+    "gaps_gt28": 3,
+    "max_gap_days": 105.9
+   },
+   "macos-15-arm64": {
+    "weeks": 88,
+    "missed": 31,
+    "gaps_gt7": 37,
+    "gaps_gt14": 10,
+    "gaps_gt28": 3,
+    "max_gap_days": 49.7
+   },
+   "macos-26": {
+    "weeks": 42,
+    "missed": 26,
+    "gaps_gt7": 13,
+    "gaps_gt14": 7,
+    "gaps_gt28": 1,
+    "max_gap_days": 105.8
+   },
+   "macos-26-arm64": {
+    "weeks": 42,
+    "missed": 16,
+    "gaps_gt7": 17,
+    "gaps_gt14": 7,
+    "gaps_gt28": 2,
+    "max_gap_days": 34.9
+   },
+   "ubuntu-slim": {
+    "weeks": 20,
+    "missed": 7,
+    "gaps_gt7": 6,
+    "gaps_gt14": 1,
+    "gaps_gt28": 1,
+    "max_gap_days": 55.0
+   },
+   "ubuntu20": {
+    "weeks": 3,
+    "missed": 1,
+    "gaps_gt7": 2,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 20.7
+   },
+   "ubuntu22": {
+    "weeks": 88,
+    "missed": 21,
+    "gaps_gt7": 37,
+    "gaps_gt14": 11,
+    "gaps_gt28": 1,
+    "max_gap_days": 29.3
+   },
+   "ubuntu22-arm64": {
+    "weeks": 14,
+    "missed": 2,
+    "gaps_gt7": 8,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.8
+   },
+   "ubuntu24": {
+    "weeks": 102,
+    "missed": 24,
+    "gaps_gt7": 45,
+    "gaps_gt14": 12,
+    "gaps_gt28": 2,
+    "max_gap_days": 30.2
+   },
+   "ubuntu24-arm64": {
+    "weeks": 28,
+    "missed": 3,
+    "gaps_gt7": 12,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.8
+   },
+   "ubuntu26": {
+    "weeks": 13,
+    "missed": 2,
+    "gaps_gt7": 7,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 14.8
+   },
+   "ubuntu26-arm64": {
+    "weeks": 13,
+    "missed": 1,
+    "gaps_gt7": 6,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 14.7
+   },
+   "win11-arm64": {
+    "weeks": 21,
+    "missed": 3,
+    "gaps_gt7": 11,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 14.0
+   },
+   "win11-vs2026-arm64": {
+    "weeks": 17,
+    "missed": 0,
+    "gaps_gt7": 8,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap_days": 10.8
+   },
+   "win19": {
+    "weeks": 20,
+    "missed": 5,
+    "gaps_gt7": 8,
+    "gaps_gt14": 5,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.8
+   },
+   "win22": {
+    "weeks": 102,
+    "missed": 20,
+    "gaps_gt7": 49,
+    "gaps_gt14": 12,
+    "gaps_gt28": 0,
+    "max_gap_days": 23.2
+   },
+   "win25": {
+    "weeks": 60,
+    "missed": 14,
+    "gaps_gt7": 30,
+    "gaps_gt14": 7,
+    "gaps_gt28": 0,
+    "max_gap_days": 23.2
+   },
+   "win25-vs2026": {
+    "weeks": 32,
+    "missed": 7,
+    "gaps_gt7": 15,
+    "gaps_gt14": 5,
+    "gaps_gt28": 0,
+    "max_gap_days": 15.7
+   },
+   "xcode-27-arm64": {
+    "weeks": 4,
+    "missed": 2,
+    "gaps_gt7": 2,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 22.3
+   }
+  },
+  "github_favourable_floor": {
+   "weeks": 924,
+   "missed": 210,
+   "share": 0.227
+  }
+ },
+ "release_publish/all": {
+  "image_weeks": 1323,
+  "missed_weeks": 406,
+  "missed_share": 0.307,
+  "gaps_total": 950,
+  "gaps_closed": 926,
+  "gaps_gt7": 552,
+  "gaps_gt10": 222,
+  "gaps_gt10_share": 0.234,
+  "gaps_gt14": 154,
+  "gaps_gt14_closed": 148,
+  "gaps_gt14_open": 6,
+  "gaps_gt14_open_list": [
+   {
+    "image": "macos-13",
+    "from_version": "20250908.1476",
+    "from_time": "2025-09-08T14:29:19+00:00",
+    "kind": "open_to_window_end",
+    "days": 86.4
+   },
+   {
+    "image": "macos-13-arm64",
+    "from_version": "20250908.1545",
+    "from_time": "2025-09-08T10:55:35+00:00",
+    "kind": "open_to_window_end",
+    "days": 86.5
+   },
+   {
+    "image": "macos-14",
+    "from_version": "20260629.0276",
+    "from_time": "2026-06-29T12:36:11+00:00",
+    "kind": "open_to_window_end",
+    "days": 125.5
+   },
+   {
+    "image": "macos-14-arm64",
+    "from_version": "20260831.0302",
+    "from_time": "2026-09-01T10:42:54+00:00",
+    "kind": "open_to_window_end",
+    "days": 61.6
+   },
+   {
+    "image": "ubuntu24",
+    "from_version": "20261129.29",
+    "from_time": "2026-11-30T16:48:56+00:00",
+    "kind": "open_live",
+    "days": 23.8
+   },
+   {
+    "image": "win11-arm64",
+    "from_version": "20261006.188",
+    "from_time": "2026-10-14T10:32:56+00:00",
+    "kind": "open_to_window_end",
+    "days": 19.6
+   }
+  ],
+  "gaps_gt28": 26,
+  "gaps_gt28_closed": 22,
+  "stale_image_days_gt10": {
+   "days": 9402,
+   "stale": 2338,
+   "share": 0.249
+  },
+  "sens_excl_announced": {
+   "weeks": 1323,
+   "missed": 406,
+   "share": 0.307
+  },
+  "sens_excl_announced_and_comment_freezes": {
+   "weeks": 1285,
+   "missed": 382,
+   "share": 0.297
+  },
+  "sens_excl_holiday_weeks": {
+   "weeks": 1278,
+   "missed": 383,
+   "share": 0.3
+  },
+  "gaps_gt14_excl_announced": 154,
+  "gaps_gt14_excl_announced_and_comment_freezes": 134,
+  "gaps_gt14_closed_overlapping_comment_freezes": 20,
+  "gaps_gt14_announced": 0,
+  "by_family": {
+   "macos": {
+    "weeks": 621,
+    "missed": 246,
+    "share": 0.396
+   },
+   "ubuntu": {
+    "weeks": 375,
+    "missed": 94,
+    "share": 0.251
+   },
+   "windows": {
+    "weeks": 327,
+    "missed": 66,
+    "share": 0.202
+   }
+  },
+  "per_image": {
+   "macos-13": {
+    "weeks": 47,
+    "missed": 15,
+    "gaps_gt7": 19,
+    "gaps_gt14": 3,
+    "gaps_gt28": 1,
+    "max_gap_days": 86.4
+   },
+   "macos-13-arm64": {
+    "weeks": 47,
+    "missed": 15,
+    "gaps_gt7": 18,
+    "gaps_gt14": 4,
+    "gaps_gt28": 2,
+    "max_gap_days": 86.5
+   },
+   "macos-14": {
+    "weeks": 95,
+    "missed": 42,
+    "gaps_gt7": 32,
+    "gaps_gt14": 11,
+    "gaps_gt28": 3,
+    "max_gap_days": 125.5
+   },
+   "macos-14-arm64": {
+    "weeks": 95,
+    "missed": 38,
+    "gaps_gt7": 34,
+    "gaps_gt14": 12,
+    "gaps_gt28": 3,
+    "max_gap_days": 63.1
+   },
+   "macos-15": {
+    "weeks": 102,
+    "missed": 43,
+    "gaps_gt7": 37,
+    "gaps_gt14": 15,
+    "gaps_gt28": 4,
+    "max_gap_days": 105.9
+   },
+   "macos-15-arm64": {
+    "weeks": 102,
+    "missed": 37,
+    "gaps_gt7": 45,
+    "gaps_gt14": 14,
+    "gaps_gt28": 4,
+    "max_gap_days": 49.7
+   },
+   "macos-26": {
+    "weeks": 44,
+    "missed": 26,
+    "gaps_gt7": 15,
+    "gaps_gt14": 7,
+    "gaps_gt28": 1,
+    "max_gap_days": 105.8
+   },
+   "macos-26-arm64": {
+    "weeks": 66,
+    "missed": 23,
+    "gaps_gt7": 28,
+    "gaps_gt14": 10,
+    "gaps_gt28": 2,
+    "max_gap_days": 34.9
+   },
+   "ubuntu-slim": {
+    "weeks": 47,
+    "missed": 33,
+    "gaps_gt7": 7,
+    "gaps_gt14": 2,
+    "gaps_gt28": 2,
+    "max_gap_days": 188.9
+   },
+   "ubuntu20": {
+    "weeks": 14,
+    "missed": 4,
+    "gaps_gt7": 7,
+    "gaps_gt14": 4,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.0
+   },
+   "ubuntu22": {
+    "weeks": 102,
+    "missed": 22,
+    "gaps_gt7": 44,
+    "gaps_gt14": 11,
+    "gaps_gt28": 1,
+    "max_gap_days": 29.3
+   },
+   "ubuntu22-arm64": {
+    "weeks": 28,
+    "missed": 3,
+    "gaps_gt7": 14,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.8
+   },
+   "ubuntu24": {
+    "weeks": 102,
+    "missed": 24,
+    "gaps_gt7": 45,
+    "gaps_gt14": 12,
+    "gaps_gt28": 2,
+    "max_gap_days": 30.2
+   },
+   "ubuntu24-arm64": {
+    "weeks": 28,
+    "missed": 3,
+    "gaps_gt7": 12,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.8
+   },
+   "ubuntu26": {
+    "weeks": 27,
+    "missed": 3,
+    "gaps_gt7": 14,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 14.8
+   },
+   "ubuntu26-arm64": {
+    "weeks": 27,
+    "missed": 2,
+    "gaps_gt7": 13,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 14.7
+   },
+   "win11-arm64": {
+    "weeks": 27,
+    "missed": 5,
+    "gaps_gt7": 14,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 19.6
+   },
+   "win11-vs2026-arm64": {
+    "weeks": 27,
+    "missed": 1,
+    "gaps_gt7": 13,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap_days": 13.4
+   },
+   "win19": {
+    "weeks": 25,
+    "missed": 7,
+    "gaps_gt7": 9,
+    "gaps_gt14": 6,
+    "gaps_gt28": 0,
+    "max_gap_days": 22.6
+   },
+   "win22": {
+    "weeks": 102,
+    "missed": 20,
+    "gaps_gt7": 49,
+    "gaps_gt14": 12,
+    "gaps_gt28": 0,
+    "max_gap_days": 23.2
+   },
+   "win25": {
+    "weeks": 102,
+    "missed": 21,
+    "gaps_gt7": 51,
+    "gaps_gt14": 12,
+    "gaps_gt28": 1,
+    "max_gap_days": 28.3
+   },
+   "win25-vs2026": {
+    "weeks": 44,
+    "missed": 12,
+    "gaps_gt7": 21,
+    "gaps_gt14": 8,
+    "gaps_gt28": 0,
+    "max_gap_days": 17.8
+   },
+   "xcode-27": {
+    "weeks": 1,
+    "missed": 0,
+    "gaps_gt7": 1,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap_days": 10.4
+   },
+   "xcode-27-arm64": {
+    "weeks": 22,
+    "missed": 7,
+    "gaps_gt7": 10,
+    "gaps_gt14": 3,
+    "gaps_gt28": 0,
+    "max_gap_days": 22.7
+   }
+  },
+  "github_favourable_floor": {
+   "weeks": 1210,
+   "missed": 331,
+   "share": 0.274
+  }
+ },
+ "deploy_finish_readme_reverts_dropped/ga": {
+  "image_weeks": 1027,
+  "missed_weeks": 332,
+  "missed_share": 0.323,
+  "gaps_total": 769,
+  "gaps_closed": 746,
+  "gaps_gt7": 459,
+  "gaps_gt10": 182,
+  "gaps_gt10_share": 0.237,
+  "gaps_gt14": 122,
+  "gaps_gt14_closed": 120,
+  "gaps_gt14_open": 2,
+  "gaps_gt14_open_list": [
+   {
+    "image": "ubuntu24",
+    "from_version": "20261129.29",
+    "from_time": "2026-12-04T12:17:15+00:00",
+    "kind": "open_live",
+    "days": 20.0
+   },
+   {
+    "image": "win19",
+    "from_version": "20250511.1",
+    "from_time": "2025-05-14T12:11:27+00:00",
+    "kind": "open_to_window_end",
+    "days": 17.5
+   }
+  ],
+  "gaps_gt28": 15,
+  "gaps_gt28_closed": 15,
+  "stale_image_days_gt10": {
+   "days": 7330,
+   "stale": 1578,
+   "share": 0.215
+  },
+  "sens_excl_announced": {
+   "weeks": 1027,
+   "missed": 332,
+   "share": 0.323
+  },
+  "sens_excl_announced_and_comment_freezes": {
+   "weeks": 991,
+   "missed": 311,
+   "share": 0.314
+  },
+  "sens_excl_holiday_weeks": {
+   "weeks": 990,
+   "missed": 310,
+   "share": 0.313
+  },
+  "gaps_gt14_excl_announced": 122,
+  "gaps_gt14_excl_announced_and_comment_freezes": 106,
+  "gaps_gt14_closed_overlapping_comment_freezes": 16,
+  "gaps_gt14_announced": 0,
+  "by_family": {
+   "macos": {
+    "weeks": 494,
+    "missed": 193,
+    "share": 0.391
+   },
+   "ubuntu": {
+    "weeks": 281,
+    "missed": 71,
+    "share": 0.253
+   },
+   "windows": {
+    "weeks": 252,
+    "missed": 68,
+    "share": 0.27
+   }
+  },
+  "per_image": {
+   "macos-13": {
+    "weeks": 37,
+    "missed": 5,
+    "gaps_gt7": 19,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 26.2
+   },
+   "macos-13-arm64": {
+    "weeks": 37,
+    "missed": 6,
+    "gaps_gt7": 17,
+    "gaps_gt14": 3,
+    "gaps_gt28": 2,
+    "max_gap_days": 30.1
+   },
+   "macos-14": {
+    "weeks": 78,
+    "missed": 28,
+    "gaps_gt7": 37,
+    "gaps_gt14": 12,
+    "gaps_gt28": 2,
+    "max_gap_days": 41.2
+   },
+   "macos-14-arm64": {
+    "weeks": 78,
+    "missed": 28,
+    "gaps_gt7": 33,
+    "gaps_gt14": 10,
+    "gaps_gt28": 1,
+    "max_gap_days": 48.0
+   },
+   "macos-15": {
+    "weeks": 88,
+    "missed": 39,
+    "gaps_gt7": 34,
+    "gaps_gt14": 11,
+    "gaps_gt28": 1,
+    "max_gap_days": 108.1
+   },
+   "macos-15-arm64": {
+    "weeks": 88,
+    "missed": 38,
+    "gaps_gt7": 38,
+    "gaps_gt14": 14,
+    "gaps_gt28": 2,
+    "max_gap_days": 49.2
+   },
+   "macos-26": {
+    "weeks": 42,
+    "missed": 27,
+    "gaps_gt7": 13,
+    "gaps_gt14": 7,
+    "gaps_gt28": 1,
+    "max_gap_days": 108.1
+   },
+   "macos-26-arm64": {
+    "weeks": 42,
+    "missed": 20,
+    "gaps_gt7": 18,
+    "gaps_gt14": 5,
+    "gaps_gt28": 2,
+    "max_gap_days": 38.0
+   },
+   "ubuntu-slim": {
+    "weeks": 20,
+    "missed": 6,
+    "gaps_gt7": 7,
+    "gaps_gt14": 1,
+    "gaps_gt28": 1,
+    "max_gap_days": 50.0
+   },
+   "ubuntu20": {
+    "weeks": 3,
+    "missed": 1,
+    "gaps_gt7": 2,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 20.9
+   },
+   "ubuntu22": {
+    "weeks": 88,
+    "missed": 26,
+    "gaps_gt7": 40,
+    "gaps_gt14": 12,
+    "gaps_gt28": 1,
+    "max_gap_days": 30.8
+   },
+   "ubuntu22-arm64": {
+    "weeks": 14,
+    "missed": 2,
+    "gaps_gt7": 7,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.0
+   },
+   "ubuntu24": {
+    "weeks": 102,
+    "missed": 27,
+    "gaps_gt7": 45,
+    "gaps_gt14": 13,
+    "gaps_gt28": 2,
+    "max_gap_days": 29.0
+   },
+   "ubuntu24-arm64": {
+    "weeks": 28,
+    "missed": 5,
+    "gaps_gt7": 14,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.0
+   },
+   "ubuntu26": {
+    "weeks": 13,
+    "missed": 2,
+    "gaps_gt7": 7,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap_days": 13.9
+   },
+   "ubuntu26-arm64": {
+    "weeks": 13,
+    "missed": 2,
+    "gaps_gt7": 6,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap_days": 13.9
+   },
+   "win11-arm64": {
+    "weeks": 21,
+    "missed": 4,
+    "gaps_gt7": 11,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap_days": 14.0
+   },
+   "win11-vs2026-arm64": {
+    "weeks": 17,
+    "missed": 3,
+    "gaps_gt7": 9,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap_days": 10.0
+   },
+   "win19": {
+    "weeks": 20,
+    "missed": 5,
+    "gaps_gt7": 10,
+    "gaps_gt14": 5,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.2
+   },
+   "win22": {
+    "weeks": 102,
+    "missed": 28,
+    "gaps_gt7": 49,
+    "gaps_gt14": 11,
+    "gaps_gt28": 0,
+    "max_gap_days": 24.3
+   },
+   "win25": {
+    "weeks": 60,
+    "missed": 17,
+    "gaps_gt7": 28,
+    "gaps_gt14": 8,
+    "gaps_gt28": 0,
+    "max_gap_days": 24.3
+   },
+   "win25-vs2026": {
+    "weeks": 32,
+    "missed": 11,
+    "gaps_gt7": 14,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 23.9
+   },
+   "xcode-27-arm64": {
+    "weeks": 4,
+    "missed": 2,
+    "gaps_gt7": 1,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 19.8
+   }
+  },
+  "github_favourable_floor": {
+   "weeks": 924,
+   "missed": 162,
+   "share": 0.175
+  }
+ },
+ "release_publish_incl_all_prereleases/ga": {
+  "image_weeks": 1027,
+  "missed_weeks": 268,
+  "missed_share": 0.261,
+  "gaps_total": 779,
+  "gaps_closed": 756,
+  "gaps_gt7": 448,
+  "gaps_gt10": 175,
+  "gaps_gt10_share": 0.225,
+  "gaps_gt14": 119,
+  "gaps_gt14_closed": 117,
+  "gaps_gt14_open": 2,
+  "gaps_gt14_open_list": [
+   {
+    "image": "ubuntu24",
+    "from_version": "20261129.29",
+    "from_time": "2026-11-30T16:48:56+00:00",
+    "kind": "open_live",
+    "days": 23.8
+   },
+   {
+    "image": "win19",
+    "from_version": "20250511.1",
+    "from_time": "2025-05-12T14:04:53+00:00",
+    "kind": "open_to_window_end",
+    "days": 19.4
+   }
+  ],
+  "gaps_gt28": 17,
+  "gaps_gt28_closed": 17,
+  "stale_image_days_gt10": {
+   "days": 7346,
+   "stale": 1497,
+   "share": 0.204
+  },
+  "sens_excl_announced": {
+   "weeks": 1027,
+   "missed": 268,
+   "share": 0.261
+  },
+  "sens_excl_announced_and_comment_freezes": {
+   "weeks": 991,
+   "missed": 246,
+   "share": 0.248
+  },
+  "sens_excl_holiday_weeks": {
+   "weeks": 990,
+   "missed": 249,
+   "share": 0.252
+  },
+  "gaps_gt14_excl_announced": 119,
+  "gaps_gt14_excl_announced_and_comment_freezes": 103,
+  "gaps_gt14_closed_overlapping_comment_freezes": 16,
+  "gaps_gt14_announced": 0,
+  "by_family": {
+   "macos": {
+    "weeks": 494,
+    "missed": 165,
+    "share": 0.334
+   },
+   "ubuntu": {
+    "weeks": 281,
+    "missed": 56,
+    "share": 0.199
+   },
+   "windows": {
+    "weeks": 252,
+    "missed": 47,
+    "share": 0.187
+   }
+  },
+  "per_image": {
+   "macos-13": {
+    "weeks": 37,
+    "missed": 5,
+    "gaps_gt7": 19,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 26.7
+   },
+   "macos-13-arm64": {
+    "weeks": 37,
+    "missed": 5,
+    "gaps_gt7": 18,
+    "gaps_gt14": 3,
+    "gaps_gt28": 1,
+    "max_gap_days": 29.1
+   },
+   "macos-14": {
+    "weeks": 78,
+    "missed": 25,
+    "gaps_gt7": 31,
+    "gaps_gt14": 10,
+    "gaps_gt28": 2,
+    "max_gap_days": 35.9
+   },
+   "macos-14-arm64": {
+    "weeks": 78,
+    "missed": 21,
+    "gaps_gt7": 33,
+    "gaps_gt14": 10,
+    "gaps_gt28": 1,
+    "max_gap_days": 29.7
+   },
+   "macos-15": {
+    "weeks": 88,
+    "missed": 36,
+    "gaps_gt7": 31,
+    "gaps_gt14": 12,
+    "gaps_gt28": 3,
+    "max_gap_days": 105.9
+   },
+   "macos-15-arm64": {
+    "weeks": 88,
+    "missed": 30,
+    "gaps_gt7": 37,
+    "gaps_gt14": 10,
+    "gaps_gt28": 3,
+    "max_gap_days": 49.7
+   },
+   "macos-26": {
+    "weeks": 42,
+    "missed": 26,
+    "gaps_gt7": 13,
+    "gaps_gt14": 7,
+    "gaps_gt28": 1,
+    "max_gap_days": 105.8
+   },
+   "macos-26-arm64": {
+    "weeks": 42,
+    "missed": 15,
+    "gaps_gt7": 17,
+    "gaps_gt14": 6,
+    "gaps_gt28": 2,
+    "max_gap_days": 34.9
+   },
+   "ubuntu-slim": {
+    "weeks": 20,
+    "missed": 7,
+    "gaps_gt7": 6,
+    "gaps_gt14": 1,
+    "gaps_gt28": 1,
+    "max_gap_days": 55.0
+   },
+   "ubuntu20": {
+    "weeks": 3,
+    "missed": 0,
+    "gaps_gt7": 3,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 20.7
+   },
+   "ubuntu22": {
+    "weeks": 88,
+    "missed": 19,
+    "gaps_gt7": 38,
+    "gaps_gt14": 10,
+    "gaps_gt28": 1,
+    "max_gap_days": 29.3
+   },
+   "ubuntu22-arm64": {
+    "weeks": 14,
+    "missed": 2,
+    "gaps_gt7": 8,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.8
+   },
+   "ubuntu24": {
+    "weeks": 102,
+    "missed": 22,
+    "gaps_gt7": 45,
+    "gaps_gt14": 11,
+    "gaps_gt28": 2,
+    "max_gap_days": 30.2
+   },
+   "ubuntu24-arm64": {
+    "weeks": 28,
+    "missed": 3,
+    "gaps_gt7": 12,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.8
+   },
+   "ubuntu26": {
+    "weeks": 13,
+    "missed": 2,
+    "gaps_gt7": 7,
+    "gaps_gt14": 2,
+    "gaps_gt28": 0,
+    "max_gap_days": 14.8
+   },
+   "ubuntu26-arm64": {
+    "weeks": 13,
+    "missed": 1,
+    "gaps_gt7": 6,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 14.7
+   },
+   "win11-arm64": {
+    "weeks": 21,
+    "missed": 3,
+    "gaps_gt7": 12,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 14.0
+   },
+   "win11-vs2026-arm64": {
+    "weeks": 17,
+    "missed": 0,
+    "gaps_gt7": 8,
+    "gaps_gt14": 0,
+    "gaps_gt28": 0,
+    "max_gap_days": 10.8
+   },
+   "win19": {
+    "weeks": 20,
+    "missed": 4,
+    "gaps_gt7": 8,
+    "gaps_gt14": 5,
+    "gaps_gt28": 0,
+    "max_gap_days": 21.2
+   },
+   "win22": {
+    "weeks": 102,
+    "missed": 19,
+    "gaps_gt7": 49,
+    "gaps_gt14": 12,
+    "gaps_gt28": 0,
+    "max_gap_days": 23.2
+   },
+   "win25": {
+    "weeks": 60,
+    "missed": 14,
+    "gaps_gt7": 30,
+    "gaps_gt14": 7,
+    "gaps_gt28": 0,
+    "max_gap_days": 23.2
+   },
+   "win25-vs2026": {
+    "weeks": 32,
+    "missed": 7,
+    "gaps_gt7": 15,
+    "gaps_gt14": 5,
+    "gaps_gt28": 0,
+    "max_gap_days": 15.7
+   },
+   "xcode-27-arm64": {
+    "weeks": 4,
+    "missed": 2,
+    "gaps_gt7": 2,
+    "gaps_gt14": 1,
+    "gaps_gt28": 0,
+    "max_gap_days": 22.3
+   }
+  },
+  "github_favourable_floor": {
+   "weeks": 924,
+   "missed": 200,
+   "share": 0.216
+  }
+ },
+ "top_gaps_deploy_ga": [
+  {
+   "image": "macos-26",
+   "from_version": "20260824.0517",
+   "from_time": "2026-08-28T08:09:42+00:00",
+   "to_version": "20261208.0923",
+   "to_time": "2026-12-14T10:35:01+00:00",
+   "days": 108.1,
+   "from_url": "https://github.com/actions/runner-images/commit/3b5e6b447abb7eadff4a19ac472e806b1e063f42",
+   "to_url": "https://github.com/actions/runner-images/commit/55a0dc593cc39a9e2f82530372ef884eaabbccd0",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-15",
+   "from_version": "20260824.0482",
+   "from_time": "2026-08-28T08:09:32+00:00",
+   "to_version": "20261207.0896",
+   "to_time": "2026-12-14T10:29:56+00:00",
+   "days": 108.1,
+   "from_url": "https://github.com/actions/runner-images/commit/07cc2190cd4d100d9f69478219017720c02c40f6",
+   "to_url": "https://github.com/actions/runner-images/commit/37e7e2d0e511494b4a6d715bede306ad4e7f3d60",
+   "comment_freeze": ""
+  },
+  {
+   "image": "ubuntu-slim",
+   "from_version": "20260728.2",
+   "from_time": "2026-08-04T17:44:18+00:00",
+   "to_version": "20260922.6",
+   "to_time": "2026-09-23T17:21:51+00:00",
+   "days": 50.0,
+   "from_url": "https://github.com/actions/runner-images/commit/066b3201a74f4551f70c221a71c49746d02c0864",
+   "to_url": "https://github.com/actions/runner-images/commit/ebade26c60adcb867918b31c8f8caa37343a3d39",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-15-arm64",
+   "from_version": "20260907.0337",
+   "from_time": "2026-09-11T09:40:21+00:00",
+   "to_version": "20261028.0489",
+   "to_time": "2026-10-30T14:53:57+00:00",
+   "days": 49.2,
+   "from_url": "https://github.com/actions/runner-images/commit/f95c0c791f690fa64eaf9788bea06643a4176db5",
+   "to_url": "https://github.com/actions/runner-images/commit/4da2307112a0fad2fd2ecaca8ba7d08683b8c581",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-26-arm64",
+   "from_version": "20260907.0351",
+   "from_time": "2026-09-11T08:28:11+00:00",
+   "to_version": "20261013.0424",
+   "to_time": "2026-10-19T08:22:52+00:00",
+   "days": 38.0,
+   "from_url": "https://github.com/actions/runner-images/commit/0af81b6d930d02b52941d584bee9214c4bc228c6",
+   "to_url": "https://github.com/actions/runner-images/commit/d490982abb0217949a4cca2950c8d9903137280a",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-15-arm64",
+   "from_version": "20260727.0256",
+   "from_time": "2026-07-31T18:50:33+00:00",
+   "to_version": "20260829.0321",
+   "to_time": "2026-09-07T09:03:50+00:00",
+   "days": 37.6,
+   "from_url": "https://github.com/actions/runner-images/commit/1fe6f11765eedf01d0f944f935fda7fa94389510",
+   "to_url": "https://github.com/actions/runner-images/commit/b3f8da29e4eecf94200523e31be621984c1bdb6e",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-26-arm64",
+   "from_version": "20260728.0273",
+   "from_time": "2026-07-31T18:50:47+00:00",
+   "to_version": "20260831.0337",
+   "to_time": "2026-09-07T07:14:35+00:00",
+   "days": 37.5,
+   "from_url": "https://github.com/actions/runner-images/commit/8d3ea005fa2d87f3cbc9255c27fdfed9e901a043",
+   "to_url": "https://github.com/actions/runner-images/commit/689583644fcdf6eda0505d21b63875b0316859df",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-14-arm64",
+   "from_version": "20250120.774",
+   "from_time": "2025-01-22T17:57:32+00:00",
+   "to_version": "20250225.952",
+   "to_time": "2025-02-28T16:54:11+00:00",
+   "days": 37.0,
+   "from_url": "https://github.com/actions/runner-images/commit/f12b993a3aac70db2c9f881e7e904c0a045e9175",
+   "to_url": "https://github.com/actions/runner-images/commit/e8fc6d05aef167f7209a417f97c064642fbb601b",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-14",
+   "from_version": "20250928.1654",
+   "from_time": "2025-10-05T11:35:56+00:00",
+   "to_version": "20251104.0148",
+   "to_time": "2025-11-07T15:34:23+00:00",
+   "days": 33.2,
+   "from_url": "https://github.com/actions/runner-images/commit/468c712108149904da5a584b8edf963197e77515",
+   "to_url": "https://github.com/actions/runner-images/commit/c88ab81ef3bf413204b2338d121df25e795abf72",
+   "comment_freeze": ""
+  },
+  {
+   "image": "ubuntu22",
+   "from_version": "20260413.88",
+   "from_time": "2026-04-17T12:38:20+00:00",
+   "to_version": "20260513.139",
+   "to_time": "2026-05-18T08:27:11+00:00",
+   "days": 30.8,
+   "from_url": "https://github.com/actions/runner-images/commit/7247516018279d82cb46ded6f4280187f5d43295",
+   "to_url": "https://github.com/actions/runner-images/commit/719b7933682afe5a3744ec9e1dd12342a4a2b93c",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-14",
+   "from_version": "20250127.727",
+   "from_time": "2025-01-29T13:47:04+00:00",
+   "to_version": "20250224.833",
+   "to_time": "2025-02-28T16:15:41+00:00",
+   "days": 30.1,
+   "from_url": "https://github.com/actions/runner-images/commit/d97acc5bf3b942f6a0e8e74bd958bd0da4251932",
+   "to_url": "https://github.com/actions/runner-images/commit/6622d0ef414cdc98c488153a1a75af0121ad78a0",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-13-arm64",
+   "from_version": "20250127.672",
+   "from_time": "2025-01-29T15:06:03+00:00",
+   "to_version": "20250224.812",
+   "to_time": "2025-02-28T16:48:19+00:00",
+   "days": 30.1,
+   "from_url": "https://github.com/actions/runner-images/commit/680aca18e389ce4be5be3508e22e12aa7b26b42c",
+   "to_url": "https://github.com/actions/runner-images/commit/cddc266cdc94e6cce90b3b24825fbef919405289",
+   "comment_freeze": ""
+  }
+ ],
+ "top_gaps_deploy_ga_reverts_dropped": [
+  {
+   "image": "macos-26",
+   "from_version": "20260824.0517",
+   "from_time": "2026-08-28T08:09:42+00:00",
+   "to_version": "20261208.0923",
+   "to_time": "2026-12-14T10:35:01+00:00",
+   "days": 108.1,
+   "from_url": "https://github.com/actions/runner-images/commit/3b5e6b447abb7eadff4a19ac472e806b1e063f42",
+   "to_url": "https://github.com/actions/runner-images/commit/55a0dc593cc39a9e2f82530372ef884eaabbccd0",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-15",
+   "from_version": "20260824.0482",
+   "from_time": "2026-08-28T08:09:32+00:00",
+   "to_version": "20261207.0896",
+   "to_time": "2026-12-14T10:29:56+00:00",
+   "days": 108.1,
+   "from_url": "https://github.com/actions/runner-images/commit/07cc2190cd4d100d9f69478219017720c02c40f6",
+   "to_url": "https://github.com/actions/runner-images/commit/37e7e2d0e511494b4a6d715bede306ad4e7f3d60",
+   "comment_freeze": ""
+  },
+  {
+   "image": "ubuntu-slim",
+   "from_version": "20260728.2",
+   "from_time": "2026-08-04T17:44:18+00:00",
+   "to_version": "20260922.6",
+   "to_time": "2026-09-23T17:21:51+00:00",
+   "days": 50.0,
+   "from_url": "https://github.com/actions/runner-images/commit/066b3201a74f4551f70c221a71c49746d02c0864",
+   "to_url": "https://github.com/actions/runner-images/commit/ebade26c60adcb867918b31c8f8caa37343a3d39",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-15-arm64",
+   "from_version": "20260907.0337",
+   "from_time": "2026-09-11T09:40:21+00:00",
+   "to_version": "20261028.0489",
+   "to_time": "2026-10-30T14:53:57+00:00",
+   "days": 49.2,
+   "from_url": "https://github.com/actions/runner-images/commit/f95c0c791f690fa64eaf9788bea06643a4176db5",
+   "to_url": "https://github.com/actions/runner-images/commit/4da2307112a0fad2fd2ecaca8ba7d08683b8c581",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-14-arm64",
+   "from_version": "20250120.774",
+   "from_time": "2025-01-22T17:57:32+00:00",
+   "to_version": "20250304.1018",
+   "to_time": "2025-03-11T19:01:04+00:00",
+   "days": 48.0,
+   "from_url": "https://github.com/actions/runner-images/commit/f12b993a3aac70db2c9f881e7e904c0a045e9175",
+   "to_url": "https://github.com/actions/runner-images/commit/5f43149423da18cc574ff21a6a850840469905d6",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-14",
+   "from_version": "20250127.727",
+   "from_time": "2025-01-29T13:47:04+00:00",
+   "to_version": "20250304.890",
+   "to_time": "2025-03-11T18:04:03+00:00",
+   "days": 41.2,
+   "from_url": "https://github.com/actions/runner-images/commit/d97acc5bf3b942f6a0e8e74bd958bd0da4251932",
+   "to_url": "https://github.com/actions/runner-images/commit/6f0d16bb03b8ab2de94842069dc97893a4483ced",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-26-arm64",
+   "from_version": "20260907.0351",
+   "from_time": "2026-09-11T08:28:11+00:00",
+   "to_version": "20261013.0424",
+   "to_time": "2026-10-19T08:22:52+00:00",
+   "days": 38.0,
+   "from_url": "https://github.com/actions/runner-images/commit/0af81b6d930d02b52941d584bee9214c4bc228c6",
+   "to_url": "https://github.com/actions/runner-images/commit/d490982abb0217949a4cca2950c8d9903137280a",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-15-arm64",
+   "from_version": "20260727.0256",
+   "from_time": "2026-07-31T18:50:33+00:00",
+   "to_version": "20260829.0321",
+   "to_time": "2026-09-07T09:03:50+00:00",
+   "days": 37.6,
+   "from_url": "https://github.com/actions/runner-images/commit/1fe6f11765eedf01d0f944f935fda7fa94389510",
+   "to_url": "https://github.com/actions/runner-images/commit/b3f8da29e4eecf94200523e31be621984c1bdb6e",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-26-arm64",
+   "from_version": "20260728.0273",
+   "from_time": "2026-07-31T18:50:47+00:00",
+   "to_version": "20260831.0337",
+   "to_time": "2026-09-07T07:14:35+00:00",
+   "days": 37.5,
+   "from_url": "https://github.com/actions/runner-images/commit/8d3ea005fa2d87f3cbc9255c27fdfed9e901a043",
+   "to_url": "https://github.com/actions/runner-images/commit/689583644fcdf6eda0505d21b63875b0316859df",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-14",
+   "from_version": "20250928.1654",
+   "from_time": "2025-10-05T11:35:56+00:00",
+   "to_version": "20251104.0148",
+   "to_time": "2025-11-07T15:34:23+00:00",
+   "days": 33.2,
+   "from_url": "https://github.com/actions/runner-images/commit/468c712108149904da5a584b8edf963197e77515",
+   "to_url": "https://github.com/actions/runner-images/commit/c88ab81ef3bf413204b2338d121df25e795abf72",
+   "comment_freeze": ""
+  },
+  {
+   "image": "ubuntu22",
+   "from_version": "20260413.88",
+   "from_time": "2026-04-17T12:38:20+00:00",
+   "to_version": "20260513.139",
+   "to_time": "2026-05-18T08:27:11+00:00",
+   "days": 30.8,
+   "from_url": "https://github.com/actions/runner-images/commit/7247516018279d82cb46ded6f4280187f5d43295",
+   "to_url": "https://github.com/actions/runner-images/commit/719b7933682afe5a3744ec9e1dd12342a4a2b93c",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-13-arm64",
+   "from_version": "20250127.672",
+   "from_time": "2025-01-29T15:06:03+00:00",
+   "to_version": "20250224.812",
+   "to_time": "2025-02-28T16:48:19+00:00",
+   "days": 30.1,
+   "from_url": "https://github.com/actions/runner-images/commit/680aca18e389ce4be5be3508e22e12aa7b26b42c",
+   "to_url": "https://github.com/actions/runner-images/commit/cddc266cdc94e6cce90b3b24825fbef919405289",
+   "comment_freeze": ""
+  }
+ ],
+ "top_gaps_release_ga": [
+  {
+   "image": "macos-15",
+   "from_version": "20260824.0482",
+   "from_time": "2026-08-24T14:32:53+00:00",
+   "to_version": "20261207.0896",
+   "to_time": "2026-12-08T12:52:15+00:00",
+   "days": 105.9,
+   "from_url": "https://github.com/actions/runner-images/releases/tag/macos-15/20260824.0482",
+   "to_url": "https://github.com/actions/runner-images/releases/tag/macos-15/20261207.0896",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-26",
+   "from_version": "20260824.0517",
+   "from_time": "2026-08-24T16:45:40+00:00",
+   "to_version": "20261208.0923",
+   "to_time": "2026-12-08T12:50:36+00:00",
+   "days": 105.8,
+   "from_url": "https://github.com/actions/runner-images/releases/tag/macos-26/20260824.0517",
+   "to_url": "https://github.com/actions/runner-images/releases/tag/macos-26/20261208.0923",
+   "comment_freeze": ""
+  },
+  {
+   "image": "ubuntu-slim",
+   "from_version": "20260728.2",
+   "from_time": "2026-07-29T13:42:58+00:00",
+   "to_version": "20260922.6",
+   "to_time": "2026-09-22T13:03:59+00:00",
+   "days": 55.0,
+   "from_url": "https://github.com/actions/runner-images/releases/tag/ubuntu-slim/20260728.2",
+   "to_url": "https://github.com/actions/runner-images/releases/tag/ubuntu-slim/20260922.6",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-15-arm64",
+   "from_version": "20260907.0337",
+   "from_time": "2026-09-08T18:38:25+00:00",
+   "to_version": "20261028.0489",
+   "to_time": "2026-10-28T12:02:51+00:00",
+   "days": 49.7,
+   "from_url": "https://github.com/actions/runner-images/releases/tag/macos-15-arm64/20260907.0337",
+   "to_url": "https://github.com/actions/runner-images/releases/tag/macos-15-arm64/20261028.0489",
+   "comment_freeze": ""
+  },
+  {
+   "image": "macos-14-arm64",
+   "from_version": "20250120.774",
+   "from_time": "2025-01-20T13:26:43+00:00",
+   "to_version": "20250225.952",
+   "to_time": "2025-02-26T10:10:23+00:00",
+   "days": 36.9,
+   "from_url": "https://github.com/actions/runner-images/releases/tag/macos-14-arm64/20250120.774",
+   "to_url": "https://github.com/actions/runner-images/releases/tag/macos-14-arm64/20250225.952",
+   "comment_freeze": ""
+  }
+ ],
+ "facts": {
+  "week_2026_06_01": {
+   "deploy": {
+    "ga_images": 12,
+    "missed": 11,
+    "got_a_version": [
+     "macos-15-arm64"
+    ]
+   },
+   "release": {
+    "ga_images": 12,
+    "missed": 12,
+    "got_a_version": []
+   }
+  },
+  "christmas_2025": {
+   "2025-12-22": {
+    "ga_images": 8,
+    "missed": 8,
+    "got_a_version": []
+   },
+   "2025-12-29": {
+    "ga_images": 8,
+    "missed": 8,
+    "got_a_version": []
+   }
+  },
+  "christmas_2025_release": {
+   "2025-12-22": {
+    "ga_images": 8,
+    "missed": 8,
+    "got_a_version": []
+   },
+   "2025-12-29": {
+    "ga_images": 8,
+    "missed": 8,
+    "got_a_version": []
+   }
+  },
+  "thanksgiving": {
+   "2025-11-24": {
+    "ga_images": 8,
+    "missed": 4,
+    "got_a_version": [
+     "macos-14",
+     "macos-14-arm64",
+     "macos-15",
+     "macos-15-arm64"
+    ]
+   },
+   "2026-11-23": {
+    "ga_images": 13,
+    "missed": 2,
+    "got_a_version": [
+     "macos-15-arm64",
+     "macos-26-arm64",
+     "ubuntu-slim",
+     "ubuntu24",
+     "ubuntu24-arm64",
+     "ubuntu26",
+     "ubuntu26-arm64",
+     "win11-vs2026-arm64",
+     "win22",
+     "win25-vs2026",
+     "xcode-27-arm64"
+    ]
+   }
+  },
+  "prereleases_2025_2026": {
+   "total": 24,
+   "reached_readme": [
+    [
+     "macos-15",
+     "20251210.0072",
+     "2025-12-10"
+    ],
+    [
+     "macos-15",
+     "20260525.0142",
+     "2026-05-29"
+    ],
+    [
+     "macos-26-arm64",
+     "20260907.0351",
+     "2026-09-08"
+    ],
+    [
+     "ubuntu22",
+     "20260112.2",
+     "2026-01-13"
+    ],
+    [
+     "ubuntu24",
+     "20250323.1",
+     "2025-03-24"
+    ],
+    [
+     "win22",
+     "20260112.2",
+     "2026-01-13"
+    ]
+   ],
+   "never_reached_readme": 18
+  },
+  "family_weeks_with_no_version_in_any_image": {
+   "deploy_finish_readme": {
+    "macos": {
+     "weeks": 102,
+     "missed": 22
+    },
+    "ubuntu": {
+     "weeks": 102,
+     "missed": 19
+    },
+    "windows": {
+     "weeks": 102,
+     "missed": 21
+    }
+   },
+   "release_publish": {
+    "macos": {
+     "weeks": 102,
+     "missed": 22
+    },
+    "ubuntu": {
+     "weeks": 102,
+     "missed": 20
+    },
+    "windows": {
+     "weeks": 102,
+     "missed": 16
+    }
+   }
+  }
+ },
+ "killcheck_a": {
+  "readme_parser": "content (Image Version line), first-parent main",
+  "reverted_readme_versions_counted_as_deployed": [
+   [
+    "macos-14",
+    "20250224.833",
+    "https://github.com/actions/runner-images/commit/23e31c93303d4ebfdcc0bc67fb1ac5b0ae217d3d"
+   ],
+   [
+    "macos-14",
+    "20260311.0286",
+    "https://github.com/actions/runner-images/commit/0c88026a49cda4217913f770837933bbb8e0400e"
+   ],
+   [
+    "macos-14-arm64",
+    "20250225.952",
+    "https://github.com/actions/runner-images/commit/0f23c02540eafb7dc284070ba7972073705412a5"
+   ],
+   [
+    "macos-15",
+    "20250226.755",
+    "https://github.com/actions/runner-images/commit/8394289b46828494d882c7ffff9cce1220f56c17"
+   ],
+   [
+    "macos-15",
+    "20250312.936",
+    "https://github.com/actions/runner-images/commit/d7a88d213aa692c8222be589ebbefa67525700ff"
+   ],
+   [
+    "macos-15-arm64",
+    "20250127.616",
+    "https://github.com/actions/runner-images/commit/94f8e7af81e04d13c9fdb61061b571afa1bcf2ea"
+   ],
+   [
+    "macos-15-arm64",
+    "20250210.664",
+    "https://github.com/actions/runner-images/commit/cb8e8e7b5d1597e409567c2719b77ae2afe54760"
+   ],
+   [
+    "macos-15-arm64",
+    "20250226.766",
+    "https://github.com/actions/runner-images/commit/a88fc4db06ae2350cb3128627b7fe4b5ee847f8e"
+   ],
+   [
+    "macos-15-arm64",
+    "20250312.1001",
+    "https://github.com/actions/runner-images/commit/86ef9be8745af78c1e11cce2921532217216c90b"
+   ],
+   [
+    "ubuntu22",
+    "20260209.31",
+    "https://github.com/actions/runner-images/commit/6a88e384e218dcc8cec793d282cc8a2ad8e6da39"
+   ],
+   [
+    "ubuntu24",
+    "20251014.76",
+    "https://github.com/actions/runner-images/commit/f45f9550424d71955643962414719fa7ca4dcf04"
+   ],
+   [
+    "ubuntu24",
+    "20260209.23",
+    "https://github.com/actions/runner-images/commit/8323333063d769a66f5985874036fbf97733cb93"
+   ]
+  ],
+  "readme_placeholder_versions_ignored": [
+   [
+    "ubuntu-slim",
+    "1.0",
+    "eee07434"
+   ]
+  ],
+  "versions": 963,
+  "readme_without_release": [
+   [
+    "macos-15-arm64",
+    "20250210.664",
+    "2025-02-11"
+   ],
+   [
+    "ubuntu22",
+    "20260209.31",
+    "2026-02-18"
+   ],
+   [
+    "ubuntu24",
+    "20251014.76",
+    "2025-10-20"
+   ],
+   [
+    "ubuntu24",
+    "20260209.23",
+    "2026-02-18"
+   ],
+   [
+    "xcode-27",
+    "20260714.0035",
+    "2026-07-15"
+   ],
+   [
+    "xcode-27",
+    "20260728.0060",
+    "2026-07-31"
+   ]
+  ],
+  "release_without_readme": [
+   [
+    "macos-14-arm64",
+    "20250127.794",
+    "2025-01-27",
+    "prerelease"
+   ],
+   [
+    "macos-15-arm64",
+    "20261112.0539",
+    "2026-11-12",
+    "prerelease"
+   ],
+   [
+    "macos-26-arm64",
+    "20261021.0445",
+    "2026-10-22",
+    "release"
+   ],
+   [
+    "macos-26-arm64",
+    "20261112.0504",
+    "2026-11-13",
+    "prerelease"
+   ],
+   [
+    "ubuntu20",
+    "20250113.1",
+    "2025-01-14",
+    "prerelease"
+   ],
+   [
+    "ubuntu20",
+    "20250323.1",
+    "2025-03-24",
+    "prerelease"
+   ],
+   [
+    "ubuntu20",
+    "20250330.1",
+    "2025-03-31",
+    "prerelease"
+   ],
+   [
+    "ubuntu22",
+    "20250113.1",
+    "2025-01-14",
+    "prerelease"
+   ],
+   [
+    "ubuntu22",
+    "20250330.1",
+    "2025-03-31",
+    "prerelease"
+   ],
+   [
+    "ubuntu24",
+    "20250113.1",
+    "2025-01-14",
+    "prerelease"
+   ],
+   [
+    "ubuntu24",
+    "20250330.1",
+    "2025-03-31",
+    "prerelease"
+   ],
+   [
+    "ubuntu26",
+    "20260726.86",
+    "2026-07-27",
+    "release"
+   ],
+   [
+    "ubuntu26-arm64",
+    "20260726.74",
+    "2026-07-27",
+    "release"
+   ],
+   [
+    "win11-arm64",
+    "20260419.19",
+    "2026-04-22",
+    "prerelease"
+   ],
+   [
+    "win11-vs2026-arm64",
+    "20260727.110",
+    "2026-07-28",
+    "release"
+   ],
+   [
+    "win19",
+    "20250324.2",
+    "2025-03-25",
+    "prerelease"
+   ],
+   [
+    "win19",
+    "20250623.1",
+    "2025-06-24",
+    "prerelease"
+   ],
+   [
+    "win19",
+    "20250630.1",
+    "2025-07-01",
+    "prerelease"
+   ],
+   [
+    "win22",
+    "20250324.3",
+    "2025-03-25",
+    "prerelease"
+   ],
+   [
+    "win25",
+    "20250324.2",
+    "2025-03-25",
+    "prerelease"
+   ],
+   [
+    "win25",
+    "20250330.1",
+    "2025-04-01",
+    "prerelease"
+   ],
+   [
+    "win25-vs2026",
+    "20260728.188",
+    "2026-07-29",
+    "release"
+   ],
+   [
+    "xcode-27-arm64",
+    "20260728.0060",
+    "2026-07-28",
+    "release"
+   ],
+   [
+    "xcode-27-arm64",
+    "20261119.0378",
+    "2026-11-19",
+    "prerelease"
+   ]
+  ],
+  "lag_days_median": 2.8,
+  "lag_days_p90": 5.74,
+  "lag_days_max": 11.15,
+  "release_without_readme_count": {
+   "release": 6,
+   "prerelease": 18
+  }
+ },
+ "live": {
+  "ubuntu24": {
+   "deploy_finish_readme": {
+    "last_version": "20261129.29",
+    "at": "2026-12-04T12:17:15+00:00",
+    "days_since": 20.0
+   },
+   "release_publish": {
+    "last_version": "20261129.29",
+    "at": "2026-11-30T16:48:56+00:00",
+    "days_since": 23.8
+   }
+  },
+  "ubuntu26": {
+   "deploy_finish_readme": {
+    "last_version": "20261214.36",
+    "at": "2026-12-18T11:32:51+00:00",
+    "days_since": 6.0
+   },
+   "release_publish": {
+    "last_version": "20261214.36",
+    "at": "2026-12-15T11:25:28+00:00",
+    "days_since": 9.0
+   }
+  },
+  "ubuntu24-arm64": {
+   "deploy_finish_readme": {
+    "last_version": "20261213.212",
+    "at": "2026-12-18T11:32:03+00:00",
+    "days_since": 6.0
+   },
+   "release_publish": {
+    "last_version": "20261213.212",
+    "at": "2026-12-14T14:16:43+00:00",
+    "days_since": 9.9
+   }
+  },
+  "ubuntu26-arm64": {
+   "deploy_finish_readme": {
+    "last_version": "20261213.214",
+    "at": "2026-12-18T11:32:21+00:00",
+    "days_since": 6.0
+   },
+   "release_publish": {
+    "last_version": "20261213.214",
+    "at": "2026-12-14T14:19:04+00:00",
+    "days_since": 9.9
+   }
+  },
+  "ubuntu-slim": {
+   "deploy_finish_readme": {
+    "last_version": "20261213.83",
+    "at": "2026-12-17T15:23:21+00:00",
+    "days_since": 6.9
+   },
+   "release_publish": {
+    "last_version": "20261213.83",
+    "at": "2026-12-14T14:53:01+00:00",
+    "days_since": 9.9
+   }
+  },
+  "win22": {
+   "deploy_finish_readme": {
+    "last_version": "20261213.394",
+    "at": "2026-12-18T11:32:59+00:00",
+    "days_since": 6.0
+   },
+   "release_publish": {
+    "last_version": "20261213.394",
+    "at": "2026-12-14T14:25:11+00:00",
+    "days_since": 9.9
+   }
+  },
+  "win25-vs2026": {
+   "deploy_finish_readme": {
+    "last_version": "20261213.340",
+    "at": "2026-12-18T11:33:29+00:00",
+    "days_since": 6.0
+   },
+   "release_publish": {
+    "last_version": "20261213.340",
+    "at": "2026-12-14T14:27:19+00:00",
+    "days_since": 9.9
+   }
+  },
+  "win11-vs2026-arm64": {
+   "deploy_finish_readme": {
+    "last_version": "20261213.244",
+    "at": "2026-12-18T11:32:34+00:00",
+    "days_since": 6.0
+   },
+   "release_publish": {
+    "last_version": "20261213.244",
+    "at": "2026-12-14T14:29:04+00:00",
+    "days_since": 9.9
+   }
+  },
+  "macos-15": {
+   "deploy_finish_readme": {
+    "last_version": "20261215.0925",
+    "at": "2026-12-21T07:27:29+00:00",
+    "days_since": 3.2
+   },
+   "release_publish": {
+    "last_version": "20261215.0925",
+    "at": "2026-12-15T17:42:16+00:00",
+    "days_since": 8.8
+   }
+  },
+  "macos-15-arm64": {
+   "deploy_finish_readme": {
+    "last_version": "20261215.0602",
+    "at": "2026-12-21T06:04:50+00:00",
+    "days_since": 3.2
+   },
+   "release_publish": {
+    "last_version": "20261215.0602",
+    "at": "2026-12-15T17:41:16+00:00",
+    "days_since": 8.8
+   }
+  },
+  "macos-26": {
+   "deploy_finish_readme": {
+    "last_version": "20261215.0952",
+    "at": "2026-12-21T06:04:58+00:00",
+    "days_since": 3.2
+   },
+   "release_publish": {
+    "last_version": "20261215.0952",
+    "at": "2026-12-16T16:27:59+00:00",
+    "days_since": 7.8
+   }
+  },
+  "macos-26-arm64": {
+   "deploy_finish_readme": {
+    "last_version": "20261215.0569",
+    "at": "2026-12-21T06:05:02+00:00",
+    "days_since": 3.2
+   },
+   "release_publish": {
+    "last_version": "20261215.0569",
+    "at": "2026-12-15T19:41:06+00:00",
+    "days_since": 8.7
+   }
+  },
+  "xcode-27-arm64": {
+   "deploy_finish_readme": {
+    "last_version": "20261216.0451",
+    "at": "2026-12-17T14:48:22+00:00",
+    "days_since": 6.9
+   },
+   "release_publish": {
+    "last_version": "20261216.0451",
+    "at": "2026-12-16T18:04:43+00:00",
+    "days_since": 7.7
+   }
+  }
+ },
+ "headline": {
+  "text": "GA images, 1 Jan 2025-23 Dec 2026: 326 of 1,027 image-weeks (31.7%) brought no newly deployed version (Readme deploy-finish clock, reverted rollouts counted); 278 (27.1%) on the release-publish clock. 120 of 775 gaps >14 d (118 closed, 2 open), 14 >28 d; 0 of the >14 d gaps announced. Worst: macos-26 108.1 d (2026-08-28 to 2026-12-14). Live: ubuntu24 20.0 d since last deployment (2026-12-04). GitHub-favourable floor: 154/924 (16.7%).",
+  "deploy_missed": [
+   326,
+   1027,
+   0.317
+  ],
+  "release_missed": [
+   278,
+   1027,
+   0.271
+  ],
+  "deploy_missed_reverts_dropped": [
+   332,
+   1027,
+   0.323
+  ],
+  "release_missed_incl_all_prereleases": [
+   268,
+   1027,
+   0.261
+  ],
+  "github_favourable_floor_deploy": {
+   "weeks": 924,
+   "missed": 154,
+   "share": 0.167
+  },
+  "github_favourable_floor_release_incl_all_prereleases": {
+   "weeks": 924,
+   "missed": 200,
+   "share": 0.216
+  }
+ }
+}

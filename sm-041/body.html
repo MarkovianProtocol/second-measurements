@@ -1,0 +1,100 @@
+<main class="paper">
+<p class="id">SECOND MEASUREMENT SM-041</p>
+<h1>326 of 1,027 weeks of GA GitHub-hosted runner images in 2025 and 2026 brought no new image, against the runner-images README&rsquo;s &ldquo;Images are updated on a weekly cadence&rdquo;</h1>
+<p class="meta"><span>Markovian Protocol</span><span>Measured 2026-12-24</span><span>Status: <span style="color:var(--pend)">draft, not published</span></span><span>DOI: pending</span></p>
+<p class="plain">GitHub Actions jobs on GitHub-hosted runners start from virtual-machine images that GitHub builds in the public actions/runner-images repository: one image each for Ubuntu 22.04, Ubuntu 24.04, Windows Server 2022, macOS 15 and so on. Each new image version gets a release in the repository, and when its rollout finishes GitHub commits the new version number to that image&rsquo;s Readme file. We read both records for every generally available (GA) image from 1 January 2025 to 23 December 2026 and counted the calendar weeks in which an image got no new version. About two-thirds of image-weeks did get one.</p>
+
+<div class="short"><b class="k">The short version</b><ul>
+<li>The runner-images README, for Beta and for GA images: &ldquo;Images are updated on a weekly cadence&rdquo; <a href="#r1">[1]</a>.</li>
+<li><b>326 of 1,027 GA image-weeks (31.7%) brought no newly deployed version.</b> Timed by release instead of deployment: 278 (27.1%). The other 701 weeks (68%) did get one.</li>
+<li>120 of the gaps between versions ran longer than 14 days, 14 longer than 28. None matches an Announcement issue or changelog post.</li>
+<li>The longest: the macOS 15 and macOS 26 Intel images, 108 days (28 August to 14 December 2026).</li>
+<li>Right now: ubuntu-24.04 has had no new image for 20 days. Every other GA image got one in the last 7.</li>
+<li>Making every GitHub-favourable choice at once still leaves 154 of 924 image-weeks (16.7%), about 1 in 6, without an update.</li>
+</ul></div>
+
+<h2>The claim, in their words</h2>
+<p>The actions/runner-images README, read at its current version (last changed 27 November 2026) <a href="#r1">[1]</a>:</p>
+<ul>
+<li>Under &ldquo;Beta&rdquo; (line 71) and again under &ldquo;GA&rdquo; (line 76): &ldquo;Images are updated on a weekly cadence.&rdquo;</li>
+<li>Under &ldquo;Cadence&rdquo; (line 107): &ldquo;We typically deploy weekly updates to the software on the runner images.&rdquo;</li>
+<li>Line 192: &ldquo;Usually, image deployment takes 2-3 days, and documentation in the <code>main</code> branch is only updated when deployment is finished.&rdquo;</li>
+</ul>
+<p>The wording has been the same through the whole period. We test lines 71 and 76, which carry no qualifier. Line 107 says &ldquo;typically&rdquo;, and an update in 68% of weeks arguably meets that, so we do not count it as broken.</p>
+
+<h2>What we counted</h2>
+<p>An image-week is one GA image in one ISO week (Monday to Sunday, UTC) that lies wholly inside the image&rsquo;s GA period. A week counts as missed if no new image version finished deploying in it.</p>
+<p>Deployment finish is the first commit on <code>main</code> that changes the <code>Image Version</code> line in the image&rsquo;s Readme, which line 192 says happens only once deployment is finished <a href="#r2">[2]</a>. We read the version line itself, not the commit title, because some deployments were committed under other titles (the 13 August 2025 macOS updates, for example). The second clock is the release&rsquo;s publication time <a href="#r3">[3]</a>. The main figures are given on both; all are in summary.json. Their median distance is 2.8 days, close to the &ldquo;2-3 days&rdquo; of line 192.</p>
+<p>GA periods follow the README&rsquo;s image table and GitHub&rsquo;s own announcements <a href="#r4">[4]</a>. Images in an announced deprecation phase are left out, because updates stop by design. So are periods after a label moved to a newer image: windows-2025 moved to the Visual Studio 2026 image on 8 June 2026 (#14017). ubuntu-slim starts on 29 July 2026, because #14413 shows earlier versions being served without any release or Readme entry, so they can&rsquo;t be timed. 23 image tags qualify for some part of the period.</p>
+<div class="tw"><table>
+<tr><th>Platform</th><th class="n">Image-weeks</th><th class="n">No new deployment</th><th class="n">No new release</th></tr>
+<tr><td>macOS (including Xcode 27)</td><td class="n">494</td><td class="n">190 (38.5%)</td><td class="n">168 (34.0%)</td></tr>
+<tr><td>Ubuntu</td><td class="n">281</td><td class="n">68 (24.2%)</td><td class="n">61 (21.7%)</td></tr>
+<tr><td>Windows</td><td class="n">252</td><td class="n">68 (27.0%)</td><td class="n">49 (19.4%)</td></tr>
+<tr><td><b>All GA images</b></td><td class="n"><b>1,027</b></td><td class="n"><b>326 (31.7%)</b></td><td class="n"><b>278 (27.1%)</b></td></tr>
+</table></div>
+<p class="cap">The release clock includes 7 releases still marked prerelease whose version did reach a Readme.</p>
+
+<h2>How long the gaps ran</h2>
+<p>Between consecutive deployed versions there were 775 gaps. 184 were longer than 10 days, 120 longer than 14 and 14 longer than 28. Two of the 120 are still open or were cut off by a window end: ubuntu24 now, and windows-2019, at the start of its deprecation on 1 June 2025.</p>
+<p>The longest, on the deploy clock:</p>
+<ul>
+<li>macOS 15 and macOS 26 Intel: 108.1 days, 28 August to 14 December 2026. Their versions were released on the same days. A user opened #15465 on 6 December: &ldquo;There has not been a new image deployment for macOS Intel since August.&rdquo; The runner-images team replied the next day that much software had dropped Intel support in August and the resulting issues were now fixed <a href="#r5">[5]</a>.</li>
+<li>ubuntu-slim: 50.0 days, 4 August to 23 September 2026. #14633, opened 25 August, asked for an image update to fix a Git 2.54 regression. The team closed it on 28 September &ldquo;with the recent deployment of a new ubuntu slim version&rdquo; <a href="#r5">[5]</a>.</li>
+<li>macOS 15 arm64: 49.2 days, 11 September to 30 October 2026. macOS 26 arm64 over nearly the same dates: 38.0 days.</li>
+<li>macOS 15 arm64 and macOS 26 arm64 again, 31 July to 7 September 2026: 37.6 and 37.5 days.</li>
+<li>Outside macOS and ubuntu-slim, the longest was Ubuntu 22.04: 30.8 days, 17 April to 18 May 2026.</li>
+</ul>
+<p>In some weeks every GA image missed. All 8 GA images missed both Christmas weeks of 2025 (22 and 29 December). In the week of 1 June 2026, 11 of 12 GA images finished no deployment; only macOS 15 arm64 did. The June week falls inside a deployment freeze that the runner-images team mentioned in an issue comment (#14104). For the year end, the only mention we found is a comment about the 2024/25 freeze (#11259), from an account with no role in the repository <a href="#r5">[5]</a>. Neither freeze had an Announcement issue or a changelog post. The one announced pause in the period, for the Ubuntu arm64 images during their May 2026 migration, ends before those images enter the count <a href="#r6">[6]</a>.</p>
+
+<h2>Right now</h2>
+<p>ubuntu-24.04 (x64) has run image 20261129.29 since its rollout finished on 4 December, 20.0 days as of 24 December 12:00 UTC; its release was published on 30 November. In the same period Ubuntu 22.04, Ubuntu 24.04 arm64 and Windows Server 2022 got releases on 8 and 14 December, and Ubuntu 26.04 on 15 December.</p>
+<p>On 19 December a user asked in GitHub&rsquo;s community discussions (#216000) whether three Ubuntu 24.04 security notices published after that image was built had reached the runner: Python (USN-9293-1, 1 December), OpenSSL (USN-9466-1, 3 December) and curl (USN-9886-1, 18 December) <a href="#r7">[7]</a>. GitHub has not replied. The current ubuntu-24.04 Readme lists libssl-dev 3.0.13-0ubuntu3.16; the arm64 Readme lists 3.0.13-0ubuntu3.18, the fixed version a reply in the discussion gives for USN-9466-1. The curl fix is in no released image yet, so it is not specific to this gap.</p>
+
+<h2>How sure we are</h2>
+<ul>
+<li>A second count, written without reading ours, parsed the Readme history and releases from scratch. Its own GA periods were wider (443 of 1,174), and on review it judged ours closer to the sources. Run on our periods its code gives 332 of 1,026 missed weeks, 120 closed gaps over 14 days and 15 over 28, and its 8 longest gaps match ours with reverts dropped to the minute. That count drops reverted versions; ours with reverts dropped gives 332 of 1,027, 120 and 15. The one-week difference is Xcode 27, which went GA on a Monday afternoon.</li>
+<li>Reverted versions count as deployed, because they were served: #11697 is a user on macos-14 20250224.833 before it was rolled back, and #13190 a kernel regression in ubuntu24 20251014 <a href="#r5">[5]</a>. 12 versions were reverted. Dropping them gives 332 of 1,027 (32.3%).</li>
+<li>The two clocks fall on different weekdays: Readme commits cluster on Fridays, releases on Mondays and Tuesdays. Two weekday-neutral measures agree across them. Image-days more than 10 days after the image&rsquo;s last new version: 20.8% on the deploy clock, 21.1% on the release clock. Gaps over 10 days: 23.7% and 23.6%.</li>
+<li>The GitHub-favourable count, everything at once: reverted versions counted; a week passes if a version finished in it or in the 3 days before it; holiday weeks (Thanksgiving, Christmas, New Year), weeks covered by a comment-mentioned freeze, and the macOS Intel weeks of 24 August to 14 December 2026 left out. <b>154 of 924 image-weeks (16.7%)</b> still had no deployment. On the release clock with every prerelease counted: 200 of 924 (21.6%).</li>
+<li>The 8 longest gaps and the live ubuntu24 gap were checked by hand against the releases (including prerelease and draft flags) and each Readme&rsquo;s commit history. No new version or hotfix falls inside any of them; the only Readme commit inside one (27 November) removed macOS 14 documentation and left the version line unchanged.</li>
+</ul>
+
+<h2>What this can&rsquo;t see</h2>
+<p>A Readme commit is when GitHub declared a rollout finished. In #12720 (August 2025) users were still served old images after that point; the team changed the process on 19 September 2025 so that a deployment is not marked complete until all runners have updated <a href="#r5">[5]</a>. Before then, real staleness may be longer than measured here. The count covers only what the repository records: not Azure DevOps hosted agents, which use the same images, and not GitHub&rsquo;s larger runners. It counts new image versions and does not look at what changed in them. ubuntu-slim before 29 July 2026 can&rsquo;t be measured at all.</p>
+
+<h2>Earlier work</h2>
+<p>An automatically generated statistics page for the repository (ghe.derekchia.com, built from GH Archive) gives &ldquo;2d median gap &middot; 155 release days&rdquo; for 1 January 2024 to 31 May 2025 <a href="#r8">[8]</a>. That counts days with any release across the whole repository and does not compare them with the weekly line; we read it from a search excerpt, as the page blocks automated access. A post on dev.to in August 2026 (&ldquo;runner-drift&rdquo;) uses the Readme commit log as the image version history, the same clock used here, to diff what changed between images; it does not measure intervals <a href="#r9">[9]</a>. Users have reported stale images one at a time: in actions/setup-node#1236 a member of the runner-images team wrote on 6 March 2025 that toolcache updates take &ldquo;most likely up to six days, but there are exceptions, like now with macOS, where the image has not been updated for a month or so&rdquo; <a href="#r10">[10]</a>; #15208 and #14461 are 2026 reports for macOS 26 arm64 and windows-2025 <a href="#r5">[5]</a>. We found no per-image count of update intervals against the weekly line.</p>
+
+<h2>Questions for GitHub</h2>
+<ol>
+<li>Is &ldquo;weekly cadence&rdquo; tracked internally per image, and against what target?</li>
+<li>Was the macOS 15 and 26 Intel pause of 28 August to 14 December 2026 announced anywhere before #15465?</li>
+<li>When will ubuntu-24.04 (x64) get an image newer than 20261129.29?</li>
+</ol>
+
+<h2>How this ends</h2>
+<p>It ends when GitHub answers, or on 23 January 2027, 30 days after publication. Then we rerun the same script on fresh data and add a row here.</p>
+<div class="tw"><table>
+<tr><th>Read</th><th>Period</th><th class="n">GA image-weeks</th><th class="n">No new deployment</th><th class="n">Gaps over 14 days</th></tr>
+<!--recount--><tr><td>24 Dec 2026</td><td>1 Jan 2025 to 23 Dec 2026</td><td class="n">1,027</td><td class="n">326 (31.7%)</td><td class="n">120</td></tr><!--/recount-->
+</table></div>
+
+<h2>Run it yourself</h2>
+<p>Python 3 and git. <code>data/</code> holds a blobless clone of actions/runner-images and the releases from the GitHub API. <code>measure.py</code> reads the Readme version lines from the clone, then writes <code>out/rows.csv</code>, one row per gap with links to the commits at each end, <code>out/image_weeks.csv</code>, one row per image-week, and <code>out/summary.json</code> with every count on this page. Everything, with checksums: <a href="sm-041/">sm-041/</a>.</p>
+<pre>python3 -I scripts/measure.py .</pre>
+
+<h2>References</h2>
+<ol class="refs">
+<li id="r1">actions/runner-images, README.md, lines 71, 76, 107 and 192, github.com/actions/runner-images, read 24 December 2026.</li>
+<li id="r2">actions/runner-images, git history of <code>images/*/*-Readme.md</code> on <code>main</code>, October 2024 to 24 December 2026. In <a href="sm-041/data/">sm-041/data/</a>.</li>
+<li id="r3">actions/runner-images releases, GitHub REST API, 2,458 releases, read 24 December 2026. In <a href="sm-041/data/">sm-041/data/</a>.</li>
+<li id="r4">GA and deprecation announcements in actions/runner-images: #11101, #11486, #11742, #12045, #13046, #13518, #13739, #14017, #14254, #14413, #14592, #14602, #14747, #15397. Each period and its source is listed in <code>summary.json</code>.</li>
+<li id="r5">actions/runner-images issues #11259, #11697, #12720, #13190, #14104, #14461, #14633, #15208 and #15465, read 24 December 2026.</li>
+<li id="r6">GitHub changelog, &ldquo;GitHub Actions: upcoming image migrations&rdquo;, 14 May 2026, github.blog/changelog/2026-05-14-github-actions-upcoming-image-migrations; actions/runner-images#14100.</li>
+<li id="r7">GitHub community discussion #216000, &ldquo;Ubuntu 24.04 hosted runner: confirming published package security updates&rdquo;, 19 December 2026, github.com/orgs/community/discussions/216000.</li>
+<li id="r8">GitHub Explorer, ghe.derekchia.com/repo/actions/runner-images, read via search excerpt 24 December 2026.</li>
+<li id="r9">&ldquo;You can&rsquo;t pin a GitHub Actions runner image, but you can find out exactly what changed&rdquo;, dev.to/booyaka101, 5 August 2026.</li>
+<li id="r10">actions/setup-node#1236, comment of 6 March 2025.</li>
+</ol>
+</main>

@@ -1,0 +1,143 @@
+15566	2026-12-21T07:19:27Z	2026-12-21T07:22:14Z	closed	[Windows] PostgreSQL 14 will be replaced with PostgreSQL 17 on Windows Server 2022 starting January 26, 2027	https://github.com/actions/runner-images/issues/15566
+15557	2026-12-18T09:33:32Z		open	[Windows] Default MSYS2 environment will change from MINGW64 to UCRT64 on January 4, 2027	https://github.com/actions/runner-images/issues/15557
+15552	2026-12-17T14:22:51Z		open	[All OSs] Removal of .NET 9 from runner images	https://github.com/actions/runner-images/issues/15552
+15456	2026-12-03T23:05:31Z	2026-12-22T15:11:18Z	closed	[macOS] The macOS 15 Sequoia based runner images will begin deprecation on August 2 and will be fully unsupported by November 29, 2027	https://github.com/actions/runner-images/issues/15456
+15397	2026-11-23T15:33:03Z		open	[macOS] Xcode 27 is now generally available	https://github.com/actions/runner-images/issues/15397
+15373	2026-11-20T15:41:32Z		open	[Windows] Visual Studio 2027 are now available; Visual Studio 2026 labels begin deprecation in December	https://github.com/actions/runner-images/issues/15373
+15315	2026-11-12T13:10:14Z		open	[Windows] D: drive will use ReFS instead of NTFS on Windows images from November 30, 2026	https://github.com/actions/runner-images/issues/15315
+15314	2026-11-12T13:10:12Z		open	[Windows 11 Arm64] Actions workspace will move to D: drive on November 30, 2026	https://github.com/actions/runner-images/issues/15314
+15253	2026-11-04T19:32:33Z	2026-12-14T13:44:33Z	closed	[Ubuntu, macOS, Windows] Go 1.24 will be removed from the tool-cache and the default Go version will be updated to 1.26 starting November 18, 2026	https://github.com/actions/runner-images/issues/15253
+15226	2026-11-02T19:09:58Z	2026-12-22T15:11:46Z	closed	[macOS] Azure DevOps macOS 14 Intel runners extended through November 23, 2026	https://github.com/actions/runner-images/issues/15226
+14856	2026-10-06T11:40:38Z	2026-11-30T14:27:53Z	closed	[macOS] The default OpenSSL version will be updated from 3 to 4 on macOS 26 and Xcode 27	https://github.com/actions/runner-images/issues/14856
+14826	2026-10-01T13:26:21Z		open	[Windows 11 Arm] Android SDK will be added to the Windows 11 Arm images	https://github.com/actions/runner-images/issues/14826
+14818	2026-09-29T11:25:30Z	2026-11-09T10:20:18Z	closed	[Windows] MySQL will be updated from 8.0 to 8.4	https://github.com/actions/runner-images/issues/14818
+14750	2026-09-17T23:03:32Z	2026-09-17T23:05:47Z	closed	https://github.com/actions/runner-images/issues/13280	https://github.com/actions/runner-images/issues/14750
+14748	2026-09-17T13:42:04Z	2026-12-22T13:03:21Z	closed	[Ubuntu] `ubuntu-latest` label will use Ubuntu 26.04 in November 2026	https://github.com/actions/runner-images/issues/14748
+14747	2026-09-17T12:39:20Z	2026-11-17T15:16:50Z	closed	[Ubuntu] Ubuntu 26.04 and Ubuntu 26.04 Arm64 are now generally available	https://github.com/actions/runner-images/issues/14747
+14745	2026-09-17T06:55:19Z		open	[Ubuntu, macOS, Windows] Android NDK 28 removed, NDK 30 added	https://github.com/actions/runner-images/issues/14745
+14651	2026-08-31T08:43:27Z	2026-09-16T22:02:35Z	closed	[Ubuntu] PostgreSQL is now available on the Ubuntu Arm64 images	https://github.com/actions/runner-images/issues/14651
+14642	2026-08-27T10:45:53Z	2026-09-09T09:05:12Z	closed	[Ubuntu] Podman will be downgraded on Ubuntu 22.04 and 24.04 runner images	https://github.com/actions/runner-images/issues/14642
+14632	2026-08-25T11:45:37Z	2026-09-14T11:44:23Z	closed	[Windows] Docker installation will be removed from Windows ARM images	https://github.com/actions/runner-images/issues/14632
+14631	2026-08-25T11:39:55Z	2026-09-14T11:44:14Z	closed	[Windows] Docker will be updated to version 29.7.2 on x64 Windows images	https://github.com/actions/runner-images/issues/14631
+14602	2026-08-20T16:50:38Z	2026-11-17T15:16:27Z	closed	[Windows] The `windows-11-arm` image label will use Windows 11 Arm64 with Visual Studio 2026 image in September 2026	https://github.com/actions/runner-images/issues/14602
+14592	2026-08-19T15:21:12Z	2026-11-17T15:15:43Z	closed	[Windows] The Windows 11 Arm64 with Visual Studio 2026 is now generally available in GitHub Actions	https://github.com/actions/runner-images/issues/14592
+14513	2026-08-05T17:01:01Z	2026-08-06T09:22:07Z	closed	cfc	https://github.com/actions/runner-images/issues/14513
+14404	2026-07-16T16:21:43Z	2026-11-23T15:40:56Z	closed	[macOS] Xcode 27 is now available as a public preview	https://github.com/actions/runner-images/issues/14404
+14364	2026-07-11T04:58:23Z	2026-07-13T07:21:16Z	closed	Victor	https://github.com/actions/runner-images/issues/14364
+14344	2026-07-07T10:18:39Z	2026-10-05T08:56:22Z	closed	[macOS] Default Xcode on macOS 26 Tahoe will be set to Xcode 26.6 on 2026.07.21	https://github.com/actions/runner-images/issues/14344
+14254	2026-06-16T16:54:35Z		open	[Ubuntu] The Ubuntu 22 based runner images will begin deprecation on September 17th and will be fully unsupported by April 17th for GitHub Actions and Azure DevOps	https://github.com/actions/runner-images/issues/14254
+14237	2026-06-15T15:16:52Z	2026-07-01T19:49:47Z	closed	Go versions <=1.23  will be removed from tool-cache	https://github.com/actions/runner-images/issues/14237
+14233	2026-06-14T11:07:27Z	2026-06-15T09:12:53Z	closed	traneshia sewell	https://github.com/actions/runner-images/issues/14233
+14226	2026-06-11T19:02:05Z	2026-11-17T15:17:14Z	closed	[Ubuntu] Ubuntu 26.04 and Ubuntu 26.04 Arm is now available as a public preview	https://github.com/actions/runner-images/issues/14226
+14225	2026-06-11T18:46:58Z	2026-08-31T17:51:49Z	closed	[Windows] Windows 11 Arm with Visual Studio 2026 is now available as a public preview	https://github.com/actions/runner-images/issues/14225
+14172	2026-05-28T11:27:37Z	2026-07-01T19:49:15Z	closed	[macOS] Default Xcode on macOS 26 Tahoe will be set to Xcode 26.5 on 2026.06.08	https://github.com/actions/runner-images/issues/14172
+14167	2026-05-27T17:20:38Z	2026-07-22T18:01:10Z	closed	[macOS] macos-latest label will use macos-26 in June 2026	https://github.com/actions/runner-images/issues/14167
+14150	2026-05-25T16:16:05Z	2026-06-23T09:56:38Z	closed	[All OS] PowerShell will be updated from 7.4 to 7.6 LTS on all runner images	https://github.com/actions/runner-images/issues/14150
+14104	2026-05-15T13:37:04Z	2026-06-16T11:49:49Z	closed	[All OS] Azure PowerShell module will be updated from 12.5.0/14.6.0 to 15.6.1	https://github.com/actions/runner-images/issues/14104
+14100	2026-05-14T18:28:48Z	2026-07-01T19:48:48Z	closed	[ARM] Arm64 runner images now maintained by GitHub	https://github.com/actions/runner-images/issues/14100
+14029	2026-05-11T19:30:47Z	2026-06-01T16:33:09Z	closed	[All OS] Default Node.js version will be changed from 20 to 22 and Node.js 20 will be removed from runner images	https://github.com/actions/runner-images/issues/14029
+14022	2026-05-10T19:30:54Z	2026-05-11T08:11:12Z	closed	Kk	https://github.com/actions/runner-images/issues/14022
+14017	2026-05-07T19:57:15Z	2026-07-06T14:45:56Z	closed	[Windows] `windows-latest` and `windows-2025` image-label will use Windows Server 2025 with Visual Studio 2026 image in June 2026	https://github.com/actions/runner-images/issues/14017
+14016	2026-05-07T16:37:43Z	2026-06-29T18:34:57Z	closed	[Windows] The Windows Server 2025 with Visual Studio 2026 is now generally available in GitHub Actions	https://github.com/actions/runner-images/issues/14016
+14001	2026-05-05T12:01:11Z	2026-05-25T08:50:31Z	closed	[macOS] Default Xcode on macOS 26 Tahoe will be set to Xcode 26.4.1 on 2026.05.18	https://github.com/actions/runner-images/issues/14001
+13739	2026-02-26T17:27:51Z	2026-05-07T15:33:21Z	closed	macOS 26 (Tahoe) is now generally available in GitHub Actions	https://github.com/actions/runner-images/issues/13739
+13679	2026-02-16T11:05:29Z	2026-02-17T15:45:01Z	closed	generator-generic-ossf-slsa3-publish.yml	https://github.com/actions/runner-images/issues/13679
+13638	2026-02-06T11:56:12Z	2026-05-07T16:51:04Z	closed	Windows Server 2025 with Visual Studio 2026 is now available as a public beta	https://github.com/actions/runner-images/issues/13638
+13637	2026-02-06T11:34:34Z	2026-02-26T17:28:17Z	closed	macOS 26 (on Intel) is now available as a public beta in GitHub Actions	https://github.com/actions/runner-images/issues/13637
+13570	2026-01-21T16:46:41Z	2026-02-18T11:02:37Z	closed	[macOS] Deprecation of simulator runtimes for Xcode 26.0.1 on macOS 15 on January 26th	https://github.com/actions/runner-images/issues/13570
+13519	2026-01-11T15:55:57Z	2026-01-30T16:05:07Z	closed	[macOS] Default Xcode on macOS 26 Tahoe will be set to Xcode 26.2 on January 26th	https://github.com/actions/runner-images/issues/13519
+13518	2026-01-11T15:42:41Z	2026-12-22T15:12:05Z	closed	[macOS] macOS 14 Sonoma retirement: GitHub Actions and ADO arm64 on November 2; ADO Intel on November 23	https://github.com/actions/runner-images/issues/13518
+13474	2025-12-22T14:56:32Z	2026-05-15T15:13:31Z	closed	[Windows/Ubuntu] Docker Server and Client will be updated to version 29.1.*, Docker Compose will be updated to version 2.40.3 on February 9th, 2026	https://github.com/actions/runner-images/issues/13474
+13473	2025-12-22T14:54:19Z	2026-01-30T16:00:04Z	closed	[all OSs] Updating Azure PowerShell Module version to 14.6.0 on January 26th, 2026.	https://github.com/actions/runner-images/issues/13473
+13472	2025-12-22T14:52:06Z	2026-01-19T13:55:09Z	closed	[Ubuntu-22.04] Pre-cached Docker images will be removed from the image on January 12th, 2026	https://github.com/actions/runner-images/issues/13472
+13471	2025-12-22T14:47:46Z	2026-01-19T13:54:59Z	closed	[Ubuntu] The additional Haskell (GHC) instance will be removed from images on January 12th, 2026	https://github.com/actions/runner-images/issues/13471
+13470	2025-12-22T14:46:07Z	2026-01-19T13:54:51Z	closed	[macOS] DOTNET_ROOT environment variable variable will be removed on January 12th, 2026	https://github.com/actions/runner-images/issues/13470
+13469	2025-12-22T14:42:22Z	2026-01-19T13:54:03Z	closed	[Ubuntu-22.04, macOS-14, Windows-2022] Android SDK platforms and build tools older than version 34 will be removed on January 12th, 2026.	https://github.com/actions/runner-images/issues/13469
+13468	2025-12-22T13:55:07Z	2026-01-19T13:53:56Z	closed	[all OSs] Python 3.9 will be removed; Python 3.12 will become the default on Windows images on January 12th, 2026.	https://github.com/actions/runner-images/issues/13468
+13467	2025-12-22T13:48:16Z	2026-01-19T13:53:49Z	closed	[all OSs] Android NDK 26 will be removed, Android NDK 27 will be used by default on January 12th, 2026.	https://github.com/actions/runner-images/issues/13467
+13392	2025-12-05T11:17:29Z	2026-01-20T13:03:19Z	closed	[macOS] Deprecation of simulator runtimes for Xcode 16.3 and older on macOS 15 on January 12th, 2026.	https://github.com/actions/runner-images/issues/13392
+13345	2025-11-24T19:56:50Z	2025-12-15T11:42:22Z	closed	[macOS] Deprecation of Xcode 16.4 on macOS 26 on December 8th.	https://github.com/actions/runner-images/issues/13345
+13213	2025-10-22T22:07:13Z	2025-11-18T14:54:43Z	closed	[Ubuntu] `man-db` automatic updates will be disabled on November 10th	https://github.com/actions/runner-images/issues/13213
+13050	2025-09-21T19:04:15Z	2025-09-29T11:34:13Z	closed	Ruby binaries built on GitHub Actions runners are moving from a single release to one release per engine-version	https://github.com/actions/runner-images/issues/13050
+13046	2025-09-19T16:27:00Z	2025-12-16T17:14:10Z	closed	[macOS] The macOS 13 Ventura based runner images will begin deprecation on September 22nd and will be fully unsupported by December 4th for GitHub and ADO	https://github.com/actions/runner-images/issues/13046
+13045	2025-09-19T16:23:22Z	2025-12-24T13:17:03Z	closed	[macOS] The additional macOS 15 Sonoma Intel-based image will be available in GitHub Actions	https://github.com/actions/runner-images/issues/13045
+13008	2025-09-11T21:51:56Z	2026-02-26T17:28:31Z	closed	macOS 26 (Tahoe) is now available as a public beta in GitHub Actions	https://github.com/actions/runner-images/issues/13008
+12958	2025-09-05T04:25:38Z	2025-09-18T11:43:33Z	closed	[Windows, Ubuntu] CMake will be upgraded to latest version on September 15	https://github.com/actions/runner-images/issues/12958
+12934	2025-09-01T16:12:06Z	2025-09-25T22:43:56Z	closed	[macOS] `Cmake` will be updated to version `4.*` on September 8th	https://github.com/actions/runner-images/issues/12934
+12898	2025-08-26T19:26:21Z	2025-12-04T18:08:34Z	closed	[Ubuntu & Windows] Four tools scheduled for deprecation on November 3, 2025	https://github.com/actions/runner-images/issues/12898
+12873	2025-08-22T15:46:19Z	2025-12-04T18:08:13Z	closed	[macOS] Deprecation of 4 tools on November 3rd.	https://github.com/actions/runner-images/issues/12873
+12751	2025-08-13T09:42:31Z	2025-09-01T10:09:01Z	closed	[macOS] Default Xcode on macOS 15 Sequoia will be set to Xcode 16.4 on August, 25	https://github.com/actions/runner-images/issues/12751
+12744	2025-08-11T19:26:19Z	2025-08-20T22:39:41Z	closed	[Windows Server 2025] image will again have D:/ drive accessible to users from 2025-08-18	https://github.com/actions/runner-images/issues/12744
+12677	2025-07-30T17:13:11Z	2025-10-08T10:13:40Z	closed	Windows-latest workflows will use Windows Server 2025 image in GH	https://github.com/actions/runner-images/issues/12677
+12676	2025-07-30T15:34:14Z	2025-10-20T15:37:37Z	closed	[Windows-2022] Openssl version will be updated to version 3.* on 2025-10-06	https://github.com/actions/runner-images/issues/12676
+12640	2025-07-22T14:59:39Z	2025-10-20T15:32:20Z	closed	[Windows 2022] MongoDB 5.x version will be removed from Windows 2022 image on 2025-10-06 and will be updated to 7.x version.	https://github.com/actions/runner-images/issues/12640
+12541	2025-07-08T11:55:21Z	2025-08-14T08:41:35Z	closed	[macOS] Xcode support policy will be changed on August 11, 2025	https://github.com/actions/runner-images/issues/12541
+12520	2025-07-02T19:14:27Z	2025-09-12T05:31:06Z	closed	[macOS] `macos-latest` YAML-label will use `macos-15` in August 2025	https://github.com/actions/runner-images/issues/12520
+12453	2025-06-23T16:04:54Z	2025-07-04T14:29:29Z	closed	[Windows, Ubuntu, MacOS] CodeQL bundle will contain only platform-specific binaries on 2025-06-30	https://github.com/actions/runner-images/issues/12453
+12416	2025-06-18T09:59:40Z	2025-07-16T18:48:17Z	closed	[Windows Server 2025] image will no longer have  D:/ drive accessible to users from 2025-07-14	https://github.com/actions/runner-images/issues/12416
+12333	2025-06-06T13:32:54Z	2025-07-04T07:17:17Z	closed	[Windows, Ubuntu, MacOS] Breaking change: Updating  Azure PowerShell Module version as 12.5.x   from  2025-07-04	https://github.com/actions/runner-images/issues/12333
+12245	2025-05-26T07:25:31Z	2025-05-26T07:26:05Z	closed	Reuniting The World	https://github.com/actions/runner-images/issues/12245
+12241	2025-05-23T16:52:30Z	2025-08-01T16:25:59Z	closed	[Windows & Ubuntu] .NET 6 will be removed from the images on  2025-08-01.	https://github.com/actions/runner-images/issues/12241
+12195	2025-05-13T23:12:09Z	2025-06-06T08:58:11Z	closed	[macOS] Xcode 15.4 will be removed from macOS15 images on  May 29th, 2025	https://github.com/actions/runner-images/issues/12195
+12176	2025-05-09T16:53:45Z	2025-06-12T04:55:48Z	closed	[Ubuntu] Go version 1.21 will be removed from the images on 2025-06-13 and updated to the latest version 1.24 ,setting it as the default.	https://github.com/actions/runner-images/issues/12176
+12143	2025-05-05T19:34:44Z	2025-06-06T14:35:58Z	closed	[Ubuntu 22.04 and Windows 2022] Default Nodejs version will be set to 20 on 2025-06-02	https://github.com/actions/runner-images/issues/12143
+12045	2025-04-15T17:37:22Z	2025-07-02T14:49:49Z	closed	The Windows 2019 Actions runner image will begin deprecation on 2025-06-01 and will be fully unsupported by 2025-06-30	https://github.com/actions/runner-images/issues/12045
+12034	2025-04-14T14:56:49Z	2025-06-06T14:30:51Z	closed	[Windows, Ubuntu] Python 3.8.x will be removed from 2025-06-06	https://github.com/actions/runner-images/issues/12034
+12033	2025-04-14T14:45:39Z	2025-06-06T14:15:21Z	closed	[Windows 19 and 22] Ruby version 3.0 will be removed from Windows images on 2025-06-06 and 3.3 will be set as default.	https://github.com/actions/runner-images/issues/12033
+12032	2025-04-14T14:45:29Z	2025-06-06T10:47:26Z	closed	[macOS] Go version 1.21.* will be removed from all macOS images on May 12, 2025.	https://github.com/actions/runner-images/issues/12032
+12001	2025-04-11T14:29:35Z	2025-06-03T11:30:54Z	closed	[Windows-2025] LLVM will be updated to version 20 on 2025-06-06	https://github.com/actions/runner-images/issues/12001
+11969	2025-04-08T17:55:39Z	2025-04-28T13:32:21Z	closed	[macOS 14] Xcode Command Line Tool version will be downgraded to 15.3.0 on macOS14 images	https://github.com/actions/runner-images/issues/11969
+11950	2025-04-04T22:01:21Z	2025-04-04T22:01:32Z	closed	https://github.com/actions/runner-images/issues/11766	https://github.com/actions/runner-images/issues/11950
+11895	2025-03-28T05:14:18Z	2025-04-07T11:34:43Z	closed	[Ubuntu-24] Clang version 19 will be added, and the default Clang will be set to 19 from 2025-05-09.	https://github.com/actions/runner-images/issues/11895
+11773	2025-03-11T06:28:52Z	2025-04-11T01:56:36Z	closed	[Windows] Breaking change : Updating  Service Fabric runtime and  SDK  to latest( 10.1.2493.9590 ) from 2025-04-04	https://github.com/actions/runner-images/issues/11773
+11766	2025-03-10T11:43:42Z	2025-05-09T14:07:54Z	closed	[Ubuntu] Breaking change : Docker Engine Version 26.* will be updated to Docker Engine Version 28* from 2025-05-09	https://github.com/actions/runner-images/issues/11766
+11742	2025-03-07T04:11:42Z	2025-04-11T14:08:40Z	closed	Windows Server 2025 will be Generally Available in GitHub Actions and Azure DevOps from 2025-04-08	https://github.com/actions/runner-images/issues/11742
+11723	2025-03-04T10:05:11Z	2025-03-17T16:29:13Z	closed	[Ubuntu] Breaking change : PostgreSQL version 14.* for Ubuntu 22.04, PostgreSQL version 16.* for Ubuntu 24.04 will be updated to version 17.* from 2025-05-09	https://github.com/actions/runner-images/issues/11723
+11711	2025-03-03T14:29:08Z	2025-05-09T05:10:36Z	closed	[Windows] Go version 1.20 and 1.21  will be removed from the images on  2025-05-09 and 1.24 will be set as default.	https://github.com/actions/runner-images/issues/11711
+11710	2025-03-03T14:02:15Z	2025-05-12T11:12:45Z	closed	[Windows 19 and 22] Node.js version 16 will be removed from Windows images on 2025-05-09	https://github.com/actions/runner-images/issues/11710
+11674	2025-02-26T14:35:24Z	2025-03-10T12:28:34Z	closed	Deprecated parameters in GenerateResourcesAndImage helper will be removed on March, 10	https://github.com/actions/runner-images/issues/11674
+11626	2025-02-19T03:38:44Z	2025-02-25T07:38:27Z	closed	acction max	https://github.com/actions/runner-images/issues/11626
+11598	2025-02-14T02:38:41Z	2025-02-14T02:52:26Z	closed	Don't know why...break	https://github.com/actions/runner-images/issues/11598
+11501	2025-01-29T11:06:38Z	2025-03-12T12:38:27Z	closed	[ macOS ] .NET 7.x will be removed from macOS-13 and macOS-14 images on February 24,2025.	https://github.com/actions/runner-images/issues/11501
+11486	2025-01-27T13:22:43Z	2025-04-14T15:36:47Z	closed	macOS 15 (Sequoia) will be generally available in GitHub Actions and Azure DevOps from April, 10	https://github.com/actions/runner-images/issues/11486
+11483	2025-01-27T11:32:03Z	2025-03-03T07:44:59Z	closed	[Windows] Removal of Azure and Azure Powershell module from windows images from 2025-03-01	https://github.com/actions/runner-images/issues/11483
+11444	2025-01-21T13:10:34Z	2025-01-21T13:24:12Z	closed	ci	https://github.com/actions/runner-images/issues/11444
+11345	2025-01-10T06:52:14Z	2025-03-12T12:18:02Z	closed	[macOS] Ruby version 3.0 will be removed from the images on Feb 17, 2025 and 3.3 will be set as default. 	https://github.com/actions/runner-images/issues/11345
+11327	2025-01-08T15:27:51Z	2025-01-23T19:46:48Z	closed	Ubuntu-latest is not actually 22.04, now is 24.04	https://github.com/actions/runner-images/issues/11327
+11309	2025-01-06T12:43:50Z	2025-01-06T18:05:57Z	closed	📢 Project Update: Spotify API Music Recommendation Milestones	https://github.com/actions/runner-images/issues/11309
+11266	2025-01-02T11:36:06Z	2025-01-10T21:53:57Z	closed	.Devcontainer updating for both Ubunutu 24.24 and Windows 2025	https://github.com/actions/runner-images/issues/11266
+11256	2024-12-31T13:34:22Z	2025-02-05T08:50:43Z	closed	[Windows ] Breaking change : PHP 8.3.* version will be updated to PHP 8.4.* from 2025-01-31	https://github.com/actions/runner-images/issues/11256
+11243	2024-12-25T19:55:10Z	2024-12-27T13:51:05Z	closed	welcome everone	https://github.com/actions/runner-images/issues/11243
+11228	2024-12-19T14:21:55Z	2025-06-26T16:51:13Z	closed	Windows Server 2025 is now available	https://github.com/actions/runner-images/issues/11228
+11226	2024-12-18T21:45:30Z	2024-12-19T04:45:51Z	closed	demo	https://github.com/actions/runner-images/issues/11226
+11203	2024-12-16T16:21:42Z	2025-01-13T19:25:00Z	closed	[macOS 14] Xcode 16.0 will be replaced by Xcode 16.2 in macOS-14 images on January 6, 2025	https://github.com/actions/runner-images/issues/11203
+11185	2024-12-13T22:07:02Z	2024-12-13T22:08:14Z	closed	Thanks 	https://github.com/actions/runner-images/issues/11185
+11124	2024-12-07T01:25:18Z	2024-12-09T09:52:19Z	closed	Int	https://github.com/actions/runner-images/issues/11124
+11110	2024-12-05T21:58:51Z	2024-12-06T04:17:42Z	closed	AGM.	https://github.com/actions/runner-images/issues/11110
+11104	2024-12-05T14:13:55Z	2025-03-10T07:22:12Z	closed	[Windows] Breaking change : Docker Engine Version 26.* will be updated  to Docker Engine Version 27.*   from 2025-03-07	https://github.com/actions/runner-images/issues/11104
+11101	2024-12-05T04:10:57Z	2025-06-26T16:32:27Z	closed	The Ubuntu 20.04 Actions runner image will begin deprecation on 2025-02-01 and will be fully unsupported by 2025-04-15	https://github.com/actions/runner-images/issues/11101
+11093	2024-12-04T10:08:08Z	2025-01-23T13:34:15Z	closed	[Windows & Ubuntu] Breaking change : Maven 3.8.* version will be updated to  Maven 3.9.*  from January 17,2025	https://github.com/actions/runner-images/issues/11093
+10936	2024-11-08T17:17:26Z	2025-01-06T18:04:44Z	closed	[Ubuntu] Breaking Change: runner user will have UID 1001 instead of 1000 for larger runners	https://github.com/actions/runner-images/issues/10936
+10897	2024-11-04T16:15:16Z	2025-07-14T14:12:44Z	closed	[Ubuntu 24] Removal of Temporary Workaround for Pip Install on Python Default Environment from 2025-05-09	https://github.com/actions/runner-images/issues/10897
+10896	2024-11-04T14:05:55Z	2024-11-26T14:52:33Z	closed	[Ubuntu 20 and 22] Node.js version 16 will be removed on November 18,2024.	https://github.com/actions/runner-images/issues/10896
+10894	2024-11-04T10:12:05Z	2025-01-23T13:58:39Z	closed	[Windows & Ubuntu] .NET 7.x will be removed from the images on January 17,2025	https://github.com/actions/runner-images/issues/10894
+10893	2024-11-04T10:00:54Z	2025-01-09T15:39:41Z	closed	[Windows & Ubuntu] Python 3.7.x will be removed from  January 10 ,2025	https://github.com/actions/runner-images/issues/10893
+10873	2024-10-29T15:06:59Z	2024-11-26T16:37:32Z	closed	[ macOS ] Node.js version 16 will be removed from macOS13 and macOS13 arm64 images on November, 25.	https://github.com/actions/runner-images/issues/10873
+10817	2024-10-18T23:03:05Z	2024-12-06T13:19:27Z	closed	[macOS] OpenSSL 1.1 will be removed  and  OpenSSL 3 will be the default for all macOS images once [date not determined]	https://github.com/actions/runner-images/issues/10817
+10816	2024-10-18T20:53:46Z	2024-10-18T22:26:16Z	closed	[ubuntu-24.04] Default Nodejs version will be set to 22 on November, 4	https://github.com/actions/runner-images/issues/10816
+10812	2024-10-18T15:22:15Z	2024-11-27T05:50:23Z	closed	[macOS] Python 3.9 and 3.10 will be removed from macOS13 arm64 and  macOS14 arm64 on November 25.	https://github.com/actions/runner-images/issues/10812
+10721	2024-10-01T19:32:11Z	2025-01-27T13:11:59Z	closed	[macOS] The `macOS 12` Actions runner image will begin deprecation on 10/7/24 and will be fully unsupported by 12/3/24 for GitHub and by 01/13/25 for ADO	https://github.com/actions/runner-images/issues/10721
+10703	2024-09-30T11:06:47Z	2024-11-27T14:13:25Z	closed	[macOS] Support policy changes; Xcode 14 and 16 will be removed from macOS 14 on November 4	https://github.com/actions/runner-images/issues/10703
+10686	2024-09-25T16:00:27Z	2025-01-27T13:24:20Z	closed	macOS 15 (Sequoia) is now available as a public beta in GitHub Actions	https://github.com/actions/runner-images/issues/10686
+10677	2024-09-23T16:26:03Z	2024-11-07T17:08:19Z	closed	[Ubuntu 24 ] Node.js version 16 will be removed on October 21,2024.	https://github.com/actions/runner-images/issues/10677
+10636	2024-09-17T18:10:31Z	2025-01-09T16:46:48Z	closed	Ubuntu-latest workflows will use Ubuntu-24.04 image	https://github.com/actions/runner-images/issues/10636
+10614	2024-09-16T06:44:03Z	2024-10-15T02:35:01Z	closed	[Macos 13 and 14] Android NDK versions <=25 will be removed from images on October 07,2024	https://github.com/actions/runner-images/issues/10614
+10612	2024-09-16T06:39:52Z	2024-10-15T02:33:30Z	closed	[Macos 13 and 14] Go version 1.20.0 will be removed on October 07,2024.	https://github.com/actions/runner-images/issues/10612
+10607	2024-09-13T09:44:44Z	2024-11-07T17:06:00Z	closed	[Ubuntu 20 and 22] Go version 1.20.0 will be removed on October 14,2024.	https://github.com/actions/runner-images/issues/10607
+9848	2024-05-14T16:15:57Z	2024-09-20T15:32:21Z	closed	Ubuntu 24.04 is now available	https://github.com/actions/runner-images/issues/9848
+9701	2024-04-16T19:47:18Z	2024-05-16T14:59:03Z	closed	[Windows-2022] Multiple VC Build Tools will be removed on May, 13	https://github.com/actions/runner-images/issues/9701
+9692	2024-04-15T16:44:26Z	2024-08-16T14:41:17Z	closed	[Ubuntu, Windows] Docker Compose v1 will be removed from images on July, 29	https://github.com/actions/runner-images/issues/9692
+9254	2024-01-30T16:10:21Z	2024-03-07T22:55:55Z	closed	GitHub Action: New M1 runner available to all plans, including open source 🚀	https://github.com/actions/runner-images/issues/9254
+9115	2024-01-05T13:59:57Z	2024-02-17T13:23:07Z	closed	[All OSes] Powershell Core will be updated to 7.4.x LTS on January, 28	https://github.com/actions/runner-images/issues/9115
+5583	2022-05-20T14:05:15Z	2023-02-10T15:52:18Z	closed	The macOS 10.15 Actions runner image will begin deprecation on 5/31/22 and will be fully unsupported by 12/1/22 for GitHub and ADO	https://github.com/actions/runner-images/issues/5583
+1712	2020-10-01T11:27:39Z	2020-11-01T07:43:56Z	closed	Default Xcode will be changed to Xcode 12.0.1 on October, 20	https://github.com/actions/runner-images/issues/1712

@@ -1,0 +1,168 @@
+#15465 2026-12-06T10:00:25Z open mayeut [NONE] [macOS Intel] deployed images are outdated
+### Description
+
+There has not been a new image deployment for macOS Intel since August.
+Those images are thus missing updates.
+
+It seems there are some attempts at fixing this in https://github.com/actions/runner-images/pull/15325 but no ETA nor progress in 3 weeks (at least publicly visible).
+
+### Platforms affected
+
+- [x] Azure DevOps
+- [x] GitHub Actions - Standard Runners
+- [x] GitHub Actions - Larger Runners
+
+### Runner images affected
+
+- [ ] Ubuntu 22.04
+- [ ] Ubuntu 22.04 Arm64
+- [ ] Ubuntu 24.04
+- [ ] Ubuntu 24.04 Arm64
+- [ ] Ubuntu 26.04
+- [ ] Ubuntu 26.04 Arm64
+- [ ] Ubuntu Slim
+- [x] macOS 15
+- [ ] macOS 15 Arm64
+- [x] macOS 26
+- [ ] macOS 26 Arm64
+- [ ] Xcode 27 Arm64
+- [ ] Windows Server 2022
+- [ ] Windows Server 2025
+- [ ] Windows Server 2025 with Visual Studio 2026
+- [ ] Windows Desktop 11 with Visual Studio 2026
+
+### Image version and build link
+
+GHA
+```
+Runner Image
+  I
+  -- 2026-12-07T09:30:16Z v-SergeiRadich [CONTRIBUTOR]: Hi!
+
+A lot of software dropped support for MacOS Intel in August, so we had to solve a lot of issues that popped iut due to these changes.
+
+Last week we have finally fixed all of them, so expect Intel images update either this or next week!
+
+#14413 2026-07-17T18:17:02Z closed AtOMiCNebula [CONTRIBUTOR] ubuntu-slim image readme hasn't been updated since January, despite new versions being released
+### Description
+
+[ubuntu-slim-Readme.md](https://github.com/actions/runner-images/blob/main/images/ubuntu-slim/ubuntu-slim-Readme.md) hasn't been updated since January, and still shows version `20260120.46.1`, as well as the image badge in the repository's main [readme](https://github.com/actions/runner-images/blob/main/README.md) (<img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fgist.githubusercontent.com%2Fhosted-runners-images-bot%2F79267492faab096d04cdd25ce7014cec%2Fraw%2Fubuntu-slim.json">). However, newer versions of the image have clearly been shipped; a GitHub Actions run from this repository a few hours ago (https://github.com/actions/runner-images/actions/runs/29592895734/job/87926116354#step:1:14) shows version `20260629.59.1`. Can this please be fixed, so that we can have a more accurate understanding of the image contents?
+
+### Platforms affected
+
+- [ ] Azure DevO
+  -- 2026-08-04T20:09:28Z AtOMiCNebula [CONTRIBUTOR]: I wonder what the problem was, and what the fix was as well. There's still an `ubuntu-slim-Report.json` file that didn't get updated as well, though I imagine it's not as useful now that the Readme will (hopefully) be kept up to date.
+
+#15208 2026-11-01T14:59:12Z closed Paebbels [NONE] [macOS 26 arm64] Image rollout: jobs still run on 2-3 weeks old images after newer ones are released
+### Description
+
+Jobs requesting `macos-26` (arm64) are still assigned image versions that were superseded days ago, including an image that was only published as a pre-release. Within one afternoon, jobs of the same repository and workflow landed on three different image versions, the oldest one **18 days old**. So the build environment of a job is effectively random, and fixes in a newer image (e.g. #14940) don't reach users even after that image is released.
+
+The concrete breakage that made us look (linking against the Command Line Tools SDK fails with `libSystem.tbd ... malformed file / unknown architecture arm64e.x1-macos`) is already reported in #14940. This issue is about the rollout: images stay in the pool long after their successors are released.
+
+**`macos-26-arm64` image versions** (from this repository's releases):
+
+| Image version   | Published  | Release type |
+| ----------
+  -- 2026-11-02T09:43:41Z v-dunjadenic [CONTRIBUTOR]: Hi, thanks for reporting this, we'll take a look and keep the issue updated. 
+  -- 2026-11-03T12:16:30Z v-sergei-pyshnoi [CONTRIBUTOR]: @Paebbels 
+Hi, thanks for reporting this. Image rollouts typically take 5–7 days. The rollout is now complete, and image version 20261026.0455.2 should be available. Could you please confirm whether your jobs are still running on older images, or if the issue has been resolved?
+
+Unfortunately, there is currently no way to pin jobs to a specific image version. Thanks for your patience.
+
+#12720 2025-08-08T15:26:23Z closed lengau [NONE] Old runner images still being used despite the new one showing as deployed
+### Description
+
+The status badge currently shows `ubuntu-24.04` runner image release `20250804.2` as deployed (not deploying), but we're still pretty consistently getting the old version of the runner image (20250728.1.0) in [at least one workflow](https://github.com/canonical/charmcraft/actions/runs/16817638721/job/47688865226?pr=2407).
+
+### Platforms affected
+
+- [ ] Azure DevOps
+- [x] GitHub Actions - Standard Runners
+- [ ] GitHub Actions - Larger Runners
+
+### Runner images affected
+
+- [ ] Ubuntu 22.04
+- [x] Ubuntu 24.04
+- [ ] macOS 13
+- [ ] macOS 13 Arm64
+- [ ] macOS 14
+- [ ] macOS 14 Arm64
+- [ ] macOS 15
+- [ ] macOS 15 Arm64
+- [ ] Windows Server 2019
+- [ ] Windows Server 2022
+- [ ] Windows Server 2025
+
+### Image version and build link
+
+https://github.com/canonical/charmcraft/actions/runs/16817638721/job/47688865226?pr=2407
+
+### Is it regression?
+
+no
+
+### Expected behavior
+
+By the ti
+  -- 2025-08-08T16:15:13Z vidyasagarnimmagaddi [CONTRIBUTOR]: Hi @lengau ,Thank you for bringing this issue to our attention. We will look into this issue and will update you after investigation.
+
+
+  -- 2025-08-11T08:09:45Z akilesh-amaran [CONTRIBUTOR]: Hi @lengau, could you please try rerunning the workflow and share me the logs
+  -- 2025-08-22T09:05:11Z akilesh-amaran [CONTRIBUTOR]: Hi @lengau ,
+Following this week’s deployment, we ran a workflow to validate the runner image version. The results confirm that both the status badge and the image version are aligned with Version: 20250818.1.0.
+You may review the workflow details [here:](https://github.com/akilesh-amaran/runner-images-AM/actions/runs/17150825876/job/48656503276)
+  -- 2025-08-22T12:09:15Z janbrasna [CONTRIBUTOR]: Generally I'd love to learn more about the images being served, and some rule of thumb when it's reliably safe to assume certain version/tag would be provided to the runner. (Our case is a bug in a tool within `20250728.1.0`, so as OP would expect `20250804.2` and newer being served, we also have to wait well past more tags being deployed, to be sure no re-runs et al. won't pick up the older image tag. Internally I've decided we will wait until two additional tags finish deploying to all demography, and only then start removing temporary workarounds for said bug — but would welcome a little mo
+  -- 2025-08-24T19:29:06Z erik-bershel [CONTRIBUTOR]: Hey there! 👋 
+
+We do use a progressive rollout, which is quite stretched out over time (3 days at min). This method has both its pros and cons. One of the cons is the source of the issue in question - during a rollout, users can actually stumble upon two versions of the image at the same time, the current and the upcoming one.
+
+In a normal situation, the best signs of the end of the image rollout are the following events:
+- the prerelease tag disappears from the linked release
+- a linked pull request with updates is merged into the image documentation
+
+Now to the nuances. GitHub in general and
+  -- 2025-08-25T12:47:36Z janbrasna [CONTRIBUTOR]: Thanks Erik, as always.
+
+I did check the logs for us around the time this issue got opened (notably also because I was prompted to verify a bug resolved on a new tag deployment by staff, but was not getting the new image at the time it was marked as finished deploying — hence joining the discussion here), and can see that for us (and for OP most likely too) that change happened later that day:
+
+`Fri, 08 Aug 2025 20:19:56 GMT` still had the old image
+`Fri, 08 Aug 2025 22:09:19 GMT` got served the new image
+
+(which is about a day and half after 2cc6d2a that usually merges when the rollout is dee
+  -- 2025-08-25T13:33:28Z erik-bershel [CONTRIBUTOR]: >where the underlying JSON (https://gist.github.com/subir0071/385e39188f4280878bada99250e99db7/revisions) was updated too soon? Not sure if that's automated somehow based on the %% deployment, or it's just a manual decision.
+
+Yeah, automation is in charge. The problem is that automation receives information from the current process, which, in turn, is already completed by that time, while the new process can be in any other state. The second problem is that we cannot poll the new service yet. 
+
+You are probably right and it makes sense to disable badges during the migration. I will raise this 
+  -- 2025-08-25T20:59:16Z janbrasna [CONTRIBUTOR]: Ah, makes sense now. Before, the tags were shown as deploying for usually almost a week, right up until the time was up for the next tag; nowadays they display as fully deployed within a few days when they in reality are not for everyone. So that's data from orchestration being currently replaced, and there's no public visibility into the newer flows for now, gotcha.
+
+I guess it just warrants a note to accompany the badges.
+
+_(e.g. "currently deployed images will be served alongside the previous tag for a few days in a progressive rollout" or something, to denote there's an overlap expected, e
+  -- 2025-08-26T12:43:57Z janbrasna [CONTRIBUTOR]: BTW in case there is new reporting going to happen regarding rollouts, I have one wish, and that's something like back in the day:
+
+<img width="842" alt="Screenshot 2023-11-28 at 10 00 12" src="https://github.com/actions/runner-images/assets/71768/1b378edb-e8b9-4f2d-b19a-a46e48cbb190">
+
+— the rollout coverage. It doesn't have to be precise and neartime, it's just if you can publish a ballpark number every 8hrs or something… for folks in need to watch deployments, to see if it's around 15% for several days… or if after the fifth or sixth day it doesn't get past 80%, to plan accordingly. There m
+  -- 2025-09-10T11:42:38Z erik-bershel [CONTRIBUTOR]: Hey there! 👋 
+
+> Was removing the badges necessary?
+
+Badges have been removed as they currently have no connection to reality as @janbrasna noticed correctly. The deployment process has been rebuilt to match the [documentation](https://github.com/actions/runner-images?tab=readme-ov-file#image-releases). We will return badges later when it is technically possible to link them to the new process.
+
+> This is not a new issue though.
+
+You are talking about progressive rollout, while the current issue is related to the old image being found in production after the deployment was completed.
+  -- 2025-09-19T16:38:27Z erik-bershel [CONTRIBUTOR]: I'm closing this ticket. We've changed the deployment process so it doesn't complete until all runners have updated to the new version. After some additional changes, we'll restore badges, but this won't affect the status of that ticket itself.
+  -- 2025-11-12T23:38:29Z erik-bershel [CONTRIBUTOR]: >@erik-bershel Would it be feasible to reintroduce a minimal badge that shows that a rollout is currently in progress/complete (even if it does not include the %)?
+Currently there is almost no visibility which image versions might be used and whether a rollout is in progress or already completed.
+
+This task is on the immediate agenda. The environment is relatively ready for it.
+  -- 2026-02-13T19:24:52Z janbrasna [CONTRIBUTOR]: Badges, yay! #13580
+
+> <img width="561" height="664" alt="badges" src="https://github.com/user-attachments/assets/cbef256b-18b6-4d1f-ab8e-a878d030bbbe" />
+
+Thanks fellas. 💟 :octocat: 🎸 
+
