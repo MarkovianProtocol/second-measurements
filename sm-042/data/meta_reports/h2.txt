@@ -1,0 +1,606 @@
+      H2 2025
+
+
+
+
+Meta’s Bi-Annual
+ Report on the​
+Oversight Board
+                                                                                       1
+
+
+
+
+Table of Contents
+ I. Introduction​                                                                      2
+
+ II. Achievements and Institutional Impact​                                            3
+
+    Continued Scope Expansion​                                                         3
+
+    The Board as a Bridge to Civil Society​                                            4
+
+    Expanding Researcher Access and Influencing Policies on AI Content​                4
+
+    Promoting Free Expression Through Enhanced Transparency And Addressing Emerging
+    Challenges​                                                                        8
+
+ III. Significant & Influential Decisions from the Board​                             10
+
+    Alleged Audio Call to Rig Elections in Iraqi Kurdistan​                           10
+
+    Videos of Teachers Hitting Children Bundle​                                       11
+
+    Poem About Political Protests in Argentina​                                       11
+
+ IV. Meta Content Decision Case Breakdown​                                            12
+
+ V. Recommendation Implementation Highlights​                                         16
+
+ VI. Appendix​                                                                        20
+                                                                                                    2
+
+
+
+
+I.​ Introduction
+The Oversight Board was created to help safeguard free expression on Meta’s platforms. For five
+years, we have worked closely alongside the Oversight Board to improve our policies and
+enforcement towards this end. The Board provides an important check on Meta’s content
+moderation protocols and helps us ensure we tackle some of the most significant and difficult
+governance challenges we face in a manner that is principled, transparent, and impactful.
+
+These bi-annual reports provide a closer look into how Meta is operationalizing the Board’s work
+across our products and policies. Today, we are sharing an update reporting on the second half of
+2025. This update includes information on open recommendations from decisions issued by the
+Oversight Board through December 2025, information about content referrals we made to the
+Board during this period, and other areas of partnership with the Board.
+
+From its first decision in January 2021 through December 2025, the Board has issued 335
+non-binding recommendations to Meta. We respond publicly to every recommendation and, as of
+December 31, 2025, we have committed to implementing, or exploring the feasibility of
+implementing 80% of the 326 recommendations to which Meta had publicly responded by that
+date, and we have implemented 199 of them. These figures reflect important work we have
+undertaken to improve our policies, enforcement protocols, and transparency for the billions of
+people who use Meta’s platforms.
+
+We look forward to sharing additional updates on our progress in upcoming bi-annual reports.
+                                                                                                      3
+
+
+
+
+II.​ Achievements and Institutional
+       Impact
+
+Marking five years since its inception, the Board spent this period reflecting on its evolving role
+and sharing learnings from its casework, impact evaluations and stakeholder feedback. The Board
+has issued more than 200 decisions and 326 recommendations that have expanded users' ability
+to express themselves, provided pathways to leverage feedback from civil society, and helped us
+navigate high-stakes challenges, from maintaining accuracy during elections to managing
+AI-generated content.
+
+In the second half of this year, the Board’s work centered on three interconnected priorities:
+supporting the evolution of key governance systems such as Community Notes and account-level
+enforcement; strengthening its influence on content governance and platform oversight by
+continuously examining the human rights implications of evolving technologies and advancing
+how freedom of expression is thought about globally through avenues such as systemic risk
+assessments.
+
+The Oversight Board is already outlining how it intends to expand its impact in the coming years. In
+a recent blog post, the Board shared priorities for the next phase of its work, including providing
+broader guidance that can inform governance practices across the tech industry, addressing
+emerging challenges related to artificial intelligence, and focusing more closely on the experiences
+of youth online. The Board also highlighted plans to deepen engagement with a wider set of
+stakeholders, including other companies, to promote governance approaches grounded in human
+rights. These efforts reflect the Board’s ambition to apply lessons learned from its work with Meta
+to strengthen governance systems across the broader digital ecosystem and emerging
+technologies.
+
+
+Continued Scope Expansion
+
+The Board’s momentum continues to grow, including two major milestones from the second half
+of 2025. First, in November 2025, the Board accepted Meta's request for a Policy Advisory
+Opinion (PAO) on the expansion of Community Notes beyond the United States. Community
+Notes is a new product that allows users to provide additional context to public, organic content
+on Facebook, Instagram, and Threads—allowing more people with more perspectives to add
+                                                                                                    4
+
+
+
+context to posts. Under this system, contributors can write and rate notes providing additional
+context to posts, with notes being published when they achieve a "helpful consensus" score,
+calculated by identifying agreement among contributors who typically disagree with each other
+based on past ratings. When we launched Community Notes, we stated our intention to refine the
+product in the United States before expanding globally. As we evaluate our approach to
+international expansion, we requested the Board’s guidance on factors we should consider when
+deciding which countries, if any, to omit from the international roll out. We also requested
+guidance on how to weigh those factors against one another in a scalable manner. We look forward
+to receiving the Board’s guidance on this new product and, as always, Meta will publicly respond to
+the Board’s recommendations associated with this PAO within 60 days of their issuance.
+
+Second, alongside the Community Notes PAO, the Board announced that, for the first time, it will
+review Meta's approach to permanently disabling accounts. The Board selected a case referred by
+Meta regarding a widely followed Instagram account that was disabled for repeatedly violating
+Community Standards and posing a safety risk, despite not having accumulated enough strikes for
+automatic disablement. This case represents a milestone; account disablement has been an urgent
+concern for users who have long sought greater transparency about enforcement decisions that
+remove their entire presence from the platform. It represents yet another area where the Board’s
+work can have a significant impact for our users, providing guidance over how we consider
+enforcement decisions at the account level in a way that is principled, transparent, and
+appropriately balances competing values such as safety and voice.
+
+
+The Board as a Bridge to Civil Society
+
+The Board hosted programming alongside the United Nations General Assembly (UNGA) in
+September 2025. Most notably, the Board co-hosted a roundtable with Meta on "Freedom of
+Expression in the Innovation Era" that brought together technology industry leaders and civil
+society representatives for discussions about how improved transparency, independent oversight,
+and thoughtful use of AI can help platforms protect speech while reducing mistakes and
+overenforcement. These conversations reflected growing optimism across the ecosystem that
+with the right governance mechanisms in place, platforms can more effectively balance safety and
+expression.
+
+Additional UNGA programming focused on AI governance in the Africa, Middle East, and Turkey
+(AMET) region, where the Board emphasized the importance of locally adapted, inclusive
+governance frameworks and the value of collaboration among governments, tech companies, and
+oversight bodies. These discussions underscored key themes that emerged across regional
+contexts: the need for iterative development and ongoing dialogue to deploy AI in ways that truly
+serve local communities, and the importance of supporting local innovators while ensuring
+                                                                                                      5
+
+
+
+products meet diverse needs. The Board's participation in these conversations positions it as a
+bridge-builder, helping to ensure that governance approaches account for regional variation while
+maintaining coherent principles grounded in international human rights standards.
+
+Beyond UNGA, the Board maintained robust engagement across global technology forums. At
+Web Summit, the Board's participation centered on responsible AI development and the value of
+independent advisory bodies in platform governance. As AI continues transforming how people
+communicate, the technology industry has a unique opportunity to learn lessons from previous
+technology waves and design governance solutions that are as innovative as the technology itself
+in advance rather than waiting to play catch-up. As a foremost expert in platform governance, the
+Board has a distinctive role to play in this effort, helping chart approaches to governance that
+allow society to fully harness the transformative potential of emerging technologies while
+protecting fundamental rights.
+
+High-level diplomatic engagement further reinforced the Board's role as a trusted partner to
+policymakers worldwide. Board representatives participated in the French President's Global Tech
+Thinkers dinner, engaging directly with government leaders on questions of democracy,
+accountability, and platform governance. The Board also introduced its model to the African
+Commission on Human and Peoples' Rights (ACHPR), a quasi-judicial organ of the African Union
+which promotes, protects, and interprets the African Charter on Human and Peoples' Rights and
+investigates violations, reviews state reports, and considers individual complaints. Following this
+engagement, the ACHPR expressed strong interest in creating a similar Africa-wide mechanism
+for platform accountability. This engagement underscores the Board's potential to serve as a
+blueprint for oversight mechanisms globally and reflects growing recognition among policymakers
+and civil society of the value of independent, rights-based platform accountability. As
+governments and regional bodies grapple with how to ensure technology companies respect
+human rights and serve public interests, the Board's model which combines independence, human
+rights expertise, binding decisions, and public recommendations offers a proven framework that
+can be adapted to different contexts.
+
+The Board's work was also prominently featured in Meta's 2024 Annual Human Rights Report,
+demonstrating how the Board's recommendations have become deeply embedded in Meta's
+approach to human rights considerations across policy development, crisis response, stakeholder
+engagement, and transparency initiatives.
+
+These engagements collectively establish the Board as an industry advisor and trusted partner to
+policymakers, platforms, and civil society worldwide. By deepening relationships with regulators,
+facilitating multi-stakeholder dialogue, and contributing expertise to industry-wide governance
+challenges, the Board is scaling its impact from improving how Meta treats individual users to
+                                                                                                       6
+
+
+
+shaping how the technology industry as a whole approaches content governance and platform
+oversight in an era of rapid AI advancement and evolving regulatory frameworks.
+
+
+Expanding Researcher Access and Influencing Policies on AI
+Content
+
+This past half, we also report significant progress in enhancing transparency and supporting
+independent accountability by expanding researcher access to Meta Content Library and updating
+our policies in response to Board guidance and public discussion, especially to address emerging
+challenges posed by AI-generated content.
+
+We have streamlined the access to Meta Content Library and implemented Research Tools
+Manager, ensuring researchers can utilize the enhanced capabilities. The move to Research Tools
+Manager consolidated application-hosting and account management infrastructure, creating a
+more efficient onboarding experience for eligible researchers. This addressed concerns the Board
+raised in their case From the River to the Sea Bundle where they recommended Meta to ensure
+continuity of access for researchers conducting critical work on content trends, election integrity,
+and platform impacts during a pivotal transition period. By streamlining the application process
+and expanding the tool's capabilities, including the addition of new content types such as
+Instagram and Facebook Story Highlights, we demonstrated our commitment to transparency and
+supporting independent research.
+
+We also made policy updates in response to the Board's guidance on AI-generated content,
+particularly concerning the intersection of our Adult Sexual Exploitation Community Standard and
+AI technologies. Following the Board's recommendations in the "Explicit AI Images Bundle" case,
+Meta is working on several important areas: including updates to further clarify that our
+Community Standards does not allow services, applications, or instructions that promote,
+threaten to share, or offer to make non-real non-consensual intimate imagery (NCII). Updates to
+this policy also note that a person in the imagery that is nude or near nude, engaged in a sexual
+activity, or in a sexually suggestive pose includes digitally created or AI-generated imagery.
+
+Beyond AI-specific policies, we demonstrated responsiveness in areas shaped by ongoing public
+discussion and Board guidance. In alignment with recommendations in the case "Alleged Audio
+Call to Rig Elections in Iraqi Kurdistan" case, we improved our labeling practices and updated
+internal guidance to ensure that more prominent, informative labels are applied consistently to
+manipulated media, including to duplicate content. This ensures that users encountering the same
+piece of misinformation multiple times across the platform receive consistent signals about its
+veracity and manipulation, empowering them to make informed judgments about the content they
+see.
+                                                                                                      7
+
+
+
+These updates demonstrate our commitment to responsive governance. By improving researcher
+access, refining policies to address AI challenges, and enhancing labeling practices, we're
+demonstrating that platform governance can evolve through sustained engagement with
+independent oversight and civil society voices, creating a feedback loop where external input
+drives continuous improvement.
+
+
+Promoting Free Expression Through Enhanced Transparency
+And Addressing Emerging Challenges
+
+The Board's impact during this period extended to strengthening transparency around our
+enforcement actions and expanding oversight into new policy areas that address emerging harms
+facing users.
+
+A significant development came through the publication of an impact assessment on "Increasing
+Transparency Through User Notifications," which demonstrated the real-world effects of the
+Board's recommendations on user experience. Following the Board's guidance in the "Case
+regarding the support of Abdullah Öcalan, founder of the PKK," we enhanced the granularity of
+notifications provided to users whose content has been removed, providing more detailed notice
+to users when their content is restricted in response to a formal government report stating the
+content violates local laws. This increased specificity helps users make informed decisions by
+offering more detailed information about the policies that apply to their content at the time of
+enforcement, allowing for a clearer understanding of our platform's policies.
+
+To assess this impact, we evaluated data spanning user notifications for Community Standards
+violations as well as government requests related to local laws, observing significant increases in
+notification rates between 2024 and 2025. This improvement resulted from our efforts to address
+the Board's recommendation alongside regulatory requirements, and marks a substantial
+advancement in transparency for users by providing clearer explanations of the rationales for the
+removal or restriction of their content.
+
+Across one year, notification rates on Facebook increased by 9% and notification rates on
+Instagram increased by 16%, with notification rates for content restricted for violating local laws
+on Instagram and Facebook approaching 100%.
+                                                                                                    8
+
+
+
+
+These metrics demonstrate how the Board's recommendations translate into measurable
+improvements in user empowerment and platform accountability.
+
+This half saw the Board’s first decision on a case concerning an AI-manipulated celebrity
+endorsement. This represents a notable expansion of the Board's remit into an area of growing
+importance given the rapid proliferation of AI-generated content on our platforms. The
+"AI-Manipulated Video Promoting Gambling" case involved a Facebook post featuring an
+AI-generated deepfake of Brazilian soccer legend Ronaldo Nazário appearing to endorse an online
+gambling app. The Board overturned Meta’s original decision to leave the content up, finding that
+the video violated our prohibition on content that "attempts to establish a fake persona or to
+pretend to be a famous person in an attempt to scam or defraud."
+
+Together, these developments, which include enhanced user notifications and the Board's first
+foray into AI-generated content Community Standard, demonstrate the Board's continued
+evolution in addressing both transparency and emerging challenges posed by AI technologies.
+They underscore the Board and Meta’s collective commitment to protecting vulnerable users from
+harm while ensuring that enforcement actions are proportionate, transparent, and grounded in
+human rights principles.
+
+As the Board enters its sixth year, its impact continues to scale from improving individual user
+experiences to shaping system-level approaches to governance challenges that affect billions of
+people and influence industry-wide practices.
+                                                                                                       9
+
+
+
+
+III.​ Significant & Influential Decisions
+        from the Board
+ The Board continuously seeks to reinforce its role as a champion for user rights that is actively
+ engaging with Meta’s policies, products, and processes. Through its deliberations this half, the
+ Board tackled complex and influential decisions that surfaced new tensions and challenges,
+ especially in areas such as artificial intelligence, youth safety, and freedom of expression. These
+ cases were not only significant and difficult, but they also helped us surface and address tensions
+ between Meta’s core values of authenticity, dignity and safety. As the Board explored new subject
+ matter and offered fresh perspectives on longstanding challenges, it encouraged internal teams to
+ reflect on and refine their approaches.
+
+ The Board partnered with Meta to reconsider policy rationale and enforcement in ways that
+ directly affected both users and internal teams. By examining difficult cases, including those
+ involving manipulated media in political contexts, the public interest in exposing child abuse, and
+ the nuanced use of language in protest content, the Board advanced its own understanding and
+ contributed to Meta’s ongoing efforts to balance speech and safety. The following section
+ explores several of the Board’s most challenging and significant decisions, illustrating the value of
+ its oversight and the critical questions Meta continues to address in its commitment to protecting
+ users and upholding its principles.
+
+
+ Alleged Audio Call to Rig Elections in Iraqi Kurdistan
+ This case centered on a Facebook audio clip that purported to capture a conversation between
+ two senior Kurdish politicians discussing plans to rig the upcoming parliamentary elections in Iraqi
+ Kurdistan. Under Meta’s Misinformation policy, we initially added informative labels to several
+ posts, alerting users that the content may have been digitally altered to appear authentic.
+ However, not all instances of the same media received these labels, as Meta sought to avoid false
+ positives. The specific case content did not receive a label, which led the Board to review the
+ decision.
+
+ The Board ultimately overturned Meta’s original enforcement, finding that the label should have
+ been applied to the case content as well. This decision highlighted the importance of consistent
+ application of informative labels to potentially manipulated media, especially in the context of
+ elections where the integrity of information is paramount. The Board’s intervention prompted
+ Meta to reconsider its approach to labeling and transparency, ensuring that users are better
+                                                                                                     10
+
+
+
+informed about the authenticity of content that could influence public opinion and democratic
+processes.
+
+
+Videos of Teachers Hitting Children Bundle
+In this case, two Facebook videos from France and India, respectively, depicted teachers
+physically abusing children. Meta’s Child Sexual Exploitation, Abuse and Nudity policy guided the
+initial enforcement: the video from France was allowed to remain on the platform as newsworthy,
+given that parental consent had been obtained for sharing the footage. In contrast, the video from
+India was removed due to the absence of similar information regarding consent.
+
+The Board reviewed both decisions and concluded that each video served a newsworthy purpose
+by exposing non-sexual child abuse. The Board upheld Meta’s decision to allow the French video
+but overturned the removal of the Indian video, recommending that both videos remain accessible
+with a warning screen to protect viewers from potentially distressing content. This case clarified
+how Meta should balance the public interest in exposing child abuse with the need for protective
+measures, emphasizing the importance of applying warning screens to sensitive, newsworthy
+material. The Board’s guidance reinforced the value of transparency and the need to protect youth
+while ensuring that important issues are brought to light.
+
+
+Poem About Political Protests in Argentina
+This case involved an Instagram carousel post featuring text-only images that criticized the
+Argentinian government. One image contained a slur against members of the LGBTQ+ community,
+which led Meta to remove it under the Hateful Conduct policy. The Board examined the context of
+the post and determined that the slur was used not to promote hate, but to condemn
+discrimination and raise awareness about the government’s perceived treatment of marginalized
+groups.
+
+The Board overturned Meta’s original decision, finding that the content, when considered as a
+whole, served to highlight injustice rather than perpetuate it. This decision informed Meta’s
+approach to evaluating slurs and sensitive language, ensuring that enforcement decisions
+accurately reflect the intent and message of the content. The Board’s nuanced perspective helped
+Meta refine its policies to better protect freedom of expression, especially in cases where protest
+speech and advocacy for marginalized communities are involved.
+                                                                                                   11
+
+
+
+
+IV.​ Meta Content Decision Case
+        Breakdown
+ The Oversight Board’s binding decisions on cases continue to influence Meta's approach to
+ content moderation. Each decision, whether upholding or overturning Meta’s original
+ enforcement, carries binding consequences that shape how policies are interpreted, enforced, and
+ communicated across the company.
+
+ This section breaks down the decisions published in the second half of the year, clarifying the
+ Board’s role in determining whether content remains online, is removed, or is modified. By
+ examining these decisions and their outcomes, we gain a deeper understanding of the Board’s
+ influence on Meta’s commitment to balancing user rights, safety, and voice.
+                                 12
+
+
+
+Standard Case Decision Summary
+                              13
+
+
+
+Policy Assessment Breakdown
+                                                                                                                       14
+
+
+
+                                          Regional Breakdown1
+
+
+
+
+1
+  Meta defines “region” according to an analysis of several factors, including the location of the posting user, the
+language(s) the content includes, and countries/regions referenced in the content.
+                                                                                                                                             15
+
+
+
+
+V.​ Recommendation
+            Implementation Highlights
+Meta continued to innovate and build in the second half of 2025, and the Oversight Board has
+helped guide our global impact as we do so. The Board’s recommendations inform important
+changes to our policies, operations, and products and hold us accountable to our promises. In H2
+2025, we implemented 252, with some significant milestones listed below. We respond to every
+Oversight Board recommendation publicly and have committed to implementing or exploring the
+feasibility of implementing 80% of the recommendations we have publicly responded to the
+Board’s inception through H2 2025.
+
+
+    Appendix
+                         Recommendation                                                 Implementation Summary
+       Pg.
+
+
+                                                                    Transparency
+
+
+                                                              We’ve published more granular transparency reporting on
+                    Former President Trump's                  enforcement involving complex objects, covering account and
+        4
+                    Suspension No. 18                         service restrictions and the reasons for them, in our EU DSA
+                                                              Transparency Reports, available on the Transparency Center.
+
+
+                                                              We expanded our transparency and regulatory reporting on
+                                                              government content review requests by publishing more
+                    Support of Abdullah                       detailed breakdowns and outcomes in various Transparency
+        5           Öcalan, Founder of the                    reports including the EU DSA Transparency Reports and the
+                    PKK No.113                                Türkiye Content Removal Requests report, and by using
+                                                              real-time case studies to illustrate significant government and
+                                                              court requests and outcomes.
+
+
+
+
+2
+ 4 recommendations were completed during the 60 day-response period: Posts Sharing Speeches in Syrian Conflict No.2, Poem About
+Political Protest in Argentina No.2, Videos of Teachers Hitting Children No.2, Alleged Audio Call to Rig Elections in Iraqi Kurdistan No.1
+3
+  The Board issued a similar recommendation No.4 in the Al Jazeera Post on Tensions between Israel and Palestine case & recommendation
+No. 6 in the Veiled Threat of Violence Based on Lyrics from a Drill Rap case. We are tracking the implementation of these as part of this
+recommendation.
+                                                                                          16
+
+
+
+                                  We have enhanced our transparency reporting by regularly
+     PAO on Removal of
+                                  updating case studies on content restriction requests from law
+7    COVID-19 Misinformation
+                                  enforcement, ensuring our Community Standards Enforcement
+     No.13
+                                  Reports reflect these developments.
+
+
+                                  We launched a streamlined application portal for the Meta
+                                  Content Library, enabling eligible researchers, civil society
+     From the River to the Sea    organizations, and journalists to apply and onboard efficiently.
+8
+     Bundle No.1                  Our process improvements and public changelog ensure
+                                  transparency, an improved user experience, and facilitated
+                                  timely access for qualified applicants.
+
+
+
+                                          Policy
+
+
+     Iranian Make-Up Video for    We updated our Human Exploitation Community Standard and
+21   a Child Marriage No.1, 2 &   internal reviewer guidance to explicitly state that forced
+     3                            marriages include child marriage.
+
+
+                                  We updated our policy on Adult Sexual Exploitation to clarify
+     Explicit AI Images of        that we prohibit content featuring (near) nude, sexually explicit,
+19   Female Public Figures        or sexually suggestive imagery, including digitally created or
+     No.1 and No.4                AI-generated images, and to explicitly ban the promotion or
+                                  creation of non-real, non-consensual intimate imagery.
+
+
+
+                                      Enforcement
+
+
+                                  We expanded the automated system that enqueues entities
+     PAO on Meta’s
+                                  enrolled in our list-based Sensitive Entity Secondary Review
+51   Cross-Check Policies
+                                  (SSR) system for reevaluation before their enrollment expires,
+     No.11
+                                  to all entities enrolled in SSR for historical over-enforcement.
+
+
+                                  We enhanced transparency around the use of warning screens
+     Aftermath of an Attack on
+53                                on Instagram by clearly outlining our enforcement processes
+     a Church in Nigeria No.2
+                                  and content distribution guidelines, and by providing users with
+                                  notifications when their content is removed or its distribution is
+                                                                                     17
+
+
+
+                                 reduced.
+
+
+     Criticism of EU Migration   We assessed the term “murzyn” through our slur designation
+56   Policies and Immigrants     process, and ultimately determined that it should be considered
+     No.2                        a proxy term, rather than a slur.
+                                                                                                                                 18
+
+
+
+                               Recommendation Implementation
+
+
+
+
+                                                                  4
+
+
+
+
+                                   Breakdown of the 89 recommendations5
+
+
+
+
+4
+    “Recommendations completed in H2 2025” excludes two recommendations completed as “No further Action” in the H2 2025 Report
+5
+    Breakdown excludes recommendations closed in the 60 Day Responses in H2 2025
+                                                                                                   19
+
+
+
+         Breakdown of Recommendations Closed in 60-Day
+                                          Responses
+
+
+
+
+These recommendations are counted in the “recommendations completed” statistic, but are not
+featured in the appendix of this report as there are no additional updates following the initial
+response. To read our response to these recommendations, see below:
+
+   ●​ Alleged Audio Call to Rig Elections in Iraqi Kurdistan no.1
+   ●​ Videos of Teachers Hitting Children Bundle no.2
+   ●​ Poem About Political Protests in Argentina no.2
+   ●​ Posts Sharing Speeches in Syrian Conflict no.2
+                                                                                                20
+
+
+
+
+VI.​ Appendix
+ We organize our substantive updates on the 89 open recommendations into three sections of our
+ Appendix:
+
+    A.​ Transparency (16 recommendations): Helping people understand the rules on Facebook
+        and Instagram, what violates them, and the consequences of violating them.
+
+    B.​ Policy (43 recommendations): Ensuring the Facebook Community Standards and
+        Instagram Community Guidelines are clear and align with our values of voice, authenticity,
+        safety, privacy, and dignity.
+
+    C.​ Enforcement (30 recommendations): Improving the quality and efficacy of our content
+        moderation operations at scale.
+
+ Long term recommendations can come from any of the three categories above and are broken
+ down as follows:
+
+    D.​ Long Term Recommendations (17 recommendations): Recommendations which, due to
+        the complexity of their implementation, placement on long-term roadmaps, and/or
+        dependencies on completion of other recommendations or foundational work, we do not
+        expect to have significant updates to share within the next two years.
+
+ For the full H2 2025 update on each recommendation, please refer to the Appendix.
+
