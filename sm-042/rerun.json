@@ -1,0 +1,256 @@
+{
+ "paper": "sm-042",
+ "title": "Meta's 60-day public response to Oversight Board recommendations",
+ "page": "https://markovianprotocol.com/measurements/sm-042.html",
+ "archive": {
+  "doi": "10.5281/zenodo.25617968",
+  "zenodo_record": 25617969,
+  "name": "sm-042-data.zip",
+  "root": "sm-042",
+  "sha256": "00255d00365d5c5f68d8ff22a758ef1cedab0ba38cd5113198adfe99abe29d9e",
+  "parts": [
+   {
+    "name": "sm-042-data.zip.part00",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part00/content",
+    "size": 921600,
+    "sha256": "61fd0ab4f3dec8b53a1147ee29d289b10b8e84a53f30dcdc00ee34b27fe98251"
+   },
+   {
+    "name": "sm-042-data.zip.part01",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part01/content",
+    "size": 921600,
+    "sha256": "5e5bce869866a22e388bff757028d52a3cc85c09b6ce3866e4cbe67e8030318f"
+   },
+   {
+    "name": "sm-042-data.zip.part02",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part02/content",
+    "size": 921600,
+    "sha256": "d50aa3f7d6205c7ff57865a993e249fd2a8a5b889a963514b714c5e766fd3f84"
+   },
+   {
+    "name": "sm-042-data.zip.part03",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part03/content",
+    "size": 921600,
+    "sha256": "1a8dc9f60c5891e9b07fedf1cbed06c2676babf2a678f465ceaa0d9aa7db374b"
+   },
+   {
+    "name": "sm-042-data.zip.part04",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part04/content",
+    "size": 921600,
+    "sha256": "880ba9db2c8880e976abfb914d5341e7559ec160af05fa448c88945556c3f489"
+   },
+   {
+    "name": "sm-042-data.zip.part05",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part05/content",
+    "size": 921600,
+    "sha256": "3530eed7bc1326be9c17f88747af36049c05a64ad4c850e0f7328ab35037c3a8"
+   },
+   {
+    "name": "sm-042-data.zip.part06",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part06/content",
+    "size": 921600,
+    "sha256": "296ad7dd63ef97f54b9419da5e46a0264d3a1a242e2d9ad6cf9798f483abe083"
+   },
+   {
+    "name": "sm-042-data.zip.part07",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part07/content",
+    "size": 921600,
+    "sha256": "d72f0723181ff00632c787be64c3610d75c8982269f85ff709d1932c4ca7115d"
+   },
+   {
+    "name": "sm-042-data.zip.part08",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part08/content",
+    "size": 921600,
+    "sha256": "01bf6c5b0ac5ffc3430121620130fb9ec7fb716c282ba29e56f5f80326060e2c"
+   },
+   {
+    "name": "sm-042-data.zip.part09",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part09/content",
+    "size": 921600,
+    "sha256": "7dee596e2d53de74bc5e12724d8c0fd80bd78ac9202bbb1705a451a180bc41ea"
+   },
+   {
+    "name": "sm-042-data.zip.part10",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part10/content",
+    "size": 921600,
+    "sha256": "20dd42185bc32f71e82ad472ed4ad170c67d516c96c037f0737111009dca7dd2"
+   },
+   {
+    "name": "sm-042-data.zip.part11",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part11/content",
+    "size": 921600,
+    "sha256": "16ca1821646873536c9cb99f1f4e3b333e156afccce56730b6701c0c3d7e5cc3"
+   },
+   {
+    "name": "sm-042-data.zip.part12",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part12/content",
+    "size": 921600,
+    "sha256": "0a907e91303f67420c8d99fa3e545f8c5aa602d609f41d732b4c2ff45735501f"
+   },
+   {
+    "name": "sm-042-data.zip.part13",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part13/content",
+    "size": 921600,
+    "sha256": "690f75cbdcd225842411a50bb9a5e4cd8a7b6819fdccc461c8e188cbf5a79d53"
+   },
+   {
+    "name": "sm-042-data.zip.part14",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part14/content",
+    "size": 921600,
+    "sha256": "8532e0306b70ccd5bbcdfae750c3388f1339ed6d81a45871f8b70296f149dc24"
+   },
+   {
+    "name": "sm-042-data.zip.part15",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part15/content",
+    "size": 921600,
+    "sha256": "ff61872b70ef3d552aff8b475b4b98651808e7f29d4983b5da0c39cc14578dbd"
+   },
+   {
+    "name": "sm-042-data.zip.part16",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part16/content",
+    "size": 921600,
+    "sha256": "acc4e4891bcb312f50f0a09e4a881358515c2cbbf7aa1684275b061a395cbe8f"
+   },
+   {
+    "name": "sm-042-data.zip.part17",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part17/content",
+    "size": 921600,
+    "sha256": "10ec51cf7e8a4bd48bca8936fd0c2546ef14120a3261e3d0b96d217a16b0fde2"
+   },
+   {
+    "name": "sm-042-data.zip.part18",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part18/content",
+    "size": 921600,
+    "sha256": "f473a1f87906b7c21ba7e72a9b98e7e91e263d15ffc44fb359e1ca19c97cc94d"
+   },
+   {
+    "name": "sm-042-data.zip.part19",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part19/content",
+    "size": 921600,
+    "sha256": "f4e9b139f8957f615c59cd6656e9de273c42ca86b494442f678332f563a38116"
+   },
+   {
+    "name": "sm-042-data.zip.part20",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part20/content",
+    "size": 921600,
+    "sha256": "8a6fc892e7303d7de588d42a787e1e016e4cc656c724f13dd07125a54a7e7d1a"
+   },
+   {
+    "name": "sm-042-data.zip.part21",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part21/content",
+    "size": 921600,
+    "sha256": "a09a1578e1a53ed71b08d2a01ff66279cc30138a21c7ba8ff2fac00550ce20ce"
+   },
+   {
+    "name": "sm-042-data.zip.part22",
+    "url": "https://zenodo.org/api/records/25617969/files/sm-042-data.zip.part22/content",
+    "size": 505525,
+    "sha256": "8046e840b4daaa0846f64af3f262c3c3eb7ece9d277e45814160b3c9ae79cc21"
+   }
+  ]
+ },
+ "requires": {
+  "tools": [],
+  "python_packages": []
+ },
+ "run": [
+  [
+   "{python}",
+   "scripts/tracker_cases.py",
+   "data/tracker_20261202.csv",
+   "data/tracker_cases.csv"
+  ],
+  [
+   "{python}",
+   "scripts/parse_ob.py",
+   "data/ob/pages",
+   "data/ob_decisions.csv"
+  ],
+  [
+   "{python}",
+   "scripts/wb_firstseen.py",
+   "data/wbtracker",
+   "data/wb_firstseen.csv"
+  ],
+  [
+   "{python}",
+   "scripts/build_rows.py",
+   "data",
+   "out"
+  ],
+  [
+   "{python}",
+   "scripts/summarize.py",
+   "out/rows.csv",
+   "data/ob/posts",
+   "out/summary.json",
+   "data/meta_reports"
+  ]
+ ],
+ "summary": "out/summary.json",
+ "outputs_to_clear": [
+  "out"
+ ],
+ "derived_inputs": [
+  "data/tracker_cases.csv",
+  "data/ob_decisions.csv",
+  "data/wb_firstseen.csv"
+ ],
+ "code": [
+  "scripts/tracker_cases.py",
+  "scripts/parse_ob.py",
+  "scripts/wb_firstseen.py",
+  "scripts/build_rows.py",
+  "scripts/summarize.py"
+ ],
+ "headline": [
+  {
+   "label": "decisions due",
+   "path": [
+    "decisions_due_by_today"
+   ],
+   "published": 46
+  },
+  {
+   "label": "recommendations due",
+   "path": [
+    "recs_due"
+   ],
+   "published": 123
+  },
+  {
+   "label": "decisions answered after day 60",
+   "path": [
+    "late_decisions"
+   ],
+   "published": 8
+  },
+  {
+   "label": "recommendations answered after day 60",
+   "path": [
+    "late_recs"
+   ],
+   "published": 15
+  },
+  {
+   "label": "Meta-favourable reading: late decisions",
+   "path": [
+    "meta_favourable",
+    "late_decisions"
+   ],
+   "published": 6
+  },
+  {
+   "label": "Meta-favourable reading: late recommendations",
+   "path": [
+    "meta_favourable",
+    "late_recs"
+   ],
+   "published": 10
+  }
+ ],
+ "fresh": {
+  "supported": false,
+  "missing": "the scripts that fetched the Board's decision pages and news posts (data/ob/) and Meta's tracker table (data/tracker_20261202.csv) are not in the published folder; they live only in the working copy (meta_ob/scripts/fetch_cases.py, wbget.py). summarize.py also fixes the as-of date at 24 Dec 2026. Publishing those fetchers with an as-of argument would make --fresh possible."
+ }
+}

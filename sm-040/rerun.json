@@ -1,0 +1,125 @@
+{
+ "paper": "sm-040",
+ "title": ".NET container images rebuilt within 12 hours of a base-image update",
+ "page": "https://markovianprotocol.com/measurements/sm-040.html",
+ "archive": {
+  "doi": "10.5281/zenodo.25587421",
+  "zenodo_record": 25587422,
+  "name": "sm-040-data.zip",
+  "root": "sm-040",
+  "sha256": "1a8ab029c49f9bd8036703f7bbced0853f249c7c6fbf4bb5df0632aefceb9928",
+  "parts": [
+   {
+    "name": "sm-040-data.zip.part00",
+    "url": "https://zenodo.org/api/records/25587422/files/sm-040-data.zip.part00/content",
+    "size": 921600,
+    "sha256": "2f10684f732fccfa6a2c59f7f173fe84a94baf40ef4305f9b32460e48d9f4b3c"
+   },
+   {
+    "name": "sm-040-data.zip.part01",
+    "url": "https://zenodo.org/api/records/25587422/files/sm-040-data.zip.part01/content",
+    "size": 921600,
+    "sha256": "22b45bc201aa85e34efd6eee993835161b782a10985c4e871abe5fa709cfe7fd"
+   },
+   {
+    "name": "sm-040-data.zip.part02",
+    "url": "https://zenodo.org/api/records/25587422/files/sm-040-data.zip.part02/content",
+    "size": 921600,
+    "sha256": "26b5bbd34a924bf51ae4c7597daf7bbcb34afaa35b8997b7944be1c662f3c50f"
+   },
+   {
+    "name": "sm-040-data.zip.part03",
+    "url": "https://zenodo.org/api/records/25587422/files/sm-040-data.zip.part03/content",
+    "size": 921600,
+    "sha256": "7ccbb92701d4c233cb28854bb1c7049122b411476e560cc53845c27578d801ca"
+   },
+   {
+    "name": "sm-040-data.zip.part04",
+    "url": "https://zenodo.org/api/records/25587422/files/sm-040-data.zip.part04/content",
+    "size": 741913,
+    "sha256": "bd6edf894025ba77e0b983eb97e206030ae8071c5366d564ab4490aaba484db9"
+   }
+  ]
+ },
+ "requires": {
+  "tools": [],
+  "python_packages": []
+ },
+ "run": [
+  [
+   "{python}",
+   "scripts/analyze.py",
+   "."
+  ]
+ ],
+ "summary": "out/summary.json",
+ "outputs_to_clear": [
+  "out"
+ ],
+ "derived_inputs": [],
+ "code": [
+  "scripts/analyze.py"
+ ],
+ "headline": [
+  {
+   "label": "Linux base updates",
+   "path": [
+    "headline_linux",
+    "n_events"
+   ],
+   "published": 273
+  },
+  {
+   "label": "not rebuilt within 12 h",
+   "path": [
+    "headline_linux",
+    "late_12h"
+   ],
+   "published": 45
+  },
+  {
+   "label": "over 24 h",
+   "path": [
+    "headline_linux",
+    "late_24h"
+   ],
+   "published": 26
+  },
+  {
+   "label": "over 48 h",
+   "path": [
+    "headline_linux",
+    "late_48h"
+   ],
+   "published": 15
+  },
+  {
+   "label": "median lag, hours",
+   "path": [
+    "headline_linux",
+    "median_h"
+   ],
+   "published": 3.13
+  },
+  {
+   "label": "worst lag, hours",
+   "path": [
+    "headline_linux",
+    "max_h"
+   ],
+   "published": 273.2
+  },
+  {
+   "label": "separate late episodes",
+   "path": [
+    "late_episodes_linux",
+    "n"
+   ],
+   "published": 21
+  }
+ ],
+ "fresh": {
+  "supported": false,
+  "missing": "the MCR catalog files in data/mcr/ were fetched by hand with curl, and the argument lists for remote_hist.py, local_hist.py and local_hist_kill.json, plus the two-pass order with fetch_pkgs.py (which needs analyze.py's own output and ~1.2 GB of layers), are not written down as commands in the published folder. analyze.py also fixes the end of the period at 23 Dec 2026. A fetch.sh with those exact commands would make --fresh possible."
+ }
+}

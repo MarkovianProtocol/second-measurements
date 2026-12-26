@@ -1,0 +1,190 @@
+{
+ "paper": "sm-039",
+ "title": "Docker Hardened Images version-update SLA (2 business days minor, 7 major)",
+ "page": "https://markovianprotocol.com/measurements/sm-039.html",
+ "archive": {
+  "doi": "10.5281/zenodo.25565227",
+  "zenodo_record": 25565228,
+  "name": "sm-039-data.zip",
+  "root": "sm-039",
+  "sha256": "b0eba51ec807f3bff0e120d08c319bf34a9f5f6f25f277251beb4c7e4d703194",
+  "parts": [
+   {
+    "name": "sm-039-data.zip.part00",
+    "url": "https://zenodo.org/api/records/25565228/files/sm-039-data.zip.part00/content",
+    "size": 921600,
+    "sha256": "d34abfe8fa54261ce3fea159a5b25ed014f40378e32c36fa03e8b19fbdcbec5e"
+   },
+   {
+    "name": "sm-039-data.zip.part01",
+    "url": "https://zenodo.org/api/records/25565228/files/sm-039-data.zip.part01/content",
+    "size": 921600,
+    "sha256": "45743ebdef20a47d062b834a716fb705cb8cfc8d11382ec799547e7631d4649b"
+   },
+   {
+    "name": "sm-039-data.zip.part02",
+    "url": "https://zenodo.org/api/records/25565228/files/sm-039-data.zip.part02/content",
+    "size": 921600,
+    "sha256": "c84e8f01e47ea156967dfda7e87ab6564c653488be62230bdc41ba1eadb8194e"
+   },
+   {
+    "name": "sm-039-data.zip.part03",
+    "url": "https://zenodo.org/api/records/25565228/files/sm-039-data.zip.part03/content",
+    "size": 921600,
+    "sha256": "055ad3505eb7bb0d41ae4d843ccfc76ab6124048abdd55e08b4ab3f3008fd4ed"
+   },
+   {
+    "name": "sm-039-data.zip.part04",
+    "url": "https://zenodo.org/api/records/25565228/files/sm-039-data.zip.part04/content",
+    "size": 921600,
+    "sha256": "f26696f4036ee622ed754f1bf8c83c6de54ee76a7888e5d94693734c264d21ce"
+   },
+   {
+    "name": "sm-039-data.zip.part05",
+    "url": "https://zenodo.org/api/records/25565228/files/sm-039-data.zip.part05/content",
+    "size": 921600,
+    "sha256": "8fc495f8001dcb5f81f83b95b977765e33086186746a6804e94b195622ae09fb"
+   },
+   {
+    "name": "sm-039-data.zip.part06",
+    "url": "https://zenodo.org/api/records/25565228/files/sm-039-data.zip.part06/content",
+    "size": 921600,
+    "sha256": "b8aa61a7d9fc05c5f31c60422fa51fb920dd2169afc4fa5a8f4e491952af9bfe"
+   },
+   {
+    "name": "sm-039-data.zip.part07",
+    "url": "https://zenodo.org/api/records/25565228/files/sm-039-data.zip.part07/content",
+    "size": 921600,
+    "sha256": "27aaea8da9e01707789a82c70490da43c35e061fb0c5282416301570c655818b"
+   },
+   {
+    "name": "sm-039-data.zip.part08",
+    "url": "https://zenodo.org/api/records/25565228/files/sm-039-data.zip.part08/content",
+    "size": 921600,
+    "sha256": "05ca04488f5327456f55cb1725a878a62b50f8f96d96de7309fa72326f5d48d7"
+   },
+   {
+    "name": "sm-039-data.zip.part09",
+    "url": "https://zenodo.org/api/records/25565228/files/sm-039-data.zip.part09/content",
+    "size": 921600,
+    "sha256": "34e30d642b8cf9d7cdd276972b20c064b1a2d6491212e366c048cdd6896eadf3"
+   },
+   {
+    "name": "sm-039-data.zip.part10",
+    "url": "https://zenodo.org/api/records/25565228/files/sm-039-data.zip.part10/content",
+    "size": 921600,
+    "sha256": "c361a728da191c55ae9ba27aa9f94c18e9bd8511b11fa94ead15593cdd02ef7b"
+   },
+   {
+    "name": "sm-039-data.zip.part11",
+    "url": "https://zenodo.org/api/records/25565228/files/sm-039-data.zip.part11/content",
+    "size": 868144,
+    "sha256": "6e87064ed8201d3ead01d8e8755ae724b02955ec7279980185aa405a13832c88"
+   }
+  ]
+ },
+ "requires": {
+  "tools": [],
+  "python_packages": []
+ },
+ "run": [
+  [
+   "{python}",
+   "count.py"
+  ]
+ ],
+ "summary": "out/summary.json",
+ "outputs_to_clear": [
+  "out"
+ ],
+ "derived_inputs": [],
+ "code": [
+  "count.py",
+  "fetch.py",
+  "mapping.csv",
+  "license_review.csv"
+ ],
+ "headline": [
+  {
+   "label": "open-source minor releases shipped",
+   "path": [
+    "headline",
+    "minor",
+    "tagged"
+   ],
+   "published": 1163
+  },
+  {
+   "label": "minor releases later than 2 business days",
+   "path": [
+    "headline",
+    "minor",
+    "over_2bd"
+   ],
+   "published": 161
+  },
+  {
+   "label": "minor releases later than 2 business days, %",
+   "path": [
+    "headline",
+    "minor",
+    "over_2bd_pct"
+   ],
+   "published": 13.8
+  },
+  {
+   "label": "minor releases missing at 22 Dec",
+   "path": [
+    "headline",
+    "minor",
+    "missing_22dec"
+   ],
+   "published": 23
+  },
+  {
+   "label": "major releases shipped",
+   "path": [
+    "headline",
+    "major",
+    "tagged"
+   ],
+   "published": 14
+  },
+  {
+   "label": "major releases later than 7 business days",
+   "path": [
+    "headline",
+    "major",
+    "over_7bd"
+   ],
+   "published": 2
+  }
+ ],
+ "fresh": {
+  "supported": true,
+  "requires": {
+   "tools": [
+    "git",
+    "gh"
+   ]
+  },
+  "expect": "about 30 to 40 minutes, a ~1 GB partial clone and ~2,000 GitHub API calls",
+  "note": "fetch.py keeps the census cutoff in data/log_meta.json and the 1 Jan to 22 Dec 2026 window, so moved numbers mean upstream releases or the log changed after publication, not a new window.",
+  "remove": [
+   "data/releases",
+   "data/license",
+   "data/advisories",
+   "data/gadv",
+   "data/vex",
+   "data/calib.tsv",
+   "data/log_firsts.tsv"
+  ],
+  "steps": [
+   [
+    "{python}",
+    "fetch.py",
+    "--refresh"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "paper": "sm-041",
+ "title": "GitHub Actions runner-images 'updated on a weekly cadence'",
+ "page": "https://markovianprotocol.com/measurements/sm-041.html",
+ "archive": {
+  "doi": "10.5281/zenodo.25606456",
+  "zenodo_record": 25606457,
+  "name": "sm-041-data.zip",
+  "root": "sm-041",
+  "sha256": "2577feab6fa774e1abe2d33e4838d10da78f1c965f119a69afe7e9a1906bfd2a",
+  "parts": [
+   {
+    "name": "sm-041-data.zip.part00",
+    "url": "https://zenodo.org/api/records/25606457/files/sm-041-data.zip.part00/content",
+    "size": 741885,
+    "sha256": "2577feab6fa774e1abe2d33e4838d10da78f1c965f119a69afe7e9a1906bfd2a"
+   }
+  ]
+ },
+ "requires": {
+  "tools": [],
+  "python_packages": []
+ },
+ "run": [
+  [
+   "{python}",
+   "scripts/measure.py",
+   "."
+  ]
+ ],
+ "summary": "out/summary.json",
+ "outputs_to_clear": [
+  "out"
+ ],
+ "derived_inputs": [],
+ "code": [
+  "scripts/measure.py"
+ ],
+ "headline": [
+  {
+   "label": "GA image-weeks",
+   "path": [
+    "deploy_finish_readme/ga",
+    "image_weeks"
+   ],
+   "published": 1027
+  },
+  {
+   "label": "weeks with no newly deployed image",
+   "path": [
+    "deploy_finish_readme/ga",
+    "missed_weeks"
+   ],
+   "published": 326
+  },
+  {
+   "label": "same, release-publish clock",
+   "path": [
+    "release_publish/ga",
+    "missed_weeks"
+   ],
+   "published": 278
+  },
+  {
+   "label": "gaps between deployments",
+   "path": [
+    "deploy_finish_readme/ga",
+    "gaps_total"
+   ],
+   "published": 775
+  },
+  {
+   "label": "gaps longer than 14 days",
+   "path": [
+    "deploy_finish_readme/ga",
+    "gaps_gt14"
+   ],
+   "published": 120
+  },
+  {
+   "label": "gaps longer than 28 days",
+   "path": [
+    "deploy_finish_readme/ga",
+    "gaps_gt28"
+   ],
+   "published": 14
+  },
+  {
+   "label": "GitHub-favourable floor, missed weeks",
+   "path": [
+    "headline",
+    "github_favourable_floor_deploy",
+    "missed"
+   ],
+   "published": 154
+  }
+ ],
+ "fresh": {
+  "supported": true,
+  "requires": {
+   "tools": [
+    "git",
+    "gh"
+   ]
+  },
+  "expect": "about 10 minutes: a 33 MB blobless clone, ~25 GitHub API pages, then measure.py pulls Readme blobs on demand",
+  "note": "measure.py keeps the analysis window (ISO weeks through 2026-W51) and the 24 Dec 2026 live point, so moved numbers mean GitHub edited or deleted releases or rewrote history after publication.",
+  "remove": [
+   "data/releases.tsv",
+   "data/readme_version_lines.txt",
+   "data/runner-images.git"
+  ],
+  "steps": [
+   [
+    "git",
+    "clone",
+    "--quiet",
+    "--bare",
+    "--filter=blob:none",
+    "https://github.com/actions/runner-images",
+    "data/runner-images.git"
+   ],
+   {
+    "argv": [
+     "gh",
+     "api",
+     "--paginate",
+     "repos/actions/runner-images/releases?per_page=100",
+     "--jq",
+     ".[] | [.tag_name, .created_at, .published_at, .prerelease, .draft, .html_url, .name, .target_commitish] | @tsv"
+    ],
+    "stdout": "data/releases.tsv"
+   }
+  ]
+ }
+}
