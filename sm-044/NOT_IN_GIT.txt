@@ -1,0 +1,14 @@
+Two files in this folder are not in git: each is over GitHub's 100 MB file limit.
+Both are in the published folder on the site, with the checksums below.
+
+sha256                                                            bytes          file
+7cc6c846a9699e9e90fdac7890b23af17b8d5f38af70ee210570a12a0b489b4c  1003383989     data/raw/osv_Ubuntu.zip
+  https://markovianprotocol.com/measurements/sm-044/data/raw/osv_Ubuntu.zip
+  Not in the Zenodo archive either (10.5281/zenodo.25669239 leaves out the four OSV dumps).
+13261df7fa8616bcab21d3727e36d0e78d57f60b1fd5e0118828b21181725ccb  104819804      data/raw/debian_tracker.json
+  https://markovianprotocol.com/measurements/sm-044/data/raw/debian_tracker.json
+  Also in the Zenodo archive, sm-044-data.zip (10.5281/zenodo.25669239).
+
+SHA256SUMS is the published file and still lists both. In a git checkout,
+`shasum -a 256 -c SHA256SUMS` reports these two as missing and every other file OK.
+Download them from the URLs above into data/raw/ and the whole list checks.

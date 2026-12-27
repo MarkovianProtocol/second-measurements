@@ -1,0 +1,133 @@
+<main class="paper">
+<p class="id">SECOND MEASUREMENT SM-043</p>
+<h1>43 times in 2025 and 2026, a GA GitHub-hosted Ubuntu runner image went more than 17 days without a published Ubuntu security fix for a package it lists, against GitHub&rsquo;s &ldquo;The software tools included in our GitHub-owned images are updated weekly&rdquo;</h1>
+<p class="meta"><span>Markovian Protocol</span><span>Measured 2026-12-26</span><span>Status: <span style="color:var(--pend)">draft, not published</span></span><span>DOI: pending</span></p>
+<p class="plain">GitHub Actions jobs on GitHub-hosted Ubuntu runners start from a virtual-machine image that GitHub builds and deploys. The build script for the full Ubuntu images removes Ubuntu&rsquo;s automatic security updates, so a job runs with the packages baked into its image. Each image&rsquo;s Readme lists its installed apt packages and their versions. Ubuntu publishes a security notice (USN) when a fixed package is available. We took every Ubuntu vulnerability notice from 1 January 2025 to 23 December 2026 that fixes a package listed in a GA image&rsquo;s Readme, and timed how long each image ran before a deployed version carried the fix.</p>
+
+<div class="short"><b class="k">The short version</b><ul>
+<li>113 Ubuntu vulnerability notices fixed a package listed in at least one GA Ubuntu image. Counted per image, that is 354 image-notice pairs.</li>
+<li><b>43 of the 354 pairs ran more than 17 days without the fix.</b> By GitHub&rsquo;s own definition of weekly, a fix can take about 16 days on this clock. 36 of the 43 fall inside SM-041 deployment gaps longer than 14 days. 6 of the 113 notices ran past 17 days on every image they reached.</li>
+<li>74 pairs ran more than 14 days, 45 of them inside those gaps.</li>
+<li>The median was 9.7 days. That is about what a weekly build and GitHub&rsquo;s stated 2&ndash;3 day rollout produce.</li>
+<li>With every choice made in GitHub&rsquo;s favour, 28 pairs ran more than 17 days, all inside deployment gaps longer than 14 days, and 45 ran more than 14.</li>
+<li>Right now: ubuntu-24.04 (x64) has gone 18 days without two fixes that each include a CVE Ubuntu rates high, for glibc (USN-9730-1) and D-Bus (USN-9728-1). The other four GA Ubuntu images shipped both on 17&ndash;18 December. Deployments are frozen until 3 January, with an exception for CVE fixes.</li>
+</ul></div>
+
+<h2>The claim, in their words</h2>
+<ul>
+<li>GitHub Docs, &ldquo;About GitHub-hosted runners&rdquo; <a href="#r1">[1]</a>: &ldquo;When you use a GitHub-hosted runner, machine maintenance and upgrades are taken care of for you.&rdquo; And: &ldquo;The software tools included in our GitHub-owned images are updated weekly.&rdquo; The same page says: &ldquo;The update process takes several days&rdquo;.</li>
+<li>The actions/runner-images README, line 71 (Beta) and line 76 (GA) <a href="#r2">[2]</a>: &ldquo;Images are updated on a weekly cadence.&rdquo; Line 192: &ldquo;Usually, image deployment takes 2-3 days&rdquo;.</li>
+<li>A member of the runner-images team on #15589, 25 December 2026, 10:32 UTC <a href="#r3">[3]</a>: &ldquo;Image deployments are on freeze until January 3 (unless there are CVEs - then we will deploy fixes even during freeze)&rdquo;. The same reply defines weekly: &ldquo;If version 1 was deployed on Monday and version 2 - on Friday next week, it still counts as weekly update.&rdquo;</li>
+</ul>
+<p>None of these sources sets a deadline for security fixes. SECURITY.md in the repository covers bug reports only. We test the weekly line against fixes Ubuntu has already published.</p>
+
+<h2>Who relies on this</h2>
+<p>This matters to teams that run CI jobs on GitHub-hosted Ubuntu runners. The build script for the full Ubuntu images purges <code>unattended-upgrades</code> (<code>images/ubuntu/scripts/build/configure-apt.sh</code>, lines 70&ndash;71) <a href="#r4">[4]</a>. ubuntu-slim&rsquo;s build does not install it. A job gets a security fix from its image, or from its own <code>apt-get upgrade</code>, which adds time to every run. On 19 December a user asked in GitHub&rsquo;s community discussions (#216000) whether three Ubuntu 24.04 security notices had reached the runner. Two other users answered; no one from GitHub has <a href="#r5">[5]</a>.</p>
+
+<h2>What we counted</h2>
+<p>The notices come from Ubuntu&rsquo;s notices API: 3,800 notices, retrieved on 26 December <a href="#r6">[6]</a>. We kept those titled as vulnerability fixes, published from 1 January 2025 to 23 December 2026 00:00 UTC, and inside each image&rsquo;s GA period as set in SM-041. A notice counts for an image when it names, for that image&rsquo;s Ubuntu release, the same binary package the Readme lists. Only the <code>security</code> and <code>updates</code> pockets count. Fixes released only to ESM, FIPS or realtime, which a standard runner can&rsquo;t install, are left out.</p>
+<p>The unit is one image and one notice. The clock starts when Ubuntu published the notice. It stops when GitHub finishes deploying the first image version whose Readme lists a version at or above the fixed one, compared in dpkg order. Deploy-finish is the Readme commit on <code>main</code>, as in SM-041. When a notice covers two listed packages, the pair runs until both are fixed. Pairs still open at 23 December are counted up to then. Five pairs on Ubuntu 22.04 and 20.04 stop at the image&rsquo;s GA end. No ubuntu-slim clock starts before 4 August 2026, its first recorded deploy, because nothing shows what it served before then. The one notice this affects, OpenSSL USN-8625-1 of 30 July, is timed from 4 August.</p>
+<p>Why 17 days: by GitHub&rsquo;s own definition, deployments up to &ldquo;Monday ... Friday next week&rdquo; apart are weekly. That is about 11 days, plus the README&rsquo;s 2&ndash;3 days of rollout, about 14 days. A notice that just missed a build can wait longer. Here builds finished deploying a median 4.6 days after they were cut, so on this clock the limit is nearer 16 days. 43 pairs ran past 17 days. On the rollout-start clock, 28 did, all inside SM-041 gaps over 14 days. For context, 297 of the 354 pairs ran past 7 days and 74 past 14. Most of the first week is the build cycle. The fixing image was built a median 4.6 days after the notice and finished deploying 4.6 days after that. In 294 of 311 fixed pairs, the first image built after the notice day already carried the fix.</p>
+
+<h2>Results</h2>
+<div class="tw"><table>
+<tr><th>Image</th><th class="n">Pairs</th><th class="n">Median days</th><th class="n">Over 14 days</th><th class="n">of which in SM-041 gaps over 14 days</th><th class="n">Over 17 days</th><th class="n">Over 28 days</th><th class="n">Open at 23 Dec</th></tr>
+<tr><td>ubuntu-20.04</td><td class="n">2</td><td class="n">5.4</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td>ubuntu-22.04</td><td class="n">69</td><td class="n">9.8</td><td class="n">12</td><td class="n">8</td><td class="n">7</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td>ubuntu-22.04 arm64</td><td class="n">25</td><td class="n">9.6</td><td class="n">4</td><td class="n">4</td><td class="n">3</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td>ubuntu-24.04</td><td class="n">104</td><td class="n">10.5</td><td class="n">26</td><td class="n">17</td><td class="n">15</td><td class="n">0</td><td class="n">16</td></tr>
+<tr><td>ubuntu-24.04 arm64</td><td class="n">57</td><td class="n">9.7</td><td class="n">9</td><td class="n">5</td><td class="n">3</td><td class="n">0</td><td class="n">6</td></tr>
+<tr><td>ubuntu-slim</td><td class="n">39</td><td class="n">8.9</td><td class="n">11</td><td class="n">11</td><td class="n">11</td><td class="n">6</td><td class="n">6</td></tr>
+<tr><td>ubuntu-26.04</td><td class="n">29</td><td class="n">9.9</td><td class="n">10</td><td class="n">0</td><td class="n">4</td><td class="n">0</td><td class="n">5</td></tr>
+<tr><td>ubuntu-26.04 arm64</td><td class="n">29</td><td class="n">8.4</td><td class="n">2</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">5</td></tr>
+<tr><td><b>All GA Ubuntu images</b></td><td class="n"><b>354</b></td><td class="n"><b>9.7</b></td><td class="n"><b>74</b></td><td class="n"><b>45</b></td><td class="n"><b>43</b></td><td class="n"><b>6</b></td><td class="n"><b>38</b></td></tr>
+</table></div>
+<p class="cap">113 notices. A pair is one image and one notice. 9 of the 74 pairs over 14 days, and 6 of the 43 over 17 days, were still open on 23 December, all on ubuntu-24.04. 36 of the 43 over 17 days fall inside SM-041 gaps over 14 days.</p>
+<p>All six pairs over 28 days are on ubuntu-slim, in its 50-day gap from 4 August to 23 September 2026. #14633, filed on 25 August, reports 20260728.2.1 still being served in the middle of that gap <a href="#r7">[7]</a>. The longest are OpenSSL USN-8625-1 at 50.0 days (timed from 4 August; published 30 July), systemd USN-8626-1 at 44.2 days, Bind USN-8648-1 at 35.2 days and curl USN-8651-1 at 35.0 days. Outside ubuntu-slim, the longest is 25.0 days, a tie between jq USN-8202-1 (23 April to 18 May 2026) and SQLite USN-8565-1 (20 July to 14 August 2026).</p>
+<p>Severity. Ubuntu&rsquo;s per-package priority lists rate at least one CVE high or critical in 12 of the 113 notices, 36 pairs in all. We read the newest 100 entries of each list, so a few older high ratings may be missing. Of those, 6 pairs ran past 14 days and none past 17. We did not retrieve CVSS scores for all 113 notices. Scores for the notices still unshipped are in the table below.</p>
+
+<h2>The count with every choice in GitHub&rsquo;s favour</h2>
+<p>This count makes every choice in GitHub&rsquo;s favour at once. Only vulnerability notices count. Reverted rollouts count as deployed. Images past GA end stop at GA end. The clock stops when the fixing release was published, which is when its rollout starts.</p>
+<div class="tw"><table>
+<tr><th>View</th><th class="n">n</th><th class="n">Median days</th><th class="n">Over 14 days</th><th class="n">Over 17 days</th><th class="n">Over 28 days</th></tr>
+<tr><td>Deploy-finish clock, pairs</td><td class="n">354</td><td class="n">9.73</td><td class="n">74</td><td class="n">43</td><td class="n">6</td></tr>
+<tr><td>Rollout-start clock, pairs</td><td class="n">354</td><td class="n">6.45</td><td class="n">45</td><td class="n">28</td><td class="n">5</td></tr>
+<tr><td>Rollout-start clock, without ubuntu-slim</td><td class="n">315</td><td class="n">6.33</td><td class="n">34</td><td class="n">17</td><td class="n">0</td></tr>
+<tr><td>Rollout-start clock, best image per notice</td><td class="n">113</td><td class="n">6.10</td><td class="n">8</td><td class="n">3</td><td class="n">0</td></tr>
+</table></div>
+<p>38 of the 45 pairs over 14 days, and all 28 over 17 days, fall inside SM-041 gaps longer than 14 days. For the 12 notices with a high or critical CVE, 3 pairs pass 14 days on this clock, all on ubuntu-24.04: telnet USN-7992-1 in February 2026 at 15.9 days, and the two open notices below.</p>
+
+<h2>Right now</h2>
+<p>This section reports status. The freeze runs to 3 January, and GitHub expects rollouts to start on 4 January.</p>
+<p>ubuntu-24.04 (x64) has run 20261129.29 since 4 December. Ubuntu published glibc USN-9730-1 and D-Bus USN-9728-1 on 8 December, and each includes one CVE that Ubuntu rates high. Their highest CVSS 3 scores on Ubuntu&rsquo;s CVE pages are 7.8 (CVE-2026-136270, local privilege escalation) and 8.8 (CVE-2026-143951). ubuntu-slim shipped both fixes on 17 December, 8.9 days after the notices. ubuntu-24.04 arm64, ubuntu-26.04 and ubuntu-26.04 arm64 shipped them on 18 December, 9.7 days after. On 26 December at 17:40 UTC, ubuntu-24.04 had gone 18.0 days without them. If its first rollout starts on 4 January, it reaches at least 26.3 days. Both notices predate the freeze statement, which says fixes for CVEs will deploy during the freeze.</p>
+<p>Every image deployed on 17&ndash;18 December was built on 13&ndash;14 December. So each one also lacks the fixes published after its build:</p>
+<div class="tw"><table>
+<tr><th>Notice</th><th>Published</th><th>Missing from</th><th>Ubuntu priority</th><th class="n">Highest CVSS 3</th></tr>
+<tr><td>glibc USN-9730-1</td><td>8 Dec</td><td>ubuntu-24.04</td><td>high</td><td class="n">7.8</td></tr>
+<tr><td>D-Bus USN-9728-1</td><td>8 Dec</td><td>ubuntu-24.04</td><td>high</td><td class="n">8.8</td></tr>
+<tr><td>binutils USN-9794-1</td><td>14 Dec</td><td>all five GA images</td><td>medium</td><td class="n">5.1</td></tr>
+<tr><td>sudo USN-9804-1</td><td>15 Dec</td><td>all five</td><td>medium</td><td class="n">7.5</td></tr>
+<tr><td>wget USN-9811-1</td><td>16 Dec</td><td>all five</td><td>medium</td><td class="n">6.5</td></tr>
+<tr><td>dpkg USN-9815-1</td><td>16 Dec</td><td>all five</td><td>medium</td><td class="n">5.5</td></tr>
+<tr><td>curl USN-9886-1</td><td>18 Dec</td><td>all five</td><td>medium</td><td class="n">9.1</td></tr>
+<tr><td>jq USN-9782-2</td><td>21 Dec</td><td>the three 24.04 images</td><td>medium</td><td class="n">6.2</td></tr>
+<tr><td>glibc USN-9923-1</td><td>23 Dec</td><td>all five</td><td>medium</td><td class="n">7.4</td></tr>
+</table></div>
+<p class="cap">The five GA images are ubuntu-24.04, ubuntu-24.04 arm64, ubuntu-slim, ubuntu-26.04 and ubuntu-26.04 arm64. Priority and score are the highest among the notice&rsquo;s CVEs that Ubuntu marks as affecting the release. For curl, 3 of the 12 CVEs apply to 24.04 and 11 to 26.04. The twelfth, CVE-2026-8926, was fixed on 26.04 in June (USN-8487-1). It is the 9.1, which Ubuntu rates low, so the 9.1 applies only to the three 24.04 images. On 26.04 the highest is 7.5. For wget, the 6.5 does not apply to 26.04, where the highest is 6.1.</p>
+<p>ubuntu-24.04 also lacks eight older notices published from 30 November to 9 December: rsync, zip, ICU twice, jq, SQLite, OpenSSL and tar. Ubuntu rates every one medium or low. The highest score among them is 9.1, for rsync. One jq CVE record (CVE-2026-41256, USN-9292-1) could not be retrieved, so its priority and score are unknown. That makes 17 notices in all. If &ldquo;unless there are CVEs&rdquo; means Ubuntu high or critical, then among the CVEs we could retrieve, the two ubuntu-24.04 notices are the only ones it covers. If it means any CVE, it covers all 17.</p>
+<p>Earlier freezes show one miss. The June 2026 freeze, mentioned in a 29 May comment on #14104, ended with deployments on 12 June of images built on 7 June. The systemd, rsync and OpenSSL notices of 8 and 9 June came after those builds, so none could carry them. The one notice published before the build and left out was inetutils (telnet) USN-8387-1 of 4 June, on ubuntu-24.04 and its arm64 image. It shipped on 19 June, 14.6 days after the notice. In the Christmas 2025 gap, for which we found no freeze notice, GnuPG USN-7946-1 came on 8 January, after the build of 5 January. Neither freeze stated an exception for CVEs.</p>
+
+<h2>How sure we are</h2>
+<ul>
+<li>A second count was written without reading ours. It parsed the Readme history and the notices from scratch, and gave 415 rows, 90 of them over 14 days. Its rows were image, notice and package. Collapsing them to image and notice gives 345 pairs and 70 over 14 days. Four more steps bring it to ours exactly: 354 pairs, median 9.73, 74 over 14 days, 6 over 28 days, with no pair differing by more than 0.02 days. Those steps were our 23 December 00:00 UTC cutoff, stopping at GA end, three notices without CVE ids that it had dropped (one of them the ubuntu-slim OpenSSL notice of 30 July) plus the two ubuntu-20.04 pairs, and a parsing fix. It had read <code>\~</code> in Readme versions literally, which made five rows look fixed at publication.</li>
+<li>The second count also showed that our first list of fixes missing during the freeze was incomplete. That list covered only notices published after each image&rsquo;s last deploy. The table above is the corrected list.</li>
+<li>A separate review re-derived 23 rows one at a time with its own script, from the raw notices and the Readmes: 18 at random plus the 5 longest. Fixed version, pocket, image version and days all matched to 0.01 days.</li>
+<li>Dropping reverted rollouts gives the same median of 9.73 and the same 74 pairs over 14 days, with 7 over 28 instead of 6.</li>
+</ul>
+
+<h2>What this can&rsquo;t see</h2>
+<ul>
+<li>Only packages in the Readme&rsquo;s &ldquo;Installed apt packages&rdquo; table count, 69 to 93 per image. Installed packages the table leaves out are not counted: zlib1g, the libssl3 runtime, python3, libxml2. Nor are the kernel, Docker, containerd or the language runtimes. So every count here is a floor.</li>
+<li>Some listed packages are development packages that stand for a runtime library: libssl-dev for OpenSSL, libsqlite3-dev for SQLite, locales and libc6-dev for glibc. The notices name these binaries, so the match is exact. We assume the runtime library moves in step.</li>
+<li>The Readme table is generated from the image at build time. We take it as what was installed, and did not boot an image to check.</li>
+<li>A pair without the fix is not proof that the image could be attacked. Some CVEs need conditions a CI job won&rsquo;t meet.</li>
+<li>Readme commit time stands in for rollout. ubuntu-22.04 after its GA end on 17 September 2026 is not counted. No ubuntu-slim clock starts before its first recorded deploy on 4 August 2026.</li>
+</ul>
+
+<h2>Earlier work</h2>
+<p>A Bomfather post of 9 October 2025 scanned one ubuntu-latest runner&rsquo;s Python, Ruby and npm packages against OSV and found 16 vulnerable packages <a href="#r8">[8]</a>. It did not scan apt packages or measure time. Users have reported single CVEs on the repository, for example #9349, #13877, #13987 and #14554 <a href="#r7">[7]</a>. We found no count over time of published Ubuntu fixes missing from runner images.</p>
+
+<h2>Questions for GitHub</h2>
+<ol>
+<li>Which CVEs does &ldquo;unless there are CVEs&rdquo; cover: any CVE in an Ubuntu notice for an installed package, or those above a priority or CVSS level?</li>
+<li>Does the exception apply to ubuntu-24.04 (x64)? It has gone without glibc USN-9730-1 and D-Bus USN-9728-1 since 8 December, while the other images shipped them on 17&ndash;18 December.</li>
+<li>Is there a target time from an Ubuntu security notice to a deployed image?</li>
+</ol>
+
+<h2>How this ends</h2>
+<p>We rerun the same scripts after the 4 January rollouts finish, and again 30 days after publication, and add a row here for each.</p>
+<div class="tw"><table>
+<tr><th>Read</th><th>Period</th><th class="n">Pairs</th><th class="n">Over 14 days</th><th>ubuntu-24.04 without USN-9730-1 and USN-9728-1</th></tr>
+<!--recount--><tr><td>26 Dec 2026</td><td>1 Jan 2025 to 23 Dec 2026</td><td class="n">354</td><td class="n">74</td><td>open, 18.0 days</td></tr><!--/recount-->
+</table></div>
+
+<h2>Run it yourself</h2>
+<p>Python 3 with python-debian, for dpkg version order. <code>data/</code> holds the raw notice pages, Ubuntu&rsquo;s package indexes, the CVE records and the apt tables read from the SM-041 clone of actions/runner-images. <code>count.py</code> writes <code>out/rows.csv</code>, one row per image, notice and package, and <code>out/summary.json</code>. <code>finish.py</code> adds the GitHub-favourable count and the current status to <code>summary.json</code>. Every number on this page is in that file. <code>count.py</code> also reads SM-041&rsquo;s <code>out/</code> files, and <code>extract_apt.py</code> needs SM-041&rsquo;s clone of actions/runner-images. Because the scripts run with <code>-I</code>, python-debian must be installed in the interpreter&rsquo;s own site-packages, for example in a venv. Everything, with checksums: <a href="sm-043/">sm-043/</a>.</p>
+<pre>python3 -I scripts/extract_apt.py
+python3 -I scripts/srcmap.py
+python3 -I scripts/count.py
+python3 -I scripts/finish.py</pre>
+
+<h2>References</h2>
+<ol class="refs">
+<li id="r1">GitHub Docs, &ldquo;About GitHub-hosted runners&rdquo;, docs.github.com/en/actions/concepts/runners/github-hosted-runners, read 26 December 2026.</li>
+<li id="r2">actions/runner-images, README.md, lines 71 (Beta), 76 (GA) and 192, github.com/actions/runner-images, read 24 December 2026.</li>
+<li id="r3">actions/runner-images#15589, reply from a member of the runner-images team, 25 December 2026, github.com/actions/runner-images/issues/15589.</li>
+<li id="r4">actions/runner-images, <code>images/ubuntu/scripts/build/configure-apt.sh</code> lines 70&ndash;71 (&ldquo;apt-get purge unattended-upgrades&rdquo;) and <code>images/ubuntu-slim/scripts/build/configure-apt.sh</code> (no such step), at commit ea8eb228, 24 December 2026.</li>
+<li id="r5">GitHub community discussion #216000, &ldquo;Ubuntu 24.04 hosted runner: confirming published package security updates&rdquo;, 19 December 2026, github.com/orgs/community/discussions/216000.</li>
+<li id="r6">Ubuntu Security Notices API, ubuntu.com/security/notices.json, 191 pages retrieved 26 December 2026 17:18&ndash;17:32 UTC; CVE records from ubuntu.com/security/cves/&lt;id&gt;.json. In <a href="sm-043/data/">sm-043/data/</a>.</li>
+<li id="r7">actions/runner-images issues #9349, #13877, #13987, #14104 (comment of 29 May 2026), #14554 and #14633.</li>
+<li id="r8">Bomfather, &ldquo;GitHub&rsquo;s ubuntu-latest Runners Have 1,681 Packages and 9 HIGH-Severity Vulnerabilities&rdquo;, 9 October 2025, bomfather.dev/blog/gh-runners-are-filled-with-vulns/.</li>
+<li>SM-041, &ldquo;326 of 1,027 weeks of GA GitHub-hosted runner images ... brought no new image&rdquo;, markovianprotocol.com/measurements/sm-041.html.</li>
+</ol>
+</main>

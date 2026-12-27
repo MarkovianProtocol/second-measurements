@@ -1,0 +1,138 @@
+<main class="paper">
+<p class="id">SECOND MEASUREMENT SM-044</p>
+<h1>11 of the 45 late .NET image rebuilds found in SM-040 left a fix from a published Debian or Ubuntu security bulletin out of the live .NET images. The median was 20.6 hours past Microsoft&rsquo;s 12-hour promise; the longest, 261.2</h1>
+<p class="meta"><span>Markovian Protocol</span><span>Measured 2026-12-26</span><span>Status: <span style="color:var(--pend)">draft, not published</span></span><span>DOI: pending</span></p>
+<p class="plain">SM-040 found 45 Linux base-image updates since January 2025 that Microsoft did not rebuild into its .NET container images within the 12 hours its policy states <a href="#r2">[2]</a>. A late rebuild matters most when the new base carries a security fix. For each of the 45 we listed the packages the new base changed, matched them to Debian and Ubuntu security bulletins, and pulled the .NET images that were live at the time to see whether they still had the flawed code at the vulnerable version.</p>
+
+<div class="short"><b class="k">The short version</b><ul>
+<li>Microsoft&rsquo;s published image update policy: &ldquo;Images are re-built within 12 hours of any updates to their base images (e.g. ubuntu:noble, windows/nanoserver:ltsc2025, etc.)&rdquo; <a href="#r1">[1]</a>.</li>
+<li><b>11 of the 45 late updates carried a fix from a Debian (DSA, DLA) or Ubuntu (USN) security bulletin while the live .NET images still had the flawed component at the vulnerable version.</b> 13 bulletins in all. Every bulletin was out before the base image was published.</li>
+<li>Hours past the 12-hour promise, per update: median 20.6, longest 261.2. 5 of the 11 went more than 24 hours past it, 2 more than 7 days.</li>
+<li>The longest two: tar (USN-8477-1) in Ubuntu 26.04, 261.2 hours, and Ubuntu 22.04, 213.0 hours.</li>
+<li>3 of the 11, the 26.04 update among them, fall in the week of 22&ndash;28 June 2026, when a Microsoft maintainer said the team was migrating to a new system for tracking base image versions <a href="#r6">[6]</a>. The 213-hour Ubuntu 22.04 update came after that week but was rebuilt in the same 8 July batch.</li>
+<li>Two of the counted flaws, both in GnuTLS, carry a Critical CVSS score from NVD (9.8 and 9.1, assigned in early May); Red Hat, which issued them, scores them High. The .NET images built in the June 2026 monthly rebuild still had them, three weeks after Debian and Ubuntu shipped the fix. Whether Microsoft&rsquo;s Critical-CVE rule covers a library that comes with the base image is not clear from its wording (see below).</li>
+<li>Making every Microsoft-favourable choice at once leaves 8 updates and 10 bulletins, median 13.1 hours past the promise, longest 213.0.</li>
+<li>We did not assess whether any of these flaws can be reached inside a .NET container. Several are in tools a .NET app rarely runs: tar, apt, dpkg, sed.</li>
+</ul></div>
+
+<h2>The claim, in their words</h2>
+<p>The README of the dotnet/dotnet-docker repository, under &ldquo;Image Update Policy&rdquo; <a href="#r1">[1]</a>:</p>
+<ul>
+<li>&ldquo;Base Image Updates: Images are re-built within 12 hours of any updates to their base images (e.g. ubuntu:noble, windows/nanoserver:ltsc2025, etc.).&rdquo;</li>
+<li>&ldquo;Critical CVEs: Images are re-built to pick up critical CVE fixes as described by the CVE Update Policy below.&rdquo;</li>
+<li>&ldquo;Monthly Re-builds: Images are re-built monthly, typically on the second Tuesday of the month, in order to pick up lower-severity CVE fixes.&rdquo;</li>
+</ul>
+<p>The CVE Update Policy says an image is rebuilt when &ldquo;We detect the image contains a CVE with a CVSS score of &lsquo;Critical&rsquo;&rdquo;, &ldquo;AND the CVE is in a package that is added in our Dockerfile layers (meaning the CVE is in a package we explicitly install or any transitive dependencies of those packages)&rdquo;, &ldquo;AND there is a CVE fix for the package available in the affected base image&rsquo;s package repository.&rdquo;</p>
+<p>The fixes counted here are in packages that come with the base image. The 12-hour base-update rule is the one that covers them. SM-040 measured it for every update; this page asks which of the late ones held back a published fix. The Critical-CVE rule is tested below for the two GnuTLS flaws.</p>
+
+<h2>What we counted</h2>
+<p>A late update counts when all of the following hold.</p>
+<ul>
+<li><b>The base changed the package.</b> We compared the amd64 package lists of each late base digest with the digest before it. Debian lists come from docker-library/repo-info; Ubuntu lists come from the dpkg database in the image layers, with source package names <a href="#r5">[5]</a>.</li>
+<li><b>A formal bulletin names the fix.</b> A USN, DSA or DLA names the source package for that release, with a fixed version above the old one and at or below the new one <a href="#r3">[3]</a><a href="#r4">[4]</a>. The bulletin was published before the .NET rebuild finished. DLA-4867-1 (tzdata) names no CVE and is left out. So are Debian point-release fixes with no DSA or DLA, such as the 19 May 2026 glibc batch and the xz-utils fix in the July 2026 Debian update (254 hours in SM-040).</li>
+<li><b>The .NET images still had the vulnerable version.</b> For each update we took the runtime-deps, runtime, aspnet and sdk images (GA, amd64) that were live when the base update appeared, from the image-info history SM-040 used. We pulled all 126 by digest from the Microsoft Container Registry and read their dpkg databases. A fix counts only if at least one of those images still had a version below the fixed one.</li>
+<li><b>The flawed component is in those images, and the CVE applies to that release.</b> A bulletin is per source package; one source builds several binary packages. A CVE counts only if the binary package holding the flaw is in an image that still had the old version, and the distro&rsquo;s own CVE record lists a fix for that release.</li>
+</ul>
+<p>The last two tests remove three bulletins.</p>
+<ul>
+<li>USN-8414-1 (OpenSSL), in Ubuntu 22.04 and 24.04 in June. The .NET Dockerfiles run <code>apt-get install</code> for a few packages, libssl3 (libssl3t64 on 24.04) among them, which upgrades those packages to the archive version at build time. The USN went out on 9 June 2026 at 17:14 UTC. The .NET images built that evening, from 21:35 UTC, already had the fixed libssl3. When the bases brought the same fix on 22 and 23 June, the .NET images were not missing it.</li>
+<li>USN-9006-1 (perl), Ubuntu 24.04, 10 November 2026. runtime-deps, runtime and aspnet kept the older perl-base until 18 November, 176.3 hours past the promise. But the flaw (CVE-2026-82560) is in Pod::Text, which ships in perl-modules-5.38, not perl-base. Only the two sdk images had Pod::Text, and both already had the fix. That update leaves the count.</li>
+<li>USN-8402-1 (systemd), Ubuntu 22.04 and 24.04 in June. Its flaws are in systemd-nspawn and systemd-resolved. The .NET images carry only libsystemd0 and libudev1 from systemd.</li>
+</ul>
+<p>The same tests drop single CVEs from bulletins that still count: two PCRE2 flaws that affect only 32-bit platforms or the 32-bit library, which the amd64 images do not carry; and CVEs that Ubuntu&rsquo;s CVE records list as not affected, or fixed only in Ubuntu Pro&rsquo;s FIPS build, for that release (one GnuTLS CVE on 22.04, one libgcrypt CVE on both releases, one PCRE2 CVE on both). None of these changes an update or an hour.</p>
+<p>The clock starts at the later of base publication plus 12 hours and bulletin publication. It ends when every in-scope .NET image was rebuilt on the new base, SM-040&rsquo;s end time. Every bulletin here predates its base image, so hours past the promise equal SM-040&rsquo;s lag minus 12.</p>
+
+<h2>The 11 updates</h2>
+<div class="tw"><table>
+<tr><th>Base</th><th>Published (UTC)</th><th>.NET rebuilt</th><th>Bulletins (package)</th><th class="n">CVEs</th><th class="n">Hours past promise</th></tr>
+<tr><td>Ubuntu 26.04</td><td>27 Jun 2026 11:19</td><td>8 Jul 20:31</td><td>USN-8477-1 (tar)</td><td class="n">1</td><td class="n">261.2</td></tr>
+<tr><td>Ubuntu 22.04</td><td>29 Jun 2026 11:30</td><td>8 Jul 20:30</td><td>USN-8477-1 (tar)</td><td class="n">1</td><td class="n">213.0</td></tr>
+<tr><td>Ubuntu 22.04</td><td>22 Jun 2026 14:22</td><td>25 Jun 01:16</td><td>USN-8284-1 (gnutls28), USN-8319-1 (libgcrypt20), USN-8362-1 (xz-utils)</td><td class="n">14</td><td class="n">46.9</td></tr>
+<tr><td>Ubuntu 24.04</td><td>23 Jun 2026 01:38</td><td>25 Jun 01:14</td><td>the same three</td><td class="n">15</td><td class="n">35.6</td></tr>
+<tr><td>Ubuntu 22.04</td><td>4 Nov 2026 09:15</td><td>5 Nov 23:00</td><td>USN-8974-1 (pcre2)</td><td class="n">5</td><td class="n">25.8</td></tr>
+<tr><td>Debian bookworm-slim</td><td>11 Jun 2026 03:53</td><td>12 Jun 12:32</td><td>DSA-6281-1 (gnutls28), DSA-6294-1 (libgcrypt20)</td><td class="n">13</td><td class="n">20.6</td></tr>
+<tr><td>Ubuntu 22.04</td><td>9 Nov 2026 12:55</td><td>10 Nov 15:59</td><td>USN-8996-1 (apt)</td><td class="n">1</td><td class="n">15.1</td></tr>
+<tr><td>Ubuntu 24.04</td><td>9 Nov 2026 16:45</td><td>10 Nov 16:08</td><td>USN-8974-1 (pcre2), USN-8996-1 (apt)</td><td class="n">6</td><td class="n">11.4</td></tr>
+<tr><td>Ubuntu 24.04</td><td>20 May 2026 02:19</td><td>20 May 20:45</td><td>USN-8193-1 (libcap2), USN-8229-1 (sed), USN-8249-1 (dpkg)</td><td class="n">3</td><td class="n">6.4</td></tr>
+<tr><td>Debian bookworm-slim</td><td>8 Apr 2025 03:50</td><td>8 Apr 18:15</td><td>DSA-5895-1 (xz-utils)</td><td class="n">1</td><td class="n">2.4</td></tr>
+<tr><td>Debian bookworm-slim</td><td>5 Nov 2026 08:49</td><td>5 Nov 22:59</td><td>DLA-4880-1 (apt)</td><td class="n">1</td><td class="n">2.2</td></tr>
+</table></div>
+<p class="cap">In all 11, every live runtime-deps, runtime, aspnet and sdk image on that base had the vulnerable version. The updates of 22, 23 and 27 June fall in the #7258 week. The two 9 November updates were closed on 10 November, the monthly second-Tuesday rebuild.</p>
+<p>Total: 640.5 hours past the promise across the 11. CVE counts are a secondary figure, because they mostly measure how many CVEs one bulletin bundles: USN-8284-1 alone names 13. Counted anyway, the 11 updates carry 26 distinct CVEs, 61 update&ndash;CVE pairs and 2,169 CVE-hours past the promise.</p>
+<p>The worked case. Ubuntu published USN-8477-1, a tar fix, on 25 June 2026 at 20:57 UTC. The Ubuntu 26.04 base image with tar 1.35+dfsg-4ubuntu0.1 was published on 27 June at 11:19. The promise ran out 12 hours later, at 23:19. Every live 26.04 .NET image still had tar 1.35+dfsg-4 until the rebuild on 8 July at 20:31: 261.2 hours past the promise. Ubuntu later issued USN-8477-2 and USN-8477-3 for regressions in that fix; they do not change the count.</p>
+
+<h2>The Critical-CVE rule</h2>
+<p>We looked up all 26 counted CVEs in NVD <a href="#r9">[9]</a>. Two carry a Critical score, both from NVD itself: CVE-2026-42010, 9.8, a GnuTLS flaw in RSA-PSK username matching; and CVE-2026-33845, 9.1, a GnuTLS DTLS reassembly flaw. Red Hat scores them 7.1 and 7.5. Ubuntu rates both medium; Debian has not assigned an urgency. No other counted CVE is rated Critical by any source.</p>
+<p>The fixes were in the archive from 19 May 2026 (DSA-6281-1) and 20 May (USN-8284-1). Every .NET image live in the three affected windows was built on 9 June, the June monthly rebuild, and still had the old GnuTLS: Debian bookworm-slim (rebuilt with the fix on 12 June), Ubuntu 22.04 and Ubuntu 24.04 (both on 25 June). The monthly rebuild did not pick up the fix: <code>apt-get install</code> upgrades only the packages it names and dependencies they need at a newer version. GnuTLS came from the base image, and nothing required a newer one.</p>
+<p>Whether the Critical-CVE rule applied is not clear from its wording. In runtime-deps, runtime and aspnet, GnuTLS comes only from the base, so it is not &ldquo;added in our Dockerfile layers&rdquo;. In sdk it is also a dependency of libcurl3-gnutls, which arrives with <code>git</code>, a package the sdk Dockerfile installs: a &ldquo;transitive dependency&rdquo; in the rule&rsquo;s words. NVD&rsquo;s change history shows it added the Critical scores on 5 May (CVE-2026-33845) and 13 May 2026 (CVE-2026-42010), before both distro fixes and the 9 June rebuild.</p>
+
+<h2>The Microsoft-favourable floor</h2>
+<p>Every choice made in Microsoft&rsquo;s favour at once: formal bulletins only; Debian bulletins dated at the last second of their day; the clock ends at the first .NET image rebuilt, not the last; the three updates in the #7258 week dropped; the component tests above applied. That leaves <b>8 updates and 10 bulletins, median 13.1 hours past the promise, longest 213.0</b> (Ubuntu 22.04 tar), total 295.5. No bulletin date moves an update across the line: every DSA and DLA came out more than 12 hours before its clock started.</p>
+
+<h2>How sure we are</h2>
+<ul>
+<li>A second count, written without reading ours, found 12 updates, 14 bulletins and 32 CVEs, median 23.2 hours, longest 261.2. It had the same 12 updates as our count before the component test, and per-update hours agree within 0.1 hour. The gap is our clock ending on the last architecture rebuilt, theirs on the last vulnerable amd64 image. It did not apply the component test; with it, its set becomes ours less one bulletin.</li>
+<li>That bulletin is USN-8193-1 (libcap2, CVE-2026-4878) in Ubuntu 24.04 on 20 May 2026. The second count read Ubuntu&rsquo;s own notice list, which lacks 27 of the 2,239 notices in OSV for the period, this one among them. ubuntu.com returns no page for USN-8193-1 (checked 26 December 2026), though USN-8193-2 cites it (&ldquo;USN-8193-1 fixed a vulnerability in libcap&rdquo;) and the OSV record gives the 24.04 fix, 1:2.66-5ubuntu2.4 <a href="#r3">[3]</a>. The base moved libcap2 from 1:2.66-5ubuntu2.2 to that version, and all 13 live .NET images still had 1:2.66-5ubuntu2.2. The flaw is in <code>cap_set_file()</code>, in the libcap2 library the images carry. Counting it changes no update and no hour, because the same update already qualifies through USN-8229-1 and USN-8249-1.</li>
+<li>Both counts drop USN-8414-1 for the reason above. Both find the perl fix already in the sdk images and missing from the other three.</li>
+<li>A reviewer re-derived every headline row by hand from the raw bulletin records and package lists, and pulled the runtime-deps images a second time. On all 96 Debian and Ubuntu rows where both pulls report a version, they agree.</li>
+</ul>
+
+<h2>Limits</h2>
+<ul>
+<li>Only amd64 images were checked. We assume the arm images changed the same way.</li>
+<li>The headline covers Debian and Ubuntu, the two families with formal bulletins. Only 16 of the 45 late updates are Debian or Ubuntu. Of those 16, two re-pushes changed no package, two were Debian point releases whose fixes have no DSA or DLA, and one (perl) fails the component test.</li>
+<li>Alpine, Azure Linux 3.0 and CBL-Mariner 2.0 publish per-CVE feed records, not bulletins. They are reported separately below and are not in the headline.</li>
+<li>Azure Linux 4.0&rsquo;s 6 late updates are unmeasurable here: those images carry no package database.</li>
+<li>The component test is per binary package, not per file or function. Whether a flaw can be reached inside a .NET container was not assessed. A fix in tar or apt matters less to a running ASP.NET app than a fix in GnuTLS. The count does not weigh them.</li>
+<li>Debian bulletin dates are day-only. Treated as midnight they can add up to 24 hours; the floor above uses the end of the day instead and no update changes.</li>
+</ul>
+
+<h2>Alpine, Azure Linux and CBL-Mariner</h2>
+<p>These are secondary and not in the headline. The fix is tied to the distro&rsquo;s own feed: Alpine&rsquo;s secdb, and the Azure Linux and CBL-Mariner OVAL files Microsoft publishes <a href="#r7">[7]</a><a href="#r8">[8]</a>. Neither is a formal bulletin. Alpine&rsquo;s secdb has no dates; the OVAL files carry an <code>advisory_date</code>, used below. For whether the .NET images still had the vulnerable version, only runtime-deps (amd64) was checked; runtime, aspnet and sdk were not. The component test was not applied to these rows.</p>
+<div class="tw"><table>
+<tr><th>Base</th><th>Published</th><th>Packages</th><th class="n">CVEs</th><th class="n">Hours past promise</th><th>runtime-deps still vulnerable</th></tr>
+<tr><td>Alpine 3.22</td><td>28 Jan 2026</td><td>openssl, busybox</td><td class="n">14</td><td class="n">55.6</td><td>6 of 6</td></tr>
+<tr><td>Alpine 3.23</td><td>28 Jan 2026</td><td>openssl</td><td class="n">12</td><td class="n">55.6</td><td>6 of 6</td></tr>
+<tr><td>Alpine 3.23</td><td>22 Jun 2026</td><td>openssl</td><td class="n">15</td><td class="n">39.2</td><td>6 of 6</td></tr>
+<tr><td>CBL-Mariner 2.0</td><td>12 Mar 2026</td><td>openssl</td><td class="n">1</td><td class="n">79.5</td><td>not checked</td></tr>
+<tr><td>Azure Linux 3.0</td><td>6 Apr 2026</td><td>glibc, libarchive, ncurses, nghttp2</td><td class="n">6</td><td class="n">33.1</td><td>6 of 6</td></tr>
+<tr><td>Azure Linux 3.0</td><td>11 Mar 2026</td><td>zlib</td><td class="n">1</td><td class="n">10.9</td><td>6 of 6</td></tr>
+<tr><td>CBL-Mariner 2.0</td><td>9 Mar 2026</td><td>expat, glibc, gnupg2, openssl</td><td class="n">10</td><td class="n">7.7</td><td>2 of 2</td></tr>
+<tr><td>Azure Linux 3.0</td><td>23 Jul 2026</td><td>libsolv, openssl</td><td class="n">4</td><td class="n">6.0</td><td>6 of 6</td></tr>
+<tr><td>Azure Linux 3.0</td><td>8 Apr 2025</td><td>libarchive</td><td class="n">2</td><td class="n">1.4</td><td>4 of 4</td></tr>
+<tr><td>Azure Linux 3.0</td><td>8 Jul 2025</td><td>glibc, elfutils</td><td class="n">7</td><td class="n">1.4</td><td>4 of 4</td></tr>
+</table></div>
+<p class="cap">Alpine hours run from base publication plus 12, because secdb has no dates. Azure Linux and CBL-Mariner hours start no earlier than the OVAL <code>advisory_date</code>. For the two 2025 updates that date falls after the base was published, which shortens those rows (from 7.8 and 30.4 hours to 1.4); the 6 April 2026 row is unchanged. The Alpine 3.23 update of 22 June 2026 is the one Microsoft acknowledged in #7258; the Azure Linux update of 8 July 2025 falls in the registry fault window of discussion #6527. Distinct CVEs: Alpine 29, Azure Linux and CBL-Mariner 31.</p>
+
+<h2>Questions for Microsoft</h2>
+<ol>
+<li>What held the Ubuntu 26.04 and 22.04 updates of 27 and 29 June 2026 until 8 July? Was it the base-image tracking change described in #7258?</li>
+<li>Outside the Critical-CVE rule for packages the Dockerfiles install, does a base update that carries a published USN, DSA or DLA fix get rebuilt any sooner than one that does not?</li>
+<li>The 9 June 2026 monthly rebuild picked up the USN-8414-1 OpenSSL fix through the Dockerfile&rsquo;s <code>apt-get install</code> of libssl3, two weeks before the Ubuntu base carried it. The same rebuild kept the pre-fix GnuTLS, whose two NVD-Critical flaws had been fixed in the archive since 19 and 20 May. For packages the Dockerfiles do not install, such as GnuTLS and tar, is the 12-hour base-update rebuild the only route by which a distro fix reaches the images between monthly rebuilds?</li>
+<li>NVD scored two GnuTLS flaws Critical on 5 and 13 May 2026. Does the Critical-CVE rule cover GnuTLS in the sdk images, where it arrives as a dependency of git?</li>
+</ol>
+
+<h2>How this ends</h2>
+<p>It ends when Microsoft answers, or on 23 January 2027, SM-040&rsquo;s day 30. Then we rerun the same scripts on the same sources and add a row here.</p>
+<div class="tw"><table>
+<tr><th>Read</th><th>Base updates</th><th class="n">Late updates (SM-040)</th><th class="n">With a bulletin fix still missing</th><th class="n">Median h past promise</th><th class="n">Longest</th></tr>
+<!--recount--><tr><td>26 Dec 2026</td><td>1 Jan 2025 to 23 Dec 2026</td><td class="n">45</td><td class="n">11</td><td class="n">20.6</td><td class="n">261.2</td></tr><!--/recount-->
+</table></div>
+
+<h2>Run it yourself</h2>
+<p>Python 3. <code>scripts/hub_diffs.py</code> and <code>scripts/mcr_diffs.py</code> build the package diffs from SM-040&rsquo;s saved data and layer cache. <code>scripts/match.py</code> matches them to the bulletin records. <code>scripts/finalize_v2.py</code> adds the .NET image check and the component test, applies the clock and writes <code>out/rows.csv</code>, one row per package fix per late update, and <code>out/summary.json</code> with every count on this page. Everything, with the reconciliation against the second count: <a href="sm-044/">sm-044/</a>.</p>
+<pre>python3 -I scripts/finalize_v2.py</pre>
+
+<h2>References</h2>
+<ol class="refs">
+<li id="r1">dotnet/dotnet-docker, README.md, &ldquo;Image Update Policy&rdquo; and &ldquo;CVE Update Policy&rdquo;, github.com/dotnet/dotnet-docker#image-update-policy, read 26 December 2026.</li>
+<li id="r2">SM-040, &ldquo;45 of 273 Linux base-image updates since January 2025 were not rebuilt into Microsoft&rsquo;s .NET container images within the 12 hours its image update policy states&rdquo;, <a href="sm-040.html">sm-040.html</a>, DOI 10.5281/zenodo.25587421.</li>
+<li id="r3">OSV data dumps for Ubuntu and Debian, osv-vulnerabilities.storage.googleapis.com, USN, DSA, DLA, UBUNTU-CVE and DEBIAN-CVE records (including USN-8193-1 and USN-8193-2), retrieved 26 December 2026. In <a href="sm-044/data/raw/">sm-044/data/raw/</a>.</li>
+<li id="r4">Debian security tracker, data/DSA/list and tracker JSON, retrieved 26 December 2026. In <a href="sm-044/data/raw/">sm-044/data/raw/</a>.</li>
+<li id="r5">docker-library/repo-info package lists and amd64 image layers, as used in SM-040. In <a href="sm-040/data/">sm-040/data/</a>.</li>
+<li id="r6">dotnet/dotnet-docker issue #7258, &ldquo;Alpine critical CVE fix not available&rdquo;, maintainer comment of 24 June 2026, and discussion #6527, read 23 December 2026. In <a href="sm-040/data/gh/">sm-040/data/gh/</a>.</li>
+<li id="r7">Alpine secdb, secdb.alpinelinux.org, v3.22 and v3.23 main.json, retrieved 26 December 2026.</li>
+<li id="r8">microsoft/AzureLinuxVulnerabilityData, azurelinux-3.0-oval.xml and cbl-mariner-2.0-oval.xml, retrieved 26 December 2026.</li>
+<li id="r9">NIST National Vulnerability Database, CVE API 2.0, records for the 26 counted CVEs, and CVE History API 2.0 for CVE-2026-33845 and CVE-2026-42010, retrieved 26 December 2026. In <a href="sm-044/data/raw/nvd/">sm-044/data/raw/nvd/</a>.</li>
+</ol>
+</main>

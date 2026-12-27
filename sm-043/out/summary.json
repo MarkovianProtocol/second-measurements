@@ -1,0 +1,3875 @@
+{
+ "generated": "2026-12-26T18:35:28+00:00",
+ "variant": "headline (reverted rollouts counted as deployed, SM-041 convention)",
+ "usn_window": "published 2025-01-01T00:00Z .. 2026-12-23T00:00Z, within each image's SM-041 GA window; open exposures measured to 2026-12-23T00:00Z",
+ "usns_downloaded": 3800,
+ "usns_in_window": 3549,
+ "pair_rule": "(image, USN) exposure = until every matched listed package in that image is at or above the fixed version (max over packages)",
+ "HEADLINE_vulnerability_notices": {
+  "rows_image_usn_package": 424,
+  "pairs_image_usn": 354,
+  "usns_touching_listed_packages": 113,
+  "states": {
+   "open": 38,
+   "fixed": 311,
+   "ga_ended_unfixed": 5
+  },
+  "exposure_days_all_pairs": {
+   "n": 354,
+   "zero": 0,
+   "median": 9.73,
+   "p25": 7.81,
+   "p75": 13.26,
+   "p90": 18.07,
+   "max": 49.98,
+   "gt7": 297,
+   "gt14": 74,
+   "gt28": 6,
+   "mean": 11.05
+  },
+  "share_pairs_within_7d": 0.161,
+  "exposure_after_7d_grace_all_pairs": {
+   "n": 354,
+   "zero": 57,
+   "median": 2.74,
+   "p25": 0.81,
+   "p75": 6.26,
+   "p90": 11.07,
+   "max": 48.16,
+   "gt7": 74,
+   "gt14": 23,
+   "gt28": 4,
+   "mean": 4.4
+  },
+  "pair_days_total": 3910.0,
+  "pair_days_inside_sm041_gaps_gt14": 1214.2,
+  "exposures_gt7d_overlapping_sm041_gap_gt14": {
+   "total": 297,
+   "overlap": 82,
+   "no_overlap_normal_cadence": 215
+  },
+  "exposures_gt14d_overlapping_sm041_gap_gt14": {
+   "total": 74,
+   "overlap": 45,
+   "no_overlap_normal_cadence": 29
+  },
+  "exposures_gt28d_overlapping_sm041_gap_gt14": {
+   "total": 6,
+   "overlap": 6,
+   "no_overlap_normal_cadence": 0
+  },
+  "decomposition_fixed_pairs": {
+   "n": 311,
+   "days_usn_to_fixing_build": {
+    "n": 311,
+    "zero": 0,
+    "median": 4.61,
+    "p25": 3.41,
+    "p75": 7.32,
+    "p90": 13.09,
+    "max": 53.43,
+    "gt7": 81,
+    "gt14": 21,
+    "gt28": 5,
+    "mean": 6.46
+   },
+   "days_fixing_build_to_deploy": {
+    "n": 311,
+    "zero": 0,
+    "median": 4.58,
+    "p25": 3.6,
+    "p75": 5.5,
+    "p90": 7.44,
+    "max": 9.45,
+    "gt7": 52,
+    "gt14": 0,
+    "gt28": 0,
+    "mean": 4.9
+   },
+   "first_build_after_usn_had_fix": {
+    "": 43,
+    "1": 294,
+    "0": 17
+   }
+  },
+  "by_image": {
+   "ubuntu20": {
+    "n": 2,
+    "zero": 0,
+    "median": 5.39,
+    "p25": 0.71,
+    "p75": 10.08,
+    "p90": 12.89,
+    "max": 8.52,
+    "gt7": 1,
+    "gt14": 0,
+    "gt28": 0,
+    "mean": 5.39,
+    "usns": 2
+   },
+   "ubuntu22": {
+    "n": 69,
+    "zero": 0,
+    "median": 9.75,
+    "p25": 7.84,
+    "p75": 12.98,
+    "p90": 18.07,
+    "max": 25.04,
+    "gt7": 59,
+    "gt14": 12,
+    "gt28": 0,
+    "mean": 10.78,
+    "usns": 69
+   },
+   "ubuntu22-arm64": {
+    "n": 25,
+    "zero": 0,
+    "median": 9.6,
+    "p25": 5.92,
+    "p75": 10.89,
+    "p90": 20.75,
+    "max": 25.04,
+    "gt7": 19,
+    "gt14": 4,
+    "gt28": 0,
+    "mean": 9.8,
+    "usns": 25
+   },
+   "ubuntu24": {
+    "n": 104,
+    "zero": 0,
+    "median": 10.45,
+    "p25": 7.93,
+    "p75": 14.07,
+    "p90": 19.4,
+    "max": 25.04,
+    "gt7": 91,
+    "gt14": 26,
+    "gt28": 0,
+    "mean": 11.42,
+    "usns": 104
+   },
+   "ubuntu24-arm64": {
+    "n": 57,
+    "zero": 0,
+    "median": 9.68,
+    "p25": 7.71,
+    "p75": 11.71,
+    "p90": 14.67,
+    "max": 25.04,
+    "gt7": 45,
+    "gt14": 9,
+    "gt28": 0,
+    "mean": 9.83,
+    "usns": 57
+   },
+   "ubuntu-slim": {
+    "n": 39,
+    "zero": 0,
+    "median": 8.9,
+    "p25": 7.71,
+    "p75": 20.2,
+    "p90": 35.03,
+    "max": 49.98,
+    "gt7": 31,
+    "gt14": 11,
+    "gt28": 6,
+    "mean": 14.41,
+    "usns": 39
+   },
+   "ubuntu26": {
+    "n": 29,
+    "zero": 0,
+    "median": 9.86,
+    "p25": 8.17,
+    "p75": 14.65,
+    "p90": 17.45,
+    "max": 17.81,
+    "gt7": 26,
+    "gt14": 10,
+    "gt28": 0,
+    "mean": 11.18,
+    "usns": 29
+   },
+   "ubuntu26-arm64": {
+    "n": 29,
+    "zero": 0,
+    "median": 8.4,
+    "p25": 7.76,
+    "p75": 11.12,
+    "p90": 13.76,
+    "max": 16.63,
+    "gt7": 25,
+    "gt14": 2,
+    "gt28": 0,
+    "mean": 9.54,
+    "usns": 29
+   }
+  },
+  "by_package_rows": {
+   "curl": 37,
+   "libssl-dev": 34,
+   "locales": 27,
+   "dnsutils": 25,
+   "libsqlite3-dev": 23,
+   "sqlite3": 23,
+   "openssh-client": 22,
+   "ssh": 22,
+   "binutils": 20,
+   "sudo": 19,
+   "jq": 14,
+   "wget": 13,
+   "tar": 13,
+   "systemd-coredump": 13,
+   "rsync": 10,
+   "libcurl4": 9,
+   "dpkg": 8,
+   "dpkg-dev": 8,
+   "xz-utils": 8,
+   "libc6-dev": 8,
+   "gnupg2": 7,
+   "libicu-dev": 6,
+   "libnss3-tools": 6,
+   "xvfb": 6,
+   "dbus": 5,
+   "zip": 5,
+   "coreutils": 5,
+   "bzip2": 5,
+   "bind9-dnsutils": 4,
+   "brotli": 4,
+   "bison": 4,
+   "libgbm-dev": 3,
+   "telnet": 3,
+   "iputils-ping": 2,
+   "net-tools": 2,
+   "apt-utils": 1
+  },
+  "open_at_window_end": [
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9222-1",
+    "usn_title": "rsync vulnerabilities",
+    "package": "rsync",
+    "cves": "CVE-2026-119741 CVE-2026-70463 CVE-2026-53788 CVE-2026-70454 CVE-2026-53784 CVE-2026-70452 CVE-2026-53802 CVE-2026-53800 CVE-2026-53791 CVE-2026-53789 CVE-2026-53794 CVE-2026-53799 CVE-2026-70462 CVE-2026-53798 CVE-2026-70461 CVE-2026-70458 CVE-2026-70464 CVE-2026-53790 CVE-2026-53801 CVE-2026-53797 CVE-2026-53795 CVE-2026-53786 CVE-2026-53783 CVE-2026-53785 CVE-2026-70456 CVE-2026-53792 CVE-2026-70460 CVE-2026-53803 CVE-2026-70455 CVE-2026-70459 CVE-2026-70453 CVE-2026-70457 CVE-2026-53796 CVE-2026-53793",
+    "fixed_version": "3.2.8-0ubuntu0.24.04.1",
+    "usn_published": "2026-11-30T16:12:56.288608+00:00",
+    "version_in_image_at_publication": "3.2.7-1ubuntu1.5",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 22.32,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9289-1",
+    "usn_title": "zip vulnerability",
+    "package": "zip",
+    "cves": "CVE-2026-130335",
+    "fixed_version": "3.0-13ubuntu0.3",
+    "usn_published": "2026-12-01T00:38:57.821398+00:00",
+    "version_in_image_at_publication": "3.0-13ubuntu0.2",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 21.97,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9210-1",
+    "usn_title": "ICU vulnerability",
+    "package": "libicu-dev",
+    "cves": "CVE-2025-5222",
+    "fixed_version": "74.2-1ubuntu3.2",
+    "usn_published": "2026-12-01T03:27:57.464215+00:00",
+    "version_in_image_at_publication": "74.2-1ubuntu3.1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 21.86,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9292-1",
+    "usn_title": "jq vulnerabilities",
+    "package": "jq",
+    "cves": "CVE-2026-44777 CVE-2026-43895 CVE-2026-41256 CVE-2026-49839 CVE-2026-41257 CVE-2026-43896",
+    "fixed_version": "1.7.1-3ubuntu0.24.04.3",
+    "usn_published": "2026-12-01T06:22:02.119273+00:00",
+    "version_in_image_at_publication": "1.7.1-3ubuntu0.24.04.2",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 21.73,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9259-2",
+    "usn_title": "SQLite vulnerabilities",
+    "package": "libsqlite3-dev",
+    "cves": "CVE-2026-119373 CVE-2026-119375 CVE-2026-119378 CVE-2026-119376 CVE-2026-119591 CVE-2026-119374 CVE-2026-119371 CVE-2026-119372 CVE-2026-119379 CVE-2026-119377",
+    "fixed_version": "3.45.1-1ubuntu2.12",
+    "usn_published": "2026-12-02T21:16:43.024809+00:00",
+    "version_in_image_at_publication": "3.45.1-1ubuntu2.9",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 20.11,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9466-1",
+    "usn_title": "OpenSSL vulnerabilities",
+    "package": "libssl-dev",
+    "cves": "CVE-2026-121482 CVE-2026-107494 CVE-2026-107493 CVE-2026-107496 CVE-2026-84786 CVE-2026-124709 CVE-2026-88823 CVE-2026-95691 CVE-2026-95692",
+    "fixed_version": "3.0.13-0ubuntu3.18",
+    "usn_published": "2026-12-03T00:59:31.998925+00:00",
+    "version_in_image_at_publication": "3.0.13-0ubuntu3.16",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 19.96,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9584-1",
+    "usn_title": "ICU vulnerability",
+    "package": "libicu-dev",
+    "cves": "CVE-2025-5222",
+    "fixed_version": "74.2-1ubuntu3.3",
+    "usn_published": "2026-12-07T19:47:56.251162+00:00",
+    "version_in_image_at_publication": "74.2-1ubuntu3.1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 15.18,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9730-1",
+    "usn_title": "GNU C Library vulnerabilities",
+    "package": "locales",
+    "cves": "CVE-2026-136270 CVE-2026-124024 CVE-2026-115819 CVE-2026-121758 CVE-2026-126765 CVE-2026-100290",
+    "fixed_version": "2.39-0ubuntu8.13",
+    "usn_published": "2026-12-08T17:51:23.880356+00:00",
+    "version_in_image_at_publication": "2.39-0ubuntu8.12",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 14.26,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9728-1",
+    "usn_title": "D-Bus vulnerabilities",
+    "package": "dbus",
+    "cves": "CVE-2026-143952 CVE-2026-143951 CVE-2026-120749 CVE-2026-128987 CVE-2026-128886",
+    "fixed_version": "1.14.10-4ubuntu4.2",
+    "usn_published": "2026-12-08T18:03:40.630725+00:00",
+    "version_in_image_at_publication": "1.14.10-4ubuntu4.1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 14.25,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9755-1",
+    "usn_title": "tar vulnerabilities",
+    "package": "tar",
+    "cves": "CVE-2026-18477 CVE-2026-18508",
+    "fixed_version": "1.35+dfsg-3ubuntu0.5",
+    "usn_published": "2026-12-09T22:15:28.745150+00:00",
+    "version_in_image_at_publication": "1.35+dfsg-3ubuntu0.4",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 13.07,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9794-1",
+    "usn_title": "GNU binutils vulnerability",
+    "package": "binutils",
+    "cves": "CVE-2026-140038",
+    "fixed_version": "2.42-4ubuntu2.12",
+    "usn_published": "2026-12-14T14:23:42.636926+00:00",
+    "version_in_image_at_publication": "2.42-4ubuntu2.11",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 8.4,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "usn": "USN-9794-1",
+    "usn_title": "GNU binutils vulnerability",
+    "package": "binutils",
+    "cves": "CVE-2026-140038",
+    "fixed_version": "2.42-4ubuntu2.12",
+    "usn_published": "2026-12-14T14:23:42.636926+00:00",
+    "version_in_image_at_publication": "2.42-4ubuntu2.11",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 8.4,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-9794-1",
+    "usn_title": "GNU binutils vulnerability",
+    "package": "binutils",
+    "cves": "CVE-2026-140038",
+    "fixed_version": "2.42-4ubuntu2.12",
+    "usn_published": "2026-12-14T14:23:42.636926+00:00",
+    "version_in_image_at_publication": "2.42-4ubuntu2.11",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 8.4,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26",
+    "usn": "USN-9794-1",
+    "usn_title": "GNU binutils vulnerability",
+    "package": "binutils",
+    "cves": "CVE-2026-140038",
+    "fixed_version": "2.46-3ubuntu2.2",
+    "usn_published": "2026-12-14T14:23:42.636926+00:00",
+    "version_in_image_at_publication": "2.46-3ubuntu2.1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 8.4,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26-arm64",
+    "usn": "USN-9794-1",
+    "usn_title": "GNU binutils vulnerability",
+    "package": "binutils",
+    "cves": "CVE-2026-140038",
+    "fixed_version": "2.46-3ubuntu2.2",
+    "usn_published": "2026-12-14T14:23:42.636926+00:00",
+    "version_in_image_at_publication": "2.46-3ubuntu2.1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 8.4,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9804-1",
+    "usn_title": "Sudo vulnerabilities",
+    "package": "sudo",
+    "cves": "CVE-2015-8239 CVE-2026-150135 CVE-2026-149763",
+    "fixed_version": "1.9.15p5-3ubuntu5.24.04.5",
+    "usn_published": "2026-12-15T00:38:03.588290+00:00",
+    "version_in_image_at_publication": "1.9.15p5-3ubuntu5.24.04.4",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 7.97,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "usn": "USN-9804-1",
+    "usn_title": "Sudo vulnerabilities",
+    "package": "sudo",
+    "cves": "CVE-2015-8239 CVE-2026-150135 CVE-2026-149763",
+    "fixed_version": "1.9.15p5-3ubuntu5.24.04.5",
+    "usn_published": "2026-12-15T00:38:03.588290+00:00",
+    "version_in_image_at_publication": "1.9.15p5-3ubuntu5.24.04.4",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 7.97,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-9804-1",
+    "usn_title": "Sudo vulnerabilities",
+    "package": "sudo",
+    "cves": "CVE-2015-8239 CVE-2026-150135 CVE-2026-149763",
+    "fixed_version": "1.9.15p5-3ubuntu5.24.04.5",
+    "usn_published": "2026-12-15T00:38:03.588290+00:00",
+    "version_in_image_at_publication": "1.9.15p5-3ubuntu5.24.04.4",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 7.97,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26",
+    "usn": "USN-9804-1",
+    "usn_title": "Sudo vulnerabilities",
+    "package": "sudo",
+    "cves": "CVE-2015-8239 CVE-2026-150135 CVE-2026-149763",
+    "fixed_version": "1.9.17p2-1ubuntu3.3",
+    "usn_published": "2026-12-15T00:38:03.588290+00:00",
+    "version_in_image_at_publication": "1.9.17p2-1ubuntu3.2",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 7.97,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26-arm64",
+    "usn": "USN-9804-1",
+    "usn_title": "Sudo vulnerabilities",
+    "package": "sudo",
+    "cves": "CVE-2015-8239 CVE-2026-150135 CVE-2026-149763",
+    "fixed_version": "1.9.17p2-1ubuntu3.3",
+    "usn_published": "2026-12-15T00:38:03.588290+00:00",
+    "version_in_image_at_publication": "1.9.17p2-1ubuntu3.2",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 7.97,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9811-1",
+    "usn_title": "Wget vulnerabilities",
+    "package": "wget",
+    "cves": "CVE-2024-10524 CVE-2021-31879 CVE-2026-16599",
+    "fixed_version": "1.21.4-1ubuntu4.6",
+    "usn_published": "2026-12-16T00:24:40.323278+00:00",
+    "version_in_image_at_publication": "1.21.4-1ubuntu4.5",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.98,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "usn": "USN-9811-1",
+    "usn_title": "Wget vulnerabilities",
+    "package": "wget",
+    "cves": "CVE-2024-10524 CVE-2021-31879 CVE-2026-16599",
+    "fixed_version": "1.21.4-1ubuntu4.6",
+    "usn_published": "2026-12-16T00:24:40.323278+00:00",
+    "version_in_image_at_publication": "1.21.4-1ubuntu4.5",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.98,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-9811-1",
+    "usn_title": "Wget vulnerabilities",
+    "package": "wget",
+    "cves": "CVE-2024-10524 CVE-2021-31879 CVE-2026-16599",
+    "fixed_version": "1.21.4-1ubuntu4.6",
+    "usn_published": "2026-12-16T00:24:40.323278+00:00",
+    "version_in_image_at_publication": "1.21.4-1ubuntu4.5",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.98,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26",
+    "usn": "USN-9811-1",
+    "usn_title": "Wget vulnerabilities",
+    "package": "wget",
+    "cves": "CVE-2024-10524 CVE-2021-31879 CVE-2026-16599",
+    "fixed_version": "1.25.0-2ubuntu4.5",
+    "usn_published": "2026-12-16T00:24:40.323278+00:00",
+    "version_in_image_at_publication": "1.25.0-2ubuntu4.4",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.98,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26-arm64",
+    "usn": "USN-9811-1",
+    "usn_title": "Wget vulnerabilities",
+    "package": "wget",
+    "cves": "CVE-2024-10524 CVE-2021-31879 CVE-2026-16599",
+    "fixed_version": "1.25.0-2ubuntu4.5",
+    "usn_published": "2026-12-16T00:24:40.323278+00:00",
+    "version_in_image_at_publication": "1.25.0-2ubuntu4.4",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.98,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9815-1",
+    "usn_title": "dpkg vulnerability",
+    "package": "dpkg",
+    "cves": "CVE-2026-91094",
+    "fixed_version": "1.22.6ubuntu6.7",
+    "usn_published": "2026-12-16T08:42:05.993394+00:00",
+    "version_in_image_at_publication": "1.22.6ubuntu6.6",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.64,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "usn": "USN-9815-1",
+    "usn_title": "dpkg vulnerability",
+    "package": "dpkg",
+    "cves": "CVE-2026-91094",
+    "fixed_version": "1.22.6ubuntu6.7",
+    "usn_published": "2026-12-16T08:42:05.993394+00:00",
+    "version_in_image_at_publication": "1.22.6ubuntu6.6",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.64,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-9815-1",
+    "usn_title": "dpkg vulnerability",
+    "package": "dpkg",
+    "cves": "CVE-2026-91094",
+    "fixed_version": "1.22.6ubuntu6.7",
+    "usn_published": "2026-12-16T08:42:05.993394+00:00",
+    "version_in_image_at_publication": "1.22.6ubuntu6.6",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.64,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26",
+    "usn": "USN-9815-1",
+    "usn_title": "dpkg vulnerability",
+    "package": "dpkg",
+    "cves": "CVE-2026-91094",
+    "fixed_version": "1.23.7ubuntu1.1",
+    "usn_published": "2026-12-16T08:42:05.993394+00:00",
+    "version_in_image_at_publication": "1.23.7ubuntu1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.64,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26-arm64",
+    "usn": "USN-9815-1",
+    "usn_title": "dpkg vulnerability",
+    "package": "dpkg",
+    "cves": "CVE-2026-91094",
+    "fixed_version": "1.23.7ubuntu1.1",
+    "usn_published": "2026-12-16T08:42:05.993394+00:00",
+    "version_in_image_at_publication": "1.23.7ubuntu1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.64,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9886-1",
+    "usn_title": "curl vulnerabilities",
+    "package": "curl",
+    "cves": "CVE-2026-111482 CVE-2026-124334 CVE-2026-8926 CVE-2026-111878 CVE-2026-124333 CVE-2026-111950 CVE-2026-125700 CVE-2026-111951 CVE-2026-111481 CVE-2026-111954 CVE-2026-111480 CVE-2026-111952",
+    "fixed_version": "8.5.0-2ubuntu10.17",
+    "usn_published": "2026-12-18T02:25:54.145337+00:00",
+    "version_in_image_at_publication": "8.5.0-2ubuntu10.16",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 4.9,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "usn": "USN-9886-1",
+    "usn_title": "curl vulnerabilities",
+    "package": "curl",
+    "cves": "CVE-2026-111482 CVE-2026-124334 CVE-2026-8926 CVE-2026-111878 CVE-2026-124333 CVE-2026-111950 CVE-2026-125700 CVE-2026-111951 CVE-2026-111481 CVE-2026-111954 CVE-2026-111480 CVE-2026-111952",
+    "fixed_version": "8.5.0-2ubuntu10.17",
+    "usn_published": "2026-12-18T02:25:54.145337+00:00",
+    "version_in_image_at_publication": "8.5.0-2ubuntu10.16",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 4.9,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-9886-1",
+    "usn_title": "curl vulnerabilities",
+    "package": "curl",
+    "cves": "CVE-2026-111482 CVE-2026-124334 CVE-2026-8926 CVE-2026-111878 CVE-2026-124333 CVE-2026-111950 CVE-2026-125700 CVE-2026-111951 CVE-2026-111481 CVE-2026-111954 CVE-2026-111480 CVE-2026-111952",
+    "fixed_version": "8.5.0-2ubuntu10.17",
+    "usn_published": "2026-12-18T02:25:54.145337+00:00",
+    "version_in_image_at_publication": "8.5.0-2ubuntu10.16",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 4.9,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26",
+    "usn": "USN-9886-1",
+    "usn_title": "curl vulnerabilities",
+    "package": "curl",
+    "cves": "CVE-2026-111482 CVE-2026-124334 CVE-2026-8926 CVE-2026-111878 CVE-2026-124333 CVE-2026-111950 CVE-2026-125700 CVE-2026-111951 CVE-2026-111481 CVE-2026-111954 CVE-2026-111480 CVE-2026-111952",
+    "fixed_version": "8.18.0-1ubuntu2.9",
+    "usn_published": "2026-12-18T02:25:54.145337+00:00",
+    "version_in_image_at_publication": "8.18.0-1ubuntu2.8",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 4.9,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26-arm64",
+    "usn": "USN-9886-1",
+    "usn_title": "curl vulnerabilities",
+    "package": "curl",
+    "cves": "CVE-2026-111482 CVE-2026-124334 CVE-2026-8926 CVE-2026-111878 CVE-2026-124333 CVE-2026-111950 CVE-2026-125700 CVE-2026-111951 CVE-2026-111481 CVE-2026-111954 CVE-2026-111480 CVE-2026-111952",
+    "fixed_version": "8.18.0-1ubuntu2.9",
+    "usn_published": "2026-12-18T02:25:54.145337+00:00",
+    "version_in_image_at_publication": "8.18.0-1ubuntu2.8",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 4.9,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9782-2",
+    "usn_title": "jq vulnerabilities",
+    "package": "jq",
+    "cves": "CVE-2025-9403 CVE-2026-43894 CVE-2026-40612 CVE-2026-54679 CVE-2026-47770",
+    "fixed_version": "1.7.1-3ubuntu0.24.04.4",
+    "usn_published": "2026-12-21T14:53:19.744804+00:00",
+    "version_in_image_at_publication": "1.7.1-3ubuntu0.24.04.2",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 1.38,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "usn": "USN-9782-2",
+    "usn_title": "jq vulnerabilities",
+    "package": "jq",
+    "cves": "CVE-2025-9403 CVE-2026-43894 CVE-2026-40612 CVE-2026-54679 CVE-2026-47770",
+    "fixed_version": "1.7.1-3ubuntu0.24.04.4",
+    "usn_published": "2026-12-21T14:53:19.744804+00:00",
+    "version_in_image_at_publication": "1.7.1-3ubuntu0.24.04.3",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 1.38,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-9782-2",
+    "usn_title": "jq vulnerabilities",
+    "package": "jq",
+    "cves": "CVE-2025-9403 CVE-2026-43894 CVE-2026-40612 CVE-2026-54679 CVE-2026-47770",
+    "fixed_version": "1.7.1-3ubuntu0.24.04.4",
+    "usn_published": "2026-12-21T14:53:19.744804+00:00",
+    "version_in_image_at_publication": "1.7.1-3ubuntu0.24.04.3",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 1.38,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   }
+  ],
+  "longest_any": [
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-8625-1",
+    "usn_title": "OpenSSL vulnerability",
+    "package": "libssl-dev",
+    "cves": "",
+    "fixed_version": "3.0.13-0ubuntu3.12",
+    "usn_published": "2026-07-30T13:38:32.473385+00:00",
+    "version_in_image_at_publication": "3.0.13-0ubuntu3.11",
+    "fixed_in_image_version": "20260922.6",
+    "fixed_in_deploy_time": "2026-09-23T17:21:51+00:00",
+    "exposure_days": 49.98,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260728.2->20260922.6 (49.98d)"
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-8626-1",
+    "usn_title": "systemd vulnerabilities",
+    "package": "systemd-coredump",
+    "cves": "CVE-2026-16742 CVE-2026-15059 CVE-2026-15060",
+    "fixed_version": "255.4-1ubuntu8.17",
+    "usn_published": "2026-08-10T13:46:07.143704+00:00",
+    "version_in_image_at_publication": "255.4-1ubuntu8.16",
+    "fixed_in_image_version": "20260922.6",
+    "fixed_in_deploy_time": "2026-09-23T17:21:51+00:00",
+    "exposure_days": 44.15,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260728.2->20260922.6 (49.98d)"
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-8648-1",
+    "usn_title": "Bind vulnerabilities",
+    "package": "dnsutils",
+    "cves": "CVE-2026-11721 CVE-2026-11605 CVE-2026-10822 CVE-2026-12617 CVE-2026-10723 CVE-2026-13321 CVE-2026-11331 CVE-2026-11622",
+    "fixed_version": "1:9.18.39-0ubuntu0.24.04.6",
+    "usn_published": "2026-08-19T11:45:39.927791+00:00",
+    "version_in_image_at_publication": "1:9.18.39-0ubuntu0.24.04.5",
+    "fixed_in_image_version": "20260922.6",
+    "fixed_in_deploy_time": "2026-09-23T17:21:51+00:00",
+    "exposure_days": 35.23,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260728.2->20260922.6 (49.98d)"
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-8651-1",
+    "usn_title": "curl vulnerability",
+    "package": "curl",
+    "cves": "CVE-2026-11856",
+    "fixed_version": "8.5.0-2ubuntu10.12",
+    "usn_published": "2026-08-19T16:44:20.141329+00:00",
+    "version_in_image_at_publication": "8.5.0-2ubuntu10.11",
+    "fixed_in_image_version": "20260922.6",
+    "fixed_in_deploy_time": "2026-09-23T17:21:51+00:00",
+    "exposure_days": 35.03,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260728.2->20260922.6 (49.98d)"
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-8670-1",
+    "usn_title": "curl vulnerability",
+    "package": "curl",
+    "cves": "CVE-2026-8932",
+    "fixed_version": "8.5.0-2ubuntu10.13",
+    "usn_published": "2026-08-24T16:31:26.797459+00:00",
+    "version_in_image_at_publication": "8.5.0-2ubuntu10.11",
+    "fixed_in_image_version": "20260922.6",
+    "fixed_in_deploy_time": "2026-09-23T17:21:51+00:00",
+    "exposure_days": 30.04,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260728.2->20260922.6 (49.98d)"
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-8678-1",
+    "usn_title": "OpenSSL vulnerabilities",
+    "package": "libssl-dev",
+    "cves": "CVE-2026-63076 CVE-2026-54874 CVE-2026-63075 CVE-2026-14456 CVE-2026-18798 CVE-2026-14457 CVE-2026-75803 CVE-2026-63073 CVE-2026-63074 CVE-2026-63072",
+    "fixed_version": "3.0.13-0ubuntu3.15",
+    "usn_published": "2026-08-25T17:38:49.540843+00:00",
+    "version_in_image_at_publication": "3.0.13-0ubuntu3.11",
+    "fixed_in_image_version": "20260922.6",
+    "fixed_in_deploy_time": "2026-09-23T17:21:51+00:00",
+    "exposure_days": 28.99,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260728.2->20260922.6 (49.98d)"
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-8685-1",
+    "usn_title": "bzip2 vulnerability",
+    "package": "bzip2",
+    "cves": "CVE-2026-42250",
+    "fixed_version": "1.0.8-5.1ubuntu0.1",
+    "usn_published": "2026-08-27T11:18:57.993033+00:00",
+    "version_in_image_at_publication": "1.0.8-5.1build0.1",
+    "fixed_in_image_version": "20260922.6",
+    "fixed_in_deploy_time": "2026-09-23T17:21:51+00:00",
+    "exposure_days": 27.25,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260728.2->20260922.6 (49.98d)"
+   },
+   {
+    "image": "ubuntu22",
+    "usn": "USN-8565-1",
+    "usn_title": "SQLite vulnerabilities",
+    "package": "libsqlite3-dev",
+    "cves": "CVE-2026-50813 CVE-2026-50812",
+    "fixed_version": "3.37.2-2ubuntu0.7",
+    "usn_published": "2026-07-20T13:00:41.641141+00:00",
+    "version_in_image_at_publication": "3.37.2-2ubuntu0.6",
+    "fixed_in_image_version": "20260810.260",
+    "fixed_in_deploy_time": "2026-08-14T14:01:42+00:00",
+    "exposure_days": 25.04,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260720.234->20260810.260 (18.24d)"
+   },
+   {
+    "image": "ubuntu22-arm64",
+    "usn": "USN-8565-1",
+    "usn_title": "SQLite vulnerabilities",
+    "package": "libsqlite3-dev",
+    "cves": "CVE-2026-50813 CVE-2026-50812",
+    "fixed_version": "3.37.2-2ubuntu0.7",
+    "usn_published": "2026-07-20T13:00:41.641141+00:00",
+    "version_in_image_at_publication": "3.37.2-2ubuntu0.6",
+    "fixed_in_image_version": "20260810.93",
+    "fixed_in_deploy_time": "2026-08-14T14:01:38+00:00",
+    "exposure_days": 25.04,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260720.69->20260810.93 (21.04d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-8565-1",
+    "usn_title": "SQLite vulnerabilities",
+    "package": "libsqlite3-dev",
+    "cves": "CVE-2026-50813 CVE-2026-50812",
+    "fixed_version": "3.45.1-1ubuntu2.7",
+    "usn_published": "2026-07-20T13:00:41.641141+00:00",
+    "version_in_image_at_publication": "3.45.1-1ubuntu2.6",
+    "fixed_in_image_version": "20260810.271",
+    "fixed_in_deploy_time": "2026-08-14T14:02:00+00:00",
+    "exposure_days": 25.04,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260720.247->20260810.271 (18.24d)"
+   }
+  ]
+ },
+ "all_notices_incl_regression_and_ca_updates": {
+  "rows_image_usn_package": 461,
+  "pairs_image_usn": 390,
+  "usns_touching_listed_packages": 126,
+  "states": {
+   "open": 41,
+   "fixed": 344,
+   "ga_ended_unfixed": 5
+  },
+  "exposure_days_all_pairs": {
+   "n": 390,
+   "zero": 0,
+   "median": 9.6,
+   "p25": 7.73,
+   "p75": 13.15,
+   "p90": 18.07,
+   "max": 49.98,
+   "gt7": 321,
+   "gt14": 79,
+   "gt28": 7,
+   "mean": 10.95
+  },
+  "share_pairs_within_7d": 0.177,
+  "exposure_after_7d_grace_all_pairs": {
+   "n": 390,
+   "zero": 69,
+   "median": 2.6,
+   "p25": 0.73,
+   "p75": 6.16,
+   "p90": 11.07,
+   "max": 48.16,
+   "gt7": 79,
+   "gt14": 28,
+   "gt28": 4,
+   "mean": 4.31
+  },
+  "pair_days_total": 4271.0,
+  "pair_days_inside_sm041_gaps_gt14": 1356.2,
+  "exposures_gt7d_overlapping_sm041_gap_gt14": {
+   "total": 321,
+   "overlap": 89,
+   "no_overlap_normal_cadence": 232
+  },
+  "exposures_gt14d_overlapping_sm041_gap_gt14": {
+   "total": 79,
+   "overlap": 50,
+   "no_overlap_normal_cadence": 29
+  },
+  "exposures_gt28d_overlapping_sm041_gap_gt14": {
+   "total": 7,
+   "overlap": 7,
+   "no_overlap_normal_cadence": 0
+  },
+  "decomposition_fixed_pairs": {
+   "n": 344,
+   "days_usn_to_fixing_build": {
+    "n": 344,
+    "zero": 0,
+    "median": 4.48,
+    "p25": 3.31,
+    "p75": 7.27,
+    "p90": 13.36,
+    "max": 53.43,
+    "gt7": 88,
+    "gt14": 26,
+    "gt28": 6,
+    "mean": 6.44
+   },
+   "days_fixing_build_to_deploy": {
+    "n": 344,
+    "zero": 0,
+    "median": 4.58,
+    "p25": 3.59,
+    "p75": 5.5,
+    "p90": 7.39,
+    "max": 9.45,
+    "gt7": 54,
+    "gt14": 0,
+    "gt28": 0,
+    "mean": 4.82
+   },
+   "first_build_after_usn_had_fix": {
+    "": 46,
+    "1": 323,
+    "0": 21
+   }
+  },
+  "by_image": {
+   "ubuntu20": {
+    "n": 3,
+    "zero": 0,
+    "median": 6.8,
+    "p25": 2.27,
+    "p75": 8.52,
+    "p90": 9.55,
+    "max": 8.52,
+    "gt7": 1,
+    "gt14": 0,
+    "gt28": 0,
+    "mean": 5.86,
+    "usns": 3
+   },
+   "ubuntu22": {
+    "n": 77,
+    "zero": 0,
+    "median": 9.6,
+    "p25": 7.74,
+    "p75": 12.98,
+    "p90": 18.21,
+    "max": 25.04,
+    "gt7": 64,
+    "gt14": 13,
+    "gt28": 0,
+    "mean": 10.67,
+    "usns": 77
+   },
+   "ubuntu22-arm64": {
+    "n": 29,
+    "zero": 0,
+    "median": 9.6,
+    "p25": 7.61,
+    "p75": 10.94,
+    "p90": 22.96,
+    "max": 25.04,
+    "gt7": 23,
+    "gt14": 5,
+    "gt28": 0,
+    "mean": 10.14,
+    "usns": 29
+   },
+   "ubuntu24": {
+    "n": 113,
+    "zero": 0,
+    "median": 10.12,
+    "p25": 7.8,
+    "p75": 13.85,
+    "p90": 19.5,
+    "max": 25.04,
+    "gt7": 97,
+    "gt14": 27,
+    "gt28": 0,
+    "mean": 11.24,
+    "usns": 113
+   },
+   "ubuntu24-arm64": {
+    "n": 63,
+    "zero": 0,
+    "median": 8.85,
+    "p25": 7.61,
+    "p75": 11.55,
+    "p90": 14.81,
+    "max": 25.04,
+    "gt7": 50,
+    "gt14": 10,
+    "gt28": 0,
+    "mean": 9.89,
+    "usns": 63
+   },
+   "ubuntu-slim": {
+    "n": 45,
+    "zero": 0,
+    "median": 8.89,
+    "p25": 7.0,
+    "p75": 20.19,
+    "p90": 34.35,
+    "max": 49.98,
+    "gt7": 34,
+    "gt14": 12,
+    "gt28": 7,
+    "mean": 13.99,
+    "usns": 45
+   },
+   "ubuntu26": {
+    "n": 30,
+    "zero": 0,
+    "median": 9.8,
+    "p25": 8.12,
+    "p75": 14.53,
+    "p90": 17.43,
+    "max": 17.81,
+    "gt7": 27,
+    "gt14": 10,
+    "gt28": 0,
+    "mean": 11.05,
+    "usns": 30
+   },
+   "ubuntu26-arm64": {
+    "n": 30,
+    "zero": 0,
+    "median": 8.29,
+    "p25": 7.73,
+    "p75": 10.98,
+    "p90": 13.74,
+    "max": 16.63,
+    "gt7": 25,
+    "gt14": 2,
+    "gt28": 0,
+    "mean": 9.45,
+    "usns": 30
+   }
+  },
+  "by_package_rows": {
+   "curl": 38,
+   "libssl-dev": 34,
+   "locales": 27,
+   "dnsutils": 25,
+   "libsqlite3-dev": 23,
+   "sqlite3": 23,
+   "openssh-client": 22,
+   "ssh": 22,
+   "tar": 21,
+   "rsync": 20,
+   "binutils": 20,
+   "sudo": 19,
+   "wget": 18,
+   "jq": 14,
+   "systemd-coredump": 13,
+   "libnss3-tools": 11,
+   "libcurl4": 10,
+   "gnupg2": 9,
+   "dpkg": 8,
+   "dpkg-dev": 8,
+   "xz-utils": 8,
+   "libc6-dev": 8,
+   "libicu-dev": 6,
+   "xvfb": 6,
+   "dbus": 5,
+   "zip": 5,
+   "coreutils": 5,
+   "bzip2": 5,
+   "bind9-dnsutils": 4,
+   "brotli": 4,
+   "bison": 4,
+   "net-tools": 4,
+   "ca-certificates": 3,
+   "libgbm-dev": 3,
+   "telnet": 3,
+   "iputils-ping": 2,
+   "apt-utils": 1
+  },
+  "open_at_window_end": [
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9222-1",
+    "usn_title": "rsync vulnerabilities",
+    "package": "rsync",
+    "cves": "CVE-2026-119741 CVE-2026-70463 CVE-2026-53788 CVE-2026-70454 CVE-2026-53784 CVE-2026-70452 CVE-2026-53802 CVE-2026-53800 CVE-2026-53791 CVE-2026-53789 CVE-2026-53794 CVE-2026-53799 CVE-2026-70462 CVE-2026-53798 CVE-2026-70461 CVE-2026-70458 CVE-2026-70464 CVE-2026-53790 CVE-2026-53801 CVE-2026-53797 CVE-2026-53795 CVE-2026-53786 CVE-2026-53783 CVE-2026-53785 CVE-2026-70456 CVE-2026-53792 CVE-2026-70460 CVE-2026-53803 CVE-2026-70455 CVE-2026-70459 CVE-2026-70453 CVE-2026-70457 CVE-2026-53796 CVE-2026-53793",
+    "fixed_version": "3.2.8-0ubuntu0.24.04.1",
+    "usn_published": "2026-11-30T16:12:56.288608+00:00",
+    "version_in_image_at_publication": "3.2.7-1ubuntu1.5",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 22.32,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9289-1",
+    "usn_title": "zip vulnerability",
+    "package": "zip",
+    "cves": "CVE-2026-130335",
+    "fixed_version": "3.0-13ubuntu0.3",
+    "usn_published": "2026-12-01T00:38:57.821398+00:00",
+    "version_in_image_at_publication": "3.0-13ubuntu0.2",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 21.97,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9210-1",
+    "usn_title": "ICU vulnerability",
+    "package": "libicu-dev",
+    "cves": "CVE-2025-5222",
+    "fixed_version": "74.2-1ubuntu3.2",
+    "usn_published": "2026-12-01T03:27:57.464215+00:00",
+    "version_in_image_at_publication": "74.2-1ubuntu3.1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 21.86,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9292-1",
+    "usn_title": "jq vulnerabilities",
+    "package": "jq",
+    "cves": "CVE-2026-44777 CVE-2026-43895 CVE-2026-41256 CVE-2026-49839 CVE-2026-41257 CVE-2026-43896",
+    "fixed_version": "1.7.1-3ubuntu0.24.04.3",
+    "usn_published": "2026-12-01T06:22:02.119273+00:00",
+    "version_in_image_at_publication": "1.7.1-3ubuntu0.24.04.2",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 21.73,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9259-2",
+    "usn_title": "SQLite vulnerabilities",
+    "package": "libsqlite3-dev",
+    "cves": "CVE-2026-119373 CVE-2026-119375 CVE-2026-119378 CVE-2026-119376 CVE-2026-119591 CVE-2026-119374 CVE-2026-119371 CVE-2026-119372 CVE-2026-119379 CVE-2026-119377",
+    "fixed_version": "3.45.1-1ubuntu2.12",
+    "usn_published": "2026-12-02T21:16:43.024809+00:00",
+    "version_in_image_at_publication": "3.45.1-1ubuntu2.9",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 20.11,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9466-1",
+    "usn_title": "OpenSSL vulnerabilities",
+    "package": "libssl-dev",
+    "cves": "CVE-2026-121482 CVE-2026-107494 CVE-2026-107493 CVE-2026-107496 CVE-2026-84786 CVE-2026-124709 CVE-2026-88823 CVE-2026-95691 CVE-2026-95692",
+    "fixed_version": "3.0.13-0ubuntu3.18",
+    "usn_published": "2026-12-03T00:59:31.998925+00:00",
+    "version_in_image_at_publication": "3.0.13-0ubuntu3.16",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 19.96,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9584-1",
+    "usn_title": "ICU vulnerability",
+    "package": "libicu-dev",
+    "cves": "CVE-2025-5222",
+    "fixed_version": "74.2-1ubuntu3.3",
+    "usn_published": "2026-12-07T19:47:56.251162+00:00",
+    "version_in_image_at_publication": "74.2-1ubuntu3.1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 15.18,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9730-1",
+    "usn_title": "GNU C Library vulnerabilities",
+    "package": "locales",
+    "cves": "CVE-2026-136270 CVE-2026-124024 CVE-2026-115819 CVE-2026-121758 CVE-2026-126765 CVE-2026-100290",
+    "fixed_version": "2.39-0ubuntu8.13",
+    "usn_published": "2026-12-08T17:51:23.880356+00:00",
+    "version_in_image_at_publication": "2.39-0ubuntu8.12",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 14.26,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9728-1",
+    "usn_title": "D-Bus vulnerabilities",
+    "package": "dbus",
+    "cves": "CVE-2026-143952 CVE-2026-143951 CVE-2026-120749 CVE-2026-128987 CVE-2026-128886",
+    "fixed_version": "1.14.10-4ubuntu4.2",
+    "usn_published": "2026-12-08T18:03:40.630725+00:00",
+    "version_in_image_at_publication": "1.14.10-4ubuntu4.1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 14.25,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9755-1",
+    "usn_title": "tar vulnerabilities",
+    "package": "tar",
+    "cves": "CVE-2026-18477 CVE-2026-18508",
+    "fixed_version": "1.35+dfsg-3ubuntu0.5",
+    "usn_published": "2026-12-09T22:15:28.745150+00:00",
+    "version_in_image_at_publication": "1.35+dfsg-3ubuntu0.4",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 13.07,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9794-1",
+    "usn_title": "GNU binutils vulnerability",
+    "package": "binutils",
+    "cves": "CVE-2026-140038",
+    "fixed_version": "2.42-4ubuntu2.12",
+    "usn_published": "2026-12-14T14:23:42.636926+00:00",
+    "version_in_image_at_publication": "2.42-4ubuntu2.11",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 8.4,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "usn": "USN-9794-1",
+    "usn_title": "GNU binutils vulnerability",
+    "package": "binutils",
+    "cves": "CVE-2026-140038",
+    "fixed_version": "2.42-4ubuntu2.12",
+    "usn_published": "2026-12-14T14:23:42.636926+00:00",
+    "version_in_image_at_publication": "2.42-4ubuntu2.11",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 8.4,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-9794-1",
+    "usn_title": "GNU binutils vulnerability",
+    "package": "binutils",
+    "cves": "CVE-2026-140038",
+    "fixed_version": "2.42-4ubuntu2.12",
+    "usn_published": "2026-12-14T14:23:42.636926+00:00",
+    "version_in_image_at_publication": "2.42-4ubuntu2.11",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 8.4,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26",
+    "usn": "USN-9794-1",
+    "usn_title": "GNU binutils vulnerability",
+    "package": "binutils",
+    "cves": "CVE-2026-140038",
+    "fixed_version": "2.46-3ubuntu2.2",
+    "usn_published": "2026-12-14T14:23:42.636926+00:00",
+    "version_in_image_at_publication": "2.46-3ubuntu2.1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 8.4,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26-arm64",
+    "usn": "USN-9794-1",
+    "usn_title": "GNU binutils vulnerability",
+    "package": "binutils",
+    "cves": "CVE-2026-140038",
+    "fixed_version": "2.46-3ubuntu2.2",
+    "usn_published": "2026-12-14T14:23:42.636926+00:00",
+    "version_in_image_at_publication": "2.46-3ubuntu2.1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 8.4,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9804-1",
+    "usn_title": "Sudo vulnerabilities",
+    "package": "sudo",
+    "cves": "CVE-2015-8239 CVE-2026-150135 CVE-2026-149763",
+    "fixed_version": "1.9.15p5-3ubuntu5.24.04.5",
+    "usn_published": "2026-12-15T00:38:03.588290+00:00",
+    "version_in_image_at_publication": "1.9.15p5-3ubuntu5.24.04.4",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 7.97,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "usn": "USN-9804-1",
+    "usn_title": "Sudo vulnerabilities",
+    "package": "sudo",
+    "cves": "CVE-2015-8239 CVE-2026-150135 CVE-2026-149763",
+    "fixed_version": "1.9.15p5-3ubuntu5.24.04.5",
+    "usn_published": "2026-12-15T00:38:03.588290+00:00",
+    "version_in_image_at_publication": "1.9.15p5-3ubuntu5.24.04.4",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 7.97,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-9804-1",
+    "usn_title": "Sudo vulnerabilities",
+    "package": "sudo",
+    "cves": "CVE-2015-8239 CVE-2026-150135 CVE-2026-149763",
+    "fixed_version": "1.9.15p5-3ubuntu5.24.04.5",
+    "usn_published": "2026-12-15T00:38:03.588290+00:00",
+    "version_in_image_at_publication": "1.9.15p5-3ubuntu5.24.04.4",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 7.97,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26",
+    "usn": "USN-9804-1",
+    "usn_title": "Sudo vulnerabilities",
+    "package": "sudo",
+    "cves": "CVE-2015-8239 CVE-2026-150135 CVE-2026-149763",
+    "fixed_version": "1.9.17p2-1ubuntu3.3",
+    "usn_published": "2026-12-15T00:38:03.588290+00:00",
+    "version_in_image_at_publication": "1.9.17p2-1ubuntu3.2",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 7.97,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26-arm64",
+    "usn": "USN-9804-1",
+    "usn_title": "Sudo vulnerabilities",
+    "package": "sudo",
+    "cves": "CVE-2015-8239 CVE-2026-150135 CVE-2026-149763",
+    "fixed_version": "1.9.17p2-1ubuntu3.3",
+    "usn_published": "2026-12-15T00:38:03.588290+00:00",
+    "version_in_image_at_publication": "1.9.17p2-1ubuntu3.2",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 7.97,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9811-1",
+    "usn_title": "Wget vulnerabilities",
+    "package": "wget",
+    "cves": "CVE-2024-10524 CVE-2021-31879 CVE-2026-16599",
+    "fixed_version": "1.21.4-1ubuntu4.6",
+    "usn_published": "2026-12-16T00:24:40.323278+00:00",
+    "version_in_image_at_publication": "1.21.4-1ubuntu4.5",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.98,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "usn": "USN-9811-1",
+    "usn_title": "Wget vulnerabilities",
+    "package": "wget",
+    "cves": "CVE-2024-10524 CVE-2021-31879 CVE-2026-16599",
+    "fixed_version": "1.21.4-1ubuntu4.6",
+    "usn_published": "2026-12-16T00:24:40.323278+00:00",
+    "version_in_image_at_publication": "1.21.4-1ubuntu4.5",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.98,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-9811-1",
+    "usn_title": "Wget vulnerabilities",
+    "package": "wget",
+    "cves": "CVE-2024-10524 CVE-2021-31879 CVE-2026-16599",
+    "fixed_version": "1.21.4-1ubuntu4.6",
+    "usn_published": "2026-12-16T00:24:40.323278+00:00",
+    "version_in_image_at_publication": "1.21.4-1ubuntu4.5",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.98,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26",
+    "usn": "USN-9811-1",
+    "usn_title": "Wget vulnerabilities",
+    "package": "wget",
+    "cves": "CVE-2024-10524 CVE-2021-31879 CVE-2026-16599",
+    "fixed_version": "1.25.0-2ubuntu4.5",
+    "usn_published": "2026-12-16T00:24:40.323278+00:00",
+    "version_in_image_at_publication": "1.25.0-2ubuntu4.4",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.98,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26-arm64",
+    "usn": "USN-9811-1",
+    "usn_title": "Wget vulnerabilities",
+    "package": "wget",
+    "cves": "CVE-2024-10524 CVE-2021-31879 CVE-2026-16599",
+    "fixed_version": "1.25.0-2ubuntu4.5",
+    "usn_published": "2026-12-16T00:24:40.323278+00:00",
+    "version_in_image_at_publication": "1.25.0-2ubuntu4.4",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.98,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9815-1",
+    "usn_title": "dpkg vulnerability",
+    "package": "dpkg",
+    "cves": "CVE-2026-91094",
+    "fixed_version": "1.22.6ubuntu6.7",
+    "usn_published": "2026-12-16T08:42:05.993394+00:00",
+    "version_in_image_at_publication": "1.22.6ubuntu6.6",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.64,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "usn": "USN-9815-1",
+    "usn_title": "dpkg vulnerability",
+    "package": "dpkg",
+    "cves": "CVE-2026-91094",
+    "fixed_version": "1.22.6ubuntu6.7",
+    "usn_published": "2026-12-16T08:42:05.993394+00:00",
+    "version_in_image_at_publication": "1.22.6ubuntu6.6",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.64,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-9815-1",
+    "usn_title": "dpkg vulnerability",
+    "package": "dpkg",
+    "cves": "CVE-2026-91094",
+    "fixed_version": "1.22.6ubuntu6.7",
+    "usn_published": "2026-12-16T08:42:05.993394+00:00",
+    "version_in_image_at_publication": "1.22.6ubuntu6.6",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.64,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26",
+    "usn": "USN-9815-1",
+    "usn_title": "dpkg vulnerability",
+    "package": "dpkg",
+    "cves": "CVE-2026-91094",
+    "fixed_version": "1.23.7ubuntu1.1",
+    "usn_published": "2026-12-16T08:42:05.993394+00:00",
+    "version_in_image_at_publication": "1.23.7ubuntu1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.64,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26-arm64",
+    "usn": "USN-9815-1",
+    "usn_title": "dpkg vulnerability",
+    "package": "dpkg",
+    "cves": "CVE-2026-91094",
+    "fixed_version": "1.23.7ubuntu1.1",
+    "usn_published": "2026-12-16T08:42:05.993394+00:00",
+    "version_in_image_at_publication": "1.23.7ubuntu1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.64,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9222-2",
+    "usn_title": "rsync regression",
+    "package": "rsync",
+    "cves": "",
+    "fixed_version": "3.2.8-0ubuntu0.24.04.2",
+    "usn_published": "2026-12-16T13:55:47.603706+00:00",
+    "version_in_image_at_publication": "3.2.7-1ubuntu1.5",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.42,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "usn": "USN-9222-2",
+    "usn_title": "rsync regression",
+    "package": "rsync",
+    "cves": "",
+    "fixed_version": "3.2.8-0ubuntu0.24.04.2",
+    "usn_published": "2026-12-16T13:55:47.603706+00:00",
+    "version_in_image_at_publication": "3.2.8-0ubuntu0.24.04.1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.42,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-9222-2",
+    "usn_title": "rsync regression",
+    "package": "rsync",
+    "cves": "",
+    "fixed_version": "3.2.8-0ubuntu0.24.04.2",
+    "usn_published": "2026-12-16T13:55:47.603706+00:00",
+    "version_in_image_at_publication": "3.2.8-0ubuntu0.24.04.1",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 6.42,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9886-1",
+    "usn_title": "curl vulnerabilities",
+    "package": "curl",
+    "cves": "CVE-2026-111482 CVE-2026-124334 CVE-2026-8926 CVE-2026-111878 CVE-2026-124333 CVE-2026-111950 CVE-2026-125700 CVE-2026-111951 CVE-2026-111481 CVE-2026-111954 CVE-2026-111480 CVE-2026-111952",
+    "fixed_version": "8.5.0-2ubuntu10.17",
+    "usn_published": "2026-12-18T02:25:54.145337+00:00",
+    "version_in_image_at_publication": "8.5.0-2ubuntu10.16",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 4.9,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "usn": "USN-9886-1",
+    "usn_title": "curl vulnerabilities",
+    "package": "curl",
+    "cves": "CVE-2026-111482 CVE-2026-124334 CVE-2026-8926 CVE-2026-111878 CVE-2026-124333 CVE-2026-111950 CVE-2026-125700 CVE-2026-111951 CVE-2026-111481 CVE-2026-111954 CVE-2026-111480 CVE-2026-111952",
+    "fixed_version": "8.5.0-2ubuntu10.17",
+    "usn_published": "2026-12-18T02:25:54.145337+00:00",
+    "version_in_image_at_publication": "8.5.0-2ubuntu10.16",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 4.9,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-9886-1",
+    "usn_title": "curl vulnerabilities",
+    "package": "curl",
+    "cves": "CVE-2026-111482 CVE-2026-124334 CVE-2026-8926 CVE-2026-111878 CVE-2026-124333 CVE-2026-111950 CVE-2026-125700 CVE-2026-111951 CVE-2026-111481 CVE-2026-111954 CVE-2026-111480 CVE-2026-111952",
+    "fixed_version": "8.5.0-2ubuntu10.17",
+    "usn_published": "2026-12-18T02:25:54.145337+00:00",
+    "version_in_image_at_publication": "8.5.0-2ubuntu10.16",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 4.9,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26",
+    "usn": "USN-9886-1",
+    "usn_title": "curl vulnerabilities",
+    "package": "curl",
+    "cves": "CVE-2026-111482 CVE-2026-124334 CVE-2026-8926 CVE-2026-111878 CVE-2026-124333 CVE-2026-111950 CVE-2026-125700 CVE-2026-111951 CVE-2026-111481 CVE-2026-111954 CVE-2026-111480 CVE-2026-111952",
+    "fixed_version": "8.18.0-1ubuntu2.9",
+    "usn_published": "2026-12-18T02:25:54.145337+00:00",
+    "version_in_image_at_publication": "8.18.0-1ubuntu2.8",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 4.9,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu26-arm64",
+    "usn": "USN-9886-1",
+    "usn_title": "curl vulnerabilities",
+    "package": "curl",
+    "cves": "CVE-2026-111482 CVE-2026-124334 CVE-2026-8926 CVE-2026-111878 CVE-2026-124333 CVE-2026-111950 CVE-2026-125700 CVE-2026-111951 CVE-2026-111481 CVE-2026-111954 CVE-2026-111480 CVE-2026-111952",
+    "fixed_version": "8.18.0-1ubuntu2.9",
+    "usn_published": "2026-12-18T02:25:54.145337+00:00",
+    "version_in_image_at_publication": "8.18.0-1ubuntu2.8",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 4.9,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu24",
+    "usn": "USN-9782-2",
+    "usn_title": "jq vulnerabilities",
+    "package": "jq",
+    "cves": "CVE-2025-9403 CVE-2026-43894 CVE-2026-40612 CVE-2026-54679 CVE-2026-47770",
+    "fixed_version": "1.7.1-3ubuntu0.24.04.4",
+    "usn_published": "2026-12-21T14:53:19.744804+00:00",
+    "version_in_image_at_publication": "1.7.1-3ubuntu0.24.04.2",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 1.38,
+    "state": "open",
+    "sm041_gaps_touched": "20261129.29->(none yet) (19.99d)"
+   },
+   {
+    "image": "ubuntu24-arm64",
+    "usn": "USN-9782-2",
+    "usn_title": "jq vulnerabilities",
+    "package": "jq",
+    "cves": "CVE-2025-9403 CVE-2026-43894 CVE-2026-40612 CVE-2026-54679 CVE-2026-47770",
+    "fixed_version": "1.7.1-3ubuntu0.24.04.4",
+    "usn_published": "2026-12-21T14:53:19.744804+00:00",
+    "version_in_image_at_publication": "1.7.1-3ubuntu0.24.04.3",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 1.38,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-9782-2",
+    "usn_title": "jq vulnerabilities",
+    "package": "jq",
+    "cves": "CVE-2025-9403 CVE-2026-43894 CVE-2026-40612 CVE-2026-54679 CVE-2026-47770",
+    "fixed_version": "1.7.1-3ubuntu0.24.04.4",
+    "usn_published": "2026-12-21T14:53:19.744804+00:00",
+    "version_in_image_at_publication": "1.7.1-3ubuntu0.24.04.3",
+    "fixed_in_image_version": "",
+    "fixed_in_deploy_time": "",
+    "exposure_days": 1.38,
+    "state": "open",
+    "sm041_gaps_touched": ""
+   }
+  ],
+  "longest_any": [
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-8625-1",
+    "usn_title": "OpenSSL vulnerability",
+    "package": "libssl-dev",
+    "cves": "",
+    "fixed_version": "3.0.13-0ubuntu3.12",
+    "usn_published": "2026-07-30T13:38:32.473385+00:00",
+    "version_in_image_at_publication": "3.0.13-0ubuntu3.11",
+    "fixed_in_image_version": "20260922.6",
+    "fixed_in_deploy_time": "2026-09-23T17:21:51+00:00",
+    "exposure_days": 49.98,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260728.2->20260922.6 (49.98d)"
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-8626-1",
+    "usn_title": "systemd vulnerabilities",
+    "package": "systemd-coredump",
+    "cves": "CVE-2026-16742 CVE-2026-15059 CVE-2026-15060",
+    "fixed_version": "255.4-1ubuntu8.17",
+    "usn_published": "2026-08-10T13:46:07.143704+00:00",
+    "version_in_image_at_publication": "255.4-1ubuntu8.16",
+    "fixed_in_image_version": "20260922.6",
+    "fixed_in_deploy_time": "2026-09-23T17:21:51+00:00",
+    "exposure_days": 44.15,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260728.2->20260922.6 (49.98d)"
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-8648-1",
+    "usn_title": "Bind vulnerabilities",
+    "package": "dnsutils",
+    "cves": "CVE-2026-11721 CVE-2026-11605 CVE-2026-10822 CVE-2026-12617 CVE-2026-10723 CVE-2026-13321 CVE-2026-11331 CVE-2026-11622",
+    "fixed_version": "1:9.18.39-0ubuntu0.24.04.6",
+    "usn_published": "2026-08-19T11:45:39.927791+00:00",
+    "version_in_image_at_publication": "1:9.18.39-0ubuntu0.24.04.5",
+    "fixed_in_image_version": "20260922.6",
+    "fixed_in_deploy_time": "2026-09-23T17:21:51+00:00",
+    "exposure_days": 35.23,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260728.2->20260922.6 (49.98d)"
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-8651-1",
+    "usn_title": "curl vulnerability",
+    "package": "curl",
+    "cves": "CVE-2026-11856",
+    "fixed_version": "8.5.0-2ubuntu10.12",
+    "usn_published": "2026-08-19T16:44:20.141329+00:00",
+    "version_in_image_at_publication": "8.5.0-2ubuntu10.11",
+    "fixed_in_image_version": "20260922.6",
+    "fixed_in_deploy_time": "2026-09-23T17:21:51+00:00",
+    "exposure_days": 35.03,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260728.2->20260922.6 (49.98d)"
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-8543-2",
+    "usn_title": "Wget regression",
+    "package": "wget",
+    "cves": "",
+    "fixed_version": "1.21.4-1ubuntu4.5",
+    "usn_published": "2026-08-20T20:06:13.834928+00:00",
+    "version_in_image_at_publication": "1.21.4-1ubuntu4.4",
+    "fixed_in_image_version": "20260922.6",
+    "fixed_in_deploy_time": "2026-09-23T17:21:51+00:00",
+    "exposure_days": 33.89,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260728.2->20260922.6 (49.98d)"
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-8670-1",
+    "usn_title": "curl vulnerability",
+    "package": "curl",
+    "cves": "CVE-2026-8932",
+    "fixed_version": "8.5.0-2ubuntu10.13",
+    "usn_published": "2026-08-24T16:31:26.797459+00:00",
+    "version_in_image_at_publication": "8.5.0-2ubuntu10.11",
+    "fixed_in_image_version": "20260922.6",
+    "fixed_in_deploy_time": "2026-09-23T17:21:51+00:00",
+    "exposure_days": 30.04,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260728.2->20260922.6 (49.98d)"
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-8678-1",
+    "usn_title": "OpenSSL vulnerabilities",
+    "package": "libssl-dev",
+    "cves": "CVE-2026-63076 CVE-2026-54874 CVE-2026-63075 CVE-2026-14456 CVE-2026-18798 CVE-2026-14457 CVE-2026-75803 CVE-2026-63073 CVE-2026-63074 CVE-2026-63072",
+    "fixed_version": "3.0.13-0ubuntu3.15",
+    "usn_published": "2026-08-25T17:38:49.540843+00:00",
+    "version_in_image_at_publication": "3.0.13-0ubuntu3.11",
+    "fixed_in_image_version": "20260922.6",
+    "fixed_in_deploy_time": "2026-09-23T17:21:51+00:00",
+    "exposure_days": 28.99,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260728.2->20260922.6 (49.98d)"
+   },
+   {
+    "image": "ubuntu-slim",
+    "usn": "USN-8685-1",
+    "usn_title": "bzip2 vulnerability",
+    "package": "bzip2",
+    "cves": "CVE-2026-42250",
+    "fixed_version": "1.0.8-5.1ubuntu0.1",
+    "usn_published": "2026-08-27T11:18:57.993033+00:00",
+    "version_in_image_at_publication": "1.0.8-5.1build0.1",
+    "fixed_in_image_version": "20260922.6",
+    "fixed_in_deploy_time": "2026-09-23T17:21:51+00:00",
+    "exposure_days": 27.25,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260728.2->20260922.6 (49.98d)"
+   },
+   {
+    "image": "ubuntu22",
+    "usn": "USN-8565-1",
+    "usn_title": "SQLite vulnerabilities",
+    "package": "libsqlite3-dev",
+    "cves": "CVE-2026-50813 CVE-2026-50812",
+    "fixed_version": "3.37.2-2ubuntu0.7",
+    "usn_published": "2026-07-20T13:00:41.641141+00:00",
+    "version_in_image_at_publication": "3.37.2-2ubuntu0.6",
+    "fixed_in_image_version": "20260810.260",
+    "fixed_in_deploy_time": "2026-08-14T14:01:42+00:00",
+    "exposure_days": 25.04,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260720.234->20260810.260 (18.24d)"
+   },
+   {
+    "image": "ubuntu22-arm64",
+    "usn": "USN-8565-1",
+    "usn_title": "SQLite vulnerabilities",
+    "package": "libsqlite3-dev",
+    "cves": "CVE-2026-50813 CVE-2026-50812",
+    "fixed_version": "3.37.2-2ubuntu0.7",
+    "usn_published": "2026-07-20T13:00:41.641141+00:00",
+    "version_in_image_at_publication": "3.37.2-2ubuntu0.6",
+    "fixed_in_image_version": "20260810.93",
+    "fixed_in_deploy_time": "2026-08-14T14:01:38+00:00",
+    "exposure_days": 25.04,
+    "state": "fixed",
+    "sm041_gaps_touched": "20260720.69->20260810.93 (21.04d)"
+   }
+  ]
+ },
+ "usn_kinds_pairs": {
+  "vulnerability": 354,
+  "regression": 28,
+  "other": 8
+ },
+ "unmatched_source_only_binver_differs": [],
+ "FIXLAG_headline_M1_M2": {
+  "clock": "USN publication -> deploy-finish (Readme commit) of the first image version carrying the fix",
+  "pairs": {
+   "n": 354,
+   "median": 9.73,
+   "gt7": 297,
+   "gt10": 155,
+   "gt14": 74,
+   "gt17": 43,
+   "gt28": 6,
+   "max": 49.98
+  },
+  "usns": 113,
+  "pairs_gt14_inside_sm041_gaps_gt14": 45,
+  "pairs_gt17_inside_sm041_gaps_gt14": 36,
+  "pairs_gt17_by_image": {
+   "ubuntu-slim": 11,
+   "ubuntu20": 0,
+   "ubuntu22": 7,
+   "ubuntu22-arm64": 3,
+   "ubuntu24": 15,
+   "ubuntu24-arm64": 3,
+   "ubuntu26": 4,
+   "ubuntu26-arm64": 0
+  },
+  "pairs_gt17_open": 6,
+  "usns_gt17_on_at_least_one_image": 28,
+  "usns_gt17_on_every_image_touched": 6,
+  "usns_gt14_on_every_image_touched": 14,
+  "usns_gt14_on_at_least_one_image": 41,
+  "best_image_per_usn": {
+   "n": 113,
+   "median": 8.89,
+   "gt7": 91,
+   "gt10": 40,
+   "gt14": 14,
+   "gt17": 6,
+   "gt28": 0,
+   "max": 25.04
+  },
+  "best_image_per_release_usn": {
+   "n": 206,
+   "median": 8.94,
+   "gt7": 169,
+   "gt10": 76,
+   "gt14": 27,
+   "gt17": 16,
+   "gt28": 0,
+   "max": 25.04
+  },
+  "gt14_pairs_by_image": {
+   "ubuntu-slim": 11,
+   "ubuntu20": 0,
+   "ubuntu22": 12,
+   "ubuntu22-arm64": 4,
+   "ubuntu24": 26,
+   "ubuntu24-arm64": 9,
+   "ubuntu26": 10,
+   "ubuntu26-arm64": 2
+  },
+  "by_image_table": {
+   "ubuntu20": {
+    "pairs": 2,
+    "median": 5.39,
+    "gt14": 0,
+    "gt14_inside_sm041_gaps_gt14": 0,
+    "gt28": 0,
+    "open_at_2026_12_23": 0
+   },
+   "ubuntu22": {
+    "pairs": 69,
+    "median": 9.75,
+    "gt14": 12,
+    "gt14_inside_sm041_gaps_gt14": 8,
+    "gt28": 0,
+    "open_at_2026_12_23": 0
+   },
+   "ubuntu22-arm64": {
+    "pairs": 25,
+    "median": 9.6,
+    "gt14": 4,
+    "gt14_inside_sm041_gaps_gt14": 4,
+    "gt28": 0,
+    "open_at_2026_12_23": 0
+   },
+   "ubuntu24": {
+    "pairs": 104,
+    "median": 10.45,
+    "gt14": 26,
+    "gt14_inside_sm041_gaps_gt14": 17,
+    "gt28": 0,
+    "open_at_2026_12_23": 16
+   },
+   "ubuntu24-arm64": {
+    "pairs": 57,
+    "median": 9.68,
+    "gt14": 9,
+    "gt14_inside_sm041_gaps_gt14": 5,
+    "gt28": 0,
+    "open_at_2026_12_23": 6
+   },
+   "ubuntu-slim": {
+    "pairs": 39,
+    "median": 8.9,
+    "gt14": 11,
+    "gt14_inside_sm041_gaps_gt14": 11,
+    "gt28": 6,
+    "open_at_2026_12_23": 6
+   },
+   "ubuntu26": {
+    "pairs": 29,
+    "median": 9.86,
+    "gt14": 10,
+    "gt14_inside_sm041_gaps_gt14": 0,
+    "gt28": 0,
+    "open_at_2026_12_23": 5
+   },
+   "ubuntu26-arm64": {
+    "pairs": 29,
+    "median": 8.4,
+    "gt14": 2,
+    "gt14_inside_sm041_gaps_gt14": 0,
+    "gt28": 0,
+    "open_at_2026_12_23": 5
+   }
+  },
+  "gt14_pairs_by_state": {
+   "fixed": 65,
+   "open": 9,
+   "ga_ended_unfixed": 0
+  },
+  "gt14_pairs_by_year": {
+   "2025": 3,
+   "2026": 71
+  },
+  "gt14_usns": [
+   "USN-7786-1",
+   "USN-7836-1",
+   "USN-7992-1",
+   "USN-8005-1",
+   "USN-8084-1",
+   "USN-8090-1",
+   "USN-8092-1",
+   "USN-8202-1",
+   "USN-8222-1",
+   "USN-8387-1",
+   "USN-8565-1",
+   "USN-8572-1",
+   "USN-8611-1",
+   "USN-8625-1",
+   "USN-8626-1",
+   "USN-8648-1",
+   "USN-8651-1",
+   "USN-8670-1",
+   "USN-8678-1",
+   "USN-8685-1",
+   "USN-8696-1",
+   "USN-8697-1",
+   "USN-8720-1",
+   "USN-8721-1",
+   "USN-8737-2",
+   "USN-8847-1",
+   "USN-8861-1",
+   "USN-8927-1",
+   "USN-8928-1",
+   "USN-8929-1",
+   "USN-8932-1",
+   "USN-9210-1",
+   "USN-9222-1",
+   "USN-9259-1",
+   "USN-9259-2",
+   "USN-9289-1",
+   "USN-9292-1",
+   "USN-9466-1",
+   "USN-9584-1",
+   "USN-9728-1",
+   "USN-9730-1"
+  ],
+  "longest_outside_slim": [
+   "ubuntu22 USN-8202-1 jq vulnerabilities 2026-04-23 -> 2026-05-18 25.04",
+   "ubuntu22 USN-8565-1 SQLite vulnerabilities 2026-07-20 -> 2026-08-14 25.04",
+   "ubuntu22-arm64 USN-8565-1 SQLite vulnerabilities 2026-07-20 -> 2026-08-14 25.04",
+   "ubuntu24 USN-8202-1 jq vulnerabilities 2026-04-23 -> 2026-05-18 25.04",
+   "ubuntu24 USN-8565-1 SQLite vulnerabilities 2026-07-20 -> 2026-08-14 25.04",
+   "ubuntu24-arm64 USN-8565-1 SQLite vulnerabilities 2026-07-20 -> 2026-08-14 25.04"
+  ],
+  "longest_five": [
+   "ubuntu-slim USN-8625-1 OpenSSL vulnerability libssl-dev 2026-07-30 -> 2026-09-23 49.98",
+   "ubuntu-slim USN-8626-1 systemd vulnerabilities systemd-coredump 2026-08-10 -> 2026-09-23 44.15",
+   "ubuntu-slim USN-8648-1 Bind vulnerabilities dnsutils 2026-08-19 -> 2026-09-23 35.23",
+   "ubuntu-slim USN-8651-1 curl vulnerability curl 2026-08-19 -> 2026-09-23 35.03",
+   "ubuntu-slim USN-8670-1 curl vulnerability curl 2026-08-24 -> 2026-09-23 30.04"
+  ]
+ },
+ "FLOOR_github_favourable": {
+  "choices": [
+   "vulnerability USNs only",
+   "reverted rollouts count as deployed",
+   "clock stops at rollout start (GitHub release published)",
+   "images past GA end stop at GA end",
+   "threshold >14 d = GitHub's 'Monday -> Friday next week' (#15589) plus 3-day rollout (README)"
+  ],
+  "pairs": {
+   "n": 354,
+   "median": 6.45,
+   "gt7": 141,
+   "gt10": 78,
+   "gt14": 45,
+   "gt17": 28,
+   "gt28": 5,
+   "max": 48.81
+  },
+  "pairs_gt14_inside_sm041_gaps_gt14": 38,
+  "pairs_gt17_inside_sm041_gaps_gt14": 28,
+  "pairs_without_ubuntu_slim": {
+   "n": 315,
+   "median": 6.33,
+   "gt7": 122,
+   "gt10": 66,
+   "gt14": 34,
+   "gt17": 17,
+   "gt28": 0,
+   "max": 22.32
+  },
+  "best_image_per_release_usn": {
+   "n": 206,
+   "median": 6.1,
+   "gt7": 69,
+   "gt10": 30,
+   "gt14": 15,
+   "gt17": 7,
+   "gt28": 0,
+   "max": 21.89
+  },
+  "best_image_per_usn": {
+   "n": 113,
+   "median": 6.1,
+   "gt7": 37,
+   "gt10": 15,
+   "gt14": 8,
+   "gt17": 3,
+   "gt28": 0,
+   "max": 21.88
+  },
+  "fixing_versions_without_release_used_readme_time": [
+   "ubuntu22 20260209.31",
+   "ubuntu24 20251014.76",
+   "ubuntu24 20260209.23"
+  ]
+ },
+ "HIGH_CRITICAL_subset": {
+  "note": "Ubuntu priority lists per source package, newest 100 per list; apt and tar matched by substring: near-complete, not exhaustive",
+  "usns": 12,
+  "pairs": 36,
+  "headline": {
+   "n": 36,
+   "median": 9.81,
+   "gt7": 36,
+   "gt10": 14,
+   "gt14": 6,
+   "gt17": 0,
+   "gt28": 0,
+   "max": 16.63
+  },
+  "floor": {
+   "n": 36,
+   "median": 6.74,
+   "gt7": 10,
+   "gt10": 6,
+   "gt14": 3,
+   "gt17": 0,
+   "gt28": 0,
+   "max": 15.91
+  },
+  "floor_usns_gt14_on_every_image": 1,
+  "floor_pairs_gt14": [
+   "ubuntu24 USN-7992-1 telnet 15.91 fixed",
+   "ubuntu24 USN-9728-1 dbus 14.25 open",
+   "ubuntu24 USN-9730-1 locales 14.26 open"
+  ]
+ },
+ "STATUS_2026_12_26": {
+  "as_of": "2026-12-26T17:40:00+00:00",
+  "images": {
+   "ubuntu24": {
+    "last_deploy": "2026-12-04T12:17:15+00:00",
+    "last_version": "20261129.29",
+    "unshipped": [
+     {
+      "usn": "USN-9222-1",
+      "published": "2026-11-30T16:12:56.288608+00:00",
+      "packages": [
+       "rsync"
+      ],
+      "days_without_fix_at_asof": 26.06,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9289-1",
+      "published": "2026-12-01T00:38:57.821398+00:00",
+      "packages": [
+       "zip"
+      ],
+      "days_without_fix_at_asof": 25.71,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9210-1",
+      "published": "2026-12-01T03:27:57.464215+00:00",
+      "packages": [
+       "libicu-dev"
+      ],
+      "days_without_fix_at_asof": 25.59,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9292-1",
+      "published": "2026-12-01T06:22:02.119273+00:00",
+      "packages": [
+       "jq"
+      ],
+      "days_without_fix_at_asof": 25.47,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9259-2",
+      "published": "2026-12-02T21:16:43.024809+00:00",
+      "packages": [
+       "libsqlite3-dev",
+       "sqlite3"
+      ],
+      "days_without_fix_at_asof": 23.85,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9466-1",
+      "published": "2026-12-03T00:59:31.998925+00:00",
+      "packages": [
+       "libssl-dev"
+      ],
+      "days_without_fix_at_asof": 23.69,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9584-1",
+      "published": "2026-12-07T19:47:56.251162+00:00",
+      "packages": [
+       "libicu-dev"
+      ],
+      "days_without_fix_at_asof": 18.91,
+      "published_after_last_deploy": true
+     },
+     {
+      "usn": "USN-9730-1",
+      "published": "2026-12-08T17:51:23.880356+00:00",
+      "packages": [
+       "locales"
+      ],
+      "days_without_fix_at_asof": 17.99,
+      "published_after_last_deploy": true
+     },
+     {
+      "usn": "USN-9728-1",
+      "published": "2026-12-08T18:03:40.630725+00:00",
+      "packages": [
+       "dbus"
+      ],
+      "days_without_fix_at_asof": 17.98,
+      "published_after_last_deploy": true
+     },
+     {
+      "usn": "USN-9755-1",
+      "published": "2026-12-09T22:15:28.745150+00:00",
+      "packages": [
+       "tar"
+      ],
+      "days_without_fix_at_asof": 16.81,
+      "published_after_last_deploy": true
+     },
+     {
+      "usn": "USN-9794-1",
+      "published": "2026-12-14T14:23:42.636926+00:00",
+      "packages": [
+       "binutils"
+      ],
+      "days_without_fix_at_asof": 12.14,
+      "published_after_last_deploy": true
+     },
+     {
+      "usn": "USN-9804-1",
+      "published": "2026-12-15T00:38:03.588290+00:00",
+      "packages": [
+       "sudo"
+      ],
+      "days_without_fix_at_asof": 11.71,
+      "published_after_last_deploy": true
+     },
+     {
+      "usn": "USN-9811-1",
+      "published": "2026-12-16T00:24:40.323278+00:00",
+      "packages": [
+       "wget"
+      ],
+      "days_without_fix_at_asof": 10.72,
+      "published_after_last_deploy": true
+     },
+     {
+      "usn": "USN-9815-1",
+      "published": "2026-12-16T08:42:05.993394+00:00",
+      "packages": [
+       "dpkg",
+       "dpkg-dev"
+      ],
+      "days_without_fix_at_asof": 10.37,
+      "published_after_last_deploy": true
+     },
+     {
+      "usn": "USN-9886-1",
+      "published": "2026-12-18T02:25:54.145337+00:00",
+      "packages": [
+       "curl"
+      ],
+      "days_without_fix_at_asof": 8.63,
+      "published_after_last_deploy": true
+     },
+     {
+      "usn": "USN-9782-2",
+      "published": "2026-12-21T14:53:19.744804+00:00",
+      "packages": [
+       "jq"
+      ],
+      "days_without_fix_at_asof": 5.12,
+      "published_after_last_deploy": true
+     },
+     {
+      "usn": "USN-9923-1",
+      "published": "2026-12-23T21:12:00.246494+00:00",
+      "packages": [
+       "locales"
+      ],
+      "days_without_fix_at_asof": 2.85,
+      "published_after_last_deploy": true
+     }
+    ]
+   },
+   "ubuntu24-arm64": {
+    "last_deploy": "2026-12-18T11:32:03+00:00",
+    "last_version": "20261213.212",
+    "unshipped": [
+     {
+      "usn": "USN-9794-1",
+      "published": "2026-12-14T14:23:42.636926+00:00",
+      "packages": [
+       "binutils"
+      ],
+      "days_without_fix_at_asof": 12.14,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9804-1",
+      "published": "2026-12-15T00:38:03.588290+00:00",
+      "packages": [
+       "sudo"
+      ],
+      "days_without_fix_at_asof": 11.71,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9811-1",
+      "published": "2026-12-16T00:24:40.323278+00:00",
+      "packages": [
+       "wget"
+      ],
+      "days_without_fix_at_asof": 10.72,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9815-1",
+      "published": "2026-12-16T08:42:05.993394+00:00",
+      "packages": [
+       "dpkg",
+       "dpkg-dev"
+      ],
+      "days_without_fix_at_asof": 10.37,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9886-1",
+      "published": "2026-12-18T02:25:54.145337+00:00",
+      "packages": [
+       "curl"
+      ],
+      "days_without_fix_at_asof": 8.63,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9782-2",
+      "published": "2026-12-21T14:53:19.744804+00:00",
+      "packages": [
+       "jq"
+      ],
+      "days_without_fix_at_asof": 5.12,
+      "published_after_last_deploy": true
+     },
+     {
+      "usn": "USN-9923-1",
+      "published": "2026-12-23T21:12:00.246494+00:00",
+      "packages": [
+       "locales"
+      ],
+      "days_without_fix_at_asof": 2.85,
+      "published_after_last_deploy": true
+     }
+    ]
+   },
+   "ubuntu-slim": {
+    "last_deploy": "2026-12-17T15:23:21+00:00",
+    "last_version": "20261213.83",
+    "unshipped": [
+     {
+      "usn": "USN-9794-1",
+      "published": "2026-12-14T14:23:42.636926+00:00",
+      "packages": [
+       "binutils"
+      ],
+      "days_without_fix_at_asof": 12.14,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9804-1",
+      "published": "2026-12-15T00:38:03.588290+00:00",
+      "packages": [
+       "sudo"
+      ],
+      "days_without_fix_at_asof": 11.71,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9811-1",
+      "published": "2026-12-16T00:24:40.323278+00:00",
+      "packages": [
+       "wget"
+      ],
+      "days_without_fix_at_asof": 10.72,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9815-1",
+      "published": "2026-12-16T08:42:05.993394+00:00",
+      "packages": [
+       "dpkg",
+       "dpkg-dev"
+      ],
+      "days_without_fix_at_asof": 10.37,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9886-1",
+      "published": "2026-12-18T02:25:54.145337+00:00",
+      "packages": [
+       "curl"
+      ],
+      "days_without_fix_at_asof": 8.63,
+      "published_after_last_deploy": true
+     },
+     {
+      "usn": "USN-9782-2",
+      "published": "2026-12-21T14:53:19.744804+00:00",
+      "packages": [
+       "jq"
+      ],
+      "days_without_fix_at_asof": 5.12,
+      "published_after_last_deploy": true
+     },
+     {
+      "usn": "USN-9923-1",
+      "published": "2026-12-23T21:12:00.246494+00:00",
+      "packages": [
+       "locales"
+      ],
+      "days_without_fix_at_asof": 2.85,
+      "published_after_last_deploy": true
+     }
+    ]
+   },
+   "ubuntu26": {
+    "last_deploy": "2026-12-18T11:32:51+00:00",
+    "last_version": "20261214.36",
+    "unshipped": [
+     {
+      "usn": "USN-9794-1",
+      "published": "2026-12-14T14:23:42.636926+00:00",
+      "packages": [
+       "binutils"
+      ],
+      "days_without_fix_at_asof": 12.14,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9804-1",
+      "published": "2026-12-15T00:38:03.588290+00:00",
+      "packages": [
+       "sudo"
+      ],
+      "days_without_fix_at_asof": 11.71,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9811-1",
+      "published": "2026-12-16T00:24:40.323278+00:00",
+      "packages": [
+       "wget"
+      ],
+      "days_without_fix_at_asof": 10.72,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9815-1",
+      "published": "2026-12-16T08:42:05.993394+00:00",
+      "packages": [
+       "dpkg",
+       "dpkg-dev"
+      ],
+      "days_without_fix_at_asof": 10.37,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9886-1",
+      "published": "2026-12-18T02:25:54.145337+00:00",
+      "packages": [
+       "curl"
+      ],
+      "days_without_fix_at_asof": 8.63,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9923-1",
+      "published": "2026-12-23T21:12:00.246494+00:00",
+      "packages": [
+       "locales"
+      ],
+      "days_without_fix_at_asof": 2.85,
+      "published_after_last_deploy": true
+     }
+    ]
+   },
+   "ubuntu26-arm64": {
+    "last_deploy": "2026-12-18T11:32:21+00:00",
+    "last_version": "20261213.214",
+    "unshipped": [
+     {
+      "usn": "USN-9794-1",
+      "published": "2026-12-14T14:23:42.636926+00:00",
+      "packages": [
+       "binutils"
+      ],
+      "days_without_fix_at_asof": 12.14,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9804-1",
+      "published": "2026-12-15T00:38:03.588290+00:00",
+      "packages": [
+       "sudo"
+      ],
+      "days_without_fix_at_asof": 11.71,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9811-1",
+      "published": "2026-12-16T00:24:40.323278+00:00",
+      "packages": [
+       "wget"
+      ],
+      "days_without_fix_at_asof": 10.72,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9815-1",
+      "published": "2026-12-16T08:42:05.993394+00:00",
+      "packages": [
+       "dpkg",
+       "dpkg-dev"
+      ],
+      "days_without_fix_at_asof": 10.37,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9886-1",
+      "published": "2026-12-18T02:25:54.145337+00:00",
+      "packages": [
+       "curl"
+      ],
+      "days_without_fix_at_asof": 8.63,
+      "published_after_last_deploy": false
+     },
+     {
+      "usn": "USN-9923-1",
+      "published": "2026-12-23T21:12:00.246494+00:00",
+      "packages": [
+       "locales"
+      ],
+      "days_without_fix_at_asof": 2.85,
+      "published_after_last_deploy": true
+     }
+    ]
+   }
+  },
+  "usns": {
+   "USN-9222-1": {
+    "title": "rsync vulnerabilities",
+    "published": "2026-11-30T16:12:56.288608+00:00",
+    "cves": 34,
+    "cves_retrieved": 34,
+    "per_cve": {
+     "CVE-2026-119741": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-70463": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 8.1,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53788": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 6.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-70454": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 8.0,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53784": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.1,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-70452": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.4,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53802": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.1,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53800": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 4.7,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53791": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 9.1,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53789": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 6.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53794": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.3,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53799": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 6.3,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-70462": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 6.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53798": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.3,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-70461": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 8.2,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-70458": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 8.2,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-70464": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53790": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 8.1,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53801": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.9,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53797": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 4.7,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53795": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 8.1,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53786": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 6.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53783": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 8.1,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53785": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.1,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-70456": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 8.2,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53792": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 6.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-70460": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 8.1,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53803": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.8,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-70455": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-70459": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.3,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-70453": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-70457": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 6.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53796": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 6.3,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-53793": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.4,
+      "applies_noble": true,
+      "applies_resolute": null
+     }
+    },
+    "images": [
+     "ubuntu24"
+    ],
+    "noble": {
+     "cves_applying": 34,
+     "max_priority": "medium",
+     "max_cvss3": 9.1
+    },
+    "resolute": null
+   },
+   "USN-9289-1": {
+    "title": "zip vulnerability",
+    "published": "2026-12-01T00:38:57.821398+00:00",
+    "cves": 1,
+    "cves_retrieved": 1,
+    "per_cve": {
+     "CVE-2026-130335": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 2.9,
+      "applies_noble": true,
+      "applies_resolute": null
+     }
+    },
+    "images": [
+     "ubuntu24"
+    ],
+    "noble": {
+     "cves_applying": 1,
+     "max_priority": "medium",
+     "max_cvss3": 2.9
+    },
+    "resolute": null
+   },
+   "USN-9210-1": {
+    "title": "ICU vulnerability",
+    "published": "2026-12-01T03:27:57.464215+00:00",
+    "cves": 1,
+    "cves_retrieved": 1,
+    "per_cve": {
+     "CVE-2025-5222": {
+      "retrieved": true,
+      "priority": "low",
+      "cvss3": 7.0,
+      "applies_noble": true,
+      "applies_resolute": null
+     }
+    },
+    "images": [
+     "ubuntu24"
+    ],
+    "noble": {
+     "cves_applying": 1,
+     "max_priority": "low",
+     "max_cvss3": 7.0
+    },
+    "resolute": null
+   },
+   "USN-9292-1": {
+    "title": "jq vulnerabilities",
+    "published": "2026-12-01T06:22:02.119273+00:00",
+    "cves": 6,
+    "cves_retrieved": 5,
+    "per_cve": {
+     "CVE-2026-44777": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-43895": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 4.4,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-41256": {
+      "retrieved": false
+     },
+     "CVE-2026-49839": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.1,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-41257": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-43896": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 6.2,
+      "applies_noble": true,
+      "applies_resolute": null
+     }
+    },
+    "images": [
+     "ubuntu24"
+    ],
+    "noble": {
+     "cves_applying": 5,
+     "max_priority": "medium",
+     "max_cvss3": 7.1
+    },
+    "resolute": null
+   },
+   "USN-9259-2": {
+    "title": "SQLite vulnerabilities",
+    "published": "2026-12-02T21:16:43.024809+00:00",
+    "cves": 10,
+    "cves_retrieved": 10,
+    "per_cve": {
+     "CVE-2026-119373": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.8,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-119375": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-119378": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-119376": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-119591": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-119374": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.8,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-119371": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-119372": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-119379": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.8,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-119377": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 2.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     }
+    },
+    "images": [
+     "ubuntu24"
+    ],
+    "noble": {
+     "cves_applying": 10,
+     "max_priority": "medium",
+     "max_cvss3": 7.8
+    },
+    "resolute": null
+   },
+   "USN-9466-1": {
+    "title": "OpenSSL vulnerabilities",
+    "published": "2026-12-03T00:59:31.998925+00:00",
+    "cves": 9,
+    "cves_retrieved": 9,
+    "per_cve": {
+     "CVE-2026-121482": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-107494": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-107493": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.7,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-107496": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-84786": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-124709": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-88823": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-95691": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 8.1,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-95692": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     }
+    },
+    "images": [
+     "ubuntu24"
+    ],
+    "noble": {
+     "cves_applying": 9,
+     "max_priority": "medium",
+     "max_cvss3": 8.1
+    },
+    "resolute": null
+   },
+   "USN-9584-1": {
+    "title": "ICU vulnerability",
+    "published": "2026-12-07T19:47:56.251162+00:00",
+    "cves": 1,
+    "cves_retrieved": 1,
+    "per_cve": {
+     "CVE-2025-5222": {
+      "retrieved": true,
+      "priority": "low",
+      "cvss3": 7.0,
+      "applies_noble": true,
+      "applies_resolute": null
+     }
+    },
+    "images": [
+     "ubuntu24"
+    ],
+    "noble": {
+     "cves_applying": 1,
+     "max_priority": "low",
+     "max_cvss3": 7.0
+    },
+    "resolute": null
+   },
+   "USN-9730-1": {
+    "title": "GNU C Library vulnerabilities",
+    "published": "2026-12-08T17:51:23.880356+00:00",
+    "cves": 6,
+    "cves_retrieved": 6,
+    "per_cve": {
+     "CVE-2026-136270": {
+      "retrieved": true,
+      "priority": "high",
+      "cvss3": 7.8,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-124024": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.9,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-115819": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 4.8,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-121758": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.9,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-126765": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 3.7,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-100290": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 3.7,
+      "applies_noble": true,
+      "applies_resolute": null
+     }
+    },
+    "images": [
+     "ubuntu24"
+    ],
+    "noble": {
+     "cves_applying": 6,
+     "max_priority": "high",
+     "max_cvss3": 7.8
+    },
+    "resolute": null
+   },
+   "USN-9728-1": {
+    "title": "D-Bus vulnerabilities",
+    "published": "2026-12-08T18:03:40.630725+00:00",
+    "cves": 5,
+    "cves_retrieved": 5,
+    "per_cve": {
+     "CVE-2026-143952": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-143951": {
+      "retrieved": true,
+      "priority": "high",
+      "cvss3": 8.8,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-120749": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 6.2,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-128987": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 6.2,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-128886": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 6.2,
+      "applies_noble": true,
+      "applies_resolute": null
+     }
+    },
+    "images": [
+     "ubuntu24"
+    ],
+    "noble": {
+     "cves_applying": 5,
+     "max_priority": "high",
+     "max_cvss3": 8.8
+    },
+    "resolute": null
+   },
+   "USN-9755-1": {
+    "title": "tar vulnerabilities",
+    "published": "2026-12-09T22:15:28.745150+00:00",
+    "cves": 2,
+    "cves_retrieved": 2,
+    "per_cve": {
+     "CVE-2026-18477": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 4.4,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-18508": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 4.4,
+      "applies_noble": true,
+      "applies_resolute": null
+     }
+    },
+    "images": [
+     "ubuntu24"
+    ],
+    "noble": {
+     "cves_applying": 2,
+     "max_priority": "medium",
+     "max_cvss3": 4.4
+    },
+    "resolute": null
+   },
+   "USN-9794-1": {
+    "title": "GNU binutils vulnerability",
+    "published": "2026-12-14T14:23:42.636926+00:00",
+    "cves": 1,
+    "cves_retrieved": 1,
+    "per_cve": {
+     "CVE-2026-140038": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.1,
+      "applies_noble": true,
+      "applies_resolute": true
+     }
+    },
+    "images": [
+     "ubuntu24",
+     "ubuntu24-arm64",
+     "ubuntu-slim",
+     "ubuntu26",
+     "ubuntu26-arm64"
+    ],
+    "noble": {
+     "cves_applying": 1,
+     "max_priority": "medium",
+     "max_cvss3": 5.1
+    },
+    "resolute": {
+     "cves_applying": 1,
+     "max_priority": "medium",
+     "max_cvss3": 5.1
+    }
+   },
+   "USN-9804-1": {
+    "title": "Sudo vulnerabilities",
+    "published": "2026-12-15T00:38:03.588290+00:00",
+    "cves": 3,
+    "cves_retrieved": 3,
+    "per_cve": {
+     "CVE-2015-8239": {
+      "retrieved": true,
+      "priority": "low",
+      "cvss3": 7.0,
+      "applies_noble": false,
+      "applies_resolute": false
+     },
+     "CVE-2026-150135": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": true,
+      "applies_resolute": true
+     },
+     "CVE-2026-149763": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": true,
+      "applies_resolute": true
+     }
+    },
+    "images": [
+     "ubuntu24",
+     "ubuntu24-arm64",
+     "ubuntu-slim",
+     "ubuntu26",
+     "ubuntu26-arm64"
+    ],
+    "noble": {
+     "cves_applying": 2,
+     "max_priority": "medium",
+     "max_cvss3": 7.5
+    },
+    "resolute": {
+     "cves_applying": 2,
+     "max_priority": "medium",
+     "max_cvss3": 7.5
+    }
+   },
+   "USN-9811-1": {
+    "title": "Wget vulnerabilities",
+    "published": "2026-12-16T00:24:40.323278+00:00",
+    "cves": 3,
+    "cves_retrieved": 3,
+    "per_cve": {
+     "CVE-2024-10524": {
+      "retrieved": true,
+      "priority": "low",
+      "cvss3": 6.5,
+      "applies_noble": true,
+      "applies_resolute": false
+     },
+     "CVE-2021-31879": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 6.1,
+      "applies_noble": true,
+      "applies_resolute": true
+     },
+     "CVE-2026-16599": {
+      "retrieved": true,
+      "priority": "low",
+      "cvss3": null,
+      "applies_noble": true,
+      "applies_resolute": true
+     }
+    },
+    "images": [
+     "ubuntu24",
+     "ubuntu24-arm64",
+     "ubuntu-slim",
+     "ubuntu26",
+     "ubuntu26-arm64"
+    ],
+    "noble": {
+     "cves_applying": 3,
+     "max_priority": "medium",
+     "max_cvss3": 6.5
+    },
+    "resolute": {
+     "cves_applying": 2,
+     "max_priority": "medium",
+     "max_cvss3": 6.1
+    }
+   },
+   "USN-9815-1": {
+    "title": "dpkg vulnerability",
+    "published": "2026-12-16T08:42:05.993394+00:00",
+    "cves": 1,
+    "cves_retrieved": 1,
+    "per_cve": {
+     "CVE-2026-91094": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.5,
+      "applies_noble": true,
+      "applies_resolute": true
+     }
+    },
+    "images": [
+     "ubuntu24",
+     "ubuntu24-arm64",
+     "ubuntu-slim",
+     "ubuntu26",
+     "ubuntu26-arm64"
+    ],
+    "noble": {
+     "cves_applying": 1,
+     "max_priority": "medium",
+     "max_cvss3": 5.5
+    },
+    "resolute": {
+     "cves_applying": 1,
+     "max_priority": "medium",
+     "max_cvss3": 5.5
+    }
+   },
+   "USN-9886-1": {
+    "title": "curl vulnerabilities",
+    "published": "2026-12-18T02:25:54.145337+00:00",
+    "cves": 12,
+    "cves_retrieved": 12,
+    "per_cve": {
+     "CVE-2026-111482": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.3,
+      "applies_noble": false,
+      "applies_resolute": true
+     },
+     "CVE-2026-124334": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": false,
+      "applies_resolute": true
+     },
+     "CVE-2026-8926": {
+      "retrieved": true,
+      "priority": "low",
+      "cvss3": 9.1,
+      "applies_noble": true,
+      "applies_resolute": false
+     },
+     "CVE-2026-111878": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": false,
+      "applies_resolute": true
+     },
+     "CVE-2026-124333": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": null,
+      "applies_noble": false,
+      "applies_resolute": true
+     },
+     "CVE-2026-111950": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": false,
+      "applies_resolute": true
+     },
+     "CVE-2026-125700": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": true,
+      "applies_resolute": true
+     },
+     "CVE-2026-111951": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": true,
+      "applies_resolute": true
+     },
+     "CVE-2026-111481": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.3,
+      "applies_noble": false,
+      "applies_resolute": true
+     },
+     "CVE-2026-111954": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": false,
+      "applies_resolute": true
+     },
+     "CVE-2026-111480": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.3,
+      "applies_noble": false,
+      "applies_resolute": true
+     },
+     "CVE-2026-111952": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.5,
+      "applies_noble": false,
+      "applies_resolute": true
+     }
+    },
+    "images": [
+     "ubuntu24",
+     "ubuntu24-arm64",
+     "ubuntu-slim",
+     "ubuntu26",
+     "ubuntu26-arm64"
+    ],
+    "noble": {
+     "cves_applying": 3,
+     "max_priority": "medium",
+     "max_cvss3": 9.1
+    },
+    "resolute": {
+     "cves_applying": 11,
+     "max_priority": "medium",
+     "max_cvss3": 7.5
+    }
+   },
+   "USN-9782-2": {
+    "title": "jq vulnerabilities",
+    "published": "2026-12-21T14:53:19.744804+00:00",
+    "cves": 5,
+    "cves_retrieved": 5,
+    "per_cve": {
+     "CVE-2025-9403": {
+      "retrieved": true,
+      "priority": "negligible",
+      "cvss3": 3.3,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-43894": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 6.2,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-40612": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-54679": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     },
+     "CVE-2026-47770": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 5.5,
+      "applies_noble": true,
+      "applies_resolute": null
+     }
+    },
+    "images": [
+     "ubuntu24",
+     "ubuntu24-arm64",
+     "ubuntu-slim"
+    ],
+    "noble": {
+     "cves_applying": 5,
+     "max_priority": "medium",
+     "max_cvss3": 6.2
+    },
+    "resolute": null
+   },
+   "USN-9923-1": {
+    "title": "GNU C Library vulnerabilities",
+    "published": "2026-12-23T21:12:00.246494+00:00",
+    "cves": 3,
+    "cves_retrieved": 3,
+    "per_cve": {
+     "CVE-2026-148716": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 3.1,
+      "applies_noble": true,
+      "applies_resolute": true
+     },
+     "CVE-2026-146838": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.4,
+      "applies_noble": true,
+      "applies_resolute": true
+     },
+     "CVE-2026-146837": {
+      "retrieved": true,
+      "priority": "medium",
+      "cvss3": 7.0,
+      "applies_noble": true,
+      "applies_resolute": true
+     }
+    },
+    "images": [
+     "ubuntu24",
+     "ubuntu24-arm64",
+     "ubuntu-slim",
+     "ubuntu26",
+     "ubuntu26-arm64"
+    ],
+    "noble": {
+     "cves_applying": 3,
+     "max_priority": "medium",
+     "max_cvss3": 7.4
+    },
+    "resolute": {
+     "cves_applying": 3,
+     "max_priority": "medium",
+     "max_cvss3": 7.4
+    }
+   }
+  },
+  "unshipped_in_all_open_images": [
+   "USN-9794-1",
+   "USN-9804-1",
+   "USN-9811-1",
+   "USN-9815-1",
+   "USN-9886-1",
+   "USN-9923-1"
+  ],
+  "unshipped_in_all_noble_images": [
+   "USN-9782-2",
+   "USN-9794-1",
+   "USN-9804-1",
+   "USN-9811-1",
+   "USN-9815-1",
+   "USN-9886-1",
+   "USN-9923-1"
+  ],
+  "ubuntu24_only": [
+   "USN-9210-1",
+   "USN-9222-1",
+   "USN-9259-2",
+   "USN-9289-1",
+   "USN-9292-1",
+   "USN-9466-1",
+   "USN-9584-1",
+   "USN-9728-1",
+   "USN-9730-1",
+   "USN-9755-1"
+  ],
+  "ubuntu_high_or_critical_unshipped": [
+   "USN-9728-1 on ubuntu24",
+   "USN-9730-1 on ubuntu24"
+  ],
+  "ubuntu24_lead_case": {
+   "USN-9730-1": {
+    "published": "2026-12-08T17:51:23.880356+00:00",
+    "ubuntu24_days_without_fix_at_asof": 17.99,
+    "ubuntu24_days_if_rollout_starts_2027_01_04T00Z": 26.26,
+    "other_images_fix_deployed": {
+     "ubuntu-slim": "2026-12-17T15:23:21+00:00",
+     "ubuntu24-arm64": "2026-12-18T11:32:03+00:00",
+     "ubuntu26": "2026-12-18T11:32:51+00:00",
+     "ubuntu26-arm64": "2026-12-18T11:32:21+00:00"
+    },
+    "other_images_days": {
+     "ubuntu-slim": 8.9,
+     "ubuntu24-arm64": 9.74,
+     "ubuntu26": 9.74,
+     "ubuntu26-arm64": 9.74
+    }
+   },
+   "USN-9728-1": {
+    "published": "2026-12-08T18:03:40.630725+00:00",
+    "ubuntu24_days_without_fix_at_asof": 17.98,
+    "ubuntu24_days_if_rollout_starts_2027_01_04T00Z": 26.25,
+    "other_images_fix_deployed": {
+     "ubuntu-slim": "2026-12-17T15:23:21+00:00",
+     "ubuntu24-arm64": "2026-12-18T11:32:03+00:00",
+     "ubuntu26": "2026-12-18T11:32:51+00:00",
+     "ubuntu26-arm64": "2026-12-18T11:32:21+00:00"
+    },
+    "other_images_days": {
+     "ubuntu-slim": 8.89,
+     "ubuntu24-arm64": 9.73,
+     "ubuntu26": 9.73,
+     "ubuntu26-arm64": 9.73
+    }
+   }
+  }
+ },
+ "FREEZE_HISTORY_M5": {
+  "June 2026 (#14104)": "12 Jun deploys were built 20260607. systemd USN-8402-1 (8 Jun), rsync regression USN-8349-2 (8 Jun) and OpenSSL USN-8414-1 (9 Jun) were published after that build was cut, so no build in that deploy could carry them. XZ USN-8362-1 (2 Jun) was carried. inetutils/telnet USN-8387-1 (4 Jun, ubuntu24 and ubuntu24-arm64) is the only notice published before the build and not carried; it shipped 19 Jun, 14.6 d.",
+  "Christmas 2025": "GnuPG USN-7946-1 (8 Jan 2026) was published after build 20260105 was cut. Not a miss.",
+  "Year-end 2024 (#11259)": "No USN for listed packages fell in the gap.",
+  "note": "Neither earlier freeze had a stated CVE exception (#14104 says only 'due to deployment freeze')."
+ },
+ "PAGE_CONSTANTS": {
+  "source_note": "figures on body.html that come from other files, copied here so every page number is in summary.json",
+  "readme_apt_table_size_range": "69-93 packages per image version (README K1; data/apt_tables.json)",
+  "ubuntu_slim_gap": "20260728.2 deployed 4 Aug 2026 -> 20260922.6 deployed 23 Sep 2026, 49.98 d (SM-041 rows.csv; #14633)",
+  "github_definition_ceiling_deploy_finish_clock_days": "about 16: up to ~11 d between deploys (#15589 'Monday ... Friday next week') + median 4.58 d from build to deploy-finish (HEADLINE decomposition); fact-check F3",
+  "unattended_upgrades_source": "images/ubuntu/scripts/build/configure-apt.sh lines 70-71 'apt-get purge unattended-upgrades' at ea8eb228; images/ubuntu-slim/scripts/build/configure-apt.sh has no such step (fact-check F4)",
+  "slim_first_tracked_deploy": "GA from 2026-07-29 (SM-041); first tracked deploy 2026-08-04T17:44Z (20260728.2). No slim clock starts before it: USN-8625-1 (published 2026-07-30) runs from 2026-08-04 (coordinator ruling after fact-check F5)",
+  "ga_ended_unfixed_pairs": "5: ubuntu20 USN-7241-1; ubuntu22 + ubuntu22-arm64 USN-8737-1 and USN-8775-1",
+  "june_2026_inetutils_USN-8387-1": "ubuntu24 + ubuntu24-arm64: first build after notice 20260607 lacked fix; shipped 2026-06-19, 14.6 d (rows.csv)",
+  "recount": {
+   "rows": 415,
+   "rows_gt14": 90,
+   "pairs_after_collapse": 345,
+   "pairs_gt14_after_collapse": 70,
+   "after_all_adjustments": {
+    "pairs": 353,
+    "median": 9.73,
+    "gt7": 296,
+    "gt14": 73,
+    "gt28": 5
+   },
+   "max_pair_difference_days": 0.02,
+   "fixed_at_pub_rows_due_to_escape": 5
+  },
+  "gate_rederived_rows": {
+   "n": 23,
+   "random": 18,
+   "longest": 5,
+   "tolerance_days": 0.01
+  },
+  "reverts_dropped": {
+   "median": 9.73,
+   "gt14": 74,
+   "gt28": 7
+  },
+  "cve_records": {
+   "distinct_needed": 102,
+   "retrieved": 101,
+   "missing": [
+    "CVE-2026-41256 (USN-9292-1, jq)"
+   ]
+  }
+ },
+ "RECONCILE_recount": "see RECONCILE.md; recount reproduces 353 pairs, median 9.73, >7 296, >14 73, >28 5 exactly after five stated adjustments",
+ "finish_generated": "2026-12-26T18:35:31+00:00"
+}

@@ -115,12 +115,14 @@ def extract(zpath, m, work):
     return os.path.join(dest, root)
 
 
-def check_sums(paper_dir):
+def check_sums(paper_dir, a=None):
+    """a: the manifest's archive entry; files under its not_in_archive paths may be absent (said so), never changed."""
+    skip = tuple(os.path.normpath(x) for x in (a or {}).get('not_in_archive', []))
     fn = os.path.join(paper_dir, 'SHA256SUMS')
     if not os.path.exists(fn):
         print('  no SHA256SUMS inside the archive; relying on the archive checksum')
         return
-    bad, n = [], 0
+    bad, n, absent = [], 0, []
     for line in open(fn):
         line = line.rstrip('\n')
         if not line.strip():
@@ -130,12 +132,20 @@ def check_sums(paper_dir):
         n += 1
         p = os.path.join(paper_dir, name)
         if not os.path.exists(p):
-            bad.append(name + ' (missing)')
+            if skip and os.path.normpath(name).startswith(skip):
+                absent.append(name)
+            else:
+                bad.append(name + ' (missing)')
         elif sha256_file(p) != digest:
             bad.append(name + ' (changed)')
     if bad:
         die('%d of %d files fail SHA256SUMS: %s' % (len(bad), n, ', '.join(bad[:10])))
-    print('  SHA256SUMS inside the archive: %d of %d files OK' % (n, n))
+    if absent:
+        print('  SHA256SUMS inside the archive: %d of %d files OK; %d listed files were left out of the archive on purpose' % (n - len(absent), n, len(absent)))
+        if a.get('not_in_archive_note'):
+            print('    ' + a['not_in_archive_note'])
+    else:
+        print('  SHA256SUMS inside the archive: %d of %d files OK' % (n, n))
 
 
 def compare_code(m, paper_dir, paper):
@@ -166,10 +176,13 @@ def needs(m, mode):
     if missing:
         die('%s needs these programs on PATH: %s' % (m['paper'], ', '.join(missing)))
     for mod in m.get('requires', {}).get('python_packages', []):
+        pip = mod
+        if isinstance(mod, dict):
+            mod, pip = mod['module'], mod.get('pip', mod['module'])
         try:
             __import__(mod)
         except ImportError:
-            die('%s needs the Python package %r: pip install %s' % (m['paper'], mod, mod))
+            die('%s needs the Python package %r: pip install %s, then run rerun.py with that Python' % (m['paper'], mod, pip))
     if mode == 'fresh' and 'gh' in req:
         r = subprocess.run(['gh', 'auth', 'status'], capture_output=True, text=True)
         if r.returncode != 0:
@@ -200,6 +213,42 @@ def run_step(step, cwd):
         die('step failed (exit %d): %s' % (r.returncode, ' '.join(step['argv'])))
     if time.time() - t > 5:
         print('      (%.0f s)' % (time.time() - t))
+
+
+def build_layout(m, work, run_dir):
+    """For papers whose scripts read fixed paths: lay the run folder and the files it borrows from
+    earlier papers' archives (each downloaded and checked the same way) side by side, then point the
+    scripts' base path at that layout. The rewrite is printed; nothing else in the scripts changes."""
+    lay = m.get('layout')
+    if not lay:
+        return
+    root = os.path.join(work, 'layout')
+    if os.path.exists(root):
+        shutil.rmtree(root)
+    os.makedirs(root)
+    os.symlink(run_dir, os.path.join(root, lay['self_as']))
+    for src in lay.get('inputs_from', []):
+        om = load_manifest(src['paper'])
+        print('  %s reads files from %s\'s archive:' % (m['paper'], src['paper']))
+        owork = os.path.join(work, 'inputs-' + src['paper'])
+        os.makedirs(owork, exist_ok=True)
+        oarch = extract(get_archive(om, owork), om, owork)
+        check_sums(oarch, om['archive'])
+        for rel in src['files']:
+            dest = os.path.join(root, src['as'], rel)
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            shutil.copy2(os.path.join(oarch, rel), dest)
+            print('    %s/%s' % (src['paper'], rel))
+    rw = lay.get('rewrite')
+    if rw:
+        to = rw['to'].replace('{layout}', root)
+        for rel in rw['files']:
+            p = os.path.join(run_dir, rel)
+            txt = open(p).read()
+            if rw['from'] not in txt:
+                die('%s: expected path %r not found in %s' % (m['paper'], rw['from'], rel))
+            open(p, 'w').write(txt.replace(rw['from'], to))
+        print('  base path in %s rewritten: %s -> %s' % (', '.join(rw['files']), rw['from'], to))
 
 
 def get_path(d, path):
@@ -260,7 +309,7 @@ def rerun(paper, mode, workdir):
     print('\n1. archived inputs')
     zpath = get_archive(m, work)
     arch = extract(zpath, m, work)
-    check_sums(arch)
+    check_sums(arch, m['archive'])
     compare_code(m, arch, paper)
 
     run_dir = os.path.join(work, 'run-' + mode)
@@ -273,6 +322,7 @@ def rerun(paper, mode, workdir):
             shutil.rmtree(p); os.makedirs(p)
         elif os.path.exists(p):
             os.remove(p)
+    build_layout(m, work, run_dir)
     if mode == 'fresh':
         f = m['fresh']
         print('\n2. refetch live sources (%s)' % f.get('expect', 'this can take a while'))
@@ -289,6 +339,8 @@ def rerun(paper, mode, workdir):
         print('\n3. the paper\'s count')
     else:
         print('\n2. the paper\'s count, from the archived inputs only')
+        if m.get('snapshot_note'):
+            print('  ' + m['snapshot_note'])
     for step in m['run']:
         run_step(step, run_dir)
 

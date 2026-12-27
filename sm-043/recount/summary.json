@@ -1,0 +1,812 @@
+{
+ "notices_fetched": 3660,
+ "vuln_notices_in_period": 3445,
+ "skipped": {
+  "regression": 96,
+  "no_cve": 41
+ },
+ "esm_only_pairs_skipped": 59,
+ "pairs": 415,
+ "by_image": {
+  "ubuntu22": 91,
+  "ubuntu22-arm64": 34,
+  "ubuntu24": 119,
+  "ubuntu24-arm64": 64,
+  "ubuntu-slim": 43,
+  "ubuntu26": 32,
+  "ubuntu26-arm64": 32
+ },
+ "fixed_at_pub": 5,
+ "open": 49,
+ "removed": 0,
+ "median_days": 9.73,
+ "gt7": 352,
+ "gt14": 90,
+ "gt28": 5,
+ "top5": [
+  {
+   "image": "ubuntu-slim",
+   "package": "systemd-coredump",
+   "usn": "USN-8626-1",
+   "published": "2026-08-10T13:46:07.143704+00:00",
+   "fix_deploy": "2026-09-23T17:21:51+00:00",
+   "status": "fixed",
+   "exposure_days": 44.15
+  },
+  {
+   "image": "ubuntu-slim",
+   "package": "dnsutils",
+   "usn": "USN-8648-1",
+   "published": "2026-08-19T11:45:39.927791+00:00",
+   "fix_deploy": "2026-09-23T17:21:51+00:00",
+   "status": "fixed",
+   "exposure_days": 35.23
+  },
+  {
+   "image": "ubuntu-slim",
+   "package": "curl",
+   "usn": "USN-8651-1",
+   "published": "2026-08-19T16:44:20.141329+00:00",
+   "fix_deploy": "2026-09-23T17:21:51+00:00",
+   "status": "fixed",
+   "exposure_days": 35.03
+  },
+  {
+   "image": "ubuntu-slim",
+   "package": "curl",
+   "usn": "USN-8670-1",
+   "published": "2026-08-24T16:31:26.797459+00:00",
+   "fix_deploy": "2026-09-23T17:21:51+00:00",
+   "status": "fixed",
+   "exposure_days": 30.04
+  },
+  {
+   "image": "ubuntu-slim",
+   "package": "libssl-dev",
+   "usn": "USN-8678-1",
+   "published": "2026-08-25T17:38:49.540843+00:00",
+   "fix_deploy": "2026-09-23T17:21:51+00:00",
+   "status": "fixed",
+   "exposure_days": 28.99
+  }
+ ],
+ "open_all": [
+  {
+   "image": "ubuntu24",
+   "package": "locales",
+   "usn": "USN-9923-1",
+   "published": "2026-12-23T21:12:00.246494+00:00",
+   "fixed_version": "2.39-0ubuntu8.14",
+   "version_at_pub": "2.39-0ubuntu8.12",
+   "exposure_days": 0.12
+  },
+  {
+   "image": "ubuntu24",
+   "package": "jq",
+   "usn": "USN-9782-2",
+   "published": "2026-12-21T14:53:19.744804+00:00",
+   "fixed_version": "1.7.1-3ubuntu0.24.04.4",
+   "version_at_pub": "1.7.1-3ubuntu0.24.04.2",
+   "exposure_days": 2.38
+  },
+  {
+   "image": "ubuntu24",
+   "package": "curl",
+   "usn": "USN-9886-1",
+   "published": "2026-12-18T02:25:54.145337+00:00",
+   "fixed_version": "8.5.0-2ubuntu10.17",
+   "version_at_pub": "8.5.0-2ubuntu10.16",
+   "exposure_days": 5.9
+  },
+  {
+   "image": "ubuntu24",
+   "package": "dpkg",
+   "usn": "USN-9815-1",
+   "published": "2026-12-16T08:42:05.993394+00:00",
+   "fixed_version": "1.22.6ubuntu6.7",
+   "version_at_pub": "1.22.6ubuntu6.6",
+   "exposure_days": 7.64
+  },
+  {
+   "image": "ubuntu24",
+   "package": "dpkg-dev",
+   "usn": "USN-9815-1",
+   "published": "2026-12-16T08:42:05.993394+00:00",
+   "fixed_version": "1.22.6ubuntu6.7",
+   "version_at_pub": "1.22.6ubuntu6.6",
+   "exposure_days": 7.64
+  },
+  {
+   "image": "ubuntu24",
+   "package": "wget",
+   "usn": "USN-9811-1",
+   "published": "2026-12-16T00:24:40.323278+00:00",
+   "fixed_version": "1.21.4-1ubuntu4.6",
+   "version_at_pub": "1.21.4-1ubuntu4.5",
+   "exposure_days": 7.98
+  },
+  {
+   "image": "ubuntu24",
+   "package": "sudo",
+   "usn": "USN-9804-1",
+   "published": "2026-12-15T00:38:03.588290+00:00",
+   "fixed_version": "1.9.15p5-3ubuntu5.24.04.5",
+   "version_at_pub": "1.9.15p5-3ubuntu5.24.04.4",
+   "exposure_days": 8.97
+  },
+  {
+   "image": "ubuntu24",
+   "package": "binutils",
+   "usn": "USN-9794-1",
+   "published": "2026-12-14T14:23:42.636926+00:00",
+   "fixed_version": "2.42-4ubuntu2.12",
+   "version_at_pub": "2.42-4ubuntu2.11",
+   "exposure_days": 9.4
+  },
+  {
+   "image": "ubuntu24",
+   "package": "tar",
+   "usn": "USN-9755-1",
+   "published": "2026-12-09T22:15:28.745150+00:00",
+   "fixed_version": "1.35+dfsg-3ubuntu0.5",
+   "version_at_pub": "1.35+dfsg-3ubuntu0.4",
+   "exposure_days": 14.07
+  },
+  {
+   "image": "ubuntu24",
+   "package": "dbus",
+   "usn": "USN-9728-1",
+   "published": "2026-12-08T18:03:40.630725+00:00",
+   "fixed_version": "1.14.10-4ubuntu4.2",
+   "version_at_pub": "1.14.10-4ubuntu4.1",
+   "exposure_days": 15.25
+  },
+  {
+   "image": "ubuntu24",
+   "package": "locales",
+   "usn": "USN-9730-1",
+   "published": "2026-12-08T17:51:23.880356+00:00",
+   "fixed_version": "2.39-0ubuntu8.13",
+   "version_at_pub": "2.39-0ubuntu8.12",
+   "exposure_days": 15.26
+  },
+  {
+   "image": "ubuntu24",
+   "package": "libicu-dev",
+   "usn": "USN-9584-1",
+   "published": "2026-12-07T19:47:56.251162+00:00",
+   "fixed_version": "74.2-1ubuntu3.3",
+   "version_at_pub": "74.2-1ubuntu3.1",
+   "exposure_days": 16.18
+  },
+  {
+   "image": "ubuntu24",
+   "package": "libssl-dev",
+   "usn": "USN-9466-1",
+   "published": "2026-12-03T00:59:31.998925+00:00",
+   "fixed_version": "3.0.13-0ubuntu3.18",
+   "version_at_pub": "3.0.13-0ubuntu3.16",
+   "exposure_days": 20.96
+  },
+  {
+   "image": "ubuntu24",
+   "package": "libsqlite3-dev",
+   "usn": "USN-9259-2",
+   "published": "2026-12-02T21:16:43.024809+00:00",
+   "fixed_version": "3.45.1-1ubuntu2.12",
+   "version_at_pub": "3.45.1-1ubuntu2.9",
+   "exposure_days": 21.11
+  },
+  {
+   "image": "ubuntu24",
+   "package": "sqlite3",
+   "usn": "USN-9259-2",
+   "published": "2026-12-02T21:16:43.024809+00:00",
+   "fixed_version": "3.45.1-1ubuntu2.12",
+   "version_at_pub": "3.45.1-1ubuntu2.9",
+   "exposure_days": 21.11
+  },
+  {
+   "image": "ubuntu24",
+   "package": "jq",
+   "usn": "USN-9292-1",
+   "published": "2026-12-01T06:22:02.119273+00:00",
+   "fixed_version": "1.7.1-3ubuntu0.24.04.3",
+   "version_at_pub": "1.7.1-3ubuntu0.24.04.2",
+   "exposure_days": 22.73
+  },
+  {
+   "image": "ubuntu24",
+   "package": "libicu-dev",
+   "usn": "USN-9210-1",
+   "published": "2026-12-01T03:27:57.464215+00:00",
+   "fixed_version": "74.2-1ubuntu3.2",
+   "version_at_pub": "74.2-1ubuntu3.1",
+   "exposure_days": 22.86
+  },
+  {
+   "image": "ubuntu24",
+   "package": "zip",
+   "usn": "USN-9289-1",
+   "published": "2026-12-01T00:38:57.821398+00:00",
+   "fixed_version": "3.0-13ubuntu0.3",
+   "version_at_pub": "3.0-13ubuntu0.2",
+   "exposure_days": 22.97
+  },
+  {
+   "image": "ubuntu24",
+   "package": "rsync",
+   "usn": "USN-9222-1",
+   "published": "2026-11-30T16:12:56.288608+00:00",
+   "fixed_version": "3.2.8-0ubuntu0.24.04.1",
+   "version_at_pub": "3.2.7-1ubuntu1.5",
+   "exposure_days": 23.32
+  },
+  {
+   "image": "ubuntu24-arm64",
+   "package": "locales",
+   "usn": "USN-9923-1",
+   "published": "2026-12-23T21:12:00.246494+00:00",
+   "fixed_version": "2.39-0ubuntu8.14",
+   "version_at_pub": "2.39-0ubuntu8.13",
+   "exposure_days": 0.12
+  },
+  {
+   "image": "ubuntu24-arm64",
+   "package": "jq",
+   "usn": "USN-9782-2",
+   "published": "2026-12-21T14:53:19.744804+00:00",
+   "fixed_version": "1.7.1-3ubuntu0.24.04.4",
+   "version_at_pub": "1.7.1-3ubuntu0.24.04.3",
+   "exposure_days": 2.38
+  },
+  {
+   "image": "ubuntu24-arm64",
+   "package": "curl",
+   "usn": "USN-9886-1",
+   "published": "2026-12-18T02:25:54.145337+00:00",
+   "fixed_version": "8.5.0-2ubuntu10.17",
+   "version_at_pub": "8.5.0-2ubuntu10.16",
+   "exposure_days": 5.9
+  },
+  {
+   "image": "ubuntu24-arm64",
+   "package": "dpkg",
+   "usn": "USN-9815-1",
+   "published": "2026-12-16T08:42:05.993394+00:00",
+   "fixed_version": "1.22.6ubuntu6.7",
+   "version_at_pub": "1.22.6ubuntu6.6",
+   "exposure_days": 7.64
+  },
+  {
+   "image": "ubuntu24-arm64",
+   "package": "dpkg-dev",
+   "usn": "USN-9815-1",
+   "published": "2026-12-16T08:42:05.993394+00:00",
+   "fixed_version": "1.22.6ubuntu6.7",
+   "version_at_pub": "1.22.6ubuntu6.6",
+   "exposure_days": 7.64
+  },
+  {
+   "image": "ubuntu24-arm64",
+   "package": "wget",
+   "usn": "USN-9811-1",
+   "published": "2026-12-16T00:24:40.323278+00:00",
+   "fixed_version": "1.21.4-1ubuntu4.6",
+   "version_at_pub": "1.21.4-1ubuntu4.5",
+   "exposure_days": 7.98
+  },
+  {
+   "image": "ubuntu24-arm64",
+   "package": "sudo",
+   "usn": "USN-9804-1",
+   "published": "2026-12-15T00:38:03.588290+00:00",
+   "fixed_version": "1.9.15p5-3ubuntu5.24.04.5",
+   "version_at_pub": "1.9.15p5-3ubuntu5.24.04.4",
+   "exposure_days": 8.97
+  },
+  {
+   "image": "ubuntu24-arm64",
+   "package": "binutils",
+   "usn": "USN-9794-1",
+   "published": "2026-12-14T14:23:42.636926+00:00",
+   "fixed_version": "2.42-4ubuntu2.12",
+   "version_at_pub": "2.42-4ubuntu2.11",
+   "exposure_days": 9.4
+  },
+  {
+   "image": "ubuntu-slim",
+   "package": "locales",
+   "usn": "USN-9923-1",
+   "published": "2026-12-23T21:12:00.246494+00:00",
+   "fixed_version": "2.39-0ubuntu8.14",
+   "version_at_pub": "2.39-0ubuntu8.13",
+   "exposure_days": 0.12
+  },
+  {
+   "image": "ubuntu-slim",
+   "package": "jq",
+   "usn": "USN-9782-2",
+   "published": "2026-12-21T14:53:19.744804+00:00",
+   "fixed_version": "1.7.1-3ubuntu0.24.04.4",
+   "version_at_pub": "1.7.1-3ubuntu0.24.04.3",
+   "exposure_days": 2.38
+  },
+  {
+   "image": "ubuntu-slim",
+   "package": "curl",
+   "usn": "USN-9886-1",
+   "published": "2026-12-18T02:25:54.145337+00:00",
+   "fixed_version": "8.5.0-2ubuntu10.17",
+   "version_at_pub": "8.5.0-2ubuntu10.16",
+   "exposure_days": 5.9
+  },
+  {
+   "image": "ubuntu-slim",
+   "package": "dpkg",
+   "usn": "USN-9815-1",
+   "published": "2026-12-16T08:42:05.993394+00:00",
+   "fixed_version": "1.22.6ubuntu6.7",
+   "version_at_pub": "1.22.6ubuntu6.6",
+   "exposure_days": 7.64
+  },
+  {
+   "image": "ubuntu-slim",
+   "package": "dpkg-dev",
+   "usn": "USN-9815-1",
+   "published": "2026-12-16T08:42:05.993394+00:00",
+   "fixed_version": "1.22.6ubuntu6.7",
+   "version_at_pub": "1.22.6ubuntu6.6",
+   "exposure_days": 7.64
+  },
+  {
+   "image": "ubuntu-slim",
+   "package": "wget",
+   "usn": "USN-9811-1",
+   "published": "2026-12-16T00:24:40.323278+00:00",
+   "fixed_version": "1.21.4-1ubuntu4.6",
+   "version_at_pub": "1.21.4-1ubuntu4.5",
+   "exposure_days": 7.98
+  },
+  {
+   "image": "ubuntu-slim",
+   "package": "sudo",
+   "usn": "USN-9804-1",
+   "published": "2026-12-15T00:38:03.588290+00:00",
+   "fixed_version": "1.9.15p5-3ubuntu5.24.04.5",
+   "version_at_pub": "1.9.15p5-3ubuntu5.24.04.4",
+   "exposure_days": 8.97
+  },
+  {
+   "image": "ubuntu-slim",
+   "package": "binutils",
+   "usn": "USN-9794-1",
+   "published": "2026-12-14T14:23:42.636926+00:00",
+   "fixed_version": "2.42-4ubuntu2.12",
+   "version_at_pub": "2.42-4ubuntu2.11",
+   "exposure_days": 9.4
+  },
+  {
+   "image": "ubuntu26",
+   "package": "locales",
+   "usn": "USN-9923-1",
+   "published": "2026-12-23T21:12:00.246494+00:00",
+   "fixed_version": "2.43-2ubuntu2.9",
+   "version_at_pub": "2.43-2ubuntu2.8",
+   "exposure_days": 0.12
+  },
+  {
+   "image": "ubuntu26",
+   "package": "curl",
+   "usn": "USN-9886-1",
+   "published": "2026-12-18T02:25:54.145337+00:00",
+   "fixed_version": "8.18.0-1ubuntu2.9",
+   "version_at_pub": "8.18.0-1ubuntu2.8",
+   "exposure_days": 5.9
+  },
+  {
+   "image": "ubuntu26",
+   "package": "dpkg",
+   "usn": "USN-9815-1",
+   "published": "2026-12-16T08:42:05.993394+00:00",
+   "fixed_version": "1.23.7ubuntu1.1",
+   "version_at_pub": "1.23.7ubuntu1",
+   "exposure_days": 7.64
+  },
+  {
+   "image": "ubuntu26",
+   "package": "dpkg-dev",
+   "usn": "USN-9815-1",
+   "published": "2026-12-16T08:42:05.993394+00:00",
+   "fixed_version": "1.23.7ubuntu1.1",
+   "version_at_pub": "1.23.7ubuntu1",
+   "exposure_days": 7.64
+  },
+  {
+   "image": "ubuntu26",
+   "package": "wget",
+   "usn": "USN-9811-1",
+   "published": "2026-12-16T00:24:40.323278+00:00",
+   "fixed_version": "1.25.0-2ubuntu4.5",
+   "version_at_pub": "1.25.0-2ubuntu4.4",
+   "exposure_days": 7.98
+  },
+  {
+   "image": "ubuntu26",
+   "package": "sudo",
+   "usn": "USN-9804-1",
+   "published": "2026-12-15T00:38:03.588290+00:00",
+   "fixed_version": "1.9.17p2-1ubuntu3.3",
+   "version_at_pub": "1.9.17p2-1ubuntu3.2",
+   "exposure_days": 8.97
+  },
+  {
+   "image": "ubuntu26",
+   "package": "binutils",
+   "usn": "USN-9794-1",
+   "published": "2026-12-14T14:23:42.636926+00:00",
+   "fixed_version": "2.46-3ubuntu2.2",
+   "version_at_pub": "2.46-3ubuntu2.1",
+   "exposure_days": 9.4
+  },
+  {
+   "image": "ubuntu26-arm64",
+   "package": "locales",
+   "usn": "USN-9923-1",
+   "published": "2026-12-23T21:12:00.246494+00:00",
+   "fixed_version": "2.43-2ubuntu2.9",
+   "version_at_pub": "2.43-2ubuntu2.8",
+   "exposure_days": 0.12
+  },
+  {
+   "image": "ubuntu26-arm64",
+   "package": "curl",
+   "usn": "USN-9886-1",
+   "published": "2026-12-18T02:25:54.145337+00:00",
+   "fixed_version": "8.18.0-1ubuntu2.9",
+   "version_at_pub": "8.18.0-1ubuntu2.8",
+   "exposure_days": 5.9
+  },
+  {
+   "image": "ubuntu26-arm64",
+   "package": "dpkg",
+   "usn": "USN-9815-1",
+   "published": "2026-12-16T08:42:05.993394+00:00",
+   "fixed_version": "1.23.7ubuntu1.1",
+   "version_at_pub": "1.23.7ubuntu1",
+   "exposure_days": 7.64
+  },
+  {
+   "image": "ubuntu26-arm64",
+   "package": "dpkg-dev",
+   "usn": "USN-9815-1",
+   "published": "2026-12-16T08:42:05.993394+00:00",
+   "fixed_version": "1.23.7ubuntu1.1",
+   "version_at_pub": "1.23.7ubuntu1",
+   "exposure_days": 7.64
+  },
+  {
+   "image": "ubuntu26-arm64",
+   "package": "wget",
+   "usn": "USN-9811-1",
+   "published": "2026-12-16T00:24:40.323278+00:00",
+   "fixed_version": "1.25.0-2ubuntu4.5",
+   "version_at_pub": "1.25.0-2ubuntu4.4",
+   "exposure_days": 7.98
+  },
+  {
+   "image": "ubuntu26-arm64",
+   "package": "sudo",
+   "usn": "USN-9804-1",
+   "published": "2026-12-15T00:38:03.588290+00:00",
+   "fixed_version": "1.9.17p2-1ubuntu3.3",
+   "version_at_pub": "1.9.17p2-1ubuntu3.2",
+   "exposure_days": 8.97
+  },
+  {
+   "image": "ubuntu26-arm64",
+   "package": "binutils",
+   "usn": "USN-9794-1",
+   "published": "2026-12-14T14:23:42.636926+00:00",
+   "fixed_version": "2.46-3ubuntu2.2",
+   "version_at_pub": "2.46-3ubuntu2.1",
+   "exposure_days": 9.4
+  }
+ ],
+ "post_dec15_unfixed": [
+  {
+   "image": "ubuntu24",
+   "usn": "USN-9923-1",
+   "package": "locales",
+   "published": "2026-12-23",
+   "fixed_version": "2.39-0ubuntu8.14",
+   "image_version": "2.39-0ubuntu8.12"
+  },
+  {
+   "image": "ubuntu24",
+   "usn": "USN-9782-2",
+   "package": "jq",
+   "published": "2026-12-21",
+   "fixed_version": "1.7.1-3ubuntu0.24.04.4",
+   "image_version": "1.7.1-3ubuntu0.24.04.2"
+  },
+  {
+   "image": "ubuntu24",
+   "usn": "USN-9886-1",
+   "package": "curl",
+   "published": "2026-12-18",
+   "fixed_version": "8.5.0-2ubuntu10.17",
+   "image_version": "8.5.0-2ubuntu10.16"
+  },
+  {
+   "image": "ubuntu24",
+   "usn": "USN-9815-1",
+   "package": "dpkg",
+   "published": "2026-12-16",
+   "fixed_version": "1.22.6ubuntu6.7",
+   "image_version": "1.22.6ubuntu6.6"
+  },
+  {
+   "image": "ubuntu24",
+   "usn": "USN-9815-1",
+   "package": "dpkg-dev",
+   "published": "2026-12-16",
+   "fixed_version": "1.22.6ubuntu6.7",
+   "image_version": "1.22.6ubuntu6.6"
+  },
+  {
+   "image": "ubuntu24",
+   "usn": "USN-9811-1",
+   "package": "wget",
+   "published": "2026-12-16",
+   "fixed_version": "1.21.4-1ubuntu4.6",
+   "image_version": "1.21.4-1ubuntu4.5"
+  },
+  {
+   "image": "ubuntu24",
+   "usn": "USN-9804-1",
+   "package": "sudo",
+   "published": "2026-12-15",
+   "fixed_version": "1.9.15p5-3ubuntu5.24.04.5",
+   "image_version": "1.9.15p5-3ubuntu5.24.04.4"
+  },
+  {
+   "image": "ubuntu24-arm64",
+   "usn": "USN-9923-1",
+   "package": "locales",
+   "published": "2026-12-23",
+   "fixed_version": "2.39-0ubuntu8.14",
+   "image_version": "2.39-0ubuntu8.13"
+  },
+  {
+   "image": "ubuntu24-arm64",
+   "usn": "USN-9782-2",
+   "package": "jq",
+   "published": "2026-12-21",
+   "fixed_version": "1.7.1-3ubuntu0.24.04.4",
+   "image_version": "1.7.1-3ubuntu0.24.04.3"
+  },
+  {
+   "image": "ubuntu24-arm64",
+   "usn": "USN-9886-1",
+   "package": "curl",
+   "published": "2026-12-18",
+   "fixed_version": "8.5.0-2ubuntu10.17",
+   "image_version": "8.5.0-2ubuntu10.16"
+  },
+  {
+   "image": "ubuntu24-arm64",
+   "usn": "USN-9815-1",
+   "package": "dpkg",
+   "published": "2026-12-16",
+   "fixed_version": "1.22.6ubuntu6.7",
+   "image_version": "1.22.6ubuntu6.6"
+  },
+  {
+   "image": "ubuntu24-arm64",
+   "usn": "USN-9815-1",
+   "package": "dpkg-dev",
+   "published": "2026-12-16",
+   "fixed_version": "1.22.6ubuntu6.7",
+   "image_version": "1.22.6ubuntu6.6"
+  },
+  {
+   "image": "ubuntu24-arm64",
+   "usn": "USN-9811-1",
+   "package": "wget",
+   "published": "2026-12-16",
+   "fixed_version": "1.21.4-1ubuntu4.6",
+   "image_version": "1.21.4-1ubuntu4.5"
+  },
+  {
+   "image": "ubuntu24-arm64",
+   "usn": "USN-9804-1",
+   "package": "sudo",
+   "published": "2026-12-15",
+   "fixed_version": "1.9.15p5-3ubuntu5.24.04.5",
+   "image_version": "1.9.15p5-3ubuntu5.24.04.4"
+  },
+  {
+   "image": "ubuntu-slim",
+   "usn": "USN-9923-1",
+   "package": "locales",
+   "published": "2026-12-23",
+   "fixed_version": "2.39-0ubuntu8.14",
+   "image_version": "2.39-0ubuntu8.13"
+  },
+  {
+   "image": "ubuntu-slim",
+   "usn": "USN-9782-2",
+   "package": "jq",
+   "published": "2026-12-21",
+   "fixed_version": "1.7.1-3ubuntu0.24.04.4",
+   "image_version": "1.7.1-3ubuntu0.24.04.3"
+  },
+  {
+   "image": "ubuntu-slim",
+   "usn": "USN-9886-1",
+   "package": "curl",
+   "published": "2026-12-18",
+   "fixed_version": "8.5.0-2ubuntu10.17",
+   "image_version": "8.5.0-2ubuntu10.16"
+  },
+  {
+   "image": "ubuntu-slim",
+   "usn": "USN-9815-1",
+   "package": "dpkg",
+   "published": "2026-12-16",
+   "fixed_version": "1.22.6ubuntu6.7",
+   "image_version": "1.22.6ubuntu6.6"
+  },
+  {
+   "image": "ubuntu-slim",
+   "usn": "USN-9815-1",
+   "package": "dpkg-dev",
+   "published": "2026-12-16",
+   "fixed_version": "1.22.6ubuntu6.7",
+   "image_version": "1.22.6ubuntu6.6"
+  },
+  {
+   "image": "ubuntu-slim",
+   "usn": "USN-9811-1",
+   "package": "wget",
+   "published": "2026-12-16",
+   "fixed_version": "1.21.4-1ubuntu4.6",
+   "image_version": "1.21.4-1ubuntu4.5"
+  },
+  {
+   "image": "ubuntu-slim",
+   "usn": "USN-9804-1",
+   "package": "sudo",
+   "published": "2026-12-15",
+   "fixed_version": "1.9.15p5-3ubuntu5.24.04.5",
+   "image_version": "1.9.15p5-3ubuntu5.24.04.4"
+  },
+  {
+   "image": "ubuntu26",
+   "usn": "USN-9923-1",
+   "package": "locales",
+   "published": "2026-12-23",
+   "fixed_version": "2.43-2ubuntu2.9",
+   "image_version": "2.43-2ubuntu2.8"
+  },
+  {
+   "image": "ubuntu26",
+   "usn": "USN-9886-1",
+   "package": "curl",
+   "published": "2026-12-18",
+   "fixed_version": "8.18.0-1ubuntu2.9",
+   "image_version": "8.18.0-1ubuntu2.8"
+  },
+  {
+   "image": "ubuntu26",
+   "usn": "USN-9815-1",
+   "package": "dpkg",
+   "published": "2026-12-16",
+   "fixed_version": "1.23.7ubuntu1.1",
+   "image_version": "1.23.7ubuntu1"
+  },
+  {
+   "image": "ubuntu26",
+   "usn": "USN-9815-1",
+   "package": "dpkg-dev",
+   "published": "2026-12-16",
+   "fixed_version": "1.23.7ubuntu1.1",
+   "image_version": "1.23.7ubuntu1"
+  },
+  {
+   "image": "ubuntu26",
+   "usn": "USN-9811-1",
+   "package": "wget",
+   "published": "2026-12-16",
+   "fixed_version": "1.25.0-2ubuntu4.5",
+   "image_version": "1.25.0-2ubuntu4.4"
+  },
+  {
+   "image": "ubuntu26",
+   "usn": "USN-9804-1",
+   "package": "sudo",
+   "published": "2026-12-15",
+   "fixed_version": "1.9.17p2-1ubuntu3.3",
+   "image_version": "1.9.17p2-1ubuntu3.2"
+  },
+  {
+   "image": "ubuntu26-arm64",
+   "usn": "USN-9923-1",
+   "package": "locales",
+   "published": "2026-12-23",
+   "fixed_version": "2.43-2ubuntu2.9",
+   "image_version": "2.43-2ubuntu2.8"
+  },
+  {
+   "image": "ubuntu26-arm64",
+   "usn": "USN-9886-1",
+   "package": "curl",
+   "published": "2026-12-18",
+   "fixed_version": "8.18.0-1ubuntu2.9",
+   "image_version": "8.18.0-1ubuntu2.8"
+  },
+  {
+   "image": "ubuntu26-arm64",
+   "usn": "USN-9815-1",
+   "package": "dpkg",
+   "published": "2026-12-16",
+   "fixed_version": "1.23.7ubuntu1.1",
+   "image_version": "1.23.7ubuntu1"
+  },
+  {
+   "image": "ubuntu26-arm64",
+   "usn": "USN-9815-1",
+   "package": "dpkg-dev",
+   "published": "2026-12-16",
+   "fixed_version": "1.23.7ubuntu1.1",
+   "image_version": "1.23.7ubuntu1"
+  },
+  {
+   "image": "ubuntu26-arm64",
+   "usn": "USN-9811-1",
+   "package": "wget",
+   "published": "2026-12-16",
+   "fixed_version": "1.25.0-2ubuntu4.5",
+   "image_version": "1.25.0-2ubuntu4.4"
+  },
+  {
+   "image": "ubuntu26-arm64",
+   "usn": "USN-9804-1",
+   "package": "sudo",
+   "published": "2026-12-15",
+   "fixed_version": "1.9.17p2-1ubuntu3.3",
+   "image_version": "1.9.17p2-1ubuntu3.2"
+  }
+ ],
+ "last_deploy": {
+  "ubuntu22": [
+   "2026-12-18T11:32:05Z",
+   "20261213.390.1"
+  ],
+  "ubuntu22-arm64": [
+   "2026-12-18T11:30:27Z",
+   "20261213.219.1"
+  ],
+  "ubuntu24": [
+   "2026-12-04T12:17:15Z",
+   "20261129.29.1"
+  ],
+  "ubuntu24-arm64": [
+   "2026-12-18T11:32:03Z",
+   "20261213.212.1"
+  ],
+  "ubuntu-slim": [
+   "2026-12-17T15:23:21Z",
+   "20261213.83.1"
+  ],
+  "ubuntu26": [
+   "2026-12-18T11:32:51Z",
+   "20261214.36.1"
+  ],
+  "ubuntu26-arm64": [
+   "2026-12-18T11:32:21Z",
+   "20261213.214.1"
+  ]
+ }
+}

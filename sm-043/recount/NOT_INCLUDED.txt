@@ -1,0 +1,1 @@
+Left out of the published folder: raw/ (152 MB), the second count's own cached copies of the Ubuntu notice pages and Readme data. RECOUNT.md names the sources; the main count's copies of the notice pages, retrieved the same day, are in ../data/raw/usn_api/.

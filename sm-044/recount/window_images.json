@@ -1,0 +1,1894 @@
+[
+ {
+  "family": "debian:bookworm-slim",
+  "T0": "2025-04-08T03:50:50+00:00",
+  "T1": "2025-04-08T18:15:45.240522+00:00",
+  "base_digest": "amd64=sha256:4b44499bc2a6c78d726f3b281e6798009c0ae1f034b0bfaf6a227147dcff928b;arm32=sha256:8ba74c566fcc810a50be428d44244c386d27cb93c055480fca8c3f9acf002d08;arm64=sha256:912d8a461ca5f85380a40de97d7b38dfcc39972de210518de07136126dd0bfa9",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "8.0.14",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:8840ceb8cd93a94510d1e67fcbece4c10ab139b38790f719d58b7f793d426bdd",
+    "live_created": "2025-03-18T00:35:47.7885007Z",
+    "oldbase": "amd64/debian@sha256:bd668ee56586f52fc7c996fa847d7e09cace2eb1496e32640ea1021a7e8a800a",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:4aa189afa1c8653f5c5f82c9a5ffde1250e7e9dc2be2f528d4f585ca84339e15",
+     "2025-04-08T18:14:20.8700428Z",
+     "amd64/debian@sha256:8d23c6426f22513bc3c0e42339c50ee89902531552dfe1c4c07d6df3957e6a4b"
+    ]
+   },
+   {
+    "dockerfile": "src/aspnet/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "9.0.3",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:944c99e856cac53c14ceff0abec23e75006f222de87423e6c16b75c259f856a4",
+    "live_created": "2025-03-18T00:36:13.1595859Z",
+    "oldbase": "amd64/debian@sha256:bd668ee56586f52fc7c996fa847d7e09cace2eb1496e32640ea1021a7e8a800a",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:a34223e6d47bf65cf9c3097b74d8f1fc3062ac189b060bce0303d250814e19ca",
+     "2025-04-08T18:15:02.8956269Z",
+     "amd64/debian@sha256:8d23c6426f22513bc3c0e42339c50ee89902531552dfe1c4c07d6df3957e6a4b"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "8.0.14",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:b7f9b66ec0012465918d891f428e618980aaefd1cdf737ad51e2dba702f2dd80",
+    "live_created": "2025-03-18T00:35:42.3250022Z",
+    "oldbase": "amd64/debian@sha256:bd668ee56586f52fc7c996fa847d7e09cace2eb1496e32640ea1021a7e8a800a",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:3111ea93d98e557d50c285dd5e264306e3236a615e21412a07916b52772ed01d",
+     "2025-04-08T18:14:13.6512598Z",
+     "amd64/debian@sha256:8d23c6426f22513bc3c0e42339c50ee89902531552dfe1c4c07d6df3957e6a4b"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "9.0.3",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:21f5477305422f75b9325370b3c3915aa937c53a1cea154237362b8e28e7de3e",
+    "live_created": "2025-03-18T00:36:06.497838Z",
+    "oldbase": "amd64/debian@sha256:bd668ee56586f52fc7c996fa847d7e09cace2eb1496e32640ea1021a7e8a800a",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:487c4f818c637554cb05e7630c52895395f14a1397ae1796f79df64d6238cd10",
+     "2025-04-08T18:14:55.4476652Z",
+     "amd64/debian@sha256:8d23c6426f22513bc3c0e42339c50ee89902531552dfe1c4c07d6df3957e6a4b"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "8.0.14",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:2645362a9dcd0694a4dc6d3a7bf67cb283c9750a22a7740cb5719a898338c325",
+    "live_created": "2025-03-18T00:35:35.743484Z",
+    "oldbase": "amd64/debian@sha256:bd668ee56586f52fc7c996fa847d7e09cace2eb1496e32640ea1021a7e8a800a",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:3b63e5d0f9d4ef108836508784784b0ca1563089d2897767e95022e3382a4e12",
+     "2025-04-08T18:14:05.5501744Z",
+     "amd64/debian@sha256:8d23c6426f22513bc3c0e42339c50ee89902531552dfe1c4c07d6df3957e6a4b"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "9.0.3",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:a9145ef8aaf09a91fb2c5a8595153bb537ceb2020eddb38112c097e2ebde8f8a",
+    "live_created": "2025-03-18T00:35:56.4470111Z",
+    "oldbase": "amd64/debian@sha256:bd668ee56586f52fc7c996fa847d7e09cace2eb1496e32640ea1021a7e8a800a",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:40e221b7c7838d62881b5682810d944ce89688bde145c801cb080b7ad9cb297e",
+     "2025-04-08T18:14:46.5873049Z",
+     "amd64/debian@sha256:8d23c6426f22513bc3c0e42339c50ee89902531552dfe1c4c07d6df3957e6a4b"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "8.0.407",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:2af0b049b90edee925bd247b2d7cd3989c151a8d1313618399e7f8c44b44b2d0",
+    "live_created": "2025-03-18T00:36:23.6449002Z",
+    "oldbase": "amd64/debian@sha256:bd668ee56586f52fc7c996fa847d7e09cace2eb1496e32640ea1021a7e8a800a",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:d46592ac0e3e11c049b7f347ab4d04cf78b610e074a0a144d0c5bb9e094e45b8",
+     "2025-04-08T18:15:00.994903Z",
+     "amd64/debian@sha256:8d23c6426f22513bc3c0e42339c50ee89902531552dfe1c4c07d6df3957e6a4b"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "9.0.202",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:b02414ba091a3f5f7375e85db04313349eb9a57cc8260abf22f5a420bd5b4600",
+    "live_created": "2025-03-18T17:37:08.5785954Z",
+    "oldbase": "amd64/debian@sha256:bd668ee56586f52fc7c996fa847d7e09cace2eb1496e32640ea1021a7e8a800a",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:fb4e69cf07811ebff9e66d92a285f59a0f268d374f4993c5210f2534d4eed3b8",
+     "2025-04-08T18:15:45.2405228Z",
+     "amd64/debian@sha256:8d23c6426f22513bc3c0e42339c50ee89902531552dfe1c4c07d6df3957e6a4b"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "debian:bookworm-slim",
+  "T0": "2026-04-07T13:13:47+00:00",
+  "T1": "2026-04-08T20:41:12.105370+00:00",
+  "base_digest": "amd64=sha256:13cb01d584d2c23f475c088c168a48f9a08f033a10460572fbfd10912ec5ba7c;arm32=sha256:03393ea9d59bb976992e50a2f1e67b293d94141975a2f26d50e5a23df6d82d4f;arm64=sha256:0d49f9bc3af362aa0921b14b2f5c612a902ab6f7c2cac8d7026ade96fd0b9f6c",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "8.0.25",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:d0f61936dbf46d6ba1520a2e4e1ac4cca44617e66ba139f344831c046ee99512",
+    "live_created": "2026-03-17T00:37:02.8014549Z",
+    "oldbase": "amd64/debian@sha256:6721b60b50a9d34132b0acf3b79733c26d66c993c950a9895449f4086c313ab9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:f96b3e51900016669cc947ccc3d2b039f215177ba898484d0ddf58fa3ff24502",
+     "2026-04-07T20:35:26.0849583Z",
+     "amd64/debian@sha256:06e64e210bc80fe9b5725b9575cc20e4bc7c09124de8842b96d23ca3b136463b"
+    ]
+   },
+   {
+    "dockerfile": "src/aspnet/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "9.0.14",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:f6dedd3bc6e93b0d83adc62c4a3b9c0a6a8b65e6ca990551f8a642f4ed77395b",
+    "live_created": "2026-03-17T00:36:05.3286894Z",
+    "oldbase": "amd64/debian@sha256:6721b60b50a9d34132b0acf3b79733c26d66c993c950a9895449f4086c313ab9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:eb49f4a4aace014af97080bd5a36c274d396c4418a101714014e89e4a120fd58",
+     "2026-04-07T20:35:06.7225576Z",
+     "amd64/debian@sha256:06e64e210bc80fe9b5725b9575cc20e4bc7c09124de8842b96d23ca3b136463b"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "8.0.25",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:779a42a97abc221c8e003bee41e5bea6bace7f899023a27a5a3efb14d8d05527",
+    "live_created": "2026-03-17T00:36:55.6561137Z",
+    "oldbase": "amd64/debian@sha256:6721b60b50a9d34132b0acf3b79733c26d66c993c950a9895449f4086c313ab9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:7852909a79c11b102bb87e9924f8996f13cd88de4ee2cbfe12460c2606e315e1",
+     "2026-04-07T20:35:19.5843304Z",
+     "amd64/debian@sha256:06e64e210bc80fe9b5725b9575cc20e4bc7c09124de8842b96d23ca3b136463b"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "9.0.14",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:f1fac0aeb7a3cf7c9b5e82c29535c4a620f8fda0beefda296904dc19bc930276",
+    "live_created": "2026-03-17T00:35:56.366985Z",
+    "oldbase": "amd64/debian@sha256:6721b60b50a9d34132b0acf3b79733c26d66c993c950a9895449f4086c313ab9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:d01966a41e95439626f1c51dfaa691faf245e93bb025a55352288826ff97b8c7",
+     "2026-04-07T20:35:00.5092664Z",
+     "amd64/debian@sha256:06e64e210bc80fe9b5725b9575cc20e4bc7c09124de8842b96d23ca3b136463b"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "8.0.25",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:2933ca31d6fc8d5be0c5f56cfb034bfb7b752b7539bf3976309af831f953f71e",
+    "live_created": "2026-03-17T00:36:46.724239Z",
+    "oldbase": "amd64/debian@sha256:6721b60b50a9d34132b0acf3b79733c26d66c993c950a9895449f4086c313ab9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:4fcb159e1d771b0abc9600ff5981e99519e01ff4eae8367716384e888408cdbe",
+     "2026-04-07T20:35:11.52768Z",
+     "amd64/debian@sha256:06e64e210bc80fe9b5725b9575cc20e4bc7c09124de8842b96d23ca3b136463b"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "9.0.14",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:36822800f2e7e143cab65d97f624bdf7d3ba6453d2d7dc949d577a26db9092dd",
+    "live_created": "2026-03-17T00:35:46.1697182Z",
+    "oldbase": "amd64/debian@sha256:6721b60b50a9d34132b0acf3b79733c26d66c993c950a9895449f4086c313ab9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:36322c33ca4140d512e36b41e2e8126cccd6a6ec391b7c4fbe9d582085ec0768",
+     "2026-04-07T20:34:53.0733039Z",
+     "amd64/debian@sha256:06e64e210bc80fe9b5725b9575cc20e4bc7c09124de8842b96d23ca3b136463b"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "8.0.419",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:b2fbc92fd05f5238358b3c38a33b8dbb44522446db85aa3b5f68bf69368be410",
+    "live_created": "2026-03-17T00:37:46.0914592Z",
+    "oldbase": "amd64/debian@sha256:6721b60b50a9d34132b0acf3b79733c26d66c993c950a9895449f4086c313ab9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:3e7b0cefe1b00a350ffb0e06b4e1271a4e791df6b8ac4239be05f1ae2736fcff",
+     "2026-04-07T20:36:07.3873312Z",
+     "amd64/debian@sha256:06e64e210bc80fe9b5725b9575cc20e4bc7c09124de8842b96d23ca3b136463b"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "9.0.312",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:b2200a8a54eb47dd646412f0e8882150695fb3af5c27dd9f6a8e611109ce08fc",
+    "live_created": "2026-03-17T00:36:48.7959894Z",
+    "oldbase": "amd64/debian@sha256:6721b60b50a9d34132b0acf3b79733c26d66c993c950a9895449f4086c313ab9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:89b44d899462de487a64670ce5df2c45aebe382ea19c0e313dbe6cc457e84865",
+     "2026-04-07T20:35:47.2189688Z",
+     "amd64/debian@sha256:06e64e210bc80fe9b5725b9575cc20e4bc7c09124de8842b96d23ca3b136463b"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "debian:bookworm-slim",
+  "T0": "2026-05-19T23:56:38+00:00",
+  "T1": "2026-05-20T20:29:45.174032+00:00",
+  "base_digest": "amd64=sha256:b29f74a267526ae6ea104eed6c46133b0ca70ce812525df8cd5817698f0a624a;arm32=sha256:e338ca96e40c55841ed40530b2fc854d2528c1057531ede4e95b90acb760286d;arm64=sha256:f1433d3ee18e12f45682b29d91b6356e54e40d6b47f5f8ac81e80f35cca8cfe7",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "8.0.27",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:94ca7d93be020749f801e99c4396cbe12e052ad4885a09d49c40cb3e4f0178a4",
+    "live_created": "2026-05-12T05:32:22.3861967Z",
+    "oldbase": "amd64/debian@sha256:5263c837df7a258413048280b7d865ea36596ffd0eb92e836cb6ee451defd927",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:52a19abf372c48f5677e43d3d34653a0516c131c156191ad6061bc05ea8b388d",
+     "2026-05-20T20:28:00.0173424Z",
+     "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23"
+    ]
+   },
+   {
+    "dockerfile": "src/aspnet/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "9.0.16",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:8567214d8c1de2a7f6c3341a3d42367eb7d1be5a28c90bdbd8cf1cf71f319630",
+    "live_created": "2026-05-12T05:32:37.8642597Z",
+    "oldbase": "amd64/debian@sha256:5263c837df7a258413048280b7d865ea36596ffd0eb92e836cb6ee451defd927",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:906fe6afa26ebfb013a769a659a5bc1eb30424152bcec3c6cd8b0bd88dd69d1c",
+     "2026-05-20T20:29:10.089952Z",
+     "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "8.0.27",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:faf9e0bd5f5fb81baad148309773030d7602c1ef69e868921d09fc1adba58729",
+    "live_created": "2026-05-12T05:32:16.6721057Z",
+    "oldbase": "amd64/debian@sha256:5263c837df7a258413048280b7d865ea36596ffd0eb92e836cb6ee451defd927",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:7a4c1e54657f3ae00b9bd681ef17d1c39a97d67e5a4d5da2e92fda6eb664cfe7",
+     "2026-05-20T20:27:54.776023Z",
+     "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "9.0.16",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:4563ccdf1d7c92535dd5676b003448d9574731ff1d7135fb7bba7741dd32c807",
+    "live_created": "2026-05-12T05:32:31.4550513Z",
+    "oldbase": "amd64/debian@sha256:5263c837df7a258413048280b7d865ea36596ffd0eb92e836cb6ee451defd927",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:ed5a1b3df20c9654fddffde718a1df9aed247136d3117d3316d93e6d650729e4",
+     "2026-05-20T20:29:03.7852406Z",
+     "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "8.0.27",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:959fb8120f12f5a88e7b7cb1daaff0cb1f7447be356c47499d428161920bd613",
+    "live_created": "2026-05-12T05:32:09.2734698Z",
+    "oldbase": "amd64/debian@sha256:5263c837df7a258413048280b7d865ea36596ffd0eb92e836cb6ee451defd927",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:f50939566c895512c3fd457b10e6673fa81e9689beba623db83f132d9bc42806",
+     "2026-05-20T20:27:47.4890055Z",
+     "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "9.0.16",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:1e632d56da46fafdc0e09e9e8513cb12f355bae2f25b7714b9be31bfd2852da4",
+    "live_created": "2026-05-12T05:32:23.5521123Z",
+    "oldbase": "amd64/debian@sha256:5263c837df7a258413048280b7d865ea36596ffd0eb92e836cb6ee451defd927",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:83f74388a0332d4c67079c2dbde4f17dfa91aa01dba2d9b249d3bc0fb6ce6766",
+     "2026-05-20T20:28:56.1335265Z",
+     "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "8.0.421",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:d395306e584d7069bb343f748a9cfa187e6d9ea80d704f7ee9f987daf7468d99",
+    "live_created": "2026-05-12T05:32:55.3752882Z",
+    "oldbase": "amd64/debian@sha256:5263c837df7a258413048280b7d865ea36596ffd0eb92e836cb6ee451defd927",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:f42dfe2bdde3b2aa499fea5ba12fe4de8e31e43d386d2178623243e51ee0f67f",
+     "2026-05-20T20:28:35.72583Z",
+     "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "9.0.314",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:e9d888fb3df1e29121eeab438a20f1354a42d5d453b83f979cde633ed6da1948",
+    "live_created": "2026-05-12T05:33:15.9657766Z",
+    "oldbase": "amd64/debian@sha256:5263c837df7a258413048280b7d865ea36596ffd0eb92e836cb6ee451defd927",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:0d2d99c1f384a6b9c8f37aaea952937b2ffff20aa150c7eb4fdeb0a968797d31",
+     "2026-05-20T20:29:45.1740324Z",
+     "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "ubuntu.azurecr.io/ubuntu:24.04",
+  "T0": "2026-05-20T02:19:35.418581+00:00",
+  "T1": "2026-05-20T20:45:50.880279+00:00",
+  "base_digest": "all=sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/8.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "8.0.27",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:aca207b5ece0c9fc74c065b8479ba7438b29ee26eac0a6fc1b9ae40c83a6ee47",
+    "live_created": "2026-05-12T05:33:40.6368298Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:748740465d0aadaa69ab6e6c295892f17d7a8f44a85090dbb571ec0bb8c5674f",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:2e6fa69e3994a7ab15984d355addc78efae081c40ffcd64ef9ed59c3ffbe244c",
+     "2026-05-20T20:43:55.6512693Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132"
+    ]
+   },
+   {
+    "dockerfile": "src/aspnet/9.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "9.0.16",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:bd37e72d78ccba0ebf1fb82152cfd63a96cfc15a122f888946e9d21f03faf058",
+    "live_created": "2026-05-12T05:33:47.6341762Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:748740465d0aadaa69ab6e6c295892f17d7a8f44a85090dbb571ec0bb8c5674f",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:74b4d1af49e40997271e28477b6027839ed53ccc07204c63834da94cc41afae8",
+     "2026-05-20T20:44:54.2986795Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/8.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "8.0.27",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:89e7e9b3478ac36fcd2df0d4a02c92265e50f794bb4a66d3b6db5e435a4e9b18",
+    "live_created": "2026-05-12T05:33:24.3458393Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:748740465d0aadaa69ab6e6c295892f17d7a8f44a85090dbb571ec0bb8c5674f",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:0269619efe076b062516bcbd56d2ab8ca917b2902f707893d043388e2dbab813",
+     "2026-05-20T20:43:37.5867098Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/9.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "9.0.16",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:f1de9a0a2d008993f2142a833a9be88074ec3ec7531b73578ec49b434488acc2",
+    "live_created": "2026-05-12T05:33:30.4745615Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:748740465d0aadaa69ab6e6c295892f17d7a8f44a85090dbb571ec0bb8c5674f",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:54b4f45472e8f1a803f0029fb3b5e4b43eddcf5428f8513be9de1b667317053b",
+     "2026-05-20T20:44:36.8356952Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/8.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "8.0.27",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:54e8f7bcad1c21de3ad809d8996053dea57eacef832621bf36f6cebf4f6b03ff",
+    "live_created": "2026-05-12T05:32:23.9841712Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:748740465d0aadaa69ab6e6c295892f17d7a8f44a85090dbb571ec0bb8c5674f",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:c27cc62ce05d5faadf7cb1dcb3dff4cc66e14540da251fa90ebc3ca93119aae3",
+     "2026-05-20T20:27:58.7411331Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/9.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "9.0.16",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:ff3d21372cc93aec2db48c52453f5e98038f8d9d3cff14134389451d901ea50d",
+    "live_created": "2026-05-12T05:32:29.9248851Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:748740465d0aadaa69ab6e6c295892f17d7a8f44a85090dbb571ec0bb8c5674f",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:c8482ffdf2acd499ada2a7b891f2734f0a94e81557f74e79a99314fa21b9fc88",
+     "2026-05-20T20:29:08.8820402Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/8.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "8.0.421",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:b87539ada40f432e6ab60566095941621a26e47676813434e9078750909498df",
+    "live_created": "2026-05-12T05:34:32.7340604Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:748740465d0aadaa69ab6e6c295892f17d7a8f44a85090dbb571ec0bb8c5674f",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:1d44c5bac8bfc92acb27b53ec081cbed39f3739ecdcdb8a46b1e49cd7690c483",
+     "2026-05-20T20:44:55.8120604Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/9.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "9.0.314",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:e36d7ca2df7937cb83cdbb10402f98d3f0f3bb3b59bd6a2329da163501c0a8ba",
+    "live_created": "2026-05-12T05:34:45.2756036Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:748740465d0aadaa69ab6e6c295892f17d7a8f44a85090dbb571ec0bb8c5674f",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:c46bebcb626e79bb19b59a2b03dde49620dfecda41364e012b3de8d113962c0e",
+     "2026-05-20T20:45:50.8802793Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132"
+    ]
+   },
+   {
+    "dockerfile": "src/aspnet/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "10.0.8",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:f36dbd191c9a58bb92b2bc4bd26933252822be56fa6797342b702d41c01fd4ef",
+    "live_created": "2026-05-12T05:33:41.9653107Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:748740465d0aadaa69ab6e6c295892f17d7a8f44a85090dbb571ec0bb8c5674f",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:a7f704b4b87284c80df9b90ab0e06810a241785204dc191ec05f2b26b5847623",
+     "2026-05-20T20:40:44.4436417Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "10.0.8",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:12f8e005e3b082bafe042dd4688e95d00fe1b2e093c59db441d80be60b97961b",
+    "live_created": "2026-05-12T05:33:24.6149969Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:748740465d0aadaa69ab6e6c295892f17d7a8f44a85090dbb571ec0bb8c5674f",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:01ce5748bb1d7d3f356524c1c1514b8c3f2a251e2b40e7d2c63f2dd4847bf1c4",
+     "2026-05-20T20:40:25.3948843Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "10.0.8",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:114235dab78c096b66d7414496a2192fb11a7d07e9afe76482c3589293e6335b",
+    "live_created": "2026-05-12T05:32:24.1631607Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:748740465d0aadaa69ab6e6c295892f17d7a8f44a85090dbb571ec0bb8c5674f",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:ee60966090752a153a0aff8e7cbe07b7319fb40c794533815ef2edfed47622a3",
+     "2026-05-20T20:24:50.3329409Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "10.0.300",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:95ce19ccaea2d89766ac07f30c8214b2cafd97c5212418937833421742b57acf",
+    "live_created": "2026-05-12T05:34:37.1146075Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:748740465d0aadaa69ab6e6c295892f17d7a8f44a85090dbb571ec0bb8c5674f",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:69ff714a42f7931475acfcd2792d69cd4a656e4f3653d520e25c0fbe3c6d0cba",
+     "2026-05-20T20:41:44.343363Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/10.0/noble-aot/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "10.0.300",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:c07477884d7e9daa34620fca3ed9fbdf6aa18a8d9ea3ca8c5998eafbf35f7304",
+    "live_created": "2026-05-12T05:35:02.4102397Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:748740465d0aadaa69ab6e6c295892f17d7a8f44a85090dbb571ec0bb8c5674f",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:76ce51d361bd5be4b531d07c9fef64e8d6c6d17c2dfc0e18137ca21e1604b864",
+     "2026-05-20T20:42:12.9058634Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "debian:bookworm-slim",
+  "T0": "2026-06-11T03:53:40+00:00",
+  "T1": "2026-06-12T12:32:20.519099+00:00",
+  "base_digest": "amd64=sha256:35ae959f6e83ffb465e7614d27b4fddd28288caa551fbca2798367567cce80d3;arm32=sha256:8e33a473afe891f40b5f2221010fead4a4c0e58c1530493eeeddb1dcc46748a3;arm64=sha256:1663827ae94a92b1f374b5daf5fe2bf55303e7e7c61b84ef9663e654224a5857",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "8.0.28",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:0f8deff3103f1efa42966627c5b7a883966a60480cdc32d415efdcfba0f4c6ce",
+    "live_created": "2026-06-09T21:35:48.8975075Z",
+    "oldbase": "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:c006d834ed8901755ba0c2cd27612075db1d04656992bd07a9738914a9ac3e16",
+     "2026-06-12T12:28:57.0714378Z",
+     "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb"
+    ]
+   },
+   {
+    "dockerfile": "src/aspnet/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "9.0.17",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:bcdc3eaca6e0dbb444f7845ca93c352cebe83676514244ab8dbb87cf9dfef08f",
+    "live_created": "2026-06-09T21:35:47.6433778Z",
+    "oldbase": "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:42a1ab43e74cc60835d60025f162fb5cdddcdd120cc10017376450f6b244e26a",
+     "2026-06-12T12:31:45.5673378Z",
+     "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "8.0.28",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:497208fb845497385cfee950008ba0966f7059b3d2775fbfcb7e93fa0052fcac",
+    "live_created": "2026-06-09T21:35:42.0487304Z",
+    "oldbase": "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:fe73be073d1ce577acea89d42b743d6e14117cb412ab6c80f66b3d5a4d234b44",
+     "2026-06-12T12:28:51.6591261Z",
+     "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "9.0.17",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:ca11c8c6eea88736be6494a414a981b3f28107ce7eb9d34f08b2dce54147d768",
+    "live_created": "2026-06-09T21:35:40.8128195Z",
+    "oldbase": "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:768facc20d58b7ff476e1c9ad374c2a8c83ccf72bdee2a3b9ada50e4ffcec312",
+     "2026-06-12T12:31:40.7347037Z",
+     "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "8.0.28",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:7795ce3d5ade99d5bfd7343956c9c9b4fc86dd6e171c8ae12d9404bd03e609d2",
+    "live_created": "2026-06-09T21:35:34.7436832Z",
+    "oldbase": "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:9f0a68a76b984519b85641845d4b2938e59c7848cab77197edf6a28c84da4cef",
+     "2026-06-12T12:28:44.278338Z",
+     "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "9.0.17",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:9e117593ce112da5ff04651cf151c8f580b4ed1ef49ca6c4deab09a0a017e3a8",
+    "live_created": "2026-06-09T21:35:33.6982849Z",
+    "oldbase": "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:b5c8811297e1b252d939c033fb4fb4c11000f3aed60d39f787a5ee9f3bf59e29",
+     "2026-06-12T12:31:33.7806033Z",
+     "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "8.0.422",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:5c967cdd29839b9de8000583ddb2765f5639d72ef60cc4c36045baf29622c304",
+    "live_created": "2026-06-09T21:36:26.907086Z",
+    "oldbase": "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:f0a109d780d99d7b45f4fc4db8113eba95b914ed5fb563650fa67899afb3703a",
+     "2026-06-12T12:29:34.2198905Z",
+     "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "9.0.315",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:818f9f218dfb7cb145374e6bc834153285221998da4ae30854b16d77a0faacf6",
+    "live_created": "2026-06-09T21:36:22.7982215Z",
+    "oldbase": "amd64/debian@sha256:cd6b13b6f3d38d18ffe9c18c69804688b974c720ac8c409530cc2e8723a9ec23",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:ce335689cb6296f4ab2b203d865097695899f505bdd8805e1ef802b4a740c732",
+     "2026-06-12T12:32:20.5190992Z",
+     "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "ubuntu.azurecr.io/ubuntu:22.04",
+  "T0": "2026-06-22T14:22:28.097346+00:00",
+  "T1": "2026-06-25T01:16:37.158006+00:00",
+  "base_digest": "all=sha256:2fb95c39cd913ced24e2aa85ca52081be176265a3058faed2fbd0d7e26f68205",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "8.0.28",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:9c30a0f25b2e6b0dd71857bcfce16b4fc6b68568410a922f8d0c4a8273f0aaa7",
+    "live_created": "2026-06-09T21:36:16.4508437Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:f7054b7d5262af3ffbb794eddc1e9e3331cdbd6adbb0be788d7f139c1aad5c48",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:3913e9a8ab73182576a01d372486e035019cd1d3d88265ae00aced63af5f2e21",
+     "2026-06-25T01:15:34.3911691Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:2fb95c39cd913ced24e2aa85ca52081be176265a3058faed2fbd0d7e26f68205"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "8.0.28",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:70d7fa95d9c0e592ca95d943d1f56bf5e4a0b0e2d562bd29529062b25accf7c9",
+    "live_created": "2026-06-09T21:35:57.302921Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:f7054b7d5262af3ffbb794eddc1e9e3331cdbd6adbb0be788d7f139c1aad5c48",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:e60edac411b7c0215d41b87f61eb852f9d8097fea4de8a37dbea8375fef386d6",
+     "2026-06-25T01:15:17.4487465Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:2fb95c39cd913ced24e2aa85ca52081be176265a3058faed2fbd0d7e26f68205"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "8.0.28",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:9167f5981b2e871960c21fdff00277777eea0826fa56cf98a1d7e001938e9314",
+    "live_created": "2026-06-09T21:35:18.5581474Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:f7054b7d5262af3ffbb794eddc1e9e3331cdbd6adbb0be788d7f139c1aad5c48",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:60b4ad641051b8d5215d3a75282fb930f72ddd0d9bc7f54e5a7cd828926e6d54",
+     "2026-06-25T01:14:38.1919593Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:2fb95c39cd913ced24e2aa85ca52081be176265a3058faed2fbd0d7e26f68205"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "8.0.422",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:bc542d2413cdef4756b76af369b1441e2de22b734ccc94418f155264e77f769a",
+    "live_created": "2026-06-09T21:37:10.8910469Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:f7054b7d5262af3ffbb794eddc1e9e3331cdbd6adbb0be788d7f139c1aad5c48",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:6be9e93b4a6903131c384946a60bf32fff796413aa3dc95fa5a9a55b9190f394",
+     "2026-06-25T01:16:37.1580069Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:2fb95c39cd913ced24e2aa85ca52081be176265a3058faed2fbd0d7e26f68205"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "ubuntu.azurecr.io/ubuntu:24.04",
+  "T0": "2026-06-23T01:38:56.289066+00:00",
+  "T1": "2026-06-25T01:14:19.847256+00:00",
+  "base_digest": "all=sha256:22a8228e1e48cbe7e0e0f2056e752ffb8a35950cda150a4e5e16417200bec648",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/8.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "8.0.28",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:8e05b89a0d0be3c418f09275fb2341578e517e25eb86827b5ef5d3a8390b7ca3",
+    "live_created": "2026-06-09T21:40:39.1226095Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:051d91f13f57791f9c449576ba9ebde069e12d800d85c3c86e9c38fa353b0a1a",
+     "2026-06-25T01:11:49.5320977Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:22a8228e1e48cbe7e0e0f2056e752ffb8a35950cda150a4e5e16417200bec648"
+    ]
+   },
+   {
+    "dockerfile": "src/aspnet/9.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "9.0.17",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:330b909e1ad229527f8a72e0f7fd4521bd3025aa66f7b12880dc6d55f6aad82f",
+    "live_created": "2026-06-09T21:40:41.3100845Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:e777270c518ab12379be9f8887f932318061504d84485569b908351890e70e68",
+     "2026-06-25T01:12:00.3866175Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:22a8228e1e48cbe7e0e0f2056e752ffb8a35950cda150a4e5e16417200bec648"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/8.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "8.0.28",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:089245aa93981029cc27126838b0195cd0e7d23db1d4650e134400147820546f",
+    "live_created": "2026-06-09T21:40:19.9347299Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:19a311642eb7ee9c985bd71b9e5618123879df4e8d948f7388a41b0ee4788e25",
+     "2026-06-25T01:11:31.732096Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:22a8228e1e48cbe7e0e0f2056e752ffb8a35950cda150a4e5e16417200bec648"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/9.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "9.0.17",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:bf6c2d464aa36712a1206742b6e6c0d26a4d75ae70c1fb3f0be8c794ba1fe1e5",
+    "live_created": "2026-06-09T21:40:17.6049602Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:484655e225b7c74b4dd1b93c32045d5cff2366996c324cfdec81da9472f1ba48",
+     "2026-06-25T01:11:44.2196818Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:22a8228e1e48cbe7e0e0f2056e752ffb8a35950cda150a4e5e16417200bec648"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/8.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "8.0.28",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:01c20321d5750f6c18bb696b0d0dc71c4a5e7277dba608b8615f232cd94435a8",
+    "live_created": "2026-06-09T21:35:27.8777673Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:248341a74a9fe22fc177698bbc14a4548a759f995fe984987fcc7f66dc053821",
+     "2026-06-25T01:10:26.6810999Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:22a8228e1e48cbe7e0e0f2056e752ffb8a35950cda150a4e5e16417200bec648"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/9.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "9.0.17",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:847ae8d981174084c8ee7a4c58e2827916ec05cc354116e2fb0df518af6faa48",
+    "live_created": "2026-06-09T21:35:31.0919346Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:53623899f8fb766985a4a35a08e0a2e27bf6b93fd039cdcbfaa7507ac11a216b",
+     "2026-06-25T01:10:40.5826633Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:22a8228e1e48cbe7e0e0f2056e752ffb8a35950cda150a4e5e16417200bec648"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/8.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "8.0.422",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:9389588ef8c45dfd1feaefe2fc2a1243d57e5151429880f748eeb3e711b5b188",
+    "live_created": "2026-06-09T21:41:37.0822774Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:2f93ab8327a297d6459bffd88621eb98d1b7bf42a8c440624be5f9ae33de0689",
+     "2026-06-25T01:12:57.4153299Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:22a8228e1e48cbe7e0e0f2056e752ffb8a35950cda150a4e5e16417200bec648"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/9.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "9.0.315",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:66d667488c71143a73cb51948cb1e1aa3dbab8dc6b43513a899a9007a0ee121e",
+    "live_created": "2026-06-09T21:41:42.9456311Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:f0c9179cb0a1b6c911abb366b1ce229c8acd0bf01174c45a39d68479f9433050",
+     "2026-06-25T01:13:07.3766709Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:22a8228e1e48cbe7e0e0f2056e752ffb8a35950cda150a4e5e16417200bec648"
+    ]
+   },
+   {
+    "dockerfile": "src/aspnet/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "10.0.9",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:c19198537985ea35a6d24d2403ff13d5846971b9c7adf15dad469b08d717a923",
+    "live_created": "2026-06-09T22:35:19.9986985Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:68abecb063cf367fdce0a7f0ab5678beaa99f60c7f616df862ca2a51c387d4e7",
+     "2026-06-25T01:11:54.9077687Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:22a8228e1e48cbe7e0e0f2056e752ffb8a35950cda150a4e5e16417200bec648"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "10.0.9",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:567d204c2121716af76125c401f0684cfe06f8c6ba9a6783374464f625b79acb",
+    "live_created": "2026-06-09T22:35:02.8084006Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:be255200babf94801c2ebad19dbfb69c87345bdeb481920d0f479c815e52f672",
+     "2026-06-25T01:11:37.0520451Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:22a8228e1e48cbe7e0e0f2056e752ffb8a35950cda150a4e5e16417200bec648"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "10.0.9",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:753d65b55bcba7c2f72f0ea7999c998e59a851f7f06803590bdfb8165f5a8ce0",
+    "live_created": "2026-06-09T22:33:21.5046866Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:2785f3f766217c9af963efa7cc299b01cd5c6c55ca97d41d5e914303e43b7878",
+     "2026-06-25T01:10:30.9643763Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:22a8228e1e48cbe7e0e0f2056e752ffb8a35950cda150a4e5e16417200bec648"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "10.0.301",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:46a703da08438d0b2cf11a1898ed81b9fc28c83787b25e5220dc47c43bb90aa3",
+    "live_created": "2026-06-09T22:36:16.2571226Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:493fca072aac81307027cbb7b7c9a82b6e87d222af315504d05dc6530e69b519",
+     "2026-06-25T01:13:04.715509Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:22a8228e1e48cbe7e0e0f2056e752ffb8a35950cda150a4e5e16417200bec648"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/10.0/noble-aot/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "10.0.301",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:e38fcafe2a86064a719287377eac8d16f73595ad9de48e7c348c378d37dceb9f",
+    "live_created": "2026-06-09T22:36:39.5684892Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:cca8c6b09b300811ba53865118edd0275fc4f9b18bcc1aa00e83765613df0822",
+     "2026-06-25T01:13:34.8282274Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:22a8228e1e48cbe7e0e0f2056e752ffb8a35950cda150a4e5e16417200bec648"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "debian:bookworm-slim",
+  "T0": "2026-06-24T02:57:45+00:00",
+  "T1": "2026-06-25T01:11:53.719368+00:00",
+  "base_digest": "amd64=sha256:1def178129dfb5f24db43afbf2fcac04530012e3264ba4ff81c71184e17a9ee4;arm32=sha256:56a2745f9123ada12da1e3f7d5df5fcb71d4d26807d05e9b3554edc08770fbb9;arm64=sha256:675b032d19e294c9eb2525b24ee63e6dc718854a481c6fd6f5e0aefcaf8208a1",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "8.0.28",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:c006d834ed8901755ba0c2cd27612075db1d04656992bd07a9738914a9ac3e16",
+    "live_created": "2026-06-12T12:28:57.0714378Z",
+    "oldbase": "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:4339fea693c6b8a73706d8b5f7f71dfbe616db2fa664b4d933dbfb91ef10a337",
+     "2026-06-25T01:11:15.958684Z",
+     "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9"
+    ]
+   },
+   {
+    "dockerfile": "src/aspnet/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "9.0.17",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:42a1ab43e74cc60835d60025f162fb5cdddcdd120cc10017376450f6b244e26a",
+    "live_created": "2026-06-12T12:31:45.5673378Z",
+    "oldbase": "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:160a161219e2a28ab2a7ca573a08c9edbca13b715d29d02fff2df1ad2bc695c4",
+     "2026-06-25T01:10:38.3218203Z",
+     "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "8.0.28",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:fe73be073d1ce577acea89d42b743d6e14117cb412ab6c80f66b3d5a4d234b44",
+    "live_created": "2026-06-12T12:28:51.6591261Z",
+    "oldbase": "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:8d10535b16bdd36e2b20ada4fa28ff95764434e23f2110876b773a4fb574c37a",
+     "2026-06-25T01:11:09.4779392Z",
+     "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "9.0.17",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:768facc20d58b7ff476e1c9ad374c2a8c83ccf72bdee2a3b9ada50e4ffcec312",
+    "live_created": "2026-06-12T12:31:40.7347037Z",
+    "oldbase": "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:4244a3003907ff8dffce23e43e485a3b21363f2d3bd2bdeed28ac925865eb292",
+     "2026-06-25T01:10:32.7623044Z",
+     "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "8.0.28",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:9f0a68a76b984519b85641845d4b2938e59c7848cab77197edf6a28c84da4cef",
+    "live_created": "2026-06-12T12:28:44.278338Z",
+    "oldbase": "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:2a3def27b82371d5866a7090f308b6a1bc7917822f05fe64da4db0036fb1cec0",
+     "2026-06-25T01:11:02.3171015Z",
+     "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "9.0.17",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:b5c8811297e1b252d939c033fb4fb4c11000f3aed60d39f787a5ee9f3bf59e29",
+    "live_created": "2026-06-12T12:31:33.7806033Z",
+    "oldbase": "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:aa8a4f02691e78b420f8e554466315348be1911bd22927ca4782f9e5d3c70676",
+     "2026-06-25T01:10:25.6642827Z",
+     "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "8.0.422",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:f0a109d780d99d7b45f4fc4db8113eba95b914ed5fb563650fa67899afb3703a",
+    "live_created": "2026-06-12T12:29:34.2198905Z",
+    "oldbase": "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:098ea573e99bba34522764de6b73f1260c9c6b92122819c36fe718bd923c2af1",
+     "2026-06-25T01:11:53.7193688Z",
+     "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "9.0.315",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:ce335689cb6296f4ab2b203d865097695899f505bdd8805e1ef802b4a740c732",
+    "live_created": "2026-06-12T12:32:20.5190992Z",
+    "oldbase": "amd64/debian@sha256:371019727405a1a8bf4a794ea232dce37c2484421c7d36dabc03488cfea232cb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:01d19ab413d40b00379bb3bc74f5c6df583baf25ca7d49b38f21e5f9cfcc79af",
+     "2026-06-25T01:11:21.3720218Z",
+     "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "ubuntu.azurecr.io/ubuntu:26.04",
+  "T0": "2026-06-27T11:19:49.416140+00:00",
+  "T1": "2026-07-08T20:31:21.436640+00:00",
+  "base_digest": "all=sha256:b5d8146c52b57381de84f4cbbf47c2f637e0f4017fe5a4a54f71251bde83fafa",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/11.0/resolute/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "11.0.0-preview.5",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:f089d76daa2c2098b50e7be79c73b66f5a0eeeddda2399c046fffb6fd0af525b",
+    "live_created": "2026-06-10T08:30:36.7908261Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:215ce47dc5c697ba3bcda7367ac1f6448d039306017d3c6a539dcefd2911efdb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:ace3829481cfd51d598af040ee5a5b3ebbb0877d6e88fc73164e3ebab96608b9",
+     "2026-07-08T20:29:37.0302047Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:b5d8146c52b57381de84f4cbbf47c2f637e0f4017fe5a4a54f71251bde83fafa"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/11.0/resolute/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "11.0.0-preview.5",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:7b84c15505559d4fa7f68118d67a87749c1d66fd2d25240dc645aebcbe08821f",
+    "live_created": "2026-06-10T08:30:31.5424675Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:215ce47dc5c697ba3bcda7367ac1f6448d039306017d3c6a539dcefd2911efdb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:37250365835f90dc0a6e38c4bf3b685b4a0959ed8a4cc340b22ae4203ff4cc25",
+     "2026-07-08T20:29:31.5455446Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:b5d8146c52b57381de84f4cbbf47c2f637e0f4017fe5a4a54f71251bde83fafa"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/11.0/resolute/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "11.0.0-preview.5",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:a10ab214af160c84d357d2bbddb742066d4ed1138fbd544fb672ffeb965cb19e",
+    "live_created": "2026-06-10T08:30:23.7528018Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:215ce47dc5c697ba3bcda7367ac1f6448d039306017d3c6a539dcefd2911efdb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:eafa16d14fb7e613394068257d867998fc4adcc3ec16b9670e2fda94c2702d13",
+     "2026-07-08T20:29:23.6372394Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:b5d8146c52b57381de84f4cbbf47c2f637e0f4017fe5a4a54f71251bde83fafa"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/11.0/resolute-aot/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "11.0.100-preview.5",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:5637fc4b498af5a640a1b4cee2f3b260d0b22cabbe0e16d8dccd4cdafa364e20",
+    "live_created": "2026-06-10T08:31:42.8064783Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:215ce47dc5c697ba3bcda7367ac1f6448d039306017d3c6a539dcefd2911efdb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:502ca4e6af1ee0c1e2e347ed1b831ec2143d994dae67c4efea5d13944bd51e26",
+     "2026-07-08T20:30:49.1886163Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:b5d8146c52b57381de84f4cbbf47c2f637e0f4017fe5a4a54f71251bde83fafa"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/11.0/resolute/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "11.0.100-preview.5",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:07684a4412f99f40219620d7f86839c1ca70f2e3ff2e2db93b21084aba4d39f1",
+    "live_created": "2026-06-10T08:31:13.8900189Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:215ce47dc5c697ba3bcda7367ac1f6448d039306017d3c6a539dcefd2911efdb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:ac3df921e7e4c3eb1c3c0a2593a059d652bb521f4f64e2dd85c382ae1f95121c",
+     "2026-07-08T20:30:17.9817992Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:b5d8146c52b57381de84f4cbbf47c2f637e0f4017fe5a4a54f71251bde83fafa"
+    ]
+   },
+   {
+    "dockerfile": "src/aspnet/10.0/resolute/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "10.0.9",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:6c6aaca7f090aea7a867323be4c4d49601dbbfc15db02403010454cda6d26d50",
+    "live_created": "2026-06-10T08:30:23.9875227Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:215ce47dc5c697ba3bcda7367ac1f6448d039306017d3c6a539dcefd2911efdb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:515491e73b78ffe8a146a54d3e1ce675629eb2d4f7c3aa3db8cc8bdc45494205",
+     "2026-07-08T20:29:23.6455865Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:b5d8146c52b57381de84f4cbbf47c2f637e0f4017fe5a4a54f71251bde83fafa"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/10.0/resolute/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "10.0.9",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:074c9593c27bd3babc66c06d606b3953f7c72191e9be7c503bd3864ddcbb02fa",
+    "live_created": "2026-06-10T08:30:18.8034086Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:215ce47dc5c697ba3bcda7367ac1f6448d039306017d3c6a539dcefd2911efdb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:6aa62f5b22d8619b0c8ab53f113812118b92ba0d478041c22b036aaa37b81db8",
+     "2026-07-08T20:29:18.7986276Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:b5d8146c52b57381de84f4cbbf47c2f637e0f4017fe5a4a54f71251bde83fafa"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/10.0/resolute/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "10.0.9",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:fc37342362a0b37e49084747b0ec965521cea54cc376b8848efbbd72237a9b50",
+    "live_created": "2026-06-10T08:30:11.359781Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:215ce47dc5c697ba3bcda7367ac1f6448d039306017d3c6a539dcefd2911efdb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:3d97645b5aab0850025ffac89216b12c0b2f59f3f45df4214d0c492ef2c1e322",
+     "2026-07-08T20:29:11.7934833Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:b5d8146c52b57381de84f4cbbf47c2f637e0f4017fe5a4a54f71251bde83fafa"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/10.0/resolute-aot/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "10.0.301",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:b097c2123af7bac0cc542b46fb3f6804987130f3946390bf6884197ecf23ab50",
+    "live_created": "2026-06-10T08:31:28.404884Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:215ce47dc5c697ba3bcda7367ac1f6448d039306017d3c6a539dcefd2911efdb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:0ecde9b55d5c3897f0bea9a41e53c3cf06e5ccb7d766b9194c8a6deef7fbc632",
+     "2026-07-08T20:30:33.7868803Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:b5d8146c52b57381de84f4cbbf47c2f637e0f4017fe5a4a54f71251bde83fafa"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/10.0/resolute/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "10.0.301",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:a2db0abd47a6f6fa8f8e84e477d213ccf824b0c3873d35c516f5b78cc3df0666",
+    "live_created": "2026-06-10T08:31:03.1400329Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:215ce47dc5c697ba3bcda7367ac1f6448d039306017d3c6a539dcefd2911efdb",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:4265886564819acf37ee3510889c0f4600ac13eec1d70edb81ea471e44d435f0",
+     "2026-07-08T20:30:01.9895298Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:b5d8146c52b57381de84f4cbbf47c2f637e0f4017fe5a4a54f71251bde83fafa"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "ubuntu.azurecr.io/ubuntu:22.04",
+  "T0": "2026-06-29T11:30:01.098128+00:00",
+  "T1": "2026-07-08T20:30:58.519904+00:00",
+  "base_digest": "all=sha256:9ef2baf83b26485e2a4c36afefd01d8ebe59f9c48c8486f522c20d76c522bcc3",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "8.0.28",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:3913e9a8ab73182576a01d372486e035019cd1d3d88265ae00aced63af5f2e21",
+    "live_created": "2026-06-25T01:15:34.3911691Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:2fb95c39cd913ced24e2aa85ca52081be176265a3058faed2fbd0d7e26f68205",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:ee1f6ef717accffeccf38dca36c40aefc1b65eaf6886d154f1cc4cadfc68a44f",
+     "2026-07-08T20:30:13.5443905Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:9ef2baf83b26485e2a4c36afefd01d8ebe59f9c48c8486f522c20d76c522bcc3"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "8.0.28",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:e60edac411b7c0215d41b87f61eb852f9d8097fea4de8a37dbea8375fef386d6",
+    "live_created": "2026-06-25T01:15:17.4487465Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:2fb95c39cd913ced24e2aa85ca52081be176265a3058faed2fbd0d7e26f68205",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:62fa3d8f716c60be1eabb8cd8a8ce2ace095dd10699008c8a20f8a87b33f39c0",
+     "2026-07-08T20:30:08.5115306Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:9ef2baf83b26485e2a4c36afefd01d8ebe59f9c48c8486f522c20d76c522bcc3"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "8.0.28",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:60b4ad641051b8d5215d3a75282fb930f72ddd0d9bc7f54e5a7cd828926e6d54",
+    "live_created": "2026-06-25T01:14:38.1919593Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:2fb95c39cd913ced24e2aa85ca52081be176265a3058faed2fbd0d7e26f68205",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:178983dac6a2169dd48e2fc0585e3ab72bd4da9d96b4bc53b6a5e40e687aca90",
+     "2026-07-08T20:30:01.108392Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:9ef2baf83b26485e2a4c36afefd01d8ebe59f9c48c8486f522c20d76c522bcc3"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "8.0.422",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:6be9e93b4a6903131c384946a60bf32fff796413aa3dc95fa5a9a55b9190f394",
+    "live_created": "2026-06-25T01:16:37.1580069Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:2fb95c39cd913ced24e2aa85ca52081be176265a3058faed2fbd0d7e26f68205",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:ef7b84385a11da792f1811f38829e4c439de4ebaa8caa7b91b8b8210cfa0d629",
+     "2026-07-08T20:30:55.0037189Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:9ef2baf83b26485e2a4c36afefd01d8ebe59f9c48c8486f522c20d76c522bcc3"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "debian:bookworm-slim",
+  "T0": "2026-07-14T03:57:04+00:00",
+  "T1": "2026-07-24T17:53:18.454460+00:00",
+  "base_digest": "amd64=sha256:63a496b5d3b99214b39f5ed70eb71a61e590a77979c79cbee4faf991f8c0783e;arm32=sha256:ec764cff638c704fd2be302d3b62a590476d37a968ff668d94dea0f0ef2c0921;arm64=sha256:9b67294679b30e5d6ab257b40594feeb4a4b81f7fcf4131f4decf0d6a212a9b0",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "8.0.29",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:6391fb08009d28f9a74df93ab08711082041d4c79672a4354fbe605ddb817fa1",
+    "live_created": "2026-07-14T00:49:50.8202232Z",
+    "oldbase": "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:f2394291cac4674188c517e4687db78cf8fdc753c6b3e45606cfb35135480d36",
+     "2026-07-24T17:52:24.5000396Z",
+     "amd64/debian@sha256:892138036e9a4b97bf0375c0656c68243577afa41ef22b82ae1b64c60c3351fc"
+    ]
+   },
+   {
+    "dockerfile": "src/aspnet/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "9.0.18",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:bfa07183241f1dc7e8152f1bb7a57e473f12d3429f719970b9d16df52605fb05",
+    "live_created": "2026-07-14T00:50:04.5307557Z",
+    "oldbase": "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:4972103725bd69e18c3968b437f6e76f0d37b3d45f1948a15bb8a11d48bb95e8",
+     "2026-07-24T17:52:41.4170061Z",
+     "amd64/debian@sha256:892138036e9a4b97bf0375c0656c68243577afa41ef22b82ae1b64c60c3351fc"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "8.0.29",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:317a4cd951c6e381242216103f9d180d8ebbc445f45b3b0a6bd247eb39bf1d34",
+    "live_created": "2026-07-14T00:49:44.9677941Z",
+    "oldbase": "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:44a59ee9111e2b6666ff7fe142a6ff043e07661227efc25cf27312f49c722874",
+     "2026-07-24T17:52:19.3020386Z",
+     "amd64/debian@sha256:892138036e9a4b97bf0375c0656c68243577afa41ef22b82ae1b64c60c3351fc"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "9.0.18",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:c43294d2527874899474e0aa6bcccf55c5a62b0d4528e75894e15070a254f327",
+    "live_created": "2026-07-14T00:49:58.3931102Z",
+    "oldbase": "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:483b733e689ab5f6c7c369e84f901c915af6fd26cbcbb66987df85af162d9070",
+     "2026-07-24T17:52:36.1123564Z",
+     "amd64/debian@sha256:892138036e9a4b97bf0375c0656c68243577afa41ef22b82ae1b64c60c3351fc"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "8.0.29",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:f7009d0f32920b9cd41aae06887292dfee88c87d5f3e29d9070ac908224d7201",
+    "live_created": "2026-07-14T00:49:37.5758719Z",
+    "oldbase": "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:0a7ec4fcf4922751eb630825c22a2bdbbf2ae64a23a38fb90c53377cf3a68bfc",
+     "2026-07-24T17:52:11.8992858Z",
+     "amd64/debian@sha256:892138036e9a4b97bf0375c0656c68243577afa41ef22b82ae1b64c60c3351fc"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "9.0.18",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:ff52f158f118e80084e7d08d19e7eddd0919930dfb73ce5951bb4cc23e8ae249",
+    "live_created": "2026-07-14T00:49:50.116865Z",
+    "oldbase": "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:1615015d3efc44fbeccd9ca04d92b0c32be18be06fc305e58ef24af7f023f6e6",
+     "2026-07-24T17:52:28.6191954Z",
+     "amd64/debian@sha256:892138036e9a4b97bf0375c0656c68243577afa41ef22b82ae1b64c60c3351fc"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "8.0.423",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:aabe48e2f28d3a10bed9cfb7beb8afc7ad4234578c0fdb11f03413b69941faea",
+    "live_created": "2026-07-14T00:50:26.1064899Z",
+    "oldbase": "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:2dd7f3b0ad1dfda8507d3dd023b67213acb35489632a0c48efb6cee1dbe0eca9",
+     "2026-07-24T17:53:03.0891004Z",
+     "amd64/debian@sha256:892138036e9a4b97bf0375c0656c68243577afa41ef22b82ae1b64c60c3351fc"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "9.0.316",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:8f7c551c5e8a0715dbcdb1a1dd678b9f71aa587f053c94a1e42c8d98fcfd317a",
+    "live_created": "2026-07-14T00:50:45.7488779Z",
+    "oldbase": "amd64/debian@sha256:2e8278227d0bcb567bc8b23fe073d4181f9e940b367cef189f2e5b764ad2edd9",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:06a75f53a5d000ac7e041165295a1dffc1c7c0138350dbb0787229dc64469d8d",
+     "2026-07-24T17:53:18.4544606Z",
+     "amd64/debian@sha256:892138036e9a4b97bf0375c0656c68243577afa41ef22b82ae1b64c60c3351fc"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "ubuntu.azurecr.io/ubuntu:22.04",
+  "T0": "2026-11-04T09:15:16.490159+00:00",
+  "T1": "2026-11-05T23:00:22.684664+00:00",
+  "base_digest": "all=sha256:f5264115900407067d7d16a157c430edb53fd786de2330d310d698a8dfc12ff6",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "8.0.33",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:93ba05b90ba0247b2b901606d8dfe53c6d741ad5635ba2fa7f2be744537acade",
+    "live_created": "2026-10-26T00:29:35.8974616Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:7e421ec89eccbc7b0b38c0e4cea41548b4bd0d4cff63c42355fadd0369f49fa0",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:d3d7db1e6d23ed2ec3ab7e250553f478f41f91b448aa3efdfff2299a026b28b2",
+     "2026-11-05T22:59:11.9475824Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:f5264115900407067d7d16a157c430edb53fd786de2330d310d698a8dfc12ff6"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "8.0.33",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:bc695f89ace6914501a4a4034e50e77fd9715e7e8e63d28652d776aee194f6f5",
+    "live_created": "2026-10-26T00:29:30.6287711Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:7e421ec89eccbc7b0b38c0e4cea41548b4bd0d4cff63c42355fadd0369f49fa0",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:1eefa3bc966a17a57e7144e8b285ea123005a8c6d1f9cbfafcbd7f63e387f274",
+     "2026-11-05T22:58:54.419958Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:f5264115900407067d7d16a157c430edb53fd786de2330d310d698a8dfc12ff6"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "8.0.33",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:f579e42197e2585d581105fae21043084d6612af547f203705803302cafb3de9",
+    "live_created": "2026-10-26T00:29:22.7193555Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:7e421ec89eccbc7b0b38c0e4cea41548b4bd0d4cff63c42355fadd0369f49fa0",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:7b25062c68e4175263aab0b048464c8530591a40454846caf8f95688a229fbe1",
+     "2026-11-05T22:58:09.0153297Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:f5264115900407067d7d16a157c430edb53fd786de2330d310d698a8dfc12ff6"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "8.0.427",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:8b8c4ab366b85fdf4d57d5c43834b258d46359568eb3267f5e655dbb6a74adce",
+    "live_created": "2026-10-26T00:30:17.8833608Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:7e421ec89eccbc7b0b38c0e4cea41548b4bd0d4cff63c42355fadd0369f49fa0",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:ea0964bf4d151949253aea7a902ad16c9524b5ec7f5fe9a13a1872f9a75e3e56",
+     "2026-11-05T23:00:02.6834071Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:f5264115900407067d7d16a157c430edb53fd786de2330d310d698a8dfc12ff6"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "debian:bookworm-slim",
+  "T0": "2026-11-05T08:49:11+00:00",
+  "T1": "2026-11-05T22:59:02.556207+00:00",
+  "base_digest": "amd64=sha256:c67e92c8099ba22853ab4cfda7cfb494d253d6012ca82dee98ba8976772af018;arm32=sha256:50b15ac0f2b79ba71bad6a3c7606e992c4cc3213aa9b47700efebe7e8678931f;arm64=sha256:ec8534cda2cb30f29f44f23e135297af7a1496f2990fd8e4e84aa36b081a757a",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "8.0.33",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:0e274f165134f4a7802017c33a11afcb12b3d480de644d56d5ec4a41a5194ca9",
+    "live_created": "2026-10-28T04:28:35.420991Z",
+    "oldbase": "amd64/debian@sha256:84359834bcb6c589fe3c354da7b06a5268d42dcc1c1831b2c32bbcf9263ecf1d",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:69687f78b22143b8b7e776af1056808fc2a1883397bf8eb150d6ffcfda241a9b",
+     "2026-11-05T22:57:37.742828Z",
+     "amd64/debian@sha256:3c47aac046883c58c8ae27684487e475f9f4a239fa23b0d44b4f70772c9d0907"
+    ]
+   },
+   {
+    "dockerfile": "src/aspnet/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "9.0.22",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:6a04c40d0f59e86238e272d6342fbda7f53ceef01b3fa0304fa5ff963aa6c85f",
+    "live_created": "2026-10-28T04:29:25.6874935Z",
+    "oldbase": "amd64/debian@sha256:84359834bcb6c589fe3c354da7b06a5268d42dcc1c1831b2c32bbcf9263ecf1d",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:19650eb8db4afc2eb68da4b1174c8cb12bb9b2dc2ecbc22dd96e186840899380",
+     "2026-11-05T22:57:46.0131129Z",
+     "amd64/debian@sha256:3c47aac046883c58c8ae27684487e475f9f4a239fa23b0d44b4f70772c9d0907"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "8.0.33",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:4bed79c73dbc051b932b41c3b54ae112d8fdc26d415f6f99dd53ab8d0e99aeb2",
+    "live_created": "2026-10-28T04:28:29.8703847Z",
+    "oldbase": "amd64/debian@sha256:84359834bcb6c589fe3c354da7b06a5268d42dcc1c1831b2c32bbcf9263ecf1d",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:cba1707cc61e11863724a336b5105c18984712dec77f70f11e8a5a8bc389d408",
+     "2026-11-05T22:57:33.5439675Z",
+     "amd64/debian@sha256:3c47aac046883c58c8ae27684487e475f9f4a239fa23b0d44b4f70772c9d0907"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "9.0.22",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:3377038df73e521b72a6aea0bb1837b1da4aff6cd18b7c3a545655d91130b039",
+    "live_created": "2026-10-28T04:29:20.1801939Z",
+    "oldbase": "amd64/debian@sha256:84359834bcb6c589fe3c354da7b06a5268d42dcc1c1831b2c32bbcf9263ecf1d",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:575c555cb04de428b20f50280e1ec594e68829eee2904b53350b047d1a543035",
+     "2026-11-05T22:57:41.1852832Z",
+     "amd64/debian@sha256:3c47aac046883c58c8ae27684487e475f9f4a239fa23b0d44b4f70772c9d0907"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "8.0.33",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:81077ee44947cafd91c1ee30f3b19e3e99fdfc43af74936eb31d6d9967b4f2de",
+    "live_created": "2026-10-28T04:28:22.5175769Z",
+    "oldbase": "amd64/debian@sha256:84359834bcb6c589fe3c354da7b06a5268d42dcc1c1831b2c32bbcf9263ecf1d",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:9656d25075a0c3c46d9d6758fe0a8de91c66473a0f976b8b436b9999307fb6b7",
+     "2026-11-05T22:57:27.4690945Z",
+     "amd64/debian@sha256:3c47aac046883c58c8ae27684487e475f9f4a239fa23b0d44b4f70772c9d0907"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "9.0.22",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:addc0b07c77ed2ce1adab42e6ca5a562f5effa4f8dd9d7dd0e429e0e8747e718",
+    "live_created": "2026-10-28T04:29:12.4285999Z",
+    "oldbase": "amd64/debian@sha256:84359834bcb6c589fe3c354da7b06a5268d42dcc1c1831b2c32bbcf9263ecf1d",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:4680cf8c24dd8b99eddd39aa320d967eba20cb8372a86742341b2957a9172468",
+     "2026-11-05T22:57:35.048658Z",
+     "amd64/debian@sha256:3c47aac046883c58c8ae27684487e475f9f4a239fa23b0d44b4f70772c9d0907"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/8.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "8.0.427",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:458bbff44a116eaa8bc91ed43ecb4da4d0dd5cddc977585ad831185e466183c1",
+    "live_created": "2026-10-28T04:29:12.2706312Z",
+    "oldbase": "amd64/debian@sha256:84359834bcb6c589fe3c354da7b06a5268d42dcc1c1831b2c32bbcf9263ecf1d",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:d695ad1121ee667bac8ab1c6584bdae7ccfdf8229c38495019c3db6cb89fc592",
+     "2026-11-05T22:58:12.3250212Z",
+     "amd64/debian@sha256:3c47aac046883c58c8ae27684487e475f9f4a239fa23b0d44b4f70772c9d0907"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/9.0/bookworm-slim/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "9.0.320",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:08119e03e54798da1c7262a45503e85d7e172421656c19442c7ad4398575d153",
+    "live_created": "2026-10-28T04:30:01.6257931Z",
+    "oldbase": "amd64/debian@sha256:84359834bcb6c589fe3c354da7b06a5268d42dcc1c1831b2c32bbcf9263ecf1d",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:a4e28cc0a79bf385015fdd0e35a9d625bf2df7e78bba73ef741572672b50f756",
+     "2026-11-05T22:58:18.484677Z",
+     "amd64/debian@sha256:3c47aac046883c58c8ae27684487e475f9f4a239fa23b0d44b4f70772c9d0907"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "ubuntu.azurecr.io/ubuntu:22.04",
+  "T0": "2026-11-09T12:55:58.822946+00:00",
+  "T1": "2026-11-10T15:59:07.110216+00:00",
+  "base_digest": "all=sha256:1c59bdc81f1f9228439ac4abdf3ad16cb3fda94fa9a5a7a6b18acb16ec34abb1",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "8.0.33",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:d3d7db1e6d23ed2ec3ab7e250553f478f41f91b448aa3efdfff2299a026b28b2",
+    "live_created": "2026-11-05T22:59:11.9475824Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:f5264115900407067d7d16a157c430edb53fd786de2330d310d698a8dfc12ff6",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:c39c42e7c2bcd081b0a16b8c860eaf3b1783bde7d07bfb484701359004d39191",
+     "2026-11-10T15:57:05.5581774Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:82d7c4c4039a00dcd010fb175e136bcec3c79ce25c334666b09a483d2953876b"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "8.0.33",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:1eefa3bc966a17a57e7144e8b285ea123005a8c6d1f9cbfafcbd7f63e387f274",
+    "live_created": "2026-11-05T22:58:54.419958Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:f5264115900407067d7d16a157c430edb53fd786de2330d310d698a8dfc12ff6",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:2ab5c64e3febb37bb0fc3d52825412282d19e5561a13e658715f93165631a6b8",
+     "2026-11-10T15:56:51.2475229Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:82d7c4c4039a00dcd010fb175e136bcec3c79ce25c334666b09a483d2953876b"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "8.0.33",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:7b25062c68e4175263aab0b048464c8530591a40454846caf8f95688a229fbe1",
+    "live_created": "2026-11-05T22:58:09.0153297Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:f5264115900407067d7d16a157c430edb53fd786de2330d310d698a8dfc12ff6",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:85fd4af59cde84ffa71d0fa01e99bab59d7342c80f6033e63b5d9e0edb6c59e3",
+     "2026-11-10T15:56:05.4027553Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:82d7c4c4039a00dcd010fb175e136bcec3c79ce25c334666b09a483d2953876b"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/8.0/jammy/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "8.0.427",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:ea0964bf4d151949253aea7a902ad16c9524b5ec7f5fe9a13a1872f9a75e3e56",
+    "live_created": "2026-11-05T23:00:02.6834071Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:f5264115900407067d7d16a157c430edb53fd786de2330d310d698a8dfc12ff6",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:3008591ea9923926fc28298a01db9daed48c0cb053a43cca7e6ef8b030abd9ca",
+     "2026-11-10T15:57:54.9151942Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:82d7c4c4039a00dcd010fb175e136bcec3c79ce25c334666b09a483d2953876b"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "ubuntu.azurecr.io/ubuntu:24.04",
+  "T0": "2026-11-09T16:45:56.067460+00:00",
+  "T1": "2026-11-10T16:08:56.497817+00:00",
+  "base_digest": "all=sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/8.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "8.0.33",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:f86b5ff2db2874cd875150867666c2c0d5c7cd2a3f542a0f04feba5ddc9a50a7",
+    "live_created": "2026-11-05T22:58:55.0666969Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:e700eff42bffb30b0aa37029e5a9083745fbb1fa86420711b2c9639b51fc77f7",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:1d09ff548463aac4645771ec96b8ced39b778c46edc4841ee41f08759d2060c8",
+     "2026-11-10T16:02:50.2797948Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc"
+    ]
+   },
+   {
+    "dockerfile": "src/aspnet/9.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "9.0.22",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:1e77e8511b31c84e839d663d2e53e241741ccd53121fa1b1775d2a280b2060eb",
+    "live_created": "2026-11-05T22:58:41.5379971Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:e700eff42bffb30b0aa37029e5a9083745fbb1fa86420711b2c9639b51fc77f7",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:31e96281faff842818e11b1b25891e58eb1c9ae75ba5bf178535fb5639d1a57a",
+     "2026-11-10T15:58:16.2420897Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/8.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "8.0.33",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:fc1d69e16bcda7b01c442ceb757159e780c44b92816addae836088940d9978bf",
+    "live_created": "2026-11-05T22:58:41.7207359Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:e700eff42bffb30b0aa37029e5a9083745fbb1fa86420711b2c9639b51fc77f7",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:b62619b042e2ed1e25d6e23e860481c4240e945fc231476369ec0d0ac9b60fcf",
+     "2026-11-10T16:02:35.0611435Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/9.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "9.0.22",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:22740886cb72b2524a8531482ffc92c3837f5e1507cf2269ad564beae4e1a6e6",
+    "live_created": "2026-11-05T22:58:28.1725035Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:e700eff42bffb30b0aa37029e5a9083745fbb1fa86420711b2c9639b51fc77f7",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:9e1527eb927daa4f32d7b6aecb64988b08dbb83f81420b3a486591edfd5ead79",
+     "2026-11-10T15:58:01.6179056Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/8.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "8.0.33",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:bb5e07e936d697857f912c9895cb63ff28cd15a339509168f99a1851f44fa092",
+    "live_created": "2026-11-05T22:57:31.6740907Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:e700eff42bffb30b0aa37029e5a9083745fbb1fa86420711b2c9639b51fc77f7",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:24f3e6fcca8dd5dd145efd55bfa97d6c9d4931b332fdf32e109373d158e1c0da",
+     "2026-11-10T15:57:15.3504987Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/9.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "9.0.22",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:5b82d77b46c69ff4e2d9e1e0351ae6b2da5015f4e0e7a85d79fdcad2019a2d32",
+    "live_created": "2026-11-05T22:57:25.0190037Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:e700eff42bffb30b0aa37029e5a9083745fbb1fa86420711b2c9639b51fc77f7",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:12d9a6f740cb7142a346d7988fe386915cfad37b960dab900c7606850434851a",
+     "2026-11-10T15:56:37.5132588Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/8.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "8.0.427",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:bb51de8ffd4ae9efaa424be791e25b68c98ed5063e27eefb520772e0474abb2a",
+    "live_created": "2026-11-05T22:59:44.0565859Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:e700eff42bffb30b0aa37029e5a9083745fbb1fa86420711b2c9639b51fc77f7",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:e061190275058283f01e04b72556ffe8cbae5fab6dce00f772185687f258a58c",
+     "2026-11-10T16:08:56.4978179Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/9.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "9.0.320",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:5b3e4f1805cda74497b44fe9e3ba78ec23b79e30b42eba82fb7e2614cb0c1812",
+    "live_created": "2026-11-05T22:59:28.1773152Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:e700eff42bffb30b0aa37029e5a9083745fbb1fa86420711b2c9639b51fc77f7",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:c1ea4bcbb1d5e750711a83eb26ceae6f4eb5249a4d0f84aab124fa63c81358d1",
+     "2026-11-10T15:59:14.4290968Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc"
+    ]
+   },
+   {
+    "dockerfile": "src/aspnet/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "10.0.14",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:aa89a25c13f60a1df1018742e6e7fecd8d93cba469f3d079de410ff1390634ac",
+    "live_created": "2026-11-05T22:59:02.6905267Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:e700eff42bffb30b0aa37029e5a9083745fbb1fa86420711b2c9639b51fc77f7",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:05acd0ca475e2130832bab441d28a7dd31041129bad28eac7928151fd73cd2c5",
+     "2026-11-10T16:01:27.9929088Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "10.0.14",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:8ab7af7da9cce3c2b15fa02ae079a4bf96b67a7b723cc80030df9b4090bbed4b",
+    "live_created": "2026-11-05T22:58:48.5407037Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:e700eff42bffb30b0aa37029e5a9083745fbb1fa86420711b2c9639b51fc77f7",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:342e2476e856efde687241821612b1d6792a76192ca71a28e31147314821dbb0",
+     "2026-11-10T16:01:12.7105508Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "10.0.14",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:2be74c14a3c0379dc23747d9613f47e9497a0541cef7246f420b9e1e5c5025ac",
+    "live_created": "2026-11-05T22:57:31.048643Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:e700eff42bffb30b0aa37029e5a9083745fbb1fa86420711b2c9639b51fc77f7",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:ebb73a172b49758c6de2462305e872ea0cb37ad3ca27cc0d86bc48b6271eaace",
+     "2026-11-10T15:58:10.64069Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "10.0.403",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:32ac63f80a3dfe48cf91ec1de80b0f394e37e353ee367c7fa87991c2111d22f4",
+    "live_created": "2026-11-05T22:59:52.4495626Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:e700eff42bffb30b0aa37029e5a9083745fbb1fa86420711b2c9639b51fc77f7",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:ddbaedfc8b774389d91a511af08b77296f2c7a8d15d86f6214d2a87166933625",
+     "2026-11-10T16:03:50.6058237Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/10.0/noble-aot/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "10.0.403",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:6c0c55c45706c3bf953321e8e44396fea1966352e73ed0df7f4b41c8c7b588b6",
+    "live_created": "2026-11-05T23:00:28.5543986Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:e700eff42bffb30b0aa37029e5a9083745fbb1fa86420711b2c9639b51fc77f7",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:790f9bfd0de222ab2ad45cfab35ea5990cd3187ed1f58f408a31cf0466c8e1e8",
+     "2026-11-10T16:04:46.9237837Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "ubuntu.azurecr.io/ubuntu:24.04",
+  "T0": "2026-11-10T20:13:11.311295+00:00",
+  "T1": "2026-11-18T16:30:10.037504+00:00",
+  "base_digest": "all=sha256:c7961894220d8080d1cfe3e885299049fe90eed4715f78ff9a9a784e5d800359",
+  "images": [
+   {
+    "dockerfile": "src/aspnet/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/aspnet",
+    "ver": "10.0.15",
+    "live_at_T0": "mcr.microsoft.com/dotnet/aspnet@sha256:05acd0ca475e2130832bab441d28a7dd31041129bad28eac7928151fd73cd2c5",
+    "live_created": "2026-11-10T16:01:27.9929088Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/aspnet@sha256:3a31a3c8c41f487ecab474cf6dcf152489fedca9fd145b0b49a4b9e616cd6dde",
+     "2026-11-18T16:29:03.3078011Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c7961894220d8080d1cfe3e885299049fe90eed4715f78ff9a9a784e5d800359"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime",
+    "ver": "10.0.15",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime@sha256:342e2476e856efde687241821612b1d6792a76192ca71a28e31147314821dbb0",
+    "live_created": "2026-11-10T16:01:12.7105508Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime@sha256:785257773ab481e31d7f42401b03917433978ef53724a1162e3c60616b8b7de8",
+     "2026-11-18T16:28:58.7583651Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c7961894220d8080d1cfe3e885299049fe90eed4715f78ff9a9a784e5d800359"
+    ]
+   },
+   {
+    "dockerfile": "src/runtime-deps/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/runtime-deps",
+    "ver": "10.0.15",
+    "live_at_T0": "mcr.microsoft.com/dotnet/runtime-deps@sha256:ebb73a172b49758c6de2462305e872ea0cb37ad3ca27cc0d86bc48b6271eaace",
+    "live_created": "2026-11-10T15:58:10.64069Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/runtime-deps@sha256:332c312cd5e14f6c0f5904f28ec9235053432f21b96afbc5c6b56e965ca11c90",
+     "2026-11-18T16:28:52.6176328Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c7961894220d8080d1cfe3e885299049fe90eed4715f78ff9a9a784e5d800359"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/10.0/noble/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "10.0.404",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:ddbaedfc8b774389d91a511af08b77296f2c7a8d15d86f6214d2a87166933625",
+    "live_created": "2026-11-10T16:03:50.6058237Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:a82c44c2efe00953d66a37e90d307c4cfbd1e974b16e3b2a2fc665331946c9af",
+     "2026-11-18T16:29:40.3191058Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c7961894220d8080d1cfe3e885299049fe90eed4715f78ff9a9a784e5d800359"
+    ]
+   },
+   {
+    "dockerfile": "src/sdk/10.0/noble-aot/amd64/Dockerfile",
+    "repo": "dotnet/sdk",
+    "ver": "10.0.404",
+    "live_at_T0": "mcr.microsoft.com/dotnet/sdk@sha256:790f9bfd0de222ab2ad45cfab35ea5990cd3187ed1f58f408a31cf0466c8e1e8",
+    "live_created": "2026-11-10T16:04:46.9237837Z",
+    "oldbase": "ubuntu.azurecr.io/ubuntu@sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc",
+    "old_base_builds_in_window": [],
+    "rebuild": [
+     "mcr.microsoft.com/dotnet/sdk@sha256:6410c08d52ac377694b7a8d48de4abdaddee7cf523877ce179def89cbf47f3cf",
+     "2026-11-18T16:30:10.0375044Z",
+     "ubuntu.azurecr.io/ubuntu@sha256:c7961894220d8080d1cfe3e885299049fe90eed4715f78ff9a9a784e5d800359"
+    ]
+   }
+  ]
+ }
+]

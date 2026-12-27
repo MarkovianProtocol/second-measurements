@@ -1,0 +1,1 @@
+ubuntu.com/security/cves.json?package=<src>&priority=high&priority=critical (newest 100; apt and tar match by substring), fetched by the SM-043 gate 26 Dec 2026 ~17:50Z

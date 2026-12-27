@@ -1,0 +1,975 @@
+{
+ "azurelinux/base/core:3.0@2025-04-08T20:49:17+00:00": {
+  "family": "azurelinux/base/core:3.0",
+  "digest": "sha256:b46476be0b5c9691ad20f78871819950c01433bdfad81d72c61618f4a6202b25",
+  "prev": "sha256:22dbcc3b55cabb26a0f0fc404b580df99d2fcb39228e611db0cb50337000d866",
+  "n_new": 78,
+  "n_old": 78,
+  "changes": [
+   {
+    "pkg": "azurelinux-release",
+    "old": "3.0-25.azl3",
+    "new": "3.0-26.azl3",
+    "src": "azurelinux-release-3.0-26.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "azurelinux-repos",
+    "old": "3.0-4.azl3",
+    "new": "3.0-5.azl3",
+    "src": "azurelinux-repos-3.0-5.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "azurelinux-repos-ms-non-oss",
+    "old": "3.0-4.azl3",
+    "new": "3.0-5.azl3",
+    "src": "azurelinux-repos-3.0-5.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "azurelinux-repos-ms-oss",
+    "old": "3.0-4.azl3",
+    "new": "3.0-5.azl3",
+    "src": "azurelinux-repos-3.0-5.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "azurelinux-repos-shared",
+    "old": "3.0-4.azl3",
+    "new": "3.0-5.azl3",
+    "src": "azurelinux-repos-3.0-5.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "libarchive",
+    "old": "3.7.7-1.azl3",
+    "new": "3.7.7-2.azl3",
+    "src": "libarchive-3.7.7-2.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "openssl",
+    "old": "3.3.3-1.azl3",
+    "new": "3.3.3-2.azl3",
+    "src": "openssl-3.3.3-2.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "openssl-libs",
+    "old": "3.3.3-1.azl3",
+    "new": "3.3.3-2.azl3",
+    "src": "openssl-3.3.3-2.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "readline",
+    "old": "8.2-1.azl3",
+    "new": "8.2-2.azl3",
+    "src": "readline-8.2-2.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "azurelinux/distroless/minimal:3.0@2025-04-08T20:50:25+00:00": {
+  "family": "azurelinux/distroless/minimal:3.0",
+  "digest": "sha256:97574c5b2a0554838fdbd31fcc2a1288276b443cee023b743af38caf84b7b427",
+  "prev": "sha256:4ac51c2f73dd83e1c495f3323ee2563a948003d590f763bac15cee1764132d62",
+  "n_new": 5,
+  "n_old": 5,
+  "changes": [
+   {
+    "pkg": "azurelinux-release",
+    "old": "3.0-25.azl3",
+    "new": "3.0-26.azl3",
+    "src": "(none)",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "tzdata",
+    "old": "2024a-1.azl3",
+    "new": "2025a-1.azl3",
+    "src": "(none)",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "azurelinux/distroless/minimal:3.0@2025-07-08T22:06:42+00:00": {
+  "family": "azurelinux/distroless/minimal:3.0",
+  "digest": "sha256:c37100f358ee19e62c60673c54fb43b83d43b2c305846e44b23b2e032e9caf30",
+  "prev": "sha256:0801b80a0927309572b9adc99bd1813bc680473175f6e8175cd4124d95dbd50c",
+  "n_new": 5,
+  "n_old": 5,
+  "changes": [
+   {
+    "pkg": "azurelinux-release",
+    "old": "3.0-29.azl3",
+    "new": "3.0-30.azl3",
+    "src": "(none)",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "azurelinux/base/core:3.0@2025-07-08T22:07:57+00:00": {
+  "family": "azurelinux/base/core:3.0",
+  "digest": "sha256:c09a4e011a092a45b5c46ac5633253eb1e1106df028912b89cbe225d9061ef0b",
+  "prev": "sha256:9948138108a3d69f1dae62104599ac03132225c3b7a5ac57b85a214629c8567d",
+  "n_new": 79,
+  "n_old": 79,
+  "changes": [
+   {
+    "pkg": "SymCrypt-OpenSSL",
+    "old": "1.8.1-1.azl3",
+    "new": "1.9.0-1.azl3",
+    "src": "SymCrypt-OpenSSL-1.9.0-1.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "azurelinux-release",
+    "old": "3.0-29.azl3",
+    "new": "3.0-30.azl3",
+    "src": "azurelinux-release-3.0-30.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "elfutils-libelf",
+    "old": "0.189-4.azl3",
+    "new": "0.189-5.azl3",
+    "src": "elfutils-0.189-5.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "glibc",
+    "old": "2.38-10.azl3",
+    "new": "2.38-11.azl3",
+    "src": "glibc-2.38-11.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "gnupg2",
+    "old": "2.4.4-2.azl3",
+    "new": "2.4.7-1.azl3",
+    "src": "gnupg2-2.4.7-1.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "libcap",
+    "old": "2.69-4.azl3",
+    "new": "2.69-5.azl3",
+    "src": "libcap-2.69-5.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "libgpg-error",
+    "old": "1.47-1.azl3",
+    "new": "1.48-1.azl3",
+    "src": "libgpg-error-1.48-1.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "cbl-mariner/distroless/minimal:2.0@2025-07-09T00:48:18+00:00": {
+  "family": "cbl-mariner/distroless/minimal:2.0",
+  "digest": "sha256:16d7c214232ee1db683e767a7a30a47f9976801c929b0f2f300521c595eb33ff",
+  "prev": "sha256:1a467f4462e469e1c6b69ae1a5c529407802d4401298f5aba8e42ce4fa42584d",
+  "n_new": 5,
+  "n_old": 5,
+  "changes": [
+   {
+    "pkg": "mariner-release",
+    "old": "2.0-75.cm2",
+    "new": "2.0-76.cm2",
+    "src": "(none)",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "cbl-mariner/base/core:2.0@2025-07-09T00:51:01+00:00": {
+  "family": "cbl-mariner/base/core:2.0",
+  "digest": "sha256:61b8c8e5c769784be2137cba8612c3a0f0c1752a66276b3b1b5306014a1e20e0",
+  "prev": "sha256:ed25715f36e04260756ebdd6a662e57f43e5d60f49822be3b0f2e39043145794",
+  "n_new": 69,
+  "n_old": 69,
+  "changes": [
+   {
+    "pkg": "mariner-release",
+    "old": "2.0-75.cm2",
+    "new": "2.0-76.cm2",
+    "src": "mariner-release-2.0-76.cm2.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "cbl-mariner/base/core:2.0@2026-03-09T19:31:14+00:00": {
+  "family": "cbl-mariner/base/core:2.0",
+  "digest": "sha256:b9e9f1985400fe63e28260f1f20e15c56852877583e86a3754c9ed200e871688",
+  "prev": "sha256:f29dc63aff6709ac205dd6820ff1758fdf63e8fa9e388891512123d4ecddd142",
+  "n_new": 69,
+  "n_old": 69,
+  "changes": [
+   {
+    "pkg": "expat",
+    "old": "2.6.4-3.cm2",
+    "new": "2.6.4-4.cm2",
+    "src": "expat-2.6.4-4.cm2.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "expat-libs",
+    "old": "2.6.4-3.cm2",
+    "new": "2.6.4-4.cm2",
+    "src": "expat-2.6.4-4.cm2.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "glibc",
+    "old": "2.35-9.cm2",
+    "new": "2.35-10.cm2",
+    "src": "glibc-2.35-10.cm2.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "gnupg2",
+    "old": "2.4.0-2.cm2",
+    "new": "2.4.0-3.cm2",
+    "src": "gnupg2-2.4.0-3.cm2.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "libcap",
+    "old": "2.60-6.cm2",
+    "new": "2.60-7.cm2",
+    "src": "libcap-2.60-7.cm2.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "mariner-release",
+    "old": "2.0-84.cm2",
+    "new": "2.0-85.cm2",
+    "src": "mariner-release-2.0-85.cm2.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "openssl",
+    "old": "1.1.1k-37.cm2",
+    "new": "1.1.1k-38.cm2",
+    "src": "openssl-1.1.1k-38.cm2.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "openssl-libs",
+    "old": "1.1.1k-37.cm2",
+    "new": "1.1.1k-38.cm2",
+    "src": "openssl-1.1.1k-38.cm2.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "cbl-mariner/distroless/minimal:2.0@2026-03-09T19:33:22+00:00": {
+  "family": "cbl-mariner/distroless/minimal:2.0",
+  "digest": "sha256:4fb6c12ad8ef326f648872121030fa132b820b4a85345754f17fefcdf5a4b5ff",
+  "prev": "sha256:d5137d331ce5052abfd76313c4c70d6c3cc74351a59b3f63155c8ce2aed582da",
+  "n_new": 5,
+  "n_old": 5,
+  "changes": [
+   {
+    "pkg": "mariner-release",
+    "old": "2.0-84.cm2",
+    "new": "2.0-85.cm2",
+    "src": "(none)",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "azurelinux/base/core:3.0@2026-03-11T20:04:05+00:00": {
+  "family": "azurelinux/base/core:3.0",
+  "digest": "sha256:a452d39c91576f5a2c983c7d3b62521fabd08e16b4a7237e24bf2be3b06e1651",
+  "prev": "sha256:2a97a634da103fbfc21697f0136231f17ad18f7880a5be94488c5d2b15eb02d3",
+  "n_new": 79,
+  "n_old": 79,
+  "changes": [
+   {
+    "pkg": "SymCrypt-OpenSSL",
+    "old": "1.9.4-1.azl3",
+    "new": "1.9.4-2.azl3",
+    "src": "SymCrypt-OpenSSL-1.9.4-2.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "azurelinux-release",
+    "old": "3.0-39.azl3",
+    "new": "3.0-40.azl3",
+    "src": "azurelinux-release-3.0-40.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "openssl",
+    "old": "3.3.5-3.azl3",
+    "new": "3.3.5-4.azl3",
+    "src": "openssl-3.3.5-4.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "openssl-libs",
+    "old": "3.3.5-3.azl3",
+    "new": "3.3.5-4.azl3",
+    "src": "openssl-3.3.5-4.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "zlib",
+    "old": "1.3.1-1.azl3",
+    "new": "1.3.2-1.azl3",
+    "src": "zlib-1.3.2-1.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "azurelinux/distroless/minimal:3.0@2026-03-11T20:06:49+00:00": {
+  "family": "azurelinux/distroless/minimal:3.0",
+  "digest": "sha256:22810fd97d6ad5ec7d5bdd5b00233a3050be01d9e26b47b16cb6f1a7f178834b",
+  "prev": "sha256:c9a1ed9515e033bca0c0b3171eccec41790bfcb9e47f05130cddc0a458de46ba",
+  "n_new": 5,
+  "n_old": 5,
+  "changes": [
+   {
+    "pkg": "azurelinux-release",
+    "old": "3.0-39.azl3",
+    "new": "3.0-40.azl3",
+    "src": "(none)",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "cbl-mariner/base/core:2.0@2026-03-12T21:00:35+00:00": {
+  "family": "cbl-mariner/base/core:2.0",
+  "digest": "sha256:c833841d2dcfd3081d2ee807050d19368854f70d9b6faef027463e2c6f45ee41",
+  "prev": "sha256:b9e9f1985400fe63e28260f1f20e15c56852877583e86a3754c9ed200e871688",
+  "n_new": 69,
+  "n_old": 69,
+  "changes": [
+   {
+    "pkg": "openssl",
+    "old": "1.1.1k-38.cm2",
+    "new": "1.1.1k-39.cm2",
+    "src": "openssl-1.1.1k-39.cm2.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "openssl-libs",
+    "old": "1.1.1k-38.cm2",
+    "new": "1.1.1k-39.cm2",
+    "src": "openssl-1.1.1k-39.cm2.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "azurelinux/base/core:3.0@2026-04-06T23:37:29+00:00": {
+  "family": "azurelinux/base/core:3.0",
+  "digest": "sha256:35149ae8dd179684f969944f54a337c665a64e702486154eb44253fb39c2505b",
+  "prev": "sha256:a452d39c91576f5a2c983c7d3b62521fabd08e16b4a7237e24bf2be3b06e1651",
+  "n_new": 79,
+  "n_old": 79,
+  "changes": [
+   {
+    "pkg": "SymCrypt-OpenSSL",
+    "old": "1.9.4-2.azl3",
+    "new": "1.9.5-1.azl3",
+    "src": "SymCrypt-OpenSSL-1.9.5-1.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "azurelinux-release",
+    "old": "3.0-40.azl3",
+    "new": "3.0-41.azl3",
+    "src": "azurelinux-release-3.0-41.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "glibc",
+    "old": "2.38-18.azl3",
+    "new": "2.38-19.azl3",
+    "src": "glibc-2.38-19.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "libarchive",
+    "old": "3.7.7-4.azl3",
+    "new": "3.7.7-5.azl3",
+    "src": "libarchive-3.7.7-5.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "libcap",
+    "old": "2.69-12.azl3",
+    "new": "2.69-13.azl3",
+    "src": "libcap-2.69-13.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "ncurses-libs",
+    "old": "6.4-2.azl3",
+    "new": "6.4-3.azl3",
+    "src": "ncurses-6.4-3.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "nghttp2",
+    "old": "1.61.0-2.azl3",
+    "new": "1.61.0-3.azl3",
+    "src": "nghttp2-1.61.0-3.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "azurelinux/distroless/minimal:3.0@2026-04-06T23:38:57+00:00": {
+  "family": "azurelinux/distroless/minimal:3.0",
+  "digest": "sha256:5a66f9f16ac675db2a8229dac72d83811b73b502d6ad192d8b374c7f3be498af",
+  "prev": "sha256:22810fd97d6ad5ec7d5bdd5b00233a3050be01d9e26b47b16cb6f1a7f178834b",
+  "n_new": 5,
+  "n_old": 5,
+  "changes": [
+   {
+    "pkg": "azurelinux-release",
+    "old": "3.0-40.azl3",
+    "new": "3.0-41.azl3",
+    "src": "(none)",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "tzdata",
+    "old": "2025c-1.azl3",
+    "new": "2025c-2.azl3",
+    "src": "(none)",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "azurelinux/base/core:3.0@2026-05-13T03:29:15+00:00": {
+  "family": "azurelinux/base/core:3.0",
+  "digest": "sha256:9230290079612a2a8d30a0aa8b8f097c3194e787d09987df0c3e6b8f6271ee27",
+  "prev": "sha256:82e37ddcf271af1b720036697d8ab8c95f7001c3eaf7694a9ca17b35d84085de",
+  "n_new": 79,
+  "n_old": 79,
+  "changes": [
+   {
+    "pkg": "azurelinux-release",
+    "old": "3.0-42.azl3",
+    "new": "3.0-43.azl3",
+    "src": "azurelinux-release-3.0-43.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "azurelinux/distroless/minimal:3.0@2026-05-13T03:30:39+00:00": {
+  "family": "azurelinux/distroless/minimal:3.0",
+  "digest": "sha256:31fa4e799021201e2d7b25b389037c9b8f750c102308c47954be8eb41dfa4a1c",
+  "prev": "sha256:4c30ebfa41297a79e98dc08117cc17e80245aacff9dfd0578cbc8c75c2368566",
+  "n_new": 5,
+  "n_old": 5,
+  "changes": [
+   {
+    "pkg": "azurelinux-release",
+    "old": "3.0-42.azl3",
+    "new": "3.0-43.azl3",
+    "src": "(none)",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "azurelinux/base/core:3.0@2026-05-19T23:07:03+00:00": {
+  "family": "azurelinux/base/core:3.0",
+  "digest": "sha256:f5e224c47997aa4a5d3d8addfcc3866e175e7026368a71ce1be2c0eed1876f04",
+  "prev": "sha256:9230290079612a2a8d30a0aa8b8f097c3194e787d09987df0c3e6b8f6271ee27",
+  "n_new": 79,
+  "n_old": 79,
+  "changes": [
+   {
+    "pkg": "azurelinux-release",
+    "old": "3.0-43.azl3",
+    "new": "3.0-44.azl3",
+    "src": "azurelinux-release-3.0-44.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "azurelinux/distroless/minimal:3.0@2026-05-19T23:09:57+00:00": {
+  "family": "azurelinux/distroless/minimal:3.0",
+  "digest": "sha256:0c64ab9cfc44d4f100c0590bd59ead9afedda6cc54f14bb7465b5f9c35ddc037",
+  "prev": "sha256:31fa4e799021201e2d7b25b389037c9b8f750c102308c47954be8eb41dfa4a1c",
+  "n_new": 5,
+  "n_old": 5,
+  "changes": [
+   {
+    "pkg": "azurelinux-release",
+    "old": "3.0-43.azl3",
+    "new": "3.0-44.azl3",
+    "src": "(none)",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "ubuntu.azurecr.io/ubuntu:24.04@2026-05-20T02:19:35.418581+00:00": {
+  "family": "ubuntu.azurecr.io/ubuntu:24.04",
+  "digest": "sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+  "prev": "sha256:748740465d0aadaa69ab6e6c295892f17d7a8f44a85090dbb571ec0bb8c5674f",
+  "n_new": 92,
+  "n_old": 92,
+  "changes": [
+   {
+    "pkg": "dpkg",
+    "old": "1.22.6ubuntu6.5",
+    "new": "1.22.6ubuntu6.6",
+    "src": "dpkg",
+    "src_ver_new": "1.22.6ubuntu6.6",
+    "src_ver_old": "1.22.6ubuntu6.5"
+   },
+   {
+    "pkg": "libcap2",
+    "old": "1:2.66-5ubuntu2.2",
+    "new": "1:2.66-5ubuntu2.4",
+    "src": "libcap2",
+    "src_ver_new": "1:2.66-5ubuntu2.4",
+    "src_ver_old": "1:2.66-5ubuntu2.2"
+   },
+   {
+    "pkg": "sed",
+    "old": "4.9-2build1",
+    "new": "4.9-2ubuntu0.24.04.1",
+    "src": "sed",
+    "src_ver_new": "4.9-2ubuntu0.24.04.1",
+    "src_ver_old": "4.9-2build1"
+   }
+  ]
+ },
+ "ubuntu.azurecr.io/ubuntu:22.04@2026-06-22T14:22:28.097346+00:00": {
+  "family": "ubuntu.azurecr.io/ubuntu:22.04",
+  "digest": "sha256:2fb95c39cd913ced24e2aa85ca52081be176265a3058faed2fbd0d7e26f68205",
+  "prev": "sha256:f7054b7d5262af3ffbb794eddc1e9e3331cdbd6adbb0be788d7f139c1aad5c48",
+  "n_new": 101,
+  "n_old": 101,
+  "changes": [
+   {
+    "pkg": "libgcrypt20",
+    "old": "1.9.4-3ubuntu3",
+    "new": "1.9.4-3ubuntu3.2",
+    "src": "libgcrypt20",
+    "src_ver_new": "1.9.4-3ubuntu3.2",
+    "src_ver_old": "1.9.4-3ubuntu3"
+   },
+   {
+    "pkg": "libgnutls30",
+    "old": "3.7.3-4ubuntu1.8",
+    "new": "3.7.3-4ubuntu1.9",
+    "src": "gnutls28",
+    "src_ver_new": "3.7.3-4ubuntu1.9",
+    "src_ver_old": "3.7.3-4ubuntu1.8"
+   },
+   {
+    "pkg": "liblzma5",
+    "old": "5.2.5-2ubuntu1",
+    "new": "5.2.5-2ubuntu1.1",
+    "src": "xz-utils",
+    "src_ver_new": "5.2.5-2ubuntu1.1",
+    "src_ver_old": "5.2.5-2ubuntu1"
+   },
+   {
+    "pkg": "libssl3",
+    "old": "3.0.2-0ubuntu1.23",
+    "new": "3.0.2-0ubuntu1.25",
+    "src": "openssl",
+    "src_ver_new": "3.0.2-0ubuntu1.25",
+    "src_ver_old": "3.0.2-0ubuntu1.23"
+   },
+   {
+    "pkg": "libsystemd0",
+    "old": "249.11-0ubuntu3.20",
+    "new": "249.11-0ubuntu3.21",
+    "src": "systemd",
+    "src_ver_new": "249.11-0ubuntu3.21",
+    "src_ver_old": "249.11-0ubuntu3.20"
+   },
+   {
+    "pkg": "libudev1",
+    "old": "249.11-0ubuntu3.20",
+    "new": "249.11-0ubuntu3.21",
+    "src": "systemd",
+    "src_ver_new": "249.11-0ubuntu3.21",
+    "src_ver_old": "249.11-0ubuntu3.20"
+   }
+  ]
+ },
+ "azurelinux/base/core:3.0@2026-06-22T21:22:52+00:00": {
+  "family": "azurelinux/base/core:3.0",
+  "digest": "sha256:1c56f09437dfc2910faad39abaaed336265d246cf183e2adb362d4cb3b881ab6",
+  "prev": "sha256:cd38424f36dd2db09d0ccd4b0d6fa2203b3dcf7282fb4c06ea1663b23dcaf7df",
+  "n_new": 79,
+  "n_old": 79,
+  "changes": [
+   {
+    "pkg": "azurelinux-release",
+    "old": "3.0-45.azl3",
+    "new": "3.0-46.azl3",
+    "src": "azurelinux-release-3.0-46.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "azurelinux/distroless/minimal:3.0@2026-06-22T21:24:22+00:00": {
+  "family": "azurelinux/distroless/minimal:3.0",
+  "digest": "sha256:83c9e52e0a0ef97d9d87b8b81da6119f748dbeca4641ae2cb8b11552e2c8f35d",
+  "prev": "sha256:15f9b83a828eb6ae3a9057ff90ce52eae221997f14dd0221501c761682a08b3d",
+  "n_new": 5,
+  "n_old": 5,
+  "changes": [
+   {
+    "pkg": "azurelinux-release",
+    "old": "3.0-45.azl3",
+    "new": "3.0-46.azl3",
+    "src": "(none)",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "ubuntu.azurecr.io/ubuntu:24.04@2026-06-23T01:38:56.289066+00:00": {
+  "family": "ubuntu.azurecr.io/ubuntu:24.04",
+  "digest": "sha256:22a8228e1e48cbe7e0e0f2056e752ffb8a35950cda150a4e5e16417200bec648",
+  "prev": "sha256:8c10ecc59261c77dd866fa8587f1b9cbf172ad8f1253f0af96eaae0fa390c132",
+  "n_new": 92,
+  "n_old": 92,
+  "changes": [
+   {
+    "pkg": "libgcrypt20",
+    "old": "1.10.3-2build1",
+    "new": "1.10.3-2ubuntu0.1",
+    "src": "libgcrypt20",
+    "src_ver_new": "1.10.3-2ubuntu0.1",
+    "src_ver_old": "1.10.3-2build1"
+   },
+   {
+    "pkg": "libgnutls30t64",
+    "old": "3.8.3-1.1ubuntu3.5",
+    "new": "3.8.3-1.1ubuntu3.6",
+    "src": "gnutls28",
+    "src_ver_new": "3.8.3-1.1ubuntu3.6",
+    "src_ver_old": "3.8.3-1.1ubuntu3.5"
+   },
+   {
+    "pkg": "liblzma5",
+    "old": "5.6.1+really5.4.5-1ubuntu0.2",
+    "new": "5.6.1+really5.4.5-1ubuntu0.3",
+    "src": "xz-utils",
+    "src_ver_new": "5.6.1+really5.4.5-1ubuntu0.3",
+    "src_ver_old": "5.6.1+really5.4.5-1ubuntu0.2"
+   },
+   {
+    "pkg": "libssl3t64",
+    "old": "3.0.13-0ubuntu3.9",
+    "new": "3.0.13-0ubuntu3.11",
+    "src": "openssl",
+    "src_ver_new": "3.0.13-0ubuntu3.11",
+    "src_ver_old": "3.0.13-0ubuntu3.9"
+   },
+   {
+    "pkg": "libsystemd0",
+    "old": "255.4-1ubuntu8.15",
+    "new": "255.4-1ubuntu8.16",
+    "src": "systemd",
+    "src_ver_new": "255.4-1ubuntu8.16",
+    "src_ver_old": "255.4-1ubuntu8.15"
+   },
+   {
+    "pkg": "libudev1",
+    "old": "255.4-1ubuntu8.15",
+    "new": "255.4-1ubuntu8.16",
+    "src": "systemd",
+    "src_ver_new": "255.4-1ubuntu8.16",
+    "src_ver_old": "255.4-1ubuntu8.15"
+   }
+  ]
+ },
+ "ubuntu.azurecr.io/ubuntu:26.04@2026-06-27T11:19:49.416140+00:00": {
+  "family": "ubuntu.azurecr.io/ubuntu:26.04",
+  "digest": "sha256:b5d8146c52b57381de84f4cbbf47c2f637e0f4017fe5a4a54f71251bde83fafa",
+  "prev": "sha256:215ce47dc5c697ba3bcda7367ac1f6448d039306017d3c6a539dcefd2911efdb",
+  "n_new": 87,
+  "n_old": 87,
+  "changes": [
+   {
+    "pkg": "perl-base",
+    "old": "5.40.1-7build1",
+    "new": "5.40.1-7ubuntu0.1",
+    "src": "perl",
+    "src_ver_new": "5.40.1-7ubuntu0.1",
+    "src_ver_old": "5.40.1-7build1"
+   },
+   {
+    "pkg": "tar",
+    "old": "1.35+dfsg-4",
+    "new": "1.35+dfsg-4ubuntu0.1",
+    "src": "tar",
+    "src_ver_new": "1.35+dfsg-4ubuntu0.1",
+    "src_ver_old": "1.35+dfsg-4"
+   }
+  ]
+ },
+ "ubuntu.azurecr.io/ubuntu:22.04@2026-06-29T11:30:01.098128+00:00": {
+  "family": "ubuntu.azurecr.io/ubuntu:22.04",
+  "digest": "sha256:9ef2baf83b26485e2a4c36afefd01d8ebe59f9c48c8486f522c20d76c522bcc3",
+  "prev": "sha256:2fb95c39cd913ced24e2aa85ca52081be176265a3058faed2fbd0d7e26f68205",
+  "n_new": 101,
+  "n_old": 101,
+  "changes": [
+   {
+    "pkg": "perl-base",
+    "old": "5.34.0-3ubuntu1.5",
+    "new": "5.34.0-3ubuntu1.7",
+    "src": "perl",
+    "src_ver_new": "5.34.0-3ubuntu1.7",
+    "src_ver_old": "5.34.0-3ubuntu1.5"
+   },
+   {
+    "pkg": "tar",
+    "old": "1.34+dfsg-1ubuntu0.1.22.04.2",
+    "new": "1.34+dfsg-1ubuntu0.1.22.04.3",
+    "src": "tar",
+    "src_ver_new": "1.34+dfsg-1ubuntu0.1.22.04.3",
+    "src_ver_old": "1.34+dfsg-1ubuntu0.1.22.04.2"
+   }
+  ]
+ },
+ "azurelinux/base/core:3.0@2026-07-23T00:21:27+00:00": {
+  "family": "azurelinux/base/core:3.0",
+  "digest": "sha256:a30e18dd24a8080ee0b72d0f998a688e99380678a407bdd7c3a0ac7417b15eb3",
+  "prev": "sha256:4d0522bb656cfe2bc567c254bb87c2b086a002db6cba51f71870eb5c6630195c",
+  "n_new": 79,
+  "n_old": 79,
+  "changes": [
+   {
+    "pkg": "azurelinux-release",
+    "old": "3.0-47.azl3",
+    "new": "3.0-48.azl3",
+    "src": "azurelinux-release-3.0-48.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "libsolv",
+    "old": "0.7.28-4.azl3",
+    "new": "0.7.28-5.azl3",
+    "src": "libsolv-0.7.28-5.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "openssl",
+    "old": "3.3.7-3.azl3",
+    "new": "3.3.7-4.azl3",
+    "src": "openssl-3.3.7-4.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   },
+   {
+    "pkg": "openssl-libs",
+    "old": "3.3.7-3.azl3",
+    "new": "3.3.7-4.azl3",
+    "src": "openssl-3.3.7-4.azl3.src.rpm",
+    "src_ver_new": null,
+    "src_ver_old": null
+   }
+  ]
+ },
+ "ubuntu.azurecr.io/ubuntu:22.04@2026-11-04T09:15:16.490159+00:00": {
+  "family": "ubuntu.azurecr.io/ubuntu:22.04",
+  "digest": "sha256:f5264115900407067d7d16a157c430edb53fd786de2330d310d698a8dfc12ff6",
+  "prev": "sha256:7e421ec89eccbc7b0b38c0e4cea41548b4bd0d4cff63c42355fadd0369f49fa0",
+  "n_new": 101,
+  "n_old": 101,
+  "changes": [
+   {
+    "pkg": "libpcre2-8-0",
+    "old": "10.39-3ubuntu0.1",
+    "new": "10.39-3ubuntu0.2",
+    "src": "pcre2",
+    "src_ver_new": "10.39-3ubuntu0.2",
+    "src_ver_old": "10.39-3ubuntu0.1"
+   }
+  ]
+ },
+ "ubuntu.azurecr.io/ubuntu:22.04@2026-11-09T12:55:58.822946+00:00": {
+  "family": "ubuntu.azurecr.io/ubuntu:22.04",
+  "digest": "sha256:1c59bdc81f1f9228439ac4abdf3ad16cb3fda94fa9a5a7a6b18acb16ec34abb1",
+  "prev": "sha256:f5264115900407067d7d16a157c430edb53fd786de2330d310d698a8dfc12ff6",
+  "n_new": 101,
+  "n_old": 101,
+  "changes": [
+   {
+    "pkg": "apt",
+    "old": "2.4.14",
+    "new": "2.4.15ubuntu0.1",
+    "src": "apt",
+    "src_ver_new": "2.4.15ubuntu0.1",
+    "src_ver_old": "2.4.14"
+   },
+   {
+    "pkg": "libapt-pkg6.0",
+    "old": "2.4.14",
+    "new": "2.4.15ubuntu0.1",
+    "src": "apt",
+    "src_ver_new": "2.4.15ubuntu0.1",
+    "src_ver_old": "2.4.14"
+   }
+  ]
+ },
+ "ubuntu.azurecr.io/ubuntu:24.04@2026-11-09T16:45:56.067460+00:00": {
+  "family": "ubuntu.azurecr.io/ubuntu:24.04",
+  "digest": "sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc",
+  "prev": "sha256:e700eff42bffb30b0aa37029e5a9083745fbb1fa86420711b2c9639b51fc77f7",
+  "n_new": 92,
+  "n_old": 92,
+  "changes": [
+   {
+    "pkg": "apt",
+    "old": "2.8.3",
+    "new": "2.8.4ubuntu0.1",
+    "src": "apt",
+    "src_ver_new": "2.8.4ubuntu0.1",
+    "src_ver_old": "2.8.3"
+   },
+   {
+    "pkg": "libapt-pkg6.0t64",
+    "old": "2.8.3",
+    "new": "2.8.4ubuntu0.1",
+    "src": "apt",
+    "src_ver_new": "2.8.4ubuntu0.1",
+    "src_ver_old": "2.8.3"
+   },
+   {
+    "pkg": "libpcre2-8-0",
+    "old": "10.42-4ubuntu2.1",
+    "new": "10.42-4ubuntu2.2",
+    "src": "pcre2",
+    "src_ver_new": "10.42-4ubuntu2.2",
+    "src_ver_old": "10.42-4ubuntu2.1"
+   }
+  ]
+ },
+ "ubuntu.azurecr.io/ubuntu:24.04@2026-11-10T20:13:11.311295+00:00": {
+  "family": "ubuntu.azurecr.io/ubuntu:24.04",
+  "digest": "sha256:c7961894220d8080d1cfe3e885299049fe90eed4715f78ff9a9a784e5d800359",
+  "prev": "sha256:c719b96cd17e0e5171eaa2c6255fd5c913f7c5ea1ad5d021488db72827da5afc",
+  "n_new": 92,
+  "n_old": 92,
+  "changes": [
+   {
+    "pkg": "perl-base",
+    "old": "5.38.2-3.2ubuntu0.6",
+    "new": "5.38.2-3.2ubuntu0.7",
+    "src": "perl",
+    "src_ver_new": "5.38.2-3.2ubuntu0.7",
+    "src_ver_old": "5.38.2-3.2ubuntu0.6"
+   }
+  ]
+ },
+ "azurelinux/core:4-distroless-minimal@2026-11-11T16:55:48+00:00": {
+  "family": "azurelinux/core:4-distroless-minimal",
+  "digest": "sha256:45af3dd8109944078c77556253d42936b9813450ae3dbf2c0b676d337152d5dc",
+  "prev": "sha256:63349fff6ae93bf5e9f33f0063bf6ef18ab6bbbfd5d10051263a55f3a55d03af",
+  "n_new": 0,
+  "n_old": 0,
+  "changes": []
+ },
+ "azurelinux/core:4-distroless-minimal@2026-11-12T16:41:45+00:00": {
+  "family": "azurelinux/core:4-distroless-minimal",
+  "digest": "sha256:55b7784fd5befed50a464cbb4a3a78a9db984ffb1ae594ff222f3d527cc2f9da",
+  "prev": "sha256:45af3dd8109944078c77556253d42936b9813450ae3dbf2c0b676d337152d5dc",
+  "n_new": 0,
+  "n_old": 0,
+  "changes": []
+ },
+ "azurelinux/core:4@2026-11-13T16:44:59+00:00": {
+  "family": "azurelinux/core:4",
+  "digest": "sha256:1b4d1fdcf86e082b89e725ca2db6430e60a7de956e4237cabcbda726380759a3",
+  "prev": "sha256:ad6080ad189759eb7404b7ad09d5cea99d2f27aa82b714007a257be8befc277f",
+  "n_new": 0,
+  "n_old": 0,
+  "changes": []
+ },
+ "azurelinux/core:4-distroless-minimal@2026-11-13T16:45:21+00:00": {
+  "family": "azurelinux/core:4-distroless-minimal",
+  "digest": "sha256:5c7562cd2c18ceea6678283977946c6be1b8cde825f47550489da7f52c0bae44",
+  "prev": "sha256:55b7784fd5befed50a464cbb4a3a78a9db984ffb1ae594ff222f3d527cc2f9da",
+  "n_new": 0,
+  "n_old": 0,
+  "changes": []
+ },
+ "azurelinux/core:4@2026-11-17T18:32:11+00:00": {
+  "family": "azurelinux/core:4",
+  "digest": "sha256:73a393085f44f1024d13578f97a638aad1af9d98f498c6b01d10741ce205ed56",
+  "prev": "sha256:1b4d1fdcf86e082b89e725ca2db6430e60a7de956e4237cabcbda726380759a3",
+  "n_new": 0,
+  "n_old": 0,
+  "changes": []
+ },
+ "azurelinux/core:4-distroless-minimal@2026-11-17T18:32:13+00:00": {
+  "family": "azurelinux/core:4-distroless-minimal",
+  "digest": "sha256:7c4422a752c2d52e29c43872cb9fd8f230e77893d222e4f1cc080d794064b536",
+  "prev": "sha256:5c7562cd2c18ceea6678283977946c6be1b8cde825f47550489da7f52c0bae44",
+  "n_new": 0,
+  "n_old": 0,
+  "changes": []
+ }
+}

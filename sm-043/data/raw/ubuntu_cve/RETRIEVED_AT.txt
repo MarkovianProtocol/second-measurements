@@ -1,0 +1,2 @@
+2026-12-26T17:40:29Z
+Gate (26 Dec ~17:50Z) fetched 10 records into scratchpad/cve; SM-043 finish (26 Dec ~18:10-18:25Z) fetched 79 more from https://ubuntu.com/security/cves/<id>.json for every CVE of a vulnerability USN still unshipped in a GA image. CVE-2026-41256 (USN-9292-1, jq) returned 504 three times and is missing.

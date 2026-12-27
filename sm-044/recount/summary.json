@@ -1,0 +1,344 @@
+{
+ "late_updates_total": 45,
+ "late_updates_debian_ubuntu": 16,
+ "late_updates_with_qualifying_formal_bulletin_fix": 12,
+ "distinct_bulletins": 14,
+ "bulletins": [
+  "DLA-4880-1",
+  "DSA-5895-1",
+  "DSA-6281-1",
+  "DSA-6294-1",
+  "USN-8229-1",
+  "USN-8249-1",
+  "USN-8284-1",
+  "USN-8319-1",
+  "USN-8362-1",
+  "USN-8402-1",
+  "USN-8477-1",
+  "USN-8974-1",
+  "USN-8996-1",
+  "USN-9006-1"
+ ],
+ "distinct_cves": 32,
+ "hours_past_promise_median": 23.195,
+ "hours_past_promise_max": 261.18,
+ "clock": "start = max(base publish + 12 h, bulletin publish); end = own rebuild time of the last in-scope amd64 .NET image (runtime-deps/runtime/aspnet/sdk) that carried a version below the bulletin fix",
+ "per_update": [
+  {
+   "family": "debian:bookworm-slim",
+   "base_time": "2025-04-08T03:50:50+00:00",
+   "hours_past": 2.42,
+   "bulletins": [
+    "DSA-5895-1"
+   ],
+   "packages": [
+    "xz-utils"
+   ]
+  },
+  {
+   "family": "debian:bookworm-slim",
+   "base_time": "2026-04-07T13:13:47+00:00",
+   "hours_past": null,
+   "bulletins": [],
+   "packages": []
+  },
+  {
+   "family": "debian:bookworm-slim",
+   "base_time": "2026-05-19T23:56:38+00:00",
+   "hours_past": null,
+   "bulletins": [],
+   "packages": []
+  },
+  {
+   "family": "ubuntu.azurecr.io/ubuntu:24.04",
+   "base_time": "2026-05-20T02:19:35.418581+00:00",
+   "hours_past": 6.44,
+   "bulletins": [
+    "USN-8229-1",
+    "USN-8249-1"
+   ],
+   "packages": [
+    "dpkg",
+    "sed"
+   ]
+  },
+  {
+   "family": "debian:bookworm-slim",
+   "base_time": "2026-06-11T03:53:40+00:00",
+   "hours_past": 20.64,
+   "bulletins": [
+    "DSA-6281-1",
+    "DSA-6294-1"
+   ],
+   "packages": [
+    "gnutls28",
+    "libgcrypt20"
+   ]
+  },
+  {
+   "family": "ubuntu.azurecr.io/ubuntu:22.04",
+   "base_time": "2026-06-22T14:22:28.097346+00:00",
+   "hours_past": 46.9,
+   "bulletins": [
+    "USN-8284-1",
+    "USN-8319-1",
+    "USN-8362-1",
+    "USN-8402-1"
+   ],
+   "packages": [
+    "gnutls28",
+    "libgcrypt20",
+    "systemd",
+    "xz-utils"
+   ]
+  },
+  {
+   "family": "ubuntu.azurecr.io/ubuntu:24.04",
+   "base_time": "2026-06-23T01:38:56.289066+00:00",
+   "hours_past": 35.58,
+   "bulletins": [
+    "USN-8284-1",
+    "USN-8319-1",
+    "USN-8362-1",
+    "USN-8402-1"
+   ],
+   "packages": [
+    "gnutls28",
+    "libgcrypt20",
+    "systemd",
+    "xz-utils"
+   ]
+  },
+  {
+   "family": "debian:bookworm-slim",
+   "base_time": "2026-06-24T02:57:45+00:00",
+   "hours_past": null,
+   "bulletins": [],
+   "packages": []
+  },
+  {
+   "family": "ubuntu.azurecr.io/ubuntu:26.04",
+   "base_time": "2026-06-27T11:19:49.416140+00:00",
+   "hours_past": 261.18,
+   "bulletins": [
+    "USN-8477-1"
+   ],
+   "packages": [
+    "tar"
+   ]
+  },
+  {
+   "family": "ubuntu.azurecr.io/ubuntu:22.04",
+   "base_time": "2026-06-29T11:30:01.098128+00:00",
+   "hours_past": 213.01,
+   "bulletins": [
+    "USN-8477-1"
+   ],
+   "packages": [
+    "tar"
+   ]
+  },
+  {
+   "family": "debian:bookworm-slim",
+   "base_time": "2026-07-14T03:57:04+00:00",
+   "hours_past": null,
+   "bulletins": [],
+   "packages": []
+  },
+  {
+   "family": "ubuntu.azurecr.io/ubuntu:22.04",
+   "base_time": "2026-11-04T09:15:16.490159+00:00",
+   "hours_past": 25.75,
+   "bulletins": [
+    "USN-8974-1"
+   ],
+   "packages": [
+    "pcre2"
+   ]
+  },
+  {
+   "family": "debian:bookworm-slim",
+   "base_time": "2026-11-05T08:49:11+00:00",
+   "hours_past": 2.15,
+   "bulletins": [
+    "DLA-4880-1"
+   ],
+   "packages": [
+    "apt"
+   ]
+  },
+  {
+   "family": "ubuntu.azurecr.io/ubuntu:22.04",
+   "base_time": "2026-11-09T12:55:58.822946+00:00",
+   "hours_past": 15.03,
+   "bulletins": [
+    "USN-8996-1"
+   ],
+   "packages": [
+    "apt"
+   ]
+  },
+  {
+   "family": "ubuntu.azurecr.io/ubuntu:24.04",
+   "base_time": "2026-11-09T16:45:56.067460+00:00",
+   "hours_past": 11.38,
+   "bulletins": [
+    "USN-8974-1",
+    "USN-8996-1"
+   ],
+   "packages": [
+    "apt",
+    "pcre2"
+   ]
+  },
+  {
+   "family": "ubuntu.azurecr.io/ubuntu:24.04",
+   "base_time": "2026-11-10T20:13:11.311295+00:00",
+   "hours_past": 176.26,
+   "bulletins": [
+    "USN-9006-1"
+   ],
+   "packages": [
+    "perl"
+   ]
+  }
+ ],
+ "worst5": [
+  {
+   "family": "ubuntu.azurecr.io/ubuntu:26.04",
+   "base_time": "2026-06-27T11:19:49.416140+00:00",
+   "hours_past": 261.18,
+   "fixes": [
+    [
+     "tar",
+     "USN-8477-1",
+     "2026-06-25T20:57:32.883708",
+     "tar=1.35+dfsg-4",
+     "1.35+dfsg-4ubuntu0.1",
+     "2026-07-08T20:30:33.786880+00:00"
+    ]
+   ]
+  },
+  {
+   "family": "ubuntu.azurecr.io/ubuntu:22.04",
+   "base_time": "2026-06-29T11:30:01.098128+00:00",
+   "hours_past": 213.01,
+   "fixes": [
+    [
+     "tar",
+     "USN-8477-1",
+     "2026-06-25T20:57:32.883708",
+     "tar=1.34+dfsg-1ubuntu0.1.22.04.2",
+     "1.34+dfsg-1ubuntu0.1.22.04.3",
+     "2026-07-08T20:30:55.003718+00:00"
+    ]
+   ]
+  },
+  {
+   "family": "ubuntu.azurecr.io/ubuntu:24.04",
+   "base_time": "2026-11-10T20:13:11.311295+00:00",
+   "hours_past": 176.26,
+   "fixes": [
+    [
+     "perl",
+     "USN-9006-1",
+     "2026-11-09T05:05:29.717411",
+     "perl-base=5.38.2-3.2ubuntu0.6",
+     "5.38.2-3.2ubuntu0.7",
+     "2026-11-18T16:29:03.307801+00:00"
+    ]
+   ]
+  },
+  {
+   "family": "ubuntu.azurecr.io/ubuntu:22.04",
+   "base_time": "2026-06-22T14:22:28.097346+00:00",
+   "hours_past": 46.9,
+   "fixes": [
+    [
+     "libgcrypt20",
+     "USN-8319-1",
+     "2026-05-27T12:32:26.619730",
+     "libgcrypt20=1.9.4-3ubuntu3",
+     "1.9.4-3ubuntu3.2",
+     "2026-06-25T01:16:37.158006+00:00"
+    ],
+    [
+     "gnutls28",
+     "USN-8284-1",
+     "2026-05-20T12:57:03.881954",
+     "libgnutls30=3.7.3-4ubuntu1.8",
+     "3.7.3-4ubuntu1.9",
+     "2026-06-25T01:16:37.158006+00:00"
+    ],
+    [
+     "xz-utils",
+     "USN-8362-1",
+     "2026-06-02T09:17:00.089374",
+     "liblzma5=5.2.5-2ubuntu1",
+     "5.2.5-2ubuntu1.1",
+     "2026-06-25T01:16:37.158006+00:00"
+    ],
+    [
+     "systemd",
+     "USN-8402-1",
+     "2026-06-08T13:17:14.854263",
+     "libsystemd0=249.11-0ubuntu3.20 libudev1=249.11-0ubuntu3.20",
+     "249.11-0ubuntu3.21",
+     "2026-06-25T01:16:37.158006+00:00"
+    ]
+   ]
+  },
+  {
+   "family": "ubuntu.azurecr.io/ubuntu:24.04",
+   "base_time": "2026-06-23T01:38:56.289066+00:00",
+   "hours_past": 35.58,
+   "fixes": [
+    [
+     "libgcrypt20",
+     "USN-8319-1",
+     "2026-05-27T12:32:26.619730",
+     "libgcrypt20=1.10.3-2build1",
+     "1.10.3-2ubuntu0.1",
+     "2026-06-25T01:13:34.828227+00:00"
+    ],
+    [
+     "gnutls28",
+     "USN-8284-1",
+     "2026-05-20T12:57:03.881954",
+     "libgnutls30t64=3.8.3-1.1ubuntu3.5",
+     "3.8.3-1.1ubuntu3.6",
+     "2026-06-25T01:13:34.828227+00:00"
+    ],
+    [
+     "xz-utils",
+     "USN-8362-1",
+     "2026-06-02T09:17:00.089374",
+     "liblzma5=5.6.1+really5.4.5-1ubuntu0.2",
+     "5.6.1+really5.4.5-1ubuntu0.3",
+     "2026-06-25T01:13:34.828227+00:00"
+    ],
+    [
+     "systemd",
+     "USN-8402-1",
+     "2026-06-08T13:17:14.854263",
+     "libsystemd0=255.4-1ubuntu8.15 libudev1=255.4-1ubuntu8.15",
+     "255.4-1ubuntu8.16",
+     "2026-06-25T01:13:34.828227+00:00"
+    ]
+   ]
+  }
+ ],
+ "side_feeds_not_in_headline": {
+  "alpine": "3.22+3.23 28 Jan 2026 openssl 3.5.5-r0 (12 CVEs) + busybox r20 on 3.22 (2); 3.23 22 Jun 2026 openssl 3.5.7-r0 (15 CVEs); secdb has no dates; vulnerable-present not checked",
+  "azurelinux_mariner_oval": {
+   "late_updates_tied": 7,
+   "distinct_cves": 28,
+   "file": "side_azure_mariner.json",
+   "vulnerable_present_checked": false
+  }
+ },
+ "excluded": {
+  "USN-8414-1": "openssl: .NET images built 9 Jun 21:35 already had fixed libssl3/libssl3t64 via apt-get install",
+  "DLA-4867-1": "tzdata, no CVE"
+ }
+}

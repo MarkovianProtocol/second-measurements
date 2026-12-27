@@ -1,0 +1,2516 @@
+{
+ "focal": {
+  "acl": {
+   "source": "acl",
+   "release_version": "2.2.53-6",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "apt-utils": {
+   "source": "apt",
+   "release_version": "2.0.2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "autoconf": {
+   "source": "autoconf",
+   "release_version": "2.69-11.1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "automake": {
+   "source": "automake-1.16",
+   "release_version": "1:1.16.1-4ubuntu6",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bc": {
+   "source": "bc",
+   "release_version": "1.07.1-2build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bind9-dnsutils": {
+   "source": "bind9",
+   "release_version": "1:9.16.1-0ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "binutils": {
+   "source": "binutils",
+   "release_version": "2.34-6ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bison": {
+   "source": "bison",
+   "release_version": "2:3.5.1+dfsg-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bzip2": {
+   "source": "bzip2",
+   "release_version": "1.0.8-2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "ca-certificates": {
+   "source": "ca-certificates",
+   "release_version": "20190110ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "coreutils": {
+   "source": "coreutils",
+   "release_version": "8.30-3ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "curl": {
+   "source": "curl",
+   "release_version": "7.68.0-1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "dbus": {
+   "source": "dbus",
+   "release_version": "1.12.16-2ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "dpkg": {
+   "source": "dpkg",
+   "release_version": "1.19.7ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "dpkg-dev": {
+   "source": "dpkg",
+   "release_version": "1.19.7ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "fakeroot": {
+   "source": "fakeroot",
+   "release_version": "1.24-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "file": {
+   "source": "file",
+   "release_version": "1:5.38-4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "findutils": {
+   "source": "findutils",
+   "release_version": "4.7.0-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "flex": {
+   "source": "flex",
+   "release_version": "2.6.4-6.2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "fonts-noto-color-emoji": {
+   "source": "fonts-noto-color-emoji",
+   "release_version": "0~20200408-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "ftp": {
+   "source": "netkit-ftp",
+   "release_version": "0.17-34.1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "g++": {
+   "source": "gcc-defaults",
+   "release_version": "4:9.3.0-1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": true
+  },
+  "gcc": {
+   "source": "gcc-defaults",
+   "release_version": "4:9.3.0-1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": true
+  },
+  "iproute2": {
+   "source": "iproute2",
+   "release_version": "5.5.0-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "iputils-ping": {
+   "source": "iputils",
+   "release_version": "3:20190709-3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "lib32z1": {
+   "source": "zlib",
+   "release_version": "1:1.2.11.dfsg-2ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libc6-dev": {
+   "source": "glibc",
+   "release_version": "2.31-0ubuntu9",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libcrypt-dev": {
+   "source": "libxcrypt",
+   "release_version": "1:4.4.10-10ubuntu4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libcurl4": {
+   "source": "curl",
+   "release_version": "7.68.0-1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libgbm-dev": {
+   "source": "mesa",
+   "release_version": "20.0.4-2ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libgtk-3-0": {
+   "source": "gtk+3.0",
+   "release_version": "3.24.18-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libicu-dev": {
+   "source": "icu",
+   "release_version": "66.1-2ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libmagic-dev": {
+   "source": "file",
+   "release_version": "1:5.38-4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libsecret-1-dev": {
+   "source": "libsecret",
+   "release_version": "0.20.2-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libsqlite3-dev": {
+   "source": "sqlite3",
+   "release_version": "3.31.1-4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libssl-dev": {
+   "source": "openssl",
+   "release_version": "1.1.1f-1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libtool": {
+   "source": "libtool",
+   "release_version": "2.4.6-14",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libunwind8": {
+   "source": "libunwind",
+   "release_version": "1.2.1-9build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libxkbfile-dev": {
+   "source": "libxkbfile",
+   "release_version": "1:1.1.0-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libxss1": {
+   "source": "libxss",
+   "release_version": "1:1.2.3-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libyaml-dev": {
+   "source": "libyaml",
+   "release_version": "0.2.2-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "locales": {
+   "source": "glibc",
+   "release_version": "2.31-0ubuntu9",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "lz4": {
+   "source": "lz4",
+   "release_version": "1.9.2-2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "m4": {
+   "source": "m4",
+   "release_version": "1.4.18-4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "make": {
+   "source": "make-dfsg",
+   "release_version": "4.2.1-1.2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "net-tools": {
+   "source": "net-tools",
+   "release_version": "1.60+git20180626.aebd88e-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "netcat-openbsd": {
+   "source": "netcat-openbsd",
+   "release_version": "1.206-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "openssh-client": {
+   "source": "openssh",
+   "release_version": "1:8.2p1-4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "pkg-config": {
+   "source": "pkg-config",
+   "release_version": "0.29.1-0ubuntu4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "pollinate": {
+   "source": "pollinate",
+   "release_version": "4.33-3ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "python-is-python3": {
+   "source": "what-is-python",
+   "release_version": "3.8.2-4",
+   "comp": "main",
+   "binver_differs_from_source": true
+  },
+  "rsync": {
+   "source": "rsync",
+   "release_version": "3.1.3-8",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "sqlite3": {
+   "source": "sqlite3",
+   "release_version": "3.31.1-4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "ssh": {
+   "source": "openssh",
+   "release_version": "1:8.2p1-4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "sudo": {
+   "source": "sudo",
+   "release_version": "1.8.31-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "tar": {
+   "source": "tar",
+   "release_version": "1.30+dfsg-7",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "telnet": {
+   "source": "netkit-telnet",
+   "release_version": "0.17-41.2build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "time": {
+   "source": "time",
+   "release_version": "1.7-25.1build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "tzdata": {
+   "source": "tzdata",
+   "release_version": "2019c-3ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "unzip": {
+   "source": "unzip",
+   "release_version": "6.0-25ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "wget": {
+   "source": "wget",
+   "release_version": "1.20.3-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "xz-utils": {
+   "source": "xz-utils",
+   "release_version": "5.2.4-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "zip": {
+   "source": "zip",
+   "release_version": "3.0-11build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "aria2": {
+   "source": "aria2",
+   "release_version": "1.35.0-1build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "brotli": {
+   "source": "brotli",
+   "release_version": "1.0.7-6build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "dnsutils": {
+   "source": "bind9",
+   "release_version": "1:9.16.1-0ubuntu2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "gnupg2": {
+   "source": "gnupg2",
+   "release_version": "2.2.19-3ubuntu2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "haveged": {
+   "source": "haveged",
+   "release_version": "1.9.1-6ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "imagemagick": {
+   "source": "imagemagick",
+   "release_version": "8:6.9.10.23+dfsg-2.1ubuntu11",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "jq": {
+   "source": "jq",
+   "release_version": "1.6-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libc++-dev": {
+   "source": "llvm-defaults",
+   "release_version": "1:10.0-50~exp1",
+   "comp": "universe",
+   "binver_differs_from_source": true
+  },
+  "libc++abi-dev": {
+   "source": "llvm-defaults",
+   "release_version": "1:10.0-50~exp1",
+   "comp": "universe",
+   "binver_differs_from_source": true
+  },
+  "libgconf-2-4": {
+   "source": "gconf",
+   "release_version": "3.2.6-6ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libgsl-dev": {
+   "source": "gsl",
+   "release_version": "2.5+dfsg-6build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libmagickcore-dev": {
+   "source": "imagemagick",
+   "release_version": "8:6.9.10.23+dfsg-2.1ubuntu11",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libmagickwand-dev": {
+   "source": "imagemagick",
+   "release_version": "8:6.9.10.23+dfsg-2.1ubuntu11",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libnss3-tools": {
+   "source": "nss",
+   "release_version": "2:3.49.1-1ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "lzma": {
+   "source": "lzma",
+   "release_version": "9.22-2.1build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "mediainfo": {
+   "source": "mediainfo",
+   "release_version": "19.09-1build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "mercurial": {
+   "source": "mercurial",
+   "release_version": "5.3.1-1ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "netcat": {
+   "source": "netcat-openbsd",
+   "release_version": "1.206-1ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "p7zip-full": {
+   "source": "p7zip",
+   "release_version": "16.02+dfsg-7build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "parallel": {
+   "source": "parallel",
+   "release_version": "20161222-1.1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "pass": {
+   "source": "password-store",
+   "release_version": "1.7.3-2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "patchelf": {
+   "source": "patchelf",
+   "release_version": "0.10-2build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "pigz": {
+   "source": "pigz",
+   "release_version": "2.4-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "rpm": {
+   "source": "rpm",
+   "release_version": "4.14.2.1+dfsg1-1build2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "shellcheck": {
+   "source": "shellcheck",
+   "release_version": "0.7.0-2build2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "sphinxsearch": {
+   "source": "sphinxsearch",
+   "release_version": "2.2.11-2ubuntu2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "sshpass": {
+   "source": "sshpass",
+   "release_version": "1.06-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "subversion": {
+   "source": "subversion",
+   "release_version": "1.13.0-3",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "swig": {
+   "source": "swig",
+   "release_version": "4.0.1-5build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "systemd-coredump": {
+   "source": "systemd",
+   "release_version": "245.4-4ubuntu3",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "texinfo": {
+   "source": "texinfo",
+   "release_version": "6.7.0.dfsg.2-5",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "tk": {
+   "source": "tcltk-defaults",
+   "release_version": "8.6.9+1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "tree": {
+   "source": "tree",
+   "release_version": "1.8.0-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "xorriso": {
+   "source": "libisoburn",
+   "release_version": "1.5.2-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "xvfb": {
+   "source": "xorg-server",
+   "release_version": "2:1.20.8-2ubuntu2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "zsync": {
+   "source": "zsync",
+   "release_version": "0.6.2-3ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "upx": {
+   "source": "upx-ucl",
+   "provider": "upx-ucl",
+   "binver_differs_from_source": false,
+   "virtual_via": [
+    [
+     "upx-ucl",
+     "upx-ucl",
+     false
+    ]
+   ],
+   "comp": "virtual"
+  }
+ },
+ "jammy": {
+  "acl": {
+   "source": "acl",
+   "release_version": "2.3.1-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "apt-utils": {
+   "source": "apt",
+   "release_version": "2.4.5",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "autoconf": {
+   "source": "autoconf",
+   "release_version": "2.71-2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "automake": {
+   "source": "automake-1.16",
+   "release_version": "1:1.16.5-1.3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bc": {
+   "source": "bc",
+   "release_version": "1.07.1-3build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bind9-dnsutils": {
+   "source": "bind9",
+   "release_version": "1:9.18.1-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "binutils": {
+   "source": "binutils",
+   "release_version": "2.38-3ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bison": {
+   "source": "bison",
+   "release_version": "2:3.8.2+dfsg-1build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bzip2": {
+   "source": "bzip2",
+   "release_version": "1.0.8-5build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "ca-certificates": {
+   "source": "ca-certificates",
+   "release_version": "20211016",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "coreutils": {
+   "source": "coreutils",
+   "release_version": "8.32-4.1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "curl": {
+   "source": "curl",
+   "release_version": "7.81.0-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "dbus": {
+   "source": "dbus",
+   "release_version": "1.12.20-2ubuntu4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "dpkg": {
+   "source": "dpkg",
+   "release_version": "1.21.1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "dpkg-dev": {
+   "source": "dpkg",
+   "release_version": "1.21.1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "fakeroot": {
+   "source": "fakeroot",
+   "release_version": "1.28-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "file": {
+   "source": "file",
+   "release_version": "1:5.41-3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "findutils": {
+   "source": "findutils",
+   "release_version": "4.8.0-1ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "flex": {
+   "source": "flex",
+   "release_version": "2.6.4-8build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "fonts-noto-color-emoji": {
+   "source": "fonts-noto-color-emoji",
+   "release_version": "2.034-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "ftp": {
+   "source": "tnftp",
+   "release_version": "20210827-4build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "g++": {
+   "source": "gcc-defaults",
+   "release_version": "4:11.2.0-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": true
+  },
+  "gcc": {
+   "source": "gcc-defaults",
+   "release_version": "4:11.2.0-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": true
+  },
+  "iproute2": {
+   "source": "iproute2",
+   "release_version": "5.15.0-1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "iputils-ping": {
+   "source": "iputils",
+   "release_version": "3:20211215-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "jq": {
+   "source": "jq",
+   "release_version": "1.6-2.1ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "lib32z1": {
+   "source": "zlib",
+   "release_version": "1:1.2.11.dfsg-2ubuntu9",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libc6-dev": {
+   "source": "glibc",
+   "release_version": "2.35-0ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libcrypt-dev": {
+   "source": "libxcrypt",
+   "release_version": "1:4.4.27-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libcurl4": {
+   "source": "curl",
+   "release_version": "7.81.0-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libgbm-dev": {
+   "source": "mesa",
+   "release_version": "22.0.1-1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libgtk-3-0": {
+   "source": "gtk+3.0",
+   "release_version": "3.24.33-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libicu-dev": {
+   "source": "icu",
+   "release_version": "70.1-2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libmagic-dev": {
+   "source": "file",
+   "release_version": "1:5.41-3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libsecret-1-dev": {
+   "source": "libsecret",
+   "release_version": "0.20.5-2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libsqlite3-dev": {
+   "source": "sqlite3",
+   "release_version": "3.37.2-2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libssl-dev": {
+   "source": "openssl",
+   "release_version": "3.0.2-0ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libtool": {
+   "source": "libtool",
+   "release_version": "2.4.6-15build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libunwind8": {
+   "source": "libunwind",
+   "release_version": "1.3.2-2build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libxkbfile-dev": {
+   "source": "libxkbfile",
+   "release_version": "1:1.1.0-1build3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libxss1": {
+   "source": "libxss",
+   "release_version": "1:1.2.3-1build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libyaml-dev": {
+   "source": "libyaml",
+   "release_version": "0.2.2-1build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "locales": {
+   "source": "glibc",
+   "release_version": "2.35-0ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "lz4": {
+   "source": "lz4",
+   "release_version": "1.9.3-2build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "m4": {
+   "source": "m4",
+   "release_version": "1.4.18-5ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "make": {
+   "source": "make-dfsg",
+   "release_version": "4.3-4.1build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "net-tools": {
+   "source": "net-tools",
+   "release_version": "1.60+git20181103.0eebece-1ubuntu5",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "netcat-openbsd": {
+   "source": "netcat-openbsd",
+   "release_version": "1.218-4ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "openssh-client": {
+   "source": "openssh",
+   "release_version": "1:8.9p1-3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "pkg-config": {
+   "source": "pkg-config",
+   "release_version": "0.29.2-1ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "pollinate": {
+   "source": "pollinate",
+   "release_version": "4.33-3ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "python-is-python3": {
+   "source": "what-is-python",
+   "release_version": "3.9.2-2",
+   "comp": "main",
+   "binver_differs_from_source": true
+  },
+  "rsync": {
+   "source": "rsync",
+   "release_version": "3.2.3-8ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "sqlite3": {
+   "source": "sqlite3",
+   "release_version": "3.37.2-2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "ssh": {
+   "source": "openssh",
+   "release_version": "1:8.9p1-3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "sudo": {
+   "source": "sudo",
+   "release_version": "1.9.9-1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "tar": {
+   "source": "tar",
+   "release_version": "1.34+dfsg-1build3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "telnet": {
+   "source": "netkit-telnet",
+   "release_version": "0.17-44build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "time": {
+   "source": "time",
+   "release_version": "1.9-0.1build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "tk": {
+   "source": "tcltk-defaults",
+   "release_version": "8.6.11+1build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "tzdata": {
+   "source": "tzdata",
+   "release_version": "2022a-0ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "unzip": {
+   "source": "unzip",
+   "release_version": "6.0-26ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "wget": {
+   "source": "wget",
+   "release_version": "1.21.2-2ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "xz-utils": {
+   "source": "xz-utils",
+   "release_version": "5.2.5-2ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "zip": {
+   "source": "zip",
+   "release_version": "3.0-12build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "7zip": {
+   "source": "7zip",
+   "release_version": "21.07+dfsg-4",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "aria2": {
+   "source": "aria2",
+   "release_version": "1.36.0-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "brotli": {
+   "source": "brotli",
+   "release_version": "1.0.9-2build6",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "dnsutils": {
+   "source": "bind9",
+   "release_version": "1:9.18.1-1ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "gnupg2": {
+   "source": "gnupg2",
+   "release_version": "2.2.27-3ubuntu2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "haveged": {
+   "source": "haveged",
+   "release_version": "1.9.14-1ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "imagemagick": {
+   "source": "imagemagick",
+   "release_version": "8:6.9.11.60+dfsg-1.3build2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libc++-dev": {
+   "source": "llvm-defaults",
+   "release_version": "1:14.0-55~exp2",
+   "comp": "universe",
+   "binver_differs_from_source": true
+  },
+  "libc++abi-dev": {
+   "source": "llvm-defaults",
+   "release_version": "1:14.0-55~exp2",
+   "comp": "universe",
+   "binver_differs_from_source": true
+  },
+  "libgconf-2-4": {
+   "source": "gconf",
+   "release_version": "3.2.6-7ubuntu2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libgsl-dev": {
+   "source": "gsl",
+   "release_version": "2.7.1+dfsg-3",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libmagickcore-dev": {
+   "source": "imagemagick",
+   "release_version": "8:6.9.11.60+dfsg-1.3build2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libmagickwand-dev": {
+   "source": "imagemagick",
+   "release_version": "8:6.9.11.60+dfsg-1.3build2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libnss3-tools": {
+   "source": "nss",
+   "release_version": "2:3.68.2-0ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "lzma": {
+   "source": "lzma",
+   "release_version": "9.22-2.2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "mediainfo": {
+   "source": "mediainfo",
+   "release_version": "22.03-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "mercurial": {
+   "source": "mercurial",
+   "release_version": "6.1.1-1ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "netcat": {
+   "source": "netcat-openbsd",
+   "release_version": "1.218-4ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "p7zip-full": {
+   "source": "p7zip",
+   "release_version": "16.02+dfsg-8",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "parallel": {
+   "source": "parallel",
+   "release_version": "20210822+ds-2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "pass": {
+   "source": "password-store",
+   "release_version": "1.7.4-5",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "patchelf": {
+   "source": "patchelf",
+   "release_version": "0.14.3-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "pigz": {
+   "source": "pigz",
+   "release_version": "2.6-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "rpm": {
+   "source": "rpm",
+   "release_version": "4.17.0+dfsg1-4build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "shellcheck": {
+   "source": "shellcheck",
+   "release_version": "0.8.0-2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "sphinxsearch": {
+   "source": "sphinxsearch",
+   "release_version": "2.2.11-8",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "sshpass": {
+   "source": "sshpass",
+   "release_version": "1.09-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "subversion": {
+   "source": "subversion",
+   "release_version": "1.14.1-3build4",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "swig": {
+   "source": "swig",
+   "release_version": "4.0.2-1ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "systemd-coredump": {
+   "source": "systemd",
+   "release_version": "249.11-0ubuntu3",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "texinfo": {
+   "source": "texinfo",
+   "release_version": "6.8-4build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "tree": {
+   "source": "tree",
+   "release_version": "2.0.2-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "xorriso": {
+   "source": "libisoburn",
+   "release_version": "1.5.4-2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "xvfb": {
+   "source": "xorg-server",
+   "release_version": "2:21.1.3-2ubuntu2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "zsync": {
+   "source": "zsync",
+   "release_version": "0.6.2-3ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "upx": {
+   "source": "upx-ucl",
+   "provider": "upx-ucl",
+   "binver_differs_from_source": false,
+   "virtual_via": [
+    [
+     "upx-ucl",
+     "upx-ucl",
+     false
+    ]
+   ],
+   "comp": "virtual"
+  }
+ },
+ "noble": {
+  "acl": {
+   "source": "acl",
+   "release_version": "2.3.2-1build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "apt-utils": {
+   "source": "apt",
+   "release_version": "2.7.14build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "autoconf": {
+   "source": "autoconf",
+   "release_version": "2.71-3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "automake": {
+   "source": "automake-1.16",
+   "release_version": "1:1.16.5-1.3ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bc": {
+   "source": "bc",
+   "release_version": "1.07.1-3ubuntu4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bind9-dnsutils": {
+   "source": "bind9",
+   "release_version": "1:9.18.24-0ubuntu5",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "binutils": {
+   "source": "binutils",
+   "release_version": "2.42-4ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bison": {
+   "source": "bison",
+   "release_version": "2:3.8.2+dfsg-1build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bzip2": {
+   "source": "bzip2",
+   "release_version": "1.0.8-5.1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "ca-certificates": {
+   "source": "ca-certificates",
+   "release_version": "20240203",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "coreutils": {
+   "source": "coreutils",
+   "release_version": "9.4-3ubuntu6",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "curl": {
+   "source": "curl",
+   "release_version": "8.5.0-2ubuntu10",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "dbus": {
+   "source": "dbus",
+   "release_version": "1.14.10-4ubuntu4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "dpkg": {
+   "source": "dpkg",
+   "release_version": "1.22.6ubuntu6",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "dpkg-dev": {
+   "source": "dpkg",
+   "release_version": "1.22.6ubuntu6",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "fakeroot": {
+   "source": "fakeroot",
+   "release_version": "1.33-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "file": {
+   "source": "file",
+   "release_version": "1:5.45-3build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "findutils": {
+   "source": "findutils",
+   "release_version": "4.9.0-5build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "flex": {
+   "source": "flex",
+   "release_version": "2.6.4-8.2build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "fonts-noto-color-emoji": {
+   "source": "fonts-noto-color-emoji",
+   "release_version": "2.042-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "ftp": {
+   "source": "tnftp",
+   "release_version": "20230507-2build3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "g++": {
+   "source": "gcc-defaults",
+   "release_version": "4:13.2.0-7ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": true
+  },
+  "gcc": {
+   "source": "gcc-defaults",
+   "release_version": "4:13.2.0-7ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": true
+  },
+  "iproute2": {
+   "source": "iproute2",
+   "release_version": "6.1.0-1ubuntu6",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "iputils-ping": {
+   "source": "iputils",
+   "release_version": "3:20240117-1build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "jq": {
+   "source": "jq",
+   "release_version": "1.7.1-3build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "lib32z1": {
+   "source": "zlib",
+   "release_version": "1:1.3.dfsg-3.1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libc6-dev": {
+   "source": "glibc",
+   "release_version": "2.39-0ubuntu8",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libcrypt-dev": {
+   "source": "libxcrypt",
+   "release_version": "1:4.4.36-4build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libgbm-dev": {
+   "source": "mesa",
+   "release_version": "24.0.5-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libicu-dev": {
+   "source": "icu",
+   "release_version": "74.2-1ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libmagic-dev": {
+   "source": "file",
+   "release_version": "1:5.45-3build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libnss3-tools": {
+   "source": "nss",
+   "release_version": "2:3.98-1build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libsqlite3-dev": {
+   "source": "sqlite3",
+   "release_version": "3.45.1-1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libssl-dev": {
+   "source": "openssl",
+   "release_version": "3.0.13-0ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libtool": {
+   "source": "libtool",
+   "release_version": "2.4.7-7build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libunwind8": {
+   "source": "libunwind",
+   "release_version": "1.6.2-3build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libxkbfile-dev": {
+   "source": "libxkbfile",
+   "release_version": "1:1.1.0-1build4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libxss1": {
+   "source": "libxss",
+   "release_version": "1:1.2.3-1build3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libyaml-dev": {
+   "source": "libyaml",
+   "release_version": "0.2.5-1build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "locales": {
+   "source": "glibc",
+   "release_version": "2.39-0ubuntu8",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "m4": {
+   "source": "m4",
+   "release_version": "1.4.19-4build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "make": {
+   "source": "make-dfsg",
+   "release_version": "4.3-4.1build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "net-tools": {
+   "source": "net-tools",
+   "release_version": "2.10-0.1ubuntu4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "netcat-openbsd": {
+   "source": "netcat-openbsd",
+   "release_version": "1.226-1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "openssh-client": {
+   "source": "openssh",
+   "release_version": "1:9.6p1-3ubuntu13",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "pkg-config": {
+   "source": "pkgconf",
+   "release_version": "1.8.1-2build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "pollinate": {
+   "source": "pollinate",
+   "release_version": "4.33-3.1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "python-is-python3": {
+   "source": "what-is-python",
+   "release_version": "3.11.4-1",
+   "comp": "main",
+   "binver_differs_from_source": true
+  },
+  "rsync": {
+   "source": "rsync",
+   "release_version": "3.2.7-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "sqlite3": {
+   "source": "sqlite3",
+   "release_version": "3.45.1-1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "ssh": {
+   "source": "openssh",
+   "release_version": "1:9.6p1-3ubuntu13",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "sudo": {
+   "source": "sudo",
+   "release_version": "1.9.15p5-3ubuntu5",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "tar": {
+   "source": "tar",
+   "release_version": "1.35+dfsg-3build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "telnet": {
+   "source": "inetutils",
+   "release_version": "0.17+2.5-3ubuntu4",
+   "comp": "main",
+   "binver_differs_from_source": true
+  },
+  "time": {
+   "source": "time",
+   "release_version": "1.9-0.2build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "tk": {
+   "source": "tcltk-defaults",
+   "release_version": "8.6.14build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "tzdata": {
+   "source": "tzdata",
+   "release_version": "2024a-2ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "unzip": {
+   "source": "unzip",
+   "release_version": "6.0-28ubuntu4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "wget": {
+   "source": "wget",
+   "release_version": "1.21.4-1ubuntu4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "xorriso": {
+   "source": "libisoburn",
+   "release_version": "1:1.5.6-1.1ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "xz-utils": {
+   "source": "xz-utils",
+   "release_version": "5.6.1+really5.4.5-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "zip": {
+   "source": "zip",
+   "release_version": "3.0-13build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "7zip": {
+   "source": "7zip",
+   "release_version": "23.01+dfsg-11",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "aria2": {
+   "source": "aria2",
+   "release_version": "1.37.0+debian-1build3",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "brotli": {
+   "source": "brotli",
+   "release_version": "1.1.0-2build2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "dnsutils": {
+   "source": "bind9",
+   "release_version": "1:9.18.24-0ubuntu5",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "gnupg2": {
+   "source": "gnupg2",
+   "release_version": "2.4.4-2ubuntu17",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "haveged": {
+   "source": "haveged",
+   "release_version": "1.9.14-1ubuntu2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "imagemagick": {
+   "source": "imagemagick",
+   "release_version": "8:6.9.12.98+dfsg1-5.2build2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libc++-dev": {
+   "source": "llvm-defaults",
+   "release_version": "1:18.0-59~exp2",
+   "comp": "universe",
+   "binver_differs_from_source": true
+  },
+  "libc++abi-dev": {
+   "source": "llvm-defaults",
+   "release_version": "1:18.0-59~exp2",
+   "comp": "universe",
+   "binver_differs_from_source": true
+  },
+  "libgsl-dev": {
+   "source": "gsl",
+   "release_version": "2.7.1+dfsg-6ubuntu2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libmagickcore-dev": {
+   "source": "imagemagick",
+   "release_version": "8:6.9.12.98+dfsg1-5.2build2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libmagickwand-dev": {
+   "source": "imagemagick",
+   "release_version": "8:6.9.12.98+dfsg1-5.2build2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libsecret-1-dev": {
+   "source": "libsecret",
+   "release_version": "0.21.4-1build3",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "lz4": {
+   "source": "lz4",
+   "release_version": "1.9.4-1build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "lzma": {
+   "source": "lzma",
+   "release_version": "9.22-2.2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "mediainfo": {
+   "source": "mediainfo",
+   "release_version": "24.01.1-1build2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "mercurial": {
+   "source": "mercurial",
+   "release_version": "6.7.2-1ubuntu2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "p7zip-full": {
+   "source": "p7zip",
+   "release_version": "16.02+transitional.1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "parallel": {
+   "source": "parallel",
+   "release_version": "20231122+ds-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "pass": {
+   "source": "password-store",
+   "release_version": "1.7.4-6",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "patchelf": {
+   "source": "patchelf",
+   "release_version": "0.18.0-1.1build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "pigz": {
+   "source": "pigz",
+   "release_version": "2.8-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "rpm": {
+   "source": "rpm",
+   "release_version": "4.18.2+dfsg-2.1build2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "shellcheck": {
+   "source": "shellcheck",
+   "release_version": "0.9.0-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "sphinxsearch": {
+   "source": "sphinxsearch",
+   "release_version": "2.2.11-8build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "sshpass": {
+   "source": "sshpass",
+   "release_version": "1.09-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "subversion": {
+   "source": "subversion",
+   "release_version": "1.14.3-1build4",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "swig": {
+   "source": "swig",
+   "release_version": "4.2.0-2ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "systemd-coredump": {
+   "source": "systemd",
+   "release_version": "255.4-1ubuntu8",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "texinfo": {
+   "source": "texinfo",
+   "release_version": "7.1-3build2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "tree": {
+   "source": "tree",
+   "release_version": "2.1.1-2ubuntu3",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "xvfb": {
+   "source": "xorg-server",
+   "release_version": "2:21.1.12-1ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "zsync": {
+   "source": "zsync",
+   "release_version": "0.6.2-5build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libcurl4": {
+   "source": "curl",
+   "provider": "libcurl4t64",
+   "binver_differs_from_source": false,
+   "virtual_via": [
+    [
+     "libcurl4t64",
+     "curl",
+     false
+    ]
+   ],
+   "comp": "virtual"
+  },
+  "libgtk-3-0": {
+   "source": "gtk+3.0",
+   "provider": "libgtk-3-0t64",
+   "binver_differs_from_source": false,
+   "virtual_via": [
+    [
+     "libgtk-3-0t64",
+     "gtk+3.0",
+     false
+    ]
+   ],
+   "comp": "virtual"
+  },
+  "netcat": {
+   "source": "netcat-openbsd",
+   "provider": "netcat-openbsd",
+   "binver_differs_from_source": false,
+   "virtual_via": [
+    [
+     "netcat-openbsd",
+     "netcat-openbsd",
+     false
+    ],
+    [
+     "netcat-traditional",
+     "netcat",
+     false
+    ]
+   ],
+   "comp": "virtual"
+  },
+  "upx": {
+   "source": "upx-ucl",
+   "provider": "upx-ucl",
+   "binver_differs_from_source": false,
+   "virtual_via": [
+    [
+     "upx-ucl",
+     "upx-ucl",
+     false
+    ]
+   ],
+   "comp": "virtual"
+  }
+ },
+ "resolute": {
+  "acl": {
+   "source": "acl",
+   "release_version": "2.3.2-2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "apt-utils": {
+   "source": "apt",
+   "release_version": "3.2.0",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "autoconf": {
+   "source": "autoconf",
+   "release_version": "2.72-3.1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "automake": {
+   "source": "automake",
+   "release_version": "1:1.18.1-3build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bc": {
+   "source": "bc",
+   "release_version": "1.07.1-4build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bind9-dnsutils": {
+   "source": "bind9",
+   "release_version": "1:9.20.18-1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "binutils": {
+   "source": "binutils",
+   "release_version": "2.46-3ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bison": {
+   "source": "bison",
+   "release_version": "2:3.8.2+dfsg-1build4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "bzip2": {
+   "source": "bzip2",
+   "release_version": "1.0.8-6build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "ca-certificates": {
+   "source": "ca-certificates",
+   "release_version": "20260223",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "coreutils": {
+   "source": "coreutils-from",
+   "release_version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+   "comp": "main",
+   "binver_differs_from_source": true
+  },
+  "curl": {
+   "source": "curl",
+   "release_version": "8.18.0-1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "dbus": {
+   "source": "dbus",
+   "release_version": "1.16.2-2ubuntu4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "dpkg": {
+   "source": "dpkg",
+   "release_version": "1.23.7ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "dpkg-dev": {
+   "source": "dpkg",
+   "release_version": "1.23.7ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "fakeroot": {
+   "source": "fakeroot",
+   "release_version": "1.37.2-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "file": {
+   "source": "file",
+   "release_version": "1:5.46-5build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "findutils": {
+   "source": "findutils",
+   "release_version": "4.10.0-3build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "flex": {
+   "source": "flex",
+   "release_version": "2.6.4-8.2build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "fonts-noto-color-emoji": {
+   "source": "fonts-noto-color-emoji",
+   "release_version": "2.051-1build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "ftp": {
+   "source": "tnftp",
+   "release_version": "20260211-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "g++": {
+   "source": "gcc-defaults",
+   "release_version": "4:15.2.0-5ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": true
+  },
+  "gcc": {
+   "source": "gcc-defaults",
+   "release_version": "4:15.2.0-5ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": true
+  },
+  "iproute2": {
+   "source": "iproute2",
+   "release_version": "6.19.0-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "iputils-ping": {
+   "source": "iputils",
+   "release_version": "3:20250605-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "jq": {
+   "source": "jq",
+   "release_version": "1.8.1-4ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "lib32z1": {
+   "source": "zlib",
+   "release_version": "1:1.3.dfsg+really1.3.1-1ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libc6-dev": {
+   "source": "glibc",
+   "release_version": "2.43-2ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libcrypt-dev": {
+   "source": "libxcrypt",
+   "release_version": "1:4.5.1-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libgbm-dev": {
+   "source": "mesa",
+   "release_version": "26.0.3-1ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libicu-dev": {
+   "source": "icu",
+   "release_version": "78.2-2ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libmagic-dev": {
+   "source": "file",
+   "release_version": "1:5.46-5build2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libnss3-tools": {
+   "source": "nss",
+   "release_version": "2:3.120-1ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libsecret-1-dev": {
+   "source": "libsecret",
+   "release_version": "0.21.7-2build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libsqlite3-dev": {
+   "source": "sqlite3",
+   "release_version": "3.46.1-9",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libssl-dev": {
+   "source": "openssl",
+   "release_version": "3.5.5-1ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libtool": {
+   "source": "libtool",
+   "release_version": "2.5.4-9",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libunwind8": {
+   "source": "libunwind",
+   "release_version": "1.8.3-0ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libxkbfile-dev": {
+   "source": "libxkbfile",
+   "release_version": "1:1.1.0-1build5",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libxss1": {
+   "source": "libxss",
+   "release_version": "1:1.2.3-1build4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "libyaml-dev": {
+   "source": "libyaml",
+   "release_version": "0.2.5-2build3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "locales": {
+   "source": "glibc",
+   "release_version": "2.43-2ubuntu2",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "m4": {
+   "source": "m4",
+   "release_version": "1.4.21-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "make": {
+   "source": "make-dfsg",
+   "release_version": "4.4.1-3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "net-tools": {
+   "source": "net-tools",
+   "release_version": "2.10-2ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "netcat-openbsd": {
+   "source": "netcat-openbsd",
+   "release_version": "1.234-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "openssh-client": {
+   "source": "openssh",
+   "release_version": "1:10.2p1-2ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "pkg-config": {
+   "source": "pkgconf",
+   "release_version": "2.5.1-4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "pollinate": {
+   "source": "pollinate",
+   "release_version": "4.33-4ubuntu6",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "python-is-python3": {
+   "source": "what-is-python",
+   "release_version": "3.13.3-1+build1",
+   "comp": "main",
+   "binver_differs_from_source": true
+  },
+  "rsync": {
+   "source": "rsync",
+   "release_version": "3.4.1+ds1-7",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "sqlite3": {
+   "source": "sqlite3",
+   "release_version": "3.46.1-9",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "ssh": {
+   "source": "openssh",
+   "release_version": "1:10.2p1-2ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "sudo": {
+   "source": "sudo",
+   "release_version": "1.9.17p2-1ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "tar": {
+   "source": "tar",
+   "release_version": "1.35+dfsg-4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "telnet": {
+   "source": "inetutils",
+   "release_version": "0.17+2.7-2ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": true
+  },
+  "time": {
+   "source": "time",
+   "release_version": "1.9-0.4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "tk": {
+   "source": "tcltk-defaults",
+   "release_version": "8.6.16build1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "tzdata": {
+   "source": "tzdata",
+   "release_version": "2026a-3ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "unzip": {
+   "source": "unzip",
+   "release_version": "6.0-29ubuntu1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "wget": {
+   "source": "wget",
+   "release_version": "1.25.0-2ubuntu4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "xorriso": {
+   "source": "libisoburn",
+   "release_version": "1:1.5.6-1.1ubuntu4",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "xz-utils": {
+   "source": "xz-utils",
+   "release_version": "5.8.3-1",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "zip": {
+   "source": "zip",
+   "release_version": "3.0-15ubuntu3",
+   "comp": "main",
+   "binver_differs_from_source": false
+  },
+  "7zip": {
+   "source": "7zip",
+   "release_version": "26.00+dfsg-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "aria2": {
+   "source": "aria2",
+   "release_version": "1.37.0+debian-4",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "brotli": {
+   "source": "brotli",
+   "release_version": "1.2.0-3build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "gnupg2": {
+   "source": "gnupg2",
+   "release_version": "2.4.8-4ubuntu3",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "haveged": {
+   "source": "haveged",
+   "release_version": "1.9.19-14",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "imagemagick": {
+   "source": "imagemagick",
+   "release_version": "8:7.1.2.18+dfsg1-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libc++-dev": {
+   "source": "llvm-defaults",
+   "release_version": "1:21.1.6-71",
+   "comp": "universe",
+   "binver_differs_from_source": true
+  },
+  "libc++abi-dev": {
+   "source": "llvm-defaults",
+   "release_version": "1:21.1.6-71",
+   "comp": "universe",
+   "binver_differs_from_source": true
+  },
+  "libgsl-dev": {
+   "source": "gsl",
+   "release_version": "2.8+dfsg-6",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libjitterentropy3-dev": {
+   "source": "jitterentropy-library",
+   "release_version": "3.6.3-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libmagickcore-dev": {
+   "source": "imagemagick",
+   "release_version": "8:7.1.2.18+dfsg1-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "libmagickwand-dev": {
+   "source": "imagemagick",
+   "release_version": "8:7.1.2.18+dfsg1-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "lz4": {
+   "source": "lz4",
+   "release_version": "1.10.0-8",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "lzma": {
+   "source": "lzma",
+   "release_version": "25.00+dfsg-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "mediainfo": {
+   "source": "mediainfo",
+   "release_version": "26.01-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "mercurial": {
+   "source": "mercurial",
+   "release_version": "7.2-3build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "parallel": {
+   "source": "parallel",
+   "release_version": "20240222+ds-3",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "pass": {
+   "source": "password-store",
+   "release_version": "1.7.4-8",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "patchelf": {
+   "source": "patchelf",
+   "release_version": "0.18.0-1.4build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "pigz": {
+   "source": "pigz",
+   "release_version": "2.8-1build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "rpm": {
+   "source": "rpm",
+   "release_version": "6.0.1-1build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "shellcheck": {
+   "source": "shellcheck",
+   "release_version": "0.11.0-2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "sphinxsearch": {
+   "source": "sphinxsearch",
+   "release_version": "2.2.11-8build6",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "sshpass": {
+   "source": "sshpass",
+   "release_version": "1.10-0.1build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "subversion": {
+   "source": "subversion",
+   "release_version": "1.14.5-6build1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "swig": {
+   "source": "swig",
+   "release_version": "4.4.0-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "systemd-coredump": {
+   "source": "systemd",
+   "release_version": "259.5-0ubuntu3",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "texinfo": {
+   "source": "texinfo",
+   "release_version": "7.2-5ubuntu2",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "tree": {
+   "source": "tree",
+   "release_version": "2.3.1-1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "xvfb": {
+   "source": "xorg-server",
+   "release_version": "2:21.1.22-1ubuntu1",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "zsync": {
+   "source": "zsync",
+   "release_version": "0.6.2-9",
+   "comp": "universe",
+   "binver_differs_from_source": false
+  },
+  "dnsutils": {
+   "source": "bind9",
+   "provider": "bind9-dnsutils",
+   "binver_differs_from_source": false,
+   "virtual_via": [
+    [
+     "bind9-dnsutils",
+     "bind9",
+     false
+    ]
+   ],
+   "comp": "virtual"
+  },
+  "libcurl4": {
+   "source": "curl",
+   "provider": "libcurl4t64",
+   "binver_differs_from_source": false,
+   "virtual_via": [
+    [
+     "libcurl4t64",
+     "curl",
+     false
+    ]
+   ],
+   "comp": "virtual"
+  },
+  "libgtk-3-0": {
+   "source": "gtk+3.0",
+   "provider": "libgtk-3-0t64",
+   "binver_differs_from_source": false,
+   "virtual_via": [
+    [
+     "libgtk-3-0t64",
+     "gtk+3.0",
+     false
+    ]
+   ],
+   "comp": "virtual"
+  },
+  "p7zip-full": {
+   "source": "7zip",
+   "provider": "7zip",
+   "binver_differs_from_source": false,
+   "virtual_via": [
+    [
+     "7zip",
+     "7zip",
+     false
+    ]
+   ],
+   "comp": "virtual"
+  },
+  "netcat": {
+   "source": "netcat-openbsd",
+   "provider": "netcat-openbsd",
+   "binver_differs_from_source": false,
+   "virtual_via": [
+    [
+     "netcat-openbsd",
+     "netcat-openbsd",
+     false
+    ],
+    [
+     "netcat-traditional",
+     "netcat",
+     false
+    ]
+   ],
+   "comp": "virtual"
+  },
+  "upx": {
+   "source": "upx-ucl",
+   "provider": "upx-ucl",
+   "binver_differs_from_source": false,
+   "virtual_via": [
+    [
+     "upx-ucl",
+     "upx-ucl",
+     false
+    ]
+   ],
+   "comp": "virtual"
+  }
+ }
+}

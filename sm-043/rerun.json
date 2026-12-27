@@ -1,0 +1,255 @@
+{
+ "paper": "sm-043",
+ "title": "GitHub-hosted Ubuntu runner images and published Ubuntu security fixes ('updated weekly')",
+ "page": "https://markovianprotocol.com/measurements/sm-043.html",
+ "archive": {
+  "doi": "10.5281/zenodo.25669236",
+  "zenodo_record": 25669237,
+  "name": "sm-043-data.zip",
+  "root": "sm-043",
+  "sha256": "a7e0e5029f0f589c97c6fb92230c18266985ad6eb24ffa34e1ef1f52a527d028",
+  "parts": [
+   {
+    "name": "sm-043-data.zip.part00",
+    "url": "https://zenodo.org/api/records/25669237/files/sm-043-data.zip.part00/content",
+    "size": 921600,
+    "sha256": "eba0003c549e0575d9479cf53a0a986a75dd4aa37914b87de8c2158bd4e2c77f"
+   },
+   {
+    "name": "sm-043-data.zip.part01",
+    "url": "https://zenodo.org/api/records/25669237/files/sm-043-data.zip.part01/content",
+    "size": 921600,
+    "sha256": "773416e73eea545d1fa323868d15719b0c1f3523f78ab28cad365f5c6b48781c"
+   },
+   {
+    "name": "sm-043-data.zip.part02",
+    "url": "https://zenodo.org/api/records/25669237/files/sm-043-data.zip.part02/content",
+    "size": 921600,
+    "sha256": "2beb3e83bd1fad69ba735a2bb88c693c93f6196f0cddee6560e23d0b1f40427e"
+   },
+   {
+    "name": "sm-043-data.zip.part03",
+    "url": "https://zenodo.org/api/records/25669237/files/sm-043-data.zip.part03/content",
+    "size": 921600,
+    "sha256": "1a6157091b2db31344c1c6ba376412523d591c83b8afdb47548677a3092fb6fb"
+   },
+   {
+    "name": "sm-043-data.zip.part04",
+    "url": "https://zenodo.org/api/records/25669237/files/sm-043-data.zip.part04/content",
+    "size": 921600,
+    "sha256": "24a8c9805cf276ccf397d0c288225067b20da4d2574e8b0d612b67a6614904c0"
+   },
+   {
+    "name": "sm-043-data.zip.part05",
+    "url": "https://zenodo.org/api/records/25669237/files/sm-043-data.zip.part05/content",
+    "size": 921600,
+    "sha256": "2f4df08020d0de06b12911f56005a614189ed9e4dced248198e2c9e08193e050"
+   },
+   {
+    "name": "sm-043-data.zip.part06",
+    "url": "https://zenodo.org/api/records/25669237/files/sm-043-data.zip.part06/content",
+    "size": 921600,
+    "sha256": "db413b9c0380ae0d8a31fe4eebfa219dd1217ae5064a6d84953faad478517aaf"
+   },
+   {
+    "name": "sm-043-data.zip.part07",
+    "url": "https://zenodo.org/api/records/25669237/files/sm-043-data.zip.part07/content",
+    "size": 921600,
+    "sha256": "c675c728f564803347cce8daf43e176b75004c64953d0514941fe4978a4623b3"
+   },
+   {
+    "name": "sm-043-data.zip.part08",
+    "url": "https://zenodo.org/api/records/25669237/files/sm-043-data.zip.part08/content",
+    "size": 921600,
+    "sha256": "cdf2680cc76f44964f64599885d21350e9d0a6387caf3bcc77ca5aea7d27e65c"
+   },
+   {
+    "name": "sm-043-data.zip.part09",
+    "url": "https://zenodo.org/api/records/25669237/files/sm-043-data.zip.part09/content",
+    "size": 921600,
+    "sha256": "06c2a89dd0bcfa3f38ab34ae0eddd391d9641763d1b34a62a83e06c57d906221"
+   },
+   {
+    "name": "sm-043-data.zip.part10",
+    "url": "https://zenodo.org/api/records/25669237/files/sm-043-data.zip.part10/content",
+    "size": 921600,
+    "sha256": "5f7180210314ecf9c4d78e9a40e556515db791b5719a51a64f6d5260d4d02e55"
+   },
+   {
+    "name": "sm-043-data.zip.part11",
+    "url": "https://zenodo.org/api/records/25669237/files/sm-043-data.zip.part11/content",
+    "size": 921600,
+    "sha256": "3d219e26930329d0728413217f626832f8b51cdde4034860cee5b2fa76c146f8"
+   },
+   {
+    "name": "sm-043-data.zip.part12",
+    "url": "https://zenodo.org/api/records/25669237/files/sm-043-data.zip.part12/content",
+    "size": 345940,
+    "sha256": "3065558bc95f6ef6be7cfaffa16df863523c401a1dd7a4713ac2b6ded76d4b95"
+   }
+  ],
+  "not_in_archive": [
+   "data/raw/ubuntu_packages/"
+  ],
+  "not_in_archive_note": "Ubuntu's Packages.gz indexes (75 MB) are left out of the Zenodo archive to stay under its 100-file limit; they are only needed by scripts/srcmap.py, whose output data/srcmap.json is in the archive. They are in this repository and on the site."
+ },
+ "requires": {
+  "tools": [],
+  "python_packages": [
+   {
+    "module": "debian",
+    "pip": "python-debian"
+   }
+  ]
+ },
+ "layout": {
+  "self_as": "sm043",
+  "inputs_from": [
+   {
+    "paper": "sm-041",
+    "files": [
+     "out/summary.json",
+     "out/rows.csv",
+     "out/match.csv"
+    ],
+    "as": "sm041"
+   }
+  ],
+  "rewrite": {
+   "files": [
+    "scripts/count.py",
+    "scripts/finish.py"
+   ],
+   "from": "/Users/colinwinter/second-measurements/runner/",
+   "to": "{layout}/"
+  }
+ },
+ "run": [
+  [
+   "{python}",
+   "scripts/count.py"
+  ],
+  [
+   "{python}",
+   "scripts/count.py",
+   "--drop-reverts"
+  ],
+  [
+   "{python}",
+   "scripts/finish.py"
+  ]
+ ],
+ "summary": "out/summary.json",
+ "outputs_to_clear": [
+  "out"
+ ],
+ "derived_inputs": [],
+ "code": [
+  "scripts/count.py",
+  "scripts/finish.py",
+  "scripts/extract_apt.py",
+  "scripts/srcmap.py"
+ ],
+ "snapshot_note": "Runs count.py (twice, the second with --drop-reverts) and finish.py. Kept as archived inputs: data/apt_tables.json (extract_apt.py, needs SM-041's 33 MB runner-images clone) and data/srcmap.json (srcmap.py, needs the Packages.gz files). summary.json records when it was generated, so it is not byte-identical; every number in it is.",
+ "headline": [
+  {
+   "label": "image-notice pairs",
+   "path": [
+    "FIXLAG_headline_M1_M2",
+    "pairs",
+    "n"
+   ],
+   "published": 354
+  },
+  {
+   "label": "Ubuntu vulnerability notices",
+   "path": [
+    "FIXLAG_headline_M1_M2",
+    "usns"
+   ],
+   "published": 113
+  },
+  {
+   "label": "pairs over 17 days without the fix",
+   "path": [
+    "FIXLAG_headline_M1_M2",
+    "pairs",
+    "gt17"
+   ],
+   "published": 43
+  },
+  {
+   "label": "of those, inside SM-041 gaps over 14 days",
+   "path": [
+    "FIXLAG_headline_M1_M2",
+    "pairs_gt17_inside_sm041_gaps_gt14"
+   ],
+   "published": 36
+  },
+  {
+   "label": "notices over 17 days on every image they reached",
+   "path": [
+    "FIXLAG_headline_M1_M2",
+    "usns_gt17_on_every_image_touched"
+   ],
+   "published": 6
+  },
+  {
+   "label": "pairs over 14 days",
+   "path": [
+    "FIXLAG_headline_M1_M2",
+    "pairs",
+    "gt14"
+   ],
+   "published": 74
+  },
+  {
+   "label": "of those, inside SM-041 gaps over 14 days",
+   "path": [
+    "FIXLAG_headline_M1_M2",
+    "pairs_gt14_inside_sm041_gaps_gt14"
+   ],
+   "published": 45
+  },
+  {
+   "label": "median days",
+   "path": [
+    "FIXLAG_headline_M1_M2",
+    "pairs",
+    "median"
+   ],
+   "published": 9.73
+  },
+  {
+   "label": "longest, days",
+   "path": [
+    "FIXLAG_headline_M1_M2",
+    "pairs",
+    "max"
+   ],
+   "published": 49.98
+  },
+  {
+   "label": "GitHub-favourable floor, pairs over 17 days",
+   "path": [
+    "FLOOR_github_favourable",
+    "pairs",
+    "gt17"
+   ],
+   "published": 28
+  },
+  {
+   "label": "GitHub-favourable floor, pairs over 14 days",
+   "path": [
+    "FLOOR_github_favourable",
+    "pairs",
+    "gt14"
+   ],
+   "published": 45
+  }
+ ],
+ "fresh": {
+  "supported": false,
+  "missing": "there is no fetch script in the folder for Ubuntu's notices API pages (data/raw/usn_api/), the priority lists and per-CVE files, or the Packages.gz indexes, and count.py fixes the window at 23 Dec 2026 and finish.py the status date at 26 Dec 2026. It also builds on SM-041's data, which --fresh would need to refetch first."
+ }
+}
