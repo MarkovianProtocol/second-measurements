@@ -1,23 +1,32 @@
 # SM-044 v2 (26 Dec 2026): applies the skeptic gate's must-fixes A/B/C and the recount reconciliation.
 # Inputs (read as data only):
-#   out/rows.csv.bak_20261226_fix        first-count rows (written by finalize.py)
+#   out/rows_first_count.csv             first-count rows (exactly what scripts/finalize.py writes as out/rows.csv; kept under this name)
+#   out/summary_first_count.json         first-count summary (finalize.py's summary plus the strict USN/DSA/DLA block and three
+#                                         headline keys added by hand in the first count; only copied into first_count_before_gate)
+#   data/advisories_used.json            the OSV records this count uses, extracted from data/raw/osv_*.zip by
+#                                         scripts/extract_advisories.py (27 Dec 2026; the dumps are not in the Zenodo archive)
 #   ../sm040/out/rows.csv                 SM-040 late events, lags, first/all-core rebuild
 #   ../sm044_recount/window_images.json   .NET images live at each base update (Debian/Ubuntu), from image-info history
 #   ../sm044_recount/dotnet_dpkg.json     dpkg status of those 126 images, pulled by digest from MCR (amd64)
 #   data/gate_stale_runtime_deps.json     gate's own pull of the stale runtime-deps image per window (all 21 updates)
 #   data/raw/{azurelinux-3.0,cbl-mariner-2.0}-oval.xml, data/mcr_diffs.json   for the Azure/Mariner side feed
 # Writes out/rows.csv (adds presence + headline columns), out/summary.json.
+# 27 Dec 2026 reproducibility fix: inputs moved off the unpublished .bak files and the OSV dumps (see above); the recount files
+# are read from ../sm044_recount/ when present, else from recount/ in this folder (the published copy, byte-identical).
+# Outputs unchanged, byte for byte.
 import json,csv,re,statistics,collections
 from datetime import datetime,timedelta,timezone
 import xml.etree.ElementTree as ET
+import os
 B='/Users/colinwinter/second-measurements/dotnet/'; S4=B+'sm044/'; RC=B+'sm044_recount/'
+if not os.path.isdir(RC): RC=S4+'recount/'
 src=open(S4+'scripts/match.py').read(); exec(src[src.index('# ---- version comparison'):src.index('# ---- events ----')])
 def P(s):
     s=s.replace('Z','+00:00').replace(' ','T'); s=re.sub(r'\.(\d+)',lambda m:'.'+(m.group(1)+'000000')[:6],s)
     d=datetime.fromisoformat(s); return (d if d.tzinfo else d.replace(tzinfo=timezone.utc)).astimezone(timezone.utc)
 FORMAL=('USN-','DSA-','DLA-')
 REPOS=['runtime-deps','runtime','aspnet','sdk']
-rows=list(csv.DictReader(open(S4+'out/rows.csv.bak_20261226_fix')))
+rows=list(csv.DictReader(open(S4+'out/rows_first_count.csv')))
 r40={r['family']+'@'+r['base_update_time']:r for r in csv.DictReader(open(B+'sm040/out/rows.csv'))}
 late=[k for k,r in r40.items() if r['late_12h']=='True' and r['class']!='Windows']
 # ---------- presence in the live .NET images (Debian/Ubuntu: all four repos) ----------
@@ -83,7 +92,6 @@ for r in rows:
 # ---------- component test (fact-check gate M1/S1, 26 Dec 2026) ----------
 # A CVE counts only if (a) the distro's own CVE record lists a fix for that release and package, and
 # (b) the binary/file holding the flaw is in a .NET image that still had the old version.
-import zipfile
 COMPONENT={
  'CVE-2026-82560':'flaw in Pod::Text, shipped in perl-modules-5.38; runtime-deps/runtime/aspnet carry only perl-base (no Pod files); the sdk images carry Pod::Text but already had the fix',
  'CVE-2026-40226':'flaw in systemd-nspawn (package systemd-container); the .NET images carry only libsystemd0 and libudev1 from systemd',
@@ -91,14 +99,15 @@ COMPONENT={
  'CVE-2026-89158':'flaw in pcre2_compile_32 (libpcre2-32-0), which no .NET image carries; 32-bit platforms only',
  'CVE-2026-89157':'affects 32-bit platforms only; the images measured are amd64',
 }
-ZO={'Ubuntu':zipfile.ZipFile(S4+'data/raw/osv_Ubuntu.zip'),'Debian':zipfile.ZipFile(S4+'data/raw/osv_Debian.zip')}
-ZN={k:set(z.namelist()) for k,z in ZO.items()}
+# OSV records come from data/advisories_used.json (scripts/extract_advisories.py), not the 1.13 GB dumps.
+ADV=json.load(open(S4+'data/advisories_used.json'))
 def release_fixed(r,c):
     fam=r['family']
-    if fam.startswith('ubuntu'): z,n,e='Ubuntu','UBUNTU-'+c+'.json','Ubuntu:'+fam.split(':')[-1]+':LTS'
-    else: z,n,e='Debian','DEBIAN-'+c+'.json','Debian:12'
-    if n not in ZN[z]: return None
-    d=json.loads(ZO[z].read(n))
+    if fam.startswith('ubuntu'): z,n,e='osv_Ubuntu.zip','UBUNTU-'+c+'.json','Ubuntu:'+fam.split(':')[-1]+':LTS'
+    else: z,n,e='osv_Debian.zip','DEBIAN-'+c+'.json','Debian:12'
+    if n in ADV['absent'][z]: return None
+    if n not in ADV['records'][z]: raise SystemExit(f'{n} is not in data/advisories_used.json; rerun scripts/extract_advisories.py')
+    d=json.loads(ADV['records'][z][n]['text'])
     return any(a['package']['ecosystem']==e and a['package']['name']==r['package'] and any('fixed' in ev for rg in a.get('ranges',[]) for ev in rg['events']) for a in d['affected'])
 for r in rows:
     r['cve_ids_counted']=r['cve_ids']; r['cve_drop_notes']=''
@@ -165,7 +174,6 @@ headline=dict(
 secondary=dict(note='CVE counts mostly measure bulletin size (USN-8284-1 alone has 13 CVEs, DSA-6281-1 12). Secondary only. Counted CVEs only (component + release test).',
     distinct_cves=len({c for _,c in pairs}), update_cve_pairs=len(pairs), cve_hours=round(sum(pairs.values())), cve_hours_median_per_pair=round(statistics.median(pairs.values()),1))
 # ---------- Critical-CVE check (fact-check gate M2): NVD scores, fetched 26 Dec 2026 into data/raw/nvd/ (h_*.json = CVE History API) ----------
-import os
 def nvd(c):
     f=S4+f'data/raw/nvd/{c}.json'
     if not os.path.exists(f): return None
@@ -254,7 +262,7 @@ side=dict(note='Not in the headline. These feeds are per-CVE records, not formal
     azure_mariner_distinct_cves=len({c for a in azr.values() for c in a['cves']}),
     azure_linux_4_unmeasurable=[k for k in late if k.startswith('azurelinux/core:4')])
 # ---------- write ----------
-old=json.load(open(S4+'out/summary.json.bak_20261226_fix'))
+old=json.load(open(S4+'out/summary_first_count.json'))
 cols=list(rows[0].keys())
 with open(S4+'out/rows.csv','w',newline='') as f:
     w=csv.DictWriter(f,fieldnames=cols); w.writeheader(); w.writerows(rows)

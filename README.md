@@ -21,13 +21,13 @@ See [smcheck/README.md](smcheck/README.md).
 
 | Paper | Snapshot | Fresh |
 |---|---|---|
+| [SM-044](sm-044/) .NET security fixes in late rebuilds | `python3 rerun.py sm-044` | not yet: the OSV, NVD and image-pull fetches aren't one script |
 | [SM-043](sm-043/) Ubuntu fixes on GitHub runners | `python3 rerun.py sm-043` (needs python-debian) | not yet: the notice fetchers aren't in the folder |
 | [SM-042](sm-042/) Meta's 60-day responses | `python3 rerun.py sm-042` | not yet: the page fetchers aren't in the folder |
 | [SM-041](sm-041/) runner-images weekly cadence | `python3 rerun.py sm-041` | `python3 rerun.py sm-041 --fresh` |
 | [SM-040](sm-040/) .NET 12-hour rebuilds | `python3 rerun.py sm-040` | not yet: some fetch steps were run by hand |
 | [SM-039](sm-039/) Docker Hardened Images SLA | `python3 rerun.py sm-039` | `python3 rerun.py sm-039 --fresh` (about 30–40 min) |
 
-SM-044 has no rerun.json: its final count (`scripts/finalize_v2.py`) reads the Ubuntu and Debian OSV dumps, which its Zenodo archive leaves out, and a first-count rows file that was not published.
 
 | | Finding | Status | |
 |---|---|---|---|

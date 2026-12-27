@@ -1,0 +1,1377 @@
+{
+ "meta": {
+  "question": "During each late .NET rebuild window (SM-040), which fixes named in a published distro security notice were in the new base but not yet in the .NET images, and for how many hours beyond the 12-hour promise?",
+  "unit": "update-CVE pair: one CVE fixed by one late base update. Exposure beyond promise = .NET rebuilt (all core GA images) minus max(base published + 12 h, advisory published); 0 if the advisory came after the rebuild window closed (those pairs are excluded from counts).",
+  "late_updates_linux": 45,
+  "dropped_no_cve_advisories": [
+   "DLA-4867-1"
+  ],
+  "alpine_secdb_crosscheck_mismatches": []
+ },
+ "headline_notice_backed": {
+  "late_updates_with_fix": 21,
+  "late_updates_list": [
+   "alpine:3.22@2026-01-28T04:57:40+00:00",
+   "alpine:3.23@2026-01-28T04:57:40+00:00",
+   "alpine:3.23@2026-06-22T21:57:47+00:00",
+   "azurelinux/base/core:3.0@2025-04-08T20:49:17+00:00",
+   "azurelinux/base/core:3.0@2025-07-08T22:07:57+00:00",
+   "azurelinux/base/core:3.0@2026-03-11T20:04:05+00:00",
+   "azurelinux/base/core:3.0@2026-04-06T23:37:29+00:00",
+   "azurelinux/base/core:3.0@2026-07-23T00:21:27+00:00",
+   "cbl-mariner/base/core:2.0@2026-03-09T19:31:14+00:00",
+   "debian:bookworm-slim@2025-04-08T03:50:50+00:00",
+   "debian:bookworm-slim@2026-06-11T03:53:40+00:00",
+   "debian:bookworm-slim@2026-11-05T08:49:11+00:00",
+   "ubuntu.azurecr.io/ubuntu:22.04@2026-06-22T14:22:28.097346+00:00",
+   "ubuntu.azurecr.io/ubuntu:22.04@2026-06-29T11:30:01.098128+00:00",
+   "ubuntu.azurecr.io/ubuntu:22.04@2026-11-04T09:15:16.490159+00:00",
+   "ubuntu.azurecr.io/ubuntu:22.04@2026-11-09T12:55:58.822946+00:00",
+   "ubuntu.azurecr.io/ubuntu:24.04@2026-05-20T02:19:35.418581+00:00",
+   "ubuntu.azurecr.io/ubuntu:24.04@2026-06-23T01:38:56.289066+00:00",
+   "ubuntu.azurecr.io/ubuntu:24.04@2026-11-09T16:45:56.067460+00:00",
+   "ubuntu.azurecr.io/ubuntu:24.04@2026-11-10T20:13:11.311295+00:00",
+   "ubuntu.azurecr.io/ubuntu:26.04@2026-06-27T11:19:49.416140+00:00"
+  ],
+  "distinct_cves": 83,
+  "update_cve_pairs": 173,
+  "cve_hours_beyond_promise_total": 6322.8,
+  "cve_hours_median_per_pair": 35.59,
+  "pairs_with_zero_hours": 0,
+  "worst_pairs": [
+   {
+    "late_update": "ubuntu.azurecr.io/ubuntu:26.04@2026-06-27T11:19:49.416140+00:00",
+    "cve": "CVE-2026-5704",
+    "h": 261.19,
+    "family": "ubuntu.azurecr.io/ubuntu:26.04",
+    "base": "2026-06-27T11:19:49.416140+00:00",
+    "pkg": "tar",
+    "adv": "USN-8477-1",
+    "sev": "medium"
+   },
+   {
+    "late_update": "ubuntu.azurecr.io/ubuntu:22.04@2026-06-29T11:30:01.098128+00:00",
+    "cve": "CVE-2026-5704",
+    "h": 213.02,
+    "family": "ubuntu.azurecr.io/ubuntu:22.04",
+    "base": "2026-06-29T11:30:01.098128+00:00",
+    "pkg": "tar",
+    "adv": "USN-8477-1",
+    "sev": "medium"
+   },
+   {
+    "late_update": "ubuntu.azurecr.io/ubuntu:24.04@2026-11-10T20:13:11.311295+00:00",
+    "cve": "CVE-2026-82560",
+    "h": 176.28,
+    "family": "ubuntu.azurecr.io/ubuntu:24.04",
+    "base": "2026-11-10T20:13:11.311295+00:00",
+    "pkg": "perl",
+    "adv": "USN-9006-1",
+    "sev": "medium"
+   },
+   {
+    "late_update": "alpine:3.22@2026-01-28T04:57:40+00:00",
+    "cve": "CVE-2024-58251",
+    "h": 55.61,
+    "family": "alpine:3.22",
+    "base": "2026-01-28T04:57:40+00:00",
+    "pkg": "busybox",
+    "adv": "ALPINE-CVE-2024-58251",
+    "sev": ""
+   },
+   {
+    "late_update": "alpine:3.22@2026-01-28T04:57:40+00:00",
+    "cve": "CVE-2025-46394",
+    "h": 55.61,
+    "family": "alpine:3.22",
+    "base": "2026-01-28T04:57:40+00:00",
+    "pkg": "busybox",
+    "adv": "ALPINE-CVE-2025-46394",
+    "sev": ""
+   },
+   {
+    "late_update": "alpine:3.22@2026-01-28T04:57:40+00:00",
+    "cve": "CVE-2025-11187",
+    "h": 55.61,
+    "family": "alpine:3.22",
+    "base": "2026-01-28T04:57:40+00:00",
+    "pkg": "openssl",
+    "adv": "ALPINE-CVE-2025-11187",
+    "sev": ""
+   },
+   {
+    "late_update": "alpine:3.22@2026-01-28T04:57:40+00:00",
+    "cve": "CVE-2025-15467",
+    "h": 55.61,
+    "family": "alpine:3.22",
+    "base": "2026-01-28T04:57:40+00:00",
+    "pkg": "openssl",
+    "adv": "ALPINE-CVE-2025-15467",
+    "sev": ""
+   },
+   {
+    "late_update": "alpine:3.22@2026-01-28T04:57:40+00:00",
+    "cve": "CVE-2025-15468",
+    "h": 55.61,
+    "family": "alpine:3.22",
+    "base": "2026-01-28T04:57:40+00:00",
+    "pkg": "openssl",
+    "adv": "ALPINE-CVE-2025-15468",
+    "sev": ""
+   },
+   {
+    "late_update": "alpine:3.22@2026-01-28T04:57:40+00:00",
+    "cve": "CVE-2025-15469",
+    "h": 55.61,
+    "family": "alpine:3.22",
+    "base": "2026-01-28T04:57:40+00:00",
+    "pkg": "openssl",
+    "adv": "ALPINE-CVE-2025-15469",
+    "sev": ""
+   },
+   {
+    "late_update": "alpine:3.22@2026-01-28T04:57:40+00:00",
+    "cve": "CVE-2025-66199",
+    "h": 55.61,
+    "family": "alpine:3.22",
+    "base": "2026-01-28T04:57:40+00:00",
+    "pkg": "openssl",
+    "adv": "ALPINE-CVE-2025-66199",
+    "sev": ""
+   }
+  ],
+  "by_class": {
+   "Debian": {
+    "updates": 3
+   },
+   "Alpine": {
+    "updates": 3
+   },
+   "Ubuntu": {
+    "updates": 9
+   },
+   "Azure Linux": {
+    "updates": 5
+   },
+   "CBL-Mariner": {
+    "updates": 1
+   }
+  },
+  "severity_by_distinct_cve": {
+   "Alpine|none given": 14,
+   "Azure Linux|Critical": 1,
+   "Azure Linux|High": 5,
+   "Azure Linux|Low": 4,
+   "Azure Linux|Medium": 7,
+   "CBL-Mariner|High": 2,
+   "CBL-Mariner|Medium": 2,
+   "Debian|not yet assigned": 15,
+   "Ubuntu|high low medium": 15,
+   "Ubuntu|low": 1,
+   "Ubuntu|low medium": 2,
+   "Ubuntu|medium": 15
+  },
+  "worst_five_updates": [
+   {
+    "late_update": "ubuntu.azurecr.io/ubuntu:26.04@2026-06-27T11:19:49.416140+00:00",
+    "hours_beyond": 261.19,
+    "cves": 1,
+    "notices": [
+     "USN-8477-1"
+    ]
+   },
+   {
+    "late_update": "ubuntu.azurecr.io/ubuntu:22.04@2026-06-29T11:30:01.098128+00:00",
+    "hours_beyond": 213.02,
+    "cves": 1,
+    "notices": [
+     "USN-8477-1"
+    ]
+   },
+   {
+    "late_update": "ubuntu.azurecr.io/ubuntu:24.04@2026-11-10T20:13:11.311295+00:00",
+    "hours_beyond": 176.28,
+    "cves": 1,
+    "notices": [
+     "USN-9006-1"
+    ]
+   },
+   {
+    "late_update": "alpine:3.22@2026-01-28T04:57:40+00:00",
+    "hours_beyond": 55.61,
+    "cves": 14,
+    "notices": []
+   },
+   {
+    "late_update": "alpine:3.23@2026-01-28T04:57:40+00:00",
+    "hours_beyond": 55.6,
+    "cves": 12,
+    "notices": []
+   }
+  ],
+  "cve_hours_by_update": {}
+ },
+ "broad_including_cve_tracker_records": {
+  "late_updates_with_fix": 23,
+  "late_updates_list": [
+   "alpine:3.22@2026-01-28T04:57:40+00:00",
+   "alpine:3.23@2026-01-28T04:57:40+00:00",
+   "alpine:3.23@2026-06-22T21:57:47+00:00",
+   "azurelinux/base/core:3.0@2025-04-08T20:49:17+00:00",
+   "azurelinux/base/core:3.0@2025-07-08T22:07:57+00:00",
+   "azurelinux/base/core:3.0@2026-03-11T20:04:05+00:00",
+   "azurelinux/base/core:3.0@2026-04-06T23:37:29+00:00",
+   "azurelinux/base/core:3.0@2026-07-23T00:21:27+00:00",
+   "cbl-mariner/base/core:2.0@2026-03-09T19:31:14+00:00",
+   "debian:bookworm-slim@2025-04-08T03:50:50+00:00",
+   "debian:bookworm-slim@2026-05-19T23:56:38+00:00",
+   "debian:bookworm-slim@2026-06-11T03:53:40+00:00",
+   "debian:bookworm-slim@2026-07-14T03:57:04+00:00",
+   "debian:bookworm-slim@2026-11-05T08:49:11+00:00",
+   "ubuntu.azurecr.io/ubuntu:22.04@2026-06-22T14:22:28.097346+00:00",
+   "ubuntu.azurecr.io/ubuntu:22.04@2026-06-29T11:30:01.098128+00:00",
+   "ubuntu.azurecr.io/ubuntu:22.04@2026-11-04T09:15:16.490159+00:00",
+   "ubuntu.azurecr.io/ubuntu:22.04@2026-11-09T12:55:58.822946+00:00",
+   "ubuntu.azurecr.io/ubuntu:24.04@2026-05-20T02:19:35.418581+00:00",
+   "ubuntu.azurecr.io/ubuntu:24.04@2026-06-23T01:38:56.289066+00:00",
+   "ubuntu.azurecr.io/ubuntu:24.04@2026-11-09T16:45:56.067460+00:00",
+   "ubuntu.azurecr.io/ubuntu:24.04@2026-11-10T20:13:11.311295+00:00",
+   "ubuntu.azurecr.io/ubuntu:26.04@2026-06-27T11:19:49.416140+00:00"
+  ],
+  "distinct_cves": 92,
+  "update_cve_pairs": 192,
+  "cve_hours_beyond_promise_total": 7632.9,
+  "cve_hours_median_per_pair": 35.59,
+  "pairs_with_zero_hours": 0,
+  "worst_pairs": [
+   {
+    "late_update": "ubuntu.azurecr.io/ubuntu:26.04@2026-06-27T11:19:49.416140+00:00",
+    "cve": "CVE-2026-42496",
+    "h": 261.19,
+    "family": "ubuntu.azurecr.io/ubuntu:26.04",
+    "base": "2026-06-27T11:19:49.416140+00:00",
+    "pkg": "perl",
+    "adv": "UBUNTU-CVE-2026-42496",
+    "sev": "medium"
+   },
+   {
+    "late_update": "ubuntu.azurecr.io/ubuntu:26.04@2026-06-27T11:19:49.416140+00:00",
+    "cve": "CVE-2026-8376",
+    "h": 261.19,
+    "family": "ubuntu.azurecr.io/ubuntu:26.04",
+    "base": "2026-06-27T11:19:49.416140+00:00",
+    "pkg": "perl",
+    "adv": "UBUNTU-CVE-2026-8376",
+    "sev": "medium"
+   },
+   {
+    "late_update": "ubuntu.azurecr.io/ubuntu:26.04@2026-06-27T11:19:49.416140+00:00",
+    "cve": "CVE-2026-5704",
+    "h": 261.19,
+    "family": "ubuntu.azurecr.io/ubuntu:26.04",
+    "base": "2026-06-27T11:19:49.416140+00:00",
+    "pkg": "tar",
+    "adv": "USN-8477-1",
+    "sev": "medium"
+   },
+   {
+    "late_update": "debian:bookworm-slim@2026-07-14T03:57:04+00:00",
+    "cve": "CVE-2026-34743",
+    "h": 241.94,
+    "family": "debian:bookworm-slim",
+    "base": "2026-07-14T03:57:04+00:00",
+    "pkg": "xz-utils",
+    "adv": "DEBIAN-CVE-2026-34743",
+    "sev": "not yet assigned"
+   },
+   {
+    "late_update": "ubuntu.azurecr.io/ubuntu:22.04@2026-06-29T11:30:01.098128+00:00",
+    "cve": "CVE-2026-42496",
+    "h": 213.02,
+    "family": "ubuntu.azurecr.io/ubuntu:22.04",
+    "base": "2026-06-29T11:30:01.098128+00:00",
+    "pkg": "perl",
+    "adv": "UBUNTU-CVE-2026-42496",
+    "sev": "medium"
+   },
+   {
+    "late_update": "ubuntu.azurecr.io/ubuntu:22.04@2026-06-29T11:30:01.098128+00:00",
+    "cve": "CVE-2026-8376",
+    "h": 213.02,
+    "family": "ubuntu.azurecr.io/ubuntu:22.04",
+    "base": "2026-06-29T11:30:01.098128+00:00",
+    "pkg": "perl",
+    "adv": "UBUNTU-CVE-2026-8376",
+    "sev": "medium"
+   },
+   {
+    "late_update": "ubuntu.azurecr.io/ubuntu:22.04@2026-06-29T11:30:01.098128+00:00",
+    "cve": "CVE-2026-5704",
+    "h": 213.02,
+    "family": "ubuntu.azurecr.io/ubuntu:22.04",
+    "base": "2026-06-29T11:30:01.098128+00:00",
+    "pkg": "tar",
+    "adv": "USN-8477-1",
+    "sev": "medium"
+   },
+   {
+    "late_update": "ubuntu.azurecr.io/ubuntu:24.04@2026-11-10T20:13:11.311295+00:00",
+    "cve": "CVE-2026-82560",
+    "h": 176.28,
+    "family": "ubuntu.azurecr.io/ubuntu:24.04",
+    "base": "2026-11-10T20:13:11.311295+00:00",
+    "pkg": "perl",
+    "adv": "UBUNTU-CVE-2026-82560",
+    "sev": "medium"
+   },
+   {
+    "late_update": "alpine:3.22@2026-01-28T04:57:40+00:00",
+    "cve": "CVE-2024-58251",
+    "h": 55.61,
+    "family": "alpine:3.22",
+    "base": "2026-01-28T04:57:40+00:00",
+    "pkg": "busybox",
+    "adv": "ALPINE-CVE-2024-58251",
+    "sev": ""
+   },
+   {
+    "late_update": "alpine:3.22@2026-01-28T04:57:40+00:00",
+    "cve": "CVE-2025-46394",
+    "h": 55.61,
+    "family": "alpine:3.22",
+    "base": "2026-01-28T04:57:40+00:00",
+    "pkg": "busybox",
+    "adv": "ALPINE-CVE-2025-46394",
+    "sev": ""
+   }
+  ],
+  "by_class": {
+   "Debian": {
+    "updates": 5
+   },
+   "Alpine": {
+    "updates": 3
+   },
+   "Ubuntu": {
+    "updates": 9
+   },
+   "Azure Linux": {
+    "updates": 5
+   },
+   "CBL-Mariner": {
+    "updates": 1
+   }
+  }
+ },
+ "per_late_update": [
+  {
+   "late_update": "debian:bookworm-slim@2025-04-08T03:50:50+00:00",
+   "class_": "Debian",
+   "lag_h": 14.42,
+   "pkg_diff_available": true,
+   "n_changed": 4,
+   "notice_cves": [
+    "CVE-2025-31115"
+   ],
+   "record_cves": [
+    "CVE-2025-31115"
+   ],
+   "notices": [
+    "DSA-5895-1"
+   ],
+   "max_hours_beyond": 2.42
+  },
+  {
+   "late_update": "azurelinux/base/core:3.0@2025-04-08T20:49:17+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 19.77,
+   "pkg_diff_available": true,
+   "n_changed": 9,
+   "notice_cves": [
+    "CVE-2025-1632",
+    "CVE-2025-25724"
+   ],
+   "record_cves": [
+    "CVE-2025-1632",
+    "CVE-2025-25724"
+   ],
+   "notices": [],
+   "max_hours_beyond": 1.44
+  },
+  {
+   "late_update": "azurelinux/distroless/minimal:3.0@2025-04-08T20:50:25+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 19.73,
+   "pkg_diff_available": true,
+   "n_changed": 2,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "azurelinux/distroless/minimal:3.0@2025-07-08T22:06:42+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 42.42,
+   "pkg_diff_available": true,
+   "n_changed": 1,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "azurelinux/base/core:3.0@2025-07-08T22:07:57+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 42.41,
+   "pkg_diff_available": true,
+   "n_changed": 7,
+   "notice_cves": [
+    "CVE-2023-4527",
+    "CVE-2023-4806",
+    "CVE-2024-33599",
+    "CVE-2024-33600",
+    "CVE-2024-33601",
+    "CVE-2025-0395",
+    "CVE-2025-1352"
+   ],
+   "record_cves": [
+    "CVE-2023-4527",
+    "CVE-2023-4806",
+    "CVE-2024-33599",
+    "CVE-2024-33600",
+    "CVE-2024-33601",
+    "CVE-2025-0395",
+    "CVE-2025-1352"
+   ],
+   "notices": [],
+   "max_hours_beyond": 1.38
+  },
+  {
+   "late_update": "cbl-mariner/distroless/minimal:2.0@2025-07-09T00:48:18+00:00",
+   "class_": "CBL-Mariner",
+   "lag_h": 39.74,
+   "pkg_diff_available": true,
+   "n_changed": 1,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "cbl-mariner/base/core:2.0@2025-07-09T00:51:01+00:00",
+   "class_": "CBL-Mariner",
+   "lag_h": 39.72,
+   "pkg_diff_available": true,
+   "n_changed": 1,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "alpine:3.22@2026-01-28T04:57:40+00:00",
+   "class_": "Alpine",
+   "lag_h": 67.61,
+   "pkg_diff_available": true,
+   "n_changed": 6,
+   "notice_cves": [
+    "CVE-2024-58251",
+    "CVE-2025-11187",
+    "CVE-2025-15467",
+    "CVE-2025-15468",
+    "CVE-2025-15469",
+    "CVE-2025-46394",
+    "CVE-2025-66199",
+    "CVE-2025-68160",
+    "CVE-2025-69418",
+    "CVE-2025-69419",
+    "CVE-2025-69420",
+    "CVE-2025-69421",
+    "CVE-2026-22795",
+    "CVE-2026-22796"
+   ],
+   "record_cves": [
+    "CVE-2024-58251",
+    "CVE-2025-11187",
+    "CVE-2025-15467",
+    "CVE-2025-15468",
+    "CVE-2025-15469",
+    "CVE-2025-46394",
+    "CVE-2025-66199",
+    "CVE-2025-68160",
+    "CVE-2025-69418",
+    "CVE-2025-69419",
+    "CVE-2025-69420",
+    "CVE-2025-69421",
+    "CVE-2026-22795",
+    "CVE-2026-22796"
+   ],
+   "notices": [],
+   "max_hours_beyond": 55.61
+  },
+  {
+   "late_update": "alpine:3.23@2026-01-28T04:57:40+00:00",
+   "class_": "Alpine",
+   "lag_h": 67.6,
+   "pkg_diff_available": true,
+   "n_changed": 3,
+   "notice_cves": [
+    "CVE-2025-11187",
+    "CVE-2025-15467",
+    "CVE-2025-15468",
+    "CVE-2025-15469",
+    "CVE-2025-66199",
+    "CVE-2025-68160",
+    "CVE-2025-69418",
+    "CVE-2025-69419",
+    "CVE-2025-69420",
+    "CVE-2025-69421",
+    "CVE-2026-22795",
+    "CVE-2026-22796"
+   ],
+   "record_cves": [
+    "CVE-2025-11187",
+    "CVE-2025-15467",
+    "CVE-2025-15468",
+    "CVE-2025-15469",
+    "CVE-2025-66199",
+    "CVE-2025-68160",
+    "CVE-2025-69418",
+    "CVE-2025-69419",
+    "CVE-2025-69420",
+    "CVE-2025-69421",
+    "CVE-2026-22795",
+    "CVE-2026-22796"
+   ],
+   "notices": [],
+   "max_hours_beyond": 55.6
+  },
+  {
+   "late_update": "cbl-mariner/base/core:2.0@2026-03-09T19:31:14+00:00",
+   "class_": "CBL-Mariner",
+   "lag_h": 19.7,
+   "pkg_diff_available": true,
+   "n_changed": 8,
+   "notice_cves": [
+    "CVE-2025-15281",
+    "CVE-2025-68160",
+    "CVE-2025-68973",
+    "CVE-2025-69418",
+    "CVE-2025-69420",
+    "CVE-2026-24882",
+    "CVE-2026-25210"
+   ],
+   "record_cves": [
+    "CVE-2025-15281",
+    "CVE-2025-68160",
+    "CVE-2025-68973",
+    "CVE-2025-69418",
+    "CVE-2025-69420",
+    "CVE-2026-24882",
+    "CVE-2026-25210"
+   ],
+   "notices": [],
+   "max_hours_beyond": 7.7
+  },
+  {
+   "late_update": "cbl-mariner/distroless/minimal:2.0@2026-03-09T19:33:22+00:00",
+   "class_": "CBL-Mariner",
+   "lag_h": 19.63,
+   "pkg_diff_available": true,
+   "n_changed": 1,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "azurelinux/base/core:3.0@2026-03-11T20:04:05+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 22.86,
+   "pkg_diff_available": true,
+   "n_changed": 5,
+   "notice_cves": [
+    "CVE-2026-27171"
+   ],
+   "record_cves": [
+    "CVE-2026-27171"
+   ],
+   "notices": [],
+   "max_hours_beyond": 10.86
+  },
+  {
+   "late_update": "azurelinux/distroless/minimal:3.0@2026-03-11T20:06:49+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 22.8,
+   "pkg_diff_available": true,
+   "n_changed": 1,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "cbl-mariner/base/core:2.0@2026-03-12T21:00:35+00:00",
+   "class_": "CBL-Mariner",
+   "lag_h": 91.5,
+   "pkg_diff_available": true,
+   "n_changed": 2,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "azurelinux/base/core:3.0@2026-04-06T23:37:29+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 45.13,
+   "pkg_diff_available": true,
+   "n_changed": 7,
+   "notice_cves": [
+    "CVE-2025-6141",
+    "CVE-2025-69720",
+    "CVE-2026-27135",
+    "CVE-2026-4111",
+    "CVE-2026-4437",
+    "CVE-2026-4438"
+   ],
+   "record_cves": [
+    "CVE-2025-6141",
+    "CVE-2025-69720",
+    "CVE-2026-27135",
+    "CVE-2026-4111",
+    "CVE-2026-4437",
+    "CVE-2026-4438"
+   ],
+   "notices": [],
+   "max_hours_beyond": 33.13
+  },
+  {
+   "late_update": "azurelinux/distroless/minimal:3.0@2026-04-06T23:38:57+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 45.09,
+   "pkg_diff_available": true,
+   "n_changed": 2,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "debian:bookworm-slim@2026-04-07T13:13:47+00:00",
+   "class_": "Debian",
+   "lag_h": 31.46,
+   "pkg_diff_available": true,
+   "n_changed": 0,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "azurelinux/base/core:3.0@2026-05-13T03:29:15+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 17.82,
+   "pkg_diff_available": true,
+   "n_changed": 1,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "azurelinux/distroless/minimal:3.0@2026-05-13T03:30:39+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 17.76,
+   "pkg_diff_available": true,
+   "n_changed": 1,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "azurelinux/base/core:3.0@2026-05-19T23:07:03+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 21.43,
+   "pkg_diff_available": true,
+   "n_changed": 1,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "azurelinux/distroless/minimal:3.0@2026-05-19T23:09:57+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 21.36,
+   "pkg_diff_available": true,
+   "n_changed": 1,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "debian:bookworm-slim@2026-05-19T23:56:38+00:00",
+   "class_": "Debian",
+   "lag_h": 20.55,
+   "pkg_diff_available": true,
+   "n_changed": 17,
+   "notice_cves": [],
+   "record_cves": [
+    "CVE-2025-15281",
+    "CVE-2025-6297",
+    "CVE-2026-0861",
+    "CVE-2026-0915",
+    "CVE-2026-2219",
+    "CVE-2026-29111",
+    "CVE-2026-40225",
+    "CVE-2026-40226",
+    "CVE-2026-4046",
+    "CVE-2026-4105",
+    "CVE-2026-4437",
+    "CVE-2026-4438",
+    "CVE-2026-4878",
+    "CVE-2026-5958"
+   ],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "ubuntu.azurecr.io/ubuntu:24.04@2026-05-20T02:19:35.418581+00:00",
+   "class_": "Ubuntu",
+   "lag_h": 18.44,
+   "pkg_diff_available": true,
+   "n_changed": 3,
+   "notice_cves": [
+    "CVE-2026-2219",
+    "CVE-2026-4878",
+    "CVE-2026-5958"
+   ],
+   "record_cves": [
+    "CVE-2026-2219",
+    "CVE-2026-4878",
+    "CVE-2026-5958"
+   ],
+   "notices": [
+    "USN-8193-1",
+    "USN-8229-1",
+    "USN-8249-1"
+   ],
+   "max_hours_beyond": 6.44
+  },
+  {
+   "late_update": "debian:bookworm-slim@2026-06-11T03:53:40+00:00",
+   "class_": "Debian",
+   "lag_h": 32.64,
+   "pkg_diff_available": true,
+   "n_changed": 4,
+   "notice_cves": [
+    "CVE-2026-33845",
+    "CVE-2026-33846",
+    "CVE-2026-3833",
+    "CVE-2026-41989",
+    "CVE-2026-42009",
+    "CVE-2026-42010",
+    "CVE-2026-42011",
+    "CVE-2026-42012",
+    "CVE-2026-42013",
+    "CVE-2026-42014",
+    "CVE-2026-42015",
+    "CVE-2026-5260",
+    "CVE-2026-5419"
+   ],
+   "record_cves": [
+    "CVE-2026-33845",
+    "CVE-2026-33846",
+    "CVE-2026-3833",
+    "CVE-2026-41989",
+    "CVE-2026-42009",
+    "CVE-2026-42010",
+    "CVE-2026-42011",
+    "CVE-2026-42012",
+    "CVE-2026-42013",
+    "CVE-2026-42014",
+    "CVE-2026-42015",
+    "CVE-2026-5260",
+    "CVE-2026-5419"
+   ],
+   "notices": [
+    "DSA-6281-1",
+    "DSA-6294-1"
+   ],
+   "max_hours_beyond": 20.64
+  },
+  {
+   "late_update": "ubuntu.azurecr.io/ubuntu:22.04@2026-06-22T14:22:28.097346+00:00",
+   "class_": "Ubuntu",
+   "lag_h": 58.9,
+   "pkg_diff_available": true,
+   "n_changed": 6,
+   "notice_cves": [
+    "CVE-2023-7008",
+    "CVE-2026-33845",
+    "CVE-2026-33846",
+    "CVE-2026-34180",
+    "CVE-2026-34181",
+    "CVE-2026-34182",
+    "CVE-2026-34183",
+    "CVE-2026-34743",
+    "CVE-2026-3832",
+    "CVE-2026-3833",
+    "CVE-2026-40226",
+    "CVE-2026-41989",
+    "CVE-2026-41990",
+    "CVE-2026-42009",
+    "CVE-2026-42010",
+    "CVE-2026-42011",
+    "CVE-2026-42012",
+    "CVE-2026-42013",
+    "CVE-2026-42014",
+    "CVE-2026-42015",
+    "CVE-2026-42764",
+    "CVE-2026-42766",
+    "CVE-2026-42767",
+    "CVE-2026-42768",
+    "CVE-2026-42769",
+    "CVE-2026-42770",
+    "CVE-2026-45445",
+    "CVE-2026-45446",
+    "CVE-2026-45447",
+    "CVE-2026-5260",
+    "CVE-2026-5419",
+    "CVE-2026-7383",
+    "CVE-2026-9076"
+   ],
+   "record_cves": [
+    "CVE-2023-7008",
+    "CVE-2026-33845",
+    "CVE-2026-33846",
+    "CVE-2026-34180",
+    "CVE-2026-34181",
+    "CVE-2026-34182",
+    "CVE-2026-34183",
+    "CVE-2026-34743",
+    "CVE-2026-3832",
+    "CVE-2026-3833",
+    "CVE-2026-40226",
+    "CVE-2026-41989",
+    "CVE-2026-41990",
+    "CVE-2026-42009",
+    "CVE-2026-42010",
+    "CVE-2026-42011",
+    "CVE-2026-42012",
+    "CVE-2026-42013",
+    "CVE-2026-42014",
+    "CVE-2026-42015",
+    "CVE-2026-42764",
+    "CVE-2026-42766",
+    "CVE-2026-42767",
+    "CVE-2026-42768",
+    "CVE-2026-42769",
+    "CVE-2026-42770",
+    "CVE-2026-45445",
+    "CVE-2026-45446",
+    "CVE-2026-45447",
+    "CVE-2026-5260",
+    "CVE-2026-5419",
+    "CVE-2026-7383",
+    "CVE-2026-9076"
+   ],
+   "notices": [
+    "USN-8284-1",
+    "USN-8319-1",
+    "USN-8362-1",
+    "USN-8402-1",
+    "USN-8414-1"
+   ],
+   "max_hours_beyond": 46.9
+  },
+  {
+   "late_update": "azurelinux/base/core:3.0@2026-06-22T21:22:52+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 51.93,
+   "pkg_diff_available": true,
+   "n_changed": 1,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "azurelinux/distroless/minimal:3.0@2026-06-22T21:24:22+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 51.86,
+   "pkg_diff_available": true,
+   "n_changed": 1,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "alpine:3.23@2026-06-22T21:57:47+00:00",
+   "class_": "Alpine",
+   "lag_h": 51.24,
+   "pkg_diff_available": true,
+   "n_changed": 4,
+   "notice_cves": [
+    "CVE-2026-34180",
+    "CVE-2026-34181",
+    "CVE-2026-34182",
+    "CVE-2026-34183",
+    "CVE-2026-42764",
+    "CVE-2026-42766",
+    "CVE-2026-42767",
+    "CVE-2026-42768",
+    "CVE-2026-42769",
+    "CVE-2026-42770",
+    "CVE-2026-45445",
+    "CVE-2026-45446",
+    "CVE-2026-45447",
+    "CVE-2026-7383",
+    "CVE-2026-9076"
+   ],
+   "record_cves": [
+    "CVE-2026-34180",
+    "CVE-2026-34181",
+    "CVE-2026-34182",
+    "CVE-2026-34183",
+    "CVE-2026-42764",
+    "CVE-2026-42766",
+    "CVE-2026-42767",
+    "CVE-2026-42768",
+    "CVE-2026-42769",
+    "CVE-2026-42770",
+    "CVE-2026-45445",
+    "CVE-2026-45446",
+    "CVE-2026-45447",
+    "CVE-2026-7383",
+    "CVE-2026-9076"
+   ],
+   "notices": [],
+   "max_hours_beyond": 39.24
+  },
+  {
+   "late_update": "ubuntu.azurecr.io/ubuntu:24.04@2026-06-23T01:38:56.289066+00:00",
+   "class_": "Ubuntu",
+   "lag_h": 47.59,
+   "pkg_diff_available": true,
+   "n_changed": 6,
+   "notice_cves": [
+    "CVE-2023-7008",
+    "CVE-2026-33845",
+    "CVE-2026-33846",
+    "CVE-2026-34180",
+    "CVE-2026-34181",
+    "CVE-2026-34182",
+    "CVE-2026-34183",
+    "CVE-2026-34743",
+    "CVE-2026-3832",
+    "CVE-2026-3833",
+    "CVE-2026-40226",
+    "CVE-2026-41989",
+    "CVE-2026-41990",
+    "CVE-2026-42009",
+    "CVE-2026-42010",
+    "CVE-2026-42011",
+    "CVE-2026-42012",
+    "CVE-2026-42013",
+    "CVE-2026-42014",
+    "CVE-2026-42015",
+    "CVE-2026-42764",
+    "CVE-2026-42766",
+    "CVE-2026-42767",
+    "CVE-2026-42768",
+    "CVE-2026-42769",
+    "CVE-2026-42770",
+    "CVE-2026-45445",
+    "CVE-2026-45446",
+    "CVE-2026-45447",
+    "CVE-2026-5260",
+    "CVE-2026-5419",
+    "CVE-2026-7383",
+    "CVE-2026-9076"
+   ],
+   "record_cves": [
+    "CVE-2023-7008",
+    "CVE-2026-33845",
+    "CVE-2026-33846",
+    "CVE-2026-34180",
+    "CVE-2026-34181",
+    "CVE-2026-34182",
+    "CVE-2026-34183",
+    "CVE-2026-34743",
+    "CVE-2026-3832",
+    "CVE-2026-3833",
+    "CVE-2026-40226",
+    "CVE-2026-41989",
+    "CVE-2026-41990",
+    "CVE-2026-42009",
+    "CVE-2026-42010",
+    "CVE-2026-42011",
+    "CVE-2026-42012",
+    "CVE-2026-42013",
+    "CVE-2026-42014",
+    "CVE-2026-42015",
+    "CVE-2026-42764",
+    "CVE-2026-42766",
+    "CVE-2026-42767",
+    "CVE-2026-42768",
+    "CVE-2026-42769",
+    "CVE-2026-42770",
+    "CVE-2026-45445",
+    "CVE-2026-45446",
+    "CVE-2026-45447",
+    "CVE-2026-5260",
+    "CVE-2026-5419",
+    "CVE-2026-7383",
+    "CVE-2026-9076"
+   ],
+   "notices": [
+    "USN-8284-1",
+    "USN-8319-1",
+    "USN-8362-1",
+    "USN-8402-1",
+    "USN-8414-1"
+   ],
+   "max_hours_beyond": 35.59
+  },
+  {
+   "late_update": "debian:bookworm-slim@2026-06-24T02:57:45+00:00",
+   "class_": "Debian",
+   "lag_h": 22.24,
+   "pkg_diff_available": true,
+   "n_changed": 0,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "ubuntu.azurecr.io/ubuntu:26.04@2026-06-27T11:19:49.416140+00:00",
+   "class_": "Ubuntu",
+   "lag_h": 273.19,
+   "pkg_diff_available": true,
+   "n_changed": 2,
+   "notice_cves": [
+    "CVE-2026-5704"
+   ],
+   "record_cves": [
+    "CVE-2026-42496",
+    "CVE-2026-5704",
+    "CVE-2026-8376"
+   ],
+   "notices": [
+    "USN-8477-1"
+   ],
+   "max_hours_beyond": 261.19
+  },
+  {
+   "late_update": "ubuntu.azurecr.io/ubuntu:22.04@2026-06-29T11:30:01.098128+00:00",
+   "class_": "Ubuntu",
+   "lag_h": 225.02,
+   "pkg_diff_available": true,
+   "n_changed": 2,
+   "notice_cves": [
+    "CVE-2026-5704"
+   ],
+   "record_cves": [
+    "CVE-2026-42496",
+    "CVE-2026-5704",
+    "CVE-2026-8376"
+   ],
+   "notices": [
+    "USN-8477-1"
+   ],
+   "max_hours_beyond": 213.02
+  },
+  {
+   "late_update": "debian:bookworm-slim@2026-07-14T03:57:04+00:00",
+   "class_": "Debian",
+   "lag_h": 253.94,
+   "pkg_diff_available": true,
+   "n_changed": 4,
+   "notice_cves": [],
+   "record_cves": [
+    "CVE-2026-34743"
+   ],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "azurelinux/base/core:3.0@2026-07-23T00:21:27+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 18.01,
+   "pkg_diff_available": true,
+   "n_changed": 4,
+   "notice_cves": [
+    "CVE-2026-42769",
+    "CVE-2026-42770",
+    "CVE-2026-45447",
+    "CVE-2026-48863"
+   ],
+   "record_cves": [
+    "CVE-2026-42769",
+    "CVE-2026-42770",
+    "CVE-2026-45447",
+    "CVE-2026-48863"
+   ],
+   "notices": [],
+   "max_hours_beyond": 6.01
+  },
+  {
+   "late_update": "ubuntu.azurecr.io/ubuntu:22.04@2026-11-04T09:15:16.490159+00:00",
+   "class_": "Ubuntu",
+   "lag_h": 37.75,
+   "pkg_diff_available": true,
+   "n_changed": 1,
+   "notice_cves": [
+    "CVE-2026-103111",
+    "CVE-2026-86145",
+    "CVE-2026-89156",
+    "CVE-2026-89157",
+    "CVE-2026-89158",
+    "CVE-2026-89160",
+    "CVE-2026-89161",
+    "CVE-2026-89162"
+   ],
+   "record_cves": [
+    "CVE-2026-103111",
+    "CVE-2026-86145",
+    "CVE-2026-89156",
+    "CVE-2026-89157",
+    "CVE-2026-89158",
+    "CVE-2026-89160",
+    "CVE-2026-89161",
+    "CVE-2026-89162"
+   ],
+   "notices": [
+    "USN-8974-1"
+   ],
+   "max_hours_beyond": 25.75
+  },
+  {
+   "late_update": "debian:bookworm-slim@2026-11-05T08:49:11+00:00",
+   "class_": "Debian",
+   "lag_h": 14.16,
+   "pkg_diff_available": true,
+   "n_changed": 5,
+   "notice_cves": [
+    "CVE-2026-109518"
+   ],
+   "record_cves": [
+    "CVE-2026-109518"
+   ],
+   "notices": [
+    "DLA-4880-1"
+   ],
+   "max_hours_beyond": 2.16
+  },
+  {
+   "late_update": "ubuntu.azurecr.io/ubuntu:22.04@2026-11-09T12:55:58.822946+00:00",
+   "class_": "Ubuntu",
+   "lag_h": 27.05,
+   "pkg_diff_available": true,
+   "n_changed": 2,
+   "notice_cves": [
+    "CVE-2026-109518"
+   ],
+   "record_cves": [
+    "CVE-2026-109518"
+   ],
+   "notices": [
+    "USN-8996-1"
+   ],
+   "max_hours_beyond": 15.05
+  },
+  {
+   "late_update": "ubuntu.azurecr.io/ubuntu:24.04@2026-11-09T16:45:56.067460+00:00",
+   "class_": "Ubuntu",
+   "lag_h": 23.38,
+   "pkg_diff_available": true,
+   "n_changed": 3,
+   "notice_cves": [
+    "CVE-2026-103111",
+    "CVE-2026-109518",
+    "CVE-2026-86145",
+    "CVE-2026-89156",
+    "CVE-2026-89157",
+    "CVE-2026-89158",
+    "CVE-2026-89160",
+    "CVE-2026-89161",
+    "CVE-2026-89162"
+   ],
+   "record_cves": [
+    "CVE-2026-103111",
+    "CVE-2026-109518",
+    "CVE-2026-86145",
+    "CVE-2026-89156",
+    "CVE-2026-89157",
+    "CVE-2026-89158",
+    "CVE-2026-89160",
+    "CVE-2026-89161",
+    "CVE-2026-89162"
+   ],
+   "notices": [
+    "USN-8974-1",
+    "USN-8996-1"
+   ],
+   "max_hours_beyond": 11.38
+  },
+  {
+   "late_update": "ubuntu.azurecr.io/ubuntu:24.04@2026-11-10T20:13:11.311295+00:00",
+   "class_": "Ubuntu",
+   "lag_h": 188.28,
+   "pkg_diff_available": true,
+   "n_changed": 1,
+   "notice_cves": [
+    "CVE-2026-82560"
+   ],
+   "record_cves": [
+    "CVE-2026-82560"
+   ],
+   "notices": [
+    "USN-9006-1"
+   ],
+   "max_hours_beyond": 176.28
+  },
+  {
+   "late_update": "azurelinux/core:4-distroless-minimal@2026-11-11T16:55:48+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 131.64,
+   "pkg_diff_available": false,
+   "n_changed": 0,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "azurelinux/core:4-distroless-minimal@2026-11-12T16:41:45+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 107.87,
+   "pkg_diff_available": false,
+   "n_changed": 0,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "azurelinux/core:4@2026-11-13T16:44:59+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 83.84,
+   "pkg_diff_available": false,
+   "n_changed": 0,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "azurelinux/core:4-distroless-minimal@2026-11-13T16:45:21+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 83.81,
+   "pkg_diff_available": false,
+   "n_changed": 0,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "azurelinux/core:4@2026-11-17T18:32:11+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 21.99,
+   "pkg_diff_available": false,
+   "n_changed": 0,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  },
+  {
+   "late_update": "azurelinux/core:4-distroless-minimal@2026-11-17T18:32:13+00:00",
+   "class_": "Azure Linux",
+   "lag_h": 21.98,
+   "pkg_diff_available": false,
+   "n_changed": 0,
+   "notice_cves": [],
+   "record_cves": [],
+   "notices": [],
+   "max_hours_beyond": 0
+  }
+ ],
+ "coverage": {
+  "late_updates_no_pkg_db": [
+   "azurelinux/core:4-distroless-minimal@2026-11-11T16:55:48+00:00",
+   "azurelinux/core:4-distroless-minimal@2026-11-12T16:41:45+00:00",
+   "azurelinux/core:4@2026-11-13T16:44:59+00:00",
+   "azurelinux/core:4-distroless-minimal@2026-11-13T16:45:21+00:00",
+   "azurelinux/core:4@2026-11-17T18:32:11+00:00",
+   "azurelinux/core:4-distroless-minimal@2026-11-17T18:32:13+00:00"
+  ],
+  "late_updates_no_package_change": [
+   "debian:bookworm-slim@2026-04-07T13:13:47+00:00",
+   "debian:bookworm-slim@2026-06-24T02:57:45+00:00"
+  ],
+  "late_updates_with_only_release_or_data_pkgs": [
+   "azurelinux/distroless/minimal:3.0@2025-04-08T20:50:25+00:00",
+   "azurelinux/distroless/minimal:3.0@2025-07-08T22:06:42+00:00",
+   "cbl-mariner/distroless/minimal:2.0@2025-07-09T00:48:18+00:00",
+   "cbl-mariner/base/core:2.0@2025-07-09T00:51:01+00:00",
+   "cbl-mariner/distroless/minimal:2.0@2026-03-09T19:33:22+00:00",
+   "azurelinux/distroless/minimal:3.0@2026-03-11T20:06:49+00:00",
+   "cbl-mariner/base/core:2.0@2026-03-12T21:00:35+00:00",
+   "azurelinux/distroless/minimal:3.0@2026-04-06T23:38:57+00:00",
+   "azurelinux/base/core:3.0@2026-05-13T03:29:15+00:00",
+   "azurelinux/distroless/minimal:3.0@2026-05-13T03:30:39+00:00",
+   "azurelinux/base/core:3.0@2026-05-19T23:07:03+00:00",
+   "azurelinux/distroless/minimal:3.0@2026-05-19T23:09:57+00:00",
+   "azurelinux/base/core:3.0@2026-06-22T21:22:52+00:00",
+   "azurelinux/distroless/minimal:3.0@2026-06-22T21:24:22+00:00"
+  ]
+ },
+ "strict_usn_dsa_dla_only": {
+  "late_updates_with_fix": 12,
+  "late_updates_list": [
+   "debian:bookworm-slim@2025-04-08T03:50:50+00:00",
+   "debian:bookworm-slim@2026-06-11T03:53:40+00:00",
+   "debian:bookworm-slim@2026-11-05T08:49:11+00:00",
+   "ubuntu.azurecr.io/ubuntu:22.04@2026-06-22T14:22:28.097346+00:00",
+   "ubuntu.azurecr.io/ubuntu:22.04@2026-06-29T11:30:01.098128+00:00",
+   "ubuntu.azurecr.io/ubuntu:22.04@2026-11-04T09:15:16.490159+00:00",
+   "ubuntu.azurecr.io/ubuntu:22.04@2026-11-09T12:55:58.822946+00:00",
+   "ubuntu.azurecr.io/ubuntu:24.04@2026-05-20T02:19:35.418581+00:00",
+   "ubuntu.azurecr.io/ubuntu:24.04@2026-06-23T01:38:56.289066+00:00",
+   "ubuntu.azurecr.io/ubuntu:24.04@2026-11-09T16:45:56.067460+00:00",
+   "ubuntu.azurecr.io/ubuntu:24.04@2026-11-10T20:13:11.311295+00:00",
+   "ubuntu.azurecr.io/ubuntu:26.04@2026-06-27T11:19:49.416140+00:00"
+  ],
+  "distinct_cves": 48,
+  "update_cve_pairs": 105,
+  "cve_hours_beyond_promise_total": 3988.4,
+  "cve_hours_median_per_pair": 35.59,
+  "pairs_with_zero_hours": 0,
+  "by_class": {
+   "Debian": {
+    "updates": 3
+   },
+   "Alpine": {
+    "updates": 0
+   },
+   "Ubuntu": {
+    "updates": 9
+   },
+   "Azure Linux": {
+    "updates": 0
+   },
+   "CBL-Mariner": {
+    "updates": 0
+   }
+  }
+ }
+}

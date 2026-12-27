@@ -6,7 +6,17 @@ Follow-up to SM-040 (`../sm040/`). SM-040 found 45 of 273 Linux base-image updat
 Kill condition: fewer than ~5 late updates carry a fix named in a published security notice, or the mapping fails for most distros. Result: 21 of 45 late updates carry one (12 if only USN/DSA/DLA count). Mapping worked for Debian, Ubuntu, Alpine, Azure Linux 3 and CBL-Mariner 2. It could not be done for the 6 Azure Linux 4 events (no package database in the image).
 
 ## Status (26 Dec 2026): v2 after the skeptic gate, the blind recount and the fact-check gate. Draft, not published. DOI pending.
-Page draft: `body.html`. Gate: `GATE_skeptic_2026-12-26.md` (must-fixes A, B, C applied). Reconciliation: `RECONCILE.md`. Script: `scripts/finalize_v2.py` (reads `out/rows.csv.bak_20261226_fix`, the first-count rows).
+Page draft: `body.html`. Gate: `GATE_skeptic_2026-12-26.md` (must-fixes A, B, C applied). Reconciliation: `RECONCILE.md`. Script: `scripts/finalize_v2.py` (reads `out/rows_first_count.csv`, the first-count rows; see "Rerunning the count" below).
+
+## Rerunning the count (added 27 Dec 2026)
+`python3 -I scripts/finalize_v2.py` writes `out/rows.csv` and `out/summary.json`. It needs only files in this folder (plus SM-040's `out/rows.csv` at `../sm040/`); in the second-measurements repository, `python3 rerun.py sm-044` sets that up from the two Zenodo archives and compares the numbers.
+
+The first published version could not be rerun from its Zenodo archive. `finalize_v2.py` read two files that were never published (`out/rows.csv.bak_20261226_fix` and `out/summary.json.bak_20261226_fix`) and opened the full OSV dumps (`data/raw/osv_Ubuntu.zip`, 1.0 GB, and `osv_Debian.zip`), which the archive leaves out. Fixed without changing any output: `out/rows.csv` and `out/summary.json` are byte-identical before and after.
+- `out/rows_first_count.csv` is the first-count file `finalize_v2.py` starts from. It is byte-identical to the `out/rows.csv` that `scripts/finalize.py` writes from `data/match_raw.json`.
+- `out/summary_first_count.json` is the first-count summary. It is `finalize.py`'s summary plus four things added during the first count by a step that is not in the scripts: the `strict_usn_dsa_dla_only` block and, under `headline_notice_backed`, `severity_by_distinct_cve`, `worst_five_updates` and an empty `cve_hours_by_update`. `finalize_v2.py` only copies these into `first_count_before_gate`, `meta.dropped_no_cve_advisories` and `coverage`.
+- `data/advisories_used.json` holds the 152 OSV records the count uses: the advisory record behind each of the 199 candidate matches in `data/match_raw.json` (including the ones later dropped or excluded) and, for Debian and Ubuntu, the distro CVE record of every CVE they name. Each record is the exact text of the dump member, with its sha256; the sha256 and size of all four dumps are under `sources`. `scripts/extract_advisories.py` writes it from the dumps, and `--verify` checks every record against them. `finalize_v2.py` now always reads this file, never the dumps.
+- `finalize_v2.py` reads the recount files from `../sm044_recount/` if that folder exists, else from `recount/` here (byte-identical copies).
+- `scripts/match.py`, which built `data/match_raw.json`, still needs all four dumps. They are in the site folder.
 
 ## Headline (out/summary.json `headline`), after the fact-check gate (GATE_factcheck_2026-12-26.md)
 - Unit: a late update carrying a fix from a formal USN/DSA/DLA bulletin, published before the .NET rebuild, while the binary package holding the flaw was still at the vulnerable version in at least one live .NET image, and the distro's CVE record lists a fix for that release.

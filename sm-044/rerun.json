@@ -1,0 +1,333 @@
+{
+ "paper": "sm-044",
+ "title": "Late .NET container image rebuilds (SM-040) and published Debian/Ubuntu security fixes ('re-built within 12 hours')",
+ "page": "https://markovianprotocol.com/measurements/sm-044.html",
+ "archive": {
+  "doi": "10.5281/zenodo.25669239",
+  "zenodo_record": 25674069,
+  "name": "sm-044-data.zip",
+  "root": "sm-044",
+  "sha256": "084406491ed93d77506f39d4c829708fbf4c4eb465ad538e0f851780e347d824",
+  "parts": [
+   {
+    "name": "sm-044-data.zip.part00",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part00/content",
+    "size": 921600,
+    "sha256": "eab48870361266a1362b23884e4b187a860438458551700ed35ea2b130f78a5a"
+   },
+   {
+    "name": "sm-044-data.zip.part01",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part01/content",
+    "size": 921600,
+    "sha256": "1754ebdc44a1e54446dc7658e6f60e3b76862c6baa44182ff17f046dc2d20be3"
+   },
+   {
+    "name": "sm-044-data.zip.part02",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part02/content",
+    "size": 921600,
+    "sha256": "efb9554e99b0cb6d51a7e57639c49445148b60592b557bcb4856af2ec7e10f03"
+   },
+   {
+    "name": "sm-044-data.zip.part03",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part03/content",
+    "size": 921600,
+    "sha256": "4b97872dca2dd2a6c3c7a82ac49cd9cd8db4d18ba279a6e3d50e06c9dc524a34"
+   },
+   {
+    "name": "sm-044-data.zip.part04",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part04/content",
+    "size": 921600,
+    "sha256": "0dac2d2fb07181ea986d2e7f30097cae3029d442e7786c206e025562f1b6ac90"
+   },
+   {
+    "name": "sm-044-data.zip.part05",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part05/content",
+    "size": 921600,
+    "sha256": "bc387a9f64a2a3942c5890d4e396e362ee9e5fdb4df29095f4c103b934a8bbc7"
+   },
+   {
+    "name": "sm-044-data.zip.part06",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part06/content",
+    "size": 921600,
+    "sha256": "1666ced67f0384bdd76f6b650d5b98a82f13f4d7a67bda6d604259fdc011dba3"
+   },
+   {
+    "name": "sm-044-data.zip.part07",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part07/content",
+    "size": 921600,
+    "sha256": "15eb0299964f1e4b973cd53dd807b0680e87e55b5dd7516728fbbb83e4761504"
+   },
+   {
+    "name": "sm-044-data.zip.part08",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part08/content",
+    "size": 921600,
+    "sha256": "7a71b844cd9645a8fc9bd48900bc7ab14fd88c94d6e01584c8a5e837a7cfcb93"
+   },
+   {
+    "name": "sm-044-data.zip.part09",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part09/content",
+    "size": 921600,
+    "sha256": "e2c31eab6e0c593f663bb98dac00c34e6b409b378252b82e74439ff86fc865b4"
+   },
+   {
+    "name": "sm-044-data.zip.part10",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part10/content",
+    "size": 921600,
+    "sha256": "c451a329cef6c11dd4b3b83bdf09874256811c00af484da35b9fd2347a026b2c"
+   },
+   {
+    "name": "sm-044-data.zip.part11",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part11/content",
+    "size": 921600,
+    "sha256": "56203b430adf53750ad2beaf75b90623a337f538c61382852ffe822a376ee198"
+   },
+   {
+    "name": "sm-044-data.zip.part12",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part12/content",
+    "size": 921600,
+    "sha256": "b2d3dcaa39286507e3fe889c554ce16eb5fe5b05313d950dd0d09c9288baf3ff"
+   },
+   {
+    "name": "sm-044-data.zip.part13",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part13/content",
+    "size": 921600,
+    "sha256": "52fd5bd1c19ac1a1f9431e2e57696ac06c33daced5a1ee990f7c4cdf08b41b21"
+   },
+   {
+    "name": "sm-044-data.zip.part14",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part14/content",
+    "size": 921600,
+    "sha256": "0739a7214b73be9bbeca6e78d552a6e63882a8db4b60ef141a9df4236addda3c"
+   },
+   {
+    "name": "sm-044-data.zip.part15",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part15/content",
+    "size": 921600,
+    "sha256": "4473d0ff5ea073f528199765800fc65e70417bd2424bae5c62b2a00f0c470c10"
+   },
+   {
+    "name": "sm-044-data.zip.part16",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part16/content",
+    "size": 921600,
+    "sha256": "143e18f0da00a4d5a87393351ddfb12b38cb424dafe0218990cb56f3db92e39b"
+   },
+   {
+    "name": "sm-044-data.zip.part17",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part17/content",
+    "size": 921600,
+    "sha256": "d8f68f80650899f7c80db3685341ffa705fd72679dc24ac30aa221050173c946"
+   },
+   {
+    "name": "sm-044-data.zip.part18",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part18/content",
+    "size": 921600,
+    "sha256": "f21f68ab49d4192b9fb50c89511bb5d5238090ccd0a1ce1a52182567d5094bec"
+   },
+   {
+    "name": "sm-044-data.zip.part19",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part19/content",
+    "size": 921600,
+    "sha256": "e94bb2df499233a5ea1035b2078e8129808d6c96d5e559bbc46fa5c2c860cddd"
+   },
+   {
+    "name": "sm-044-data.zip.part20",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part20/content",
+    "size": 921600,
+    "sha256": "2815d4bf3d2f881ee998739b0c4fda11a3284763b0e9220e683db6cf414de8a8"
+   },
+   {
+    "name": "sm-044-data.zip.part21",
+    "url": "https://zenodo.org/api/records/25674069/files/sm-044-data.zip.part21/content",
+    "size": 667010,
+    "sha256": "4d926088f74d4792d986954d1dc0011d09f2831ad35abab0c7b2315837fff3ee"
+   }
+  ],
+  "not_in_archive": [
+   "data/raw/osv_Ubuntu.zip",
+   "data/raw/osv_Debian.zip",
+   "data/raw/osv_Alpine.zip",
+   "data/raw/osv_Azure_Linux.zip"
+  ],
+  "not_in_archive_note": "The four OSV data dumps (1.13 GB) are left out of the Zenodo archive; they are in the site folder. The count does not need them: it reads data/advisories_used.json, the 152 records it uses, copied from the dumps by scripts/extract_advisories.py (sha256 of each dump recorded there)."
+ },
+ "requires": {
+  "tools": [],
+  "python_packages": []
+ },
+ "layout": {
+  "self_as": "sm044",
+  "inputs_from": [
+   {
+    "paper": "sm-040",
+    "files": [
+     "out/rows.csv"
+    ],
+    "as": "sm040"
+   }
+  ],
+  "rewrite": {
+   "files": [
+    "scripts/finalize_v2.py"
+   ],
+   "from": "/Users/colinwinter/second-measurements/dotnet/",
+   "to": "{layout}/"
+  }
+ },
+ "run": [
+  [
+   "{python}",
+   "scripts/finalize_v2.py"
+  ]
+ ],
+ "summary": "out/summary.json",
+ "outputs_to_clear": [
+  "out/rows.csv",
+  "out/summary.json"
+ ],
+ "derived_inputs": [],
+ "code": [
+  "scripts/finalize_v2.py",
+  "scripts/extract_advisories.py",
+  "scripts/finalize.py",
+  "scripts/match.py",
+  "scripts/hub_diffs.py",
+  "scripts/mcr_diffs.py"
+ ],
+ "snapshot_note": "Runs finalize_v2.py, the final count, on the archived first-count rows (out/rows_first_count.csv, which scripts/finalize.py writes from data/match_raw.json), the OSV records in data/advisories_used.json, the recount's image package lists (recount/) and SM-040's out/rows.csv. Kept as archived inputs: data/match_raw.json (match.py, needs the four OSV dumps and the image layer cache) and the recount's MCR pulls. summary.json carries no timestamp, so it should be byte-identical.",
+ "headline": [
+  {
+   "label": "late updates (of 45) with a bulletin fix left out of live .NET images",
+   "path": [
+    "headline",
+    "late_updates_with_bulletin_fix"
+   ],
+   "published": 11
+  },
+  {
+   "label": "Debian",
+   "path": [
+    "headline",
+    "by_distro",
+    "Debian"
+   ],
+   "published": 3
+  },
+  {
+   "label": "Ubuntu",
+   "path": [
+    "headline",
+    "by_distro",
+    "Ubuntu"
+   ],
+   "published": 8
+  },
+  {
+   "label": "bulletins",
+   "path": [
+    "headline",
+    "distinct_bulletins"
+   ],
+   "published": 13
+  },
+  {
+   "label": "hours past the 12 h promise, median",
+   "path": [
+    "headline",
+    "hours_past_promise_median"
+   ],
+   "published": 20.6
+  },
+  {
+   "label": "hours past the 12 h promise, longest",
+   "path": [
+    "headline",
+    "hours_past_promise_max"
+   ],
+   "published": 261.2
+  },
+  {
+   "label": "hours past the 12 h promise, total",
+   "path": [
+    "headline",
+    "hours_past_promise_total"
+   ],
+   "published": 640.5
+  },
+  {
+   "label": "updates over 24 h",
+   "path": [
+    "headline",
+    "over_24h"
+   ],
+   "published": 5
+  },
+  {
+   "label": "updates over 7 days",
+   "path": [
+    "headline",
+    "over_7d"
+   ],
+   "published": 2
+  },
+  {
+   "label": "distinct CVEs (secondary)",
+   "path": [
+    "secondary_cve_counts",
+    "distinct_cves"
+   ],
+   "published": 26
+  },
+  {
+   "label": "update-CVE pairs (secondary)",
+   "path": [
+    "secondary_cve_counts",
+    "update_cve_pairs"
+   ],
+   "published": 61
+  },
+  {
+   "label": "CVE-hours (secondary)",
+   "path": [
+    "secondary_cve_counts",
+    "cve_hours"
+   ],
+   "published": 2169
+  },
+  {
+   "label": "Microsoft-favourable floor, updates",
+   "path": [
+    "microsoft_favourable_floor",
+    "late_updates"
+   ],
+   "published": 8
+  },
+  {
+   "label": "Microsoft-favourable floor, bulletins",
+   "path": [
+    "microsoft_favourable_floor",
+    "bulletins"
+   ],
+   "published": 10
+  },
+  {
+   "label": "Microsoft-favourable floor, median hours",
+   "path": [
+    "microsoft_favourable_floor",
+    "hours_past_promise_median"
+   ],
+   "published": 13.1
+  },
+  {
+   "label": "Microsoft-favourable floor, longest hours",
+   "path": [
+    "microsoft_favourable_floor",
+    "hours_past_promise_max"
+   ],
+   "published": 213.0
+  }
+ ],
+ "fresh": {
+  "supported": false,
+  "missing": "there is no single fetch script for the OSV dumps, the NVD records and the recount's MCR image pulls, and the late windows come from SM-040's published rows, which --fresh would need to refetch first."
+ }
+}
