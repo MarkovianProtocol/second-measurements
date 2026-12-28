@@ -8,4 +8,6 @@ Script: `python3 -I subaward_lag.py out/ All_Subawards_*.zip` reads USAspending'
 
 Exhibits: 2 CFR 170 Appendix A as saved; GAO-24-106237 (PDF); USAspending's data dictionary and its DEFC code list; 85 FR 49506 (the threshold change); the FFATA notes to 31 U.S.C. 6101; two write-ups of the March 2025 FSRS-to-SAM.gov move; dataset provenance with every zip's size and SHA-256; the summary JSON. SHA256SUMS in `exhibits/`.
 
-The rows file, `subaward_lag_rows.csv.gz` (129 MB), is over GitHub's file limit and is not in this repository. Get it from https://markovianprotocol.com/measurements/sm-019/exhibits/subaward_lag_rows.csv.gz; its hash is in `exhibits/SHA256SUMS`. It is not on Zenodo either (the upload failed there).
+The rows file, `subaward_lag_rows.csv.gz` (106 MB), is over GitHub's file limit and is not in this repository. Get it from https://markovianprotocol.com/measurements/sm-019/exhibits/subaward_lag_rows.csv.gz; its hash is in `exhibits/SHA256SUMS`. It is not on Zenodo either (the upload failed there).
+
+The ten source zips (1 GB, names and hashes in `exhibits/dataset_provenance_2026-10-12.txt`) are in the Hugging Face copy under [files/sm-019/source_zips](https://huggingface.co/datasets/MarkovianProtocol/second-measurements/tree/main/files/sm-019/source_zips). On 28 December 2026 the script gave the published summary and rows byte for byte from them.
