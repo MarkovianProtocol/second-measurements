@@ -1,235 +1,319 @@
 {
  "2019": {
   "late_facilities": 1788,
-  "with_2_or_more_prior_313_cases": 74,
-  "of_which_more_than_a_year_late": 37,
+  "with_2_or_more_prior_313_cases": 26,
+  "of_which_more_than_a_year_late": 12,
   "names_year_late": [
    [
-    "LANXESS - CENTRAL",
-    "LANXESS CORP",
-    32,
-    961
+    "TEXAS INSTRUMENTS INC",
+    "TEXAS INSTRUMENTS INC",
+    4,
+    1472
    ],
    [
     "CLEVELAND-CLIFFS STEEL LLC",
     "CLEVELAND-CLIFFS INC",
-    27,
+    3,
     1463
+   ],
+   [
+    "WESTLAKE CHEMICALS & VINYLS LLC",
+    "WESTLAKE CORP",
+    3,
+    798
+   ],
+   [
+    "NHS US LLC DBA SOLGAR",
+    "NESTLE HEALTH SCIENCE US",
+    2,
+    1909
+   ],
+   [
+    "CHS MCPHERSON REFINERY - SRU",
+    "CHS INC",
+    2,
+    1458
    ],
    [
     "INEOS BATTLEGROUND MANUFACTURING COMPLEX",
     "INEOS USA LLC",
-    24,
+    2,
     1125
+   ],
+   [
+    "LANXESS - CENTRAL",
+    "LANXESS CORP",
+    2,
+    961
+   ],
+   [
+    "BULLSEYE GLASS CO INC",
+    "NA",
+    2,
+    715
+   ],
+   [
+    "SMITH & NEPHEW INC",
+    "SMITH & NEPHEW INC",
+    2,
+    715
+   ],
+   [
+    "GEORGE'S CHICKEN LLC",
+    "GEORGE'S INC",
+    2,
+    680
    ],
    [
     "VIANT COLLEGEVILLE LLC",
     "VIANT MEDICAL LLC",
-    12,
+    2,
     679
    ],
    [
-    "SHELL NORCO CHEMICAL PLANT",
-    "SHELL PETROLEUM INC",
-    8,
-    817
-   ],
-   [
-    "WESTLAKE VINYLS INC",
-    "WESTLAKE CORP",
-    6,
-    729
-   ],
-   [
-    "DOW CHEMICAL CO FREEPORT FACILITY",
-    "DOW INC",
-    6,
-    775
-   ],
-   [
-    "SYNTECH CHEMICALS INC",
-    "NA",
-    4,
-    434
+    "U.S. ARMY RADFORD ARMY AMMUNITION PLANT",
+    "US DEPARTMENT OF DEFENSE",
+    2,
+    537
    ]
   ]
  },
  "2020": {
   "late_facilities": 1670,
-  "with_2_or_more_prior_313_cases": 70,
-  "of_which_more_than_a_year_late": 34,
+  "with_2_or_more_prior_313_cases": 25,
+  "of_which_more_than_a_year_late": 13,
   "names_year_late": [
    [
-    "LANXESS - CENTRAL",
-    "LANXESS CORP",
-    32,
-    596
+    "TEXAS INSTRUMENTS INC",
+    "TEXAS INSTRUMENTS INC",
+    4,
+    1512
    ],
    [
-    "FORMOSA PLASTICS CORP TEXAS",
-    "FORMOSA PLASTICS CORP USA",
-    30,
-    1393
-   ],
-   [
-    "PHILLIPS 66 PONCA CITY SITE",
-    "PHILLIPS 66 CO",
-    30,
-    1132
+    "UNION CARBIDE CORP SEADRIFT PLANT",
+    "DOW INC",
+    3,
+    1456
    ],
    [
     "CLEVELAND-CLIFFS STEEL LLC",
     "CLEVELAND-CLIFFS INC",
-    27,
+    3,
     1098
+   ],
+   [
+    "WESTLAKE CHEMICALS & VINYLS LLC",
+    "WESTLAKE CORP",
+    3,
+    433
+   ],
+   [
+    "NHS US LLC DBA SOLGAR",
+    "NESTLE HEALTH SCIENCE US",
+    2,
+    1544
+   ],
+   [
+    "NHS U.S. LLC",
+    "NESTLE HEALTH SCIENCE US",
+    2,
+    1442
+   ],
+   [
+    "JERRITT CANYON MINE",
+    "JERRITT CANYON GOLD LLC",
+    2,
+    1231
+   ],
+   [
+    "CHS MCPHERSON REFINERY - SRU",
+    "CHS INC",
+    2,
+    1093
    ],
    [
     "INEOS BATTLEGROUND MANUFACTURING COMPLEX",
     "INEOS USA LLC",
-    24,
+    2,
     760
+   ],
+   [
+    "LANXESS - CENTRAL",
+    "LANXESS CORP",
+    2,
+    596
+   ],
+   [
+    "SOLVAY SPECIALTY POLYMERS USA LLC",
+    "SYENSQO HOLDING INC",
+    2,
+    453
    ],
    [
     "DAIKIN AMERICA INC",
     "DAIKIN AMERICA INC",
-    12,
+    2,
     427
    ],
    [
     "EASTMAN PERFORMANCE FILMS LLC",
     "EASTMAN CHEMICAL CO",
-    8,
+    2,
     375
-   ],
-   [
-    "SHELL NORCO CHEMICAL PLANT",
-    "SHELL PETROLEUM INC",
-    8,
-    452
    ]
   ]
  },
  "2021": {
   "late_facilities": 1486,
-  "with_2_or_more_prior_313_cases": 62,
-  "of_which_more_than_a_year_late": 25,
+  "with_2_or_more_prior_313_cases": 21,
+  "of_which_more_than_a_year_late": 12,
   "names_year_late": [
-   [
-    "PHILLIPS 66 PONCA CITY SITE",
-    "PHILLIPS 66 CO",
-    30,
-    767
-   ],
-   [
-    "CLEVELAND-CLIFFS STEEL LLC",
-    "CLEVELAND-CLIFFS INC",
-    27,
-    733
-   ],
-   [
-    "ADELL POLYMERS",
-    "ADELL PLASTICS",
-    8,
-    745
-   ],
-   [
-    "CRUZAN RUM LTD.",
-    "BEAM-SUNTORY",
-    6,
-    1209
-   ],
-   [
-    "TITAN COATINGS INC",
-    "NA",
-    4,
-    376
-   ],
-   [
-    "NATION FORD CHEMICAL CO",
-    "NA",
-    4,
-    654
-   ],
-   [
-    "CHS MCPHERSON REFINERY - SRU",
-    "CHS INC",
-    4,
-    728
-   ],
    [
     "TEXAS INSTRUMENTS INC",
     "TEXAS INSTRUMENTS INC",
     4,
     1147
+   ],
+   [
+    "UNION CARBIDE CORP SEADRIFT PLANT",
+    "DOW INC",
+    3,
+    1091
+   ],
+   [
+    "CLEVELAND-CLIFFS STEEL LLC",
+    "CLEVELAND-CLIFFS INC",
+    3,
+    733
+   ],
+   [
+    "SAMSUNG AUSTIN SEMICONDUCTOR",
+    "SAMSUNG SEMICONDUCTOR INC",
+    3,
+    378
+   ],
+   [
+    "CRUZAN RUM LTD.",
+    "BEAM-SUNTORY",
+    2,
+    1209
+   ],
+   [
+    "RUST-OLEUM CORP IN MD",
+    "RPM INTERNATIONAL INC",
+    2,
+    1196
+   ],
+   [
+    "NHS US LLC DBA SOLGAR",
+    "NESTLE HEALTH SCIENCE US",
+    2,
+    1179
+   ],
+   [
+    "NHS U.S. LLC",
+    "NESTLE HEALTH SCIENCE US",
+    2,
+    1077
+   ],
+   [
+    "TILLAMOOK COUNTY CREAMERY ASSOC",
+    "TILLAMOOK COUNTY CREAMERY ASSOC",
+    2,
+    1049
+   ],
+   [
+    "JERRITT CANYON MINE",
+    "JERRITT CANYON GOLD LLC",
+    2,
+    866
+   ],
+   [
+    "ADELL POLYMERS",
+    "ADELL PLASTICS",
+    2,
+    745
+   ],
+   [
+    "CHS MCPHERSON REFINERY - SRU",
+    "CHS INC",
+    2,
+    728
    ]
   ]
  },
  "2022": {
   "late_facilities": 1180,
-  "with_2_or_more_prior_313_cases": 53,
-  "of_which_more_than_a_year_late": 21,
+  "with_2_or_more_prior_313_cases": 22,
+  "of_which_more_than_a_year_late": 10,
   "names_year_late": [
-   [
-    "PHILLIPS 66 PONCA CITY SITE",
-    "PHILLIPS 66 CO",
-    30,
-    402
-   ],
-   [
-    "CLEVELAND-CLIFFS STEEL LLC",
-    "CLEVELAND-CLIFFS INC",
-    27,
-    368
-   ],
-   [
-    "KELVION PRODUCTS INC. - KNOXVILLE",
-    "KELVION HOLDING GMBH",
-    12,
-    445
-   ],
-   [
-    "ADELL POLYMERS",
-    "ADELL PLASTICS",
-    8,
-    380
-   ],
-   [
-    "SOLVAY SPECIALTY POLYMERS USA LLC",
-    "SYENSQO HOLDING INC",
-    6,
-    683
-   ],
-   [
-    "CRUZAN RUM LTD.",
-    "BEAM-SUNTORY",
-    6,
-    844
-   ],
-   [
-    "AJINOMOTO HEALTH & NUTRITION N.A. INC.",
-    "AJINOMOTO HEALTH & NUTRITION NORTH AMERICA INC",
-    4,
-    731
-   ],
    [
     "TEXAS INSTRUMENTS INC",
     "TEXAS INSTRUMENTS INC",
     4,
     782
+   ],
+   [
+    "SOLVAY SPECIALTY POLYMERS USA LLC",
+    "SYENSQO HOLDING INC",
+    3,
+    683
+   ],
+   [
+    "CLEVELAND-CLIFFS STEEL LLC",
+    "CLEVELAND-CLIFFS INC",
+    3,
+    368
+   ],
+   [
+    "CRUZAN RUM LTD.",
+    "BEAM-SUNTORY",
+    2,
+    844
+   ],
+   [
+    "RUST-OLEUM CORP IN MD",
+    "RPM INTERNATIONAL INC",
+    2,
+    831
+   ],
+   [
+    "DAIKIN APPLIED OWATONNA MN",
+    "DAIKIN HOLDINGS AMERICA INC",
+    2,
+    774
+   ],
+   [
+    "NHS U.S. LLC",
+    "NESTLE HEALTH SCIENCE US",
+    2,
+    712
+   ],
+   [
+    "JERRITT CANYON MINE",
+    "JERRITT CANYON GOLD LLC",
+    2,
+    501
+   ],
+   [
+    "KELVION PRODUCTS INC. - KNOXVILLE",
+    "KELVION HOLDING GMBH",
+    2,
+    445
+   ],
+   [
+    "ADELL POLYMERS",
+    "ADELL PLASTICS",
+    2,
+    380
    ]
   ]
  },
  "2023": {
   "late_facilities": 885,
-  "with_2_or_more_prior_313_cases": 51,
-  "of_which_more_than_a_year_late": 8,
+  "with_2_or_more_prior_313_cases": 25,
+  "of_which_more_than_a_year_late": 7,
   "names_year_late": [
-   [
-    "CRUZAN RUM LTD.",
-    "BEAM-SUNTORY",
-    6,
-    478
-   ],
    [
     "TEXAS INSTRUMENTS INC",
     "TEXAS INSTRUMENTS INC",
@@ -237,28 +321,22 @@
     416
    ],
    [
+    "CRUZAN RUM LTD.",
+    "BEAM-SUNTORY",
+    2,
+    478
+   ],
+   [
+    "RUST-OLEUM CORP IN MD",
+    "RPM INTERNATIONAL INC",
+    2,
+    465
+   ],
+   [
     "NHS US LLC DBA SOLGAR",
     "NESTLE HEALTH SCIENCE US",
-    4,
+    2,
     448
-   ],
-   [
-    "HYCAST LLC",
-    "",
-    4,
-    456
-   ],
-   [
-    "CHEMOURS BELLE PLANT",
-    "THE CHEMOURS CO",
-    2,
-    379
-   ],
-   [
-    "DAIKIN APPLIED OWATONNA MN",
-    "DAIKIN HOLDINGS AMERICA INC",
-    2,
-    408
    ],
    [
     "US ECOLOGY IDAHO INC.",
@@ -267,16 +345,22 @@
     427
    ],
    [
-    "RUST-OLEUM CORP IN MD",
-    "RPM INTERNATIONAL INC",
+    "DAIKIN APPLIED OWATONNA MN",
+    "DAIKIN HOLDINGS AMERICA INC",
     2,
-    465
+    408
+   ],
+   [
+    "CHEMOURS BELLE PLANT",
+    "THE CHEMOURS CO",
+    2,
+    379
    ]
   ]
  },
  "2024": {
   "late_facilities": 354,
-  "with_2_or_more_prior_313_cases": 19,
+  "with_2_or_more_prior_313_cases": 6,
   "of_which_more_than_a_year_late": 0,
   "names_year_late": []
  }

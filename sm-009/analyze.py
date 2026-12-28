@@ -47,7 +47,7 @@ for channel in ("default", "compat"):
 for _, x in live:
     nb = dt.datetime.fromisoformat(x["not_before"]).replace(tzinfo=dt.timezone.utc)
     rv = dt.datetime.fromisoformat(x["revoked"])
-    x["hours_issue_to_revoke"] = round((rv - nb).total_seconds() / 3600, 1)
+    x["hours_issue_to_revoke"] = round((rv - nb).total_seconds() / 3600, 3)
     x["days_since_revoke"] = round((now - rv).total_seconds() / 86400, 1)
     mmds = [logs.get(l, {}).get("mmd") for l, _ in x["ts_used"]]
     x["min_mmd_s"] = min([m for m in mmds if m] or [None]) if any(mmds) else None
