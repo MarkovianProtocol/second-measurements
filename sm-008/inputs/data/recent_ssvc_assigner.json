@@ -1,0 +1,5557 @@
+[
+ {
+  "cve": "CVE-2026-64117",
+  "record": "ok",
+  "published": "2026-07-19",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-59235",
+  "record": "ok",
+  "published": "2026-07-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-15T12:23:44.236804Z",
+  "complete": true,
+  "assigner": "Secur0"
+ },
+ {
+  "cve": "CVE-2026-83165",
+  "record": "ok",
+  "published": "2026-09-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-17T14:56:22.541662Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-19783",
+  "record": "ok",
+  "published": "2026-08-20",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-22T03:55:47.497825Z",
+  "complete": true,
+  "assigner": "ibm"
+ },
+ {
+  "cve": "CVE-2026-52872",
+  "record": "ok",
+  "published": "2026-08-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-19T16:47:03.535748Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-14614",
+  "record": "ok",
+  "published": "2026-07-03",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-06T15:27:59.044944Z",
+  "complete": true,
+  "assigner": "redhat"
+ },
+ {
+  "cve": "CVE-2026-103117",
+  "record": "ok",
+  "published": "2026-09-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-30T13:41:28.622735Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-81793",
+  "record": "ok",
+  "published": "2026-09-10",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-11T20:12:03.568106Z",
+  "complete": true,
+  "assigner": "Patchstack"
+ },
+ {
+  "cve": "CVE-2026-72318",
+  "record": "ok",
+  "published": "2026-08-15",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-68334",
+  "record": "ok",
+  "published": "2026-08-10",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-77485",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-09T04:26:33.670583Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-96774",
+  "record": "ok",
+  "published": "2026-09-24",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-24T13:16:31.291933Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-93218",
+  "record": "ok",
+  "published": "2026-09-24",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-64940",
+  "record": "ok",
+  "published": "2026-08-10",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-10T17:39:10.246821Z",
+  "complete": true,
+  "assigner": "jpcert"
+ },
+ {
+  "cve": "CVE-2026-49111",
+  "record": "ok",
+  "published": "2026-06-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-06-15T15:51:27.477676Z",
+  "complete": true,
+  "assigner": "Patchstack"
+ },
+ {
+  "cve": "CVE-2026-80778",
+  "record": "ok",
+  "published": "2026-09-04",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-66029",
+  "record": "ok",
+  "published": "2026-07-27",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-28T14:07:16.823321Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-63515",
+  "record": "ok",
+  "published": "2026-08-11",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-07T00:00:00+00:00",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-74671",
+  "record": "ok",
+  "published": "2026-08-22",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2023-37252",
+  "record": "ok",
+  "published": "2026-09-14",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-14T16:16:37.844636Z",
+  "complete": true,
+  "assigner": "mitre"
+ },
+ {
+  "cve": "CVE-2026-7517",
+  "record": "ok",
+  "published": "2026-07-01",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-01T10:26:56.866798Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-90452",
+  "record": "ok",
+  "published": "2026-09-11",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-14T12:50:28.982744Z",
+  "complete": true,
+  "assigner": "icscert"
+ },
+ {
+  "cve": "CVE-2026-100894",
+  "record": "ok",
+  "published": "2026-09-28",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-10-01T13:57:18.341885Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-15028",
+  "record": "ok",
+  "published": "2026-07-10",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-11T03:55:16.953417Z",
+  "complete": true,
+  "assigner": "redhat"
+ },
+ {
+  "cve": "CVE-2026-39519",
+  "record": "ok",
+  "published": "2026-06-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-16T12:36:17.909336Z",
+  "complete": true,
+  "assigner": "Patchstack"
+ },
+ {
+  "cve": "CVE-2026-54332",
+  "record": "ok",
+  "published": "2026-07-28",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-28T17:28:10.356746Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-63209",
+  "record": "ok",
+  "published": "2026-09-29",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-29T16:31:39.668233Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-2342",
+  "record": "ok",
+  "published": "2026-07-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-09T12:32:13.891069Z",
+  "complete": true,
+  "assigner": "TR-CERT"
+ },
+ {
+  "cve": "CVE-2026-15427",
+  "record": "ok",
+  "published": "2026-07-14",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-14T00:00:00+00:00",
+  "complete": true,
+  "assigner": "TPLink"
+ },
+ {
+  "cve": "CVE-2026-44472",
+  "record": "ok",
+  "published": "2026-08-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-18T17:28:06.974911Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-12085",
+  "record": "ok",
+  "published": "2026-06-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-01T14:01:22.988510Z",
+  "complete": true,
+  "assigner": "ibm"
+ },
+ {
+  "cve": "CVE-2026-53020",
+  "record": "ok",
+  "published": "2026-06-24",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-52842",
+  "record": "ok",
+  "published": "2026-07-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-15T16:35:12.169514Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-98094",
+  "record": "ok",
+  "published": "2026-09-25",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-86091",
+  "record": "ok",
+  "published": "2026-09-04",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-08T17:56:46.291504Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-51681",
+  "record": "ok",
+  "published": "2026-08-31",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-31T18:54:33.720524Z",
+  "complete": true,
+  "assigner": "mitre"
+ },
+ {
+  "cve": "CVE-2026-19192",
+  "record": "ok",
+  "published": "2026-08-07",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-08T02:50:23.401681Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-2497",
+  "record": "ok",
+  "published": "2026-08-16",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-17T17:01:14.622563Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-75714",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-10T20:41:54.728167Z",
+  "complete": true,
+  "assigner": "adobe"
+ },
+ {
+  "cve": "CVE-2026-49810",
+  "record": "ok",
+  "published": "2026-09-21",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-23T00:00:00+00:00",
+  "complete": true,
+  "assigner": "dell"
+ },
+ {
+  "cve": "CVE-2026-69083",
+  "record": "ok",
+  "published": "2026-08-03",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-03T14:41:52.909679Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-80440",
+  "record": "ok",
+  "published": "2026-09-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-09T15:22:21.634590Z",
+  "complete": true,
+  "assigner": "WPScan"
+ },
+ {
+  "cve": "CVE-2026-78951",
+  "record": "ok",
+  "published": "2026-08-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-26T00:00:00+00:00",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-19632",
+  "record": "ok",
+  "published": "2026-08-26",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-26T18:44:01.702803Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-62480",
+  "record": "ok",
+  "published": "2026-07-21",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-22T15:56:50.888056Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-71924",
+  "record": "ok",
+  "published": "2026-08-24",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-24T19:54:41.261092Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-65525",
+  "record": "ok",
+  "published": "2026-07-23",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-23T15:11:05.776484Z",
+  "complete": true,
+  "assigner": "Patchstack"
+ },
+ {
+  "cve": "CVE-2026-53065",
+  "record": "ok",
+  "published": "2026-06-24",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-93923",
+  "record": "ok",
+  "published": "2026-09-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-21T15:38:34.747243Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-44094",
+  "record": "ok",
+  "published": "2026-07-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-30T14:03:15.366786Z",
+  "complete": true,
+  "assigner": "CERTVDE"
+ },
+ {
+  "cve": "CVE-2026-69839",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-08T20:40:47.562378Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-70947",
+  "record": "ok",
+  "published": "2026-08-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-20T16:23:37.861630Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-63687",
+  "record": "ok",
+  "published": "2026-08-06",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-06T15:18:15.721056Z",
+  "complete": true,
+  "assigner": "apache"
+ },
+ {
+  "cve": "CVE-2026-63305",
+  "record": "ok",
+  "published": "2026-07-16",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-17T14:07:20.774342Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-75327",
+  "record": "ok",
+  "published": "2026-08-26",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-01T18:44:51.362563Z",
+  "complete": true,
+  "assigner": "mitre"
+ },
+ {
+  "cve": "CVE-2026-46550",
+  "record": "ok",
+  "published": "2026-06-23",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-24T19:14:44.843576Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-70877",
+  "record": "ok",
+  "published": "2026-08-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-24T14:39:09.454979Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-92515",
+  "record": "ok",
+  "published": "2026-09-17",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-83216",
+  "record": "ok",
+  "published": "2026-09-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-17T12:50:48.407940Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-49159",
+  "record": "ok",
+  "published": "2026-07-24",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-24T22:08:16.019614Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-12093",
+  "record": "ok",
+  "published": "2026-06-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-18T13:21:36.202720Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-15206",
+  "record": "ok",
+  "published": "2026-08-02",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-03T17:41:28.472870Z",
+  "complete": true,
+  "assigner": "WPScan"
+ },
+ {
+  "cve": "CVE-2026-21070",
+  "record": "ok",
+  "published": "2026-08-10",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-10T17:43:00.998291Z",
+  "complete": true,
+  "assigner": "SamsungMobile"
+ },
+ {
+  "cve": "CVE-2026-47606",
+  "record": "ok",
+  "published": "2026-08-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-18T18:42:03.730670Z",
+  "complete": true,
+  "assigner": "nvidia"
+ },
+ {
+  "cve": "CVE-2026-19668",
+  "record": "ok",
+  "published": "2026-09-16",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-17T18:40:29.797412Z",
+  "complete": true,
+  "assigner": "isc"
+ },
+ {
+  "cve": "CVE-2026-101859",
+  "record": "ok",
+  "published": "2026-09-29",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-10-01T15:29:08.146484Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-71408",
+  "record": "ok",
+  "published": "2026-08-12",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-12T13:43:18.592855Z",
+  "complete": true,
+  "assigner": "fortinet"
+ },
+ {
+  "cve": "CVE-2026-59283",
+  "record": "ok",
+  "published": "2026-08-27",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-28T18:40:32.707977Z",
+  "complete": true,
+  "assigner": "vmware"
+ },
+ {
+  "cve": "CVE-2026-85596",
+  "record": "ok",
+  "published": "2026-09-04",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-10T14:19:24.535836Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-61138",
+  "record": "ok",
+  "published": "2026-07-21",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-23T18:45:11.520216Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-102720",
+  "record": "ok",
+  "published": "2026-09-29",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-29T18:36:33.534376Z",
+  "complete": true,
+  "assigner": "eclipse"
+ },
+ {
+  "cve": "CVE-2026-49003",
+  "record": "ok",
+  "published": "2026-08-31",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-31T10:29:51.389983Z",
+  "complete": true,
+  "assigner": "zte"
+ },
+ {
+  "cve": "CVE-2026-69723",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-08T19:51:54.064406Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-1869",
+  "record": "ok",
+  "published": "2026-06-26",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-26T12:09:30.979011Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-50412",
+  "record": "ok",
+  "published": "2026-07-14",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-15T03:57:55.149194Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-94286",
+  "record": "ok",
+  "published": "2026-09-28",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-30T12:58:55.309961Z",
+  "complete": true,
+  "assigner": "suse"
+ },
+ {
+  "cve": "CVE-2026-13782",
+  "record": "ok",
+  "published": "2026-06-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-01T00:00:00+00:00",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-13246",
+  "record": "ok",
+  "published": "2026-07-01",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-01T10:33:12.231913Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-55024",
+  "record": "ok",
+  "published": "2026-07-14",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-14T18:16:06.252964Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2019-25761",
+  "record": "ok",
+  "published": "2026-06-19",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-22T17:51:59.270838Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-70757",
+  "record": "ok",
+  "published": "2026-09-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-15T22:46:44.944551Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-54088",
+  "record": "ok",
+  "published": "2026-06-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-25T18:36:26.982012Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-9653",
+  "record": "ok",
+  "published": "2026-07-14",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-14T15:25:20.423361Z",
+  "complete": true,
+  "assigner": "Rockwell"
+ },
+ {
+  "cve": "CVE-2026-70595",
+  "record": "ok",
+  "published": "2026-08-05",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-06T14:19:08.085444Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-53261",
+  "record": "ok",
+  "published": "2026-06-25",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-89688",
+  "record": "ok",
+  "published": "2026-09-11",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-56364",
+  "record": "ok",
+  "published": "2026-06-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-01T13:50:11.200657Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-88872",
+  "record": "ok",
+  "published": "2026-09-10",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-10T14:10:43.970986Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-15099",
+  "record": "ok",
+  "published": "2026-07-16",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-16T12:36:06.301075Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-14244",
+  "record": "ok",
+  "published": "2026-07-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-08T15:08:06.178479Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-74788",
+  "record": "ok",
+  "published": "2026-08-16",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-17T16:44:00.266870Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-65927",
+  "record": "ok",
+  "published": "2026-08-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-26T15:21:40.924718Z",
+  "complete": true,
+  "assigner": "apache"
+ },
+ {
+  "cve": "CVE-2026-69268",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-09T04:22:14.425817Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-12618",
+  "record": "ok",
+  "published": "2026-08-12",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-12T00:00:00+00:00",
+  "complete": true,
+  "assigner": "ibm"
+ },
+ {
+  "cve": "CVE-2017-20276",
+  "record": "ok",
+  "published": "2026-06-19",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-22T16:56:22.701563Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-48428",
+  "record": "ok",
+  "published": "2026-08-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-26T03:56:43.146831Z",
+  "complete": true,
+  "assigner": "adobe"
+ },
+ {
+  "cve": "CVE-2026-84663",
+  "record": "ok",
+  "published": "2026-09-02",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-02T17:06:14.840688Z",
+  "complete": true,
+  "assigner": "jenkins"
+ },
+ {
+  "cve": "CVE-2026-28313",
+  "record": "ok",
+  "published": "2026-07-21",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-23T00:00:00+00:00",
+  "complete": true,
+  "assigner": "SolarWinds"
+ },
+ {
+  "cve": "CVE-2026-97984",
+  "record": "ok",
+  "published": "2026-09-25",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-97980",
+  "record": "ok",
+  "published": "2026-09-25",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-89778",
+  "record": "ok",
+  "published": "2026-09-16",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-60296",
+  "record": "ok",
+  "published": "2026-07-21",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-23T18:39:42.815345Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-79041",
+  "record": "ok",
+  "published": "2026-08-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-26T19:14:34.275757Z",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-19164",
+  "record": "ok",
+  "published": "2026-08-06",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-07T00:00:00+00:00",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-19852",
+  "record": "ok",
+  "published": "2026-08-24",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-24T16:47:29.850770Z",
+  "complete": true,
+  "assigner": "twcert"
+ },
+ {
+  "cve": "CVE-2026-70636",
+  "record": "ok",
+  "published": "2026-08-06",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-08T02:46:31.372646Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-82926",
+  "record": "ok",
+  "published": "2026-09-01",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-01T12:18:43.514441Z",
+  "complete": true,
+  "assigner": "samsung.tv_appliance"
+ },
+ {
+  "cve": "CVE-2026-75671",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-09T15:54:59.605233Z",
+  "complete": true,
+  "assigner": "adobe"
+ },
+ {
+  "cve": "CVE-2026-30063",
+  "record": "ok",
+  "published": "2026-08-27",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-31T16:12:46.306777Z",
+  "complete": true,
+  "assigner": "mitre"
+ },
+ {
+  "cve": "CVE-2026-81754",
+  "record": "ok",
+  "published": "2026-09-11",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-11T14:10:47.820823Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-70721",
+  "record": "ok",
+  "published": "2026-08-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-25T15:23:10.710841Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-55624",
+  "record": "ok",
+  "published": "2026-08-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-25T18:27:27.881532Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-12308",
+  "record": "ok",
+  "published": "2026-06-16",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-16T17:39:05.267849Z",
+  "complete": true,
+  "assigner": "mozilla"
+ },
+ {
+  "cve": "CVE-2026-92069",
+  "record": "ok",
+  "published": "2026-09-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-22T15:27:29.342794Z",
+  "complete": true,
+  "assigner": "mozilla"
+ },
+ {
+  "cve": "CVE-2026-21575",
+  "record": "ok",
+  "published": "2026-07-21",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-23T00:00:00+00:00",
+  "complete": true,
+  "assigner": "atlassian"
+ },
+ {
+  "cve": "CVE-2026-89147",
+  "record": "ok",
+  "published": "2026-09-11",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-15T16:06:21.094512Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-87643",
+  "record": "ok",
+  "published": "2026-09-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-09T00:00:00+00:00",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-86308",
+  "record": "ok",
+  "published": "2026-09-07",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-09T14:33:53.798649Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-12491",
+  "record": "ok",
+  "published": "2026-06-17",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-17T14:47:47.319727Z",
+  "complete": true,
+  "assigner": "redhat"
+ },
+ {
+  "cve": "CVE-2026-68293",
+  "record": "ok",
+  "published": "2026-08-10",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-17879",
+  "record": "ok",
+  "published": "2026-07-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-30T13:42:21.919773Z",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-92945",
+  "record": "ok",
+  "published": "2026-09-17",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-17T14:25:03.800396Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-11973",
+  "record": "ok",
+  "published": "2026-07-29",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-29T15:14:01.336872Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-47551",
+  "record": "ok",
+  "published": "2026-09-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-30T00:00:00+00:00",
+  "complete": true,
+  "assigner": "nvidia"
+ },
+ {
+  "cve": "CVE-2026-15190",
+  "record": "ok",
+  "published": "2026-07-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-09T17:13:41.707678Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-54572",
+  "record": "ok",
+  "published": "2026-07-14",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-15T12:42:05.766704Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-81817",
+  "record": "ok",
+  "published": "2026-08-27",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-27T19:44:05.383823Z",
+  "complete": true,
+  "assigner": "CIRCL"
+ },
+ {
+  "cve": "CVE-2026-90246",
+  "record": "ok",
+  "published": "2026-09-17",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-39244",
+  "record": "ok",
+  "published": "2026-07-10",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-10T18:09:41.844175Z",
+  "complete": true,
+  "assigner": "mitre"
+ },
+ {
+  "cve": "CVE-2026-51769",
+  "record": "ok",
+  "published": "2026-09-01",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-02T18:25:28.947952Z",
+  "complete": true,
+  "assigner": "mitre"
+ },
+ {
+  "cve": "CVE-2026-11853",
+  "record": "ok",
+  "published": "2026-06-10",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-10T18:49:26.303190Z",
+  "complete": true,
+  "assigner": "debian"
+ },
+ {
+  "cve": "CVE-2026-97486",
+  "record": "ok",
+  "published": "2026-09-24",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-79750",
+  "record": "ok",
+  "published": "2026-08-31",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-02T14:02:55.067413Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-15997",
+  "record": "ok",
+  "published": "2026-07-16",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-17T13:12:14.471058Z",
+  "complete": true,
+  "assigner": "bcorg"
+ },
+ {
+  "cve": "CVE-2026-59823",
+  "record": "ok",
+  "published": "2026-09-16",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-17T15:07:39.533665Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-53519",
+  "record": "ok",
+  "published": "2026-06-12",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-06-15T18:26:37.174737Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-78150",
+  "record": "ok",
+  "published": "2026-09-05",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-06T10:32:58.710712Z",
+  "complete": true,
+  "assigner": "WPScan"
+ },
+ {
+  "cve": "CVE-2026-73786",
+  "record": "ok",
+  "published": "2026-09-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-10T14:52:15.979249Z",
+  "complete": true,
+  "assigner": "hpe"
+ },
+ {
+  "cve": "CVE-2026-60094",
+  "record": "ok",
+  "published": "2026-07-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-09T14:43:10.187862Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-68479",
+  "record": "ok",
+  "published": "2026-08-15",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-76996",
+  "record": "ok",
+  "published": "2026-08-20",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-25T14:43:29.187922Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-79021",
+  "record": "ok",
+  "published": "2026-08-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-27T15:07:27.796846Z",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-72781",
+  "record": "ok",
+  "published": "2026-08-11",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-11T14:01:20.422669Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-16123",
+  "record": "ok",
+  "published": "2026-07-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-22T15:33:34.210797Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-18918",
+  "record": "ok",
+  "published": "2026-08-28",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-28T15:03:52.629478Z",
+  "complete": true,
+  "assigner": "eclipse"
+ },
+ {
+  "cve": "CVE-2026-74437",
+  "record": "ok",
+  "published": "2026-08-15",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-43739",
+  "record": "ok",
+  "published": "2026-07-27",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-28T16:04:39.587485Z",
+  "complete": true,
+  "assigner": "apple"
+ },
+ {
+  "cve": "CVE-2026-73626",
+  "record": "ok",
+  "published": "2026-08-13",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-13T12:57:37.438667Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-52749",
+  "record": "ok",
+  "published": "2026-09-28",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-28T13:19:12.756407Z",
+  "complete": true,
+  "assigner": "CERT-PL"
+ },
+ {
+  "cve": "CVE-2026-59324",
+  "record": "ok",
+  "published": "2026-08-27",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-28T22:45:05.322462Z",
+  "complete": true,
+  "assigner": "vmware"
+ },
+ {
+  "cve": "CVE-2026-97877",
+  "record": "ok",
+  "published": "2026-09-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-25T17:21:24.486127Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-97545",
+  "record": "ok",
+  "published": "2026-09-25",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-77084",
+  "record": "ok",
+  "published": "2026-08-20",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-25T14:35:22.179130Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-81714",
+  "record": "ok",
+  "published": "2026-08-27",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-27T18:21:49.871096Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-74677",
+  "record": "ok",
+  "published": "2026-08-22",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-82884",
+  "record": "ok",
+  "published": "2026-09-02",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-02T14:46:30.091406Z",
+  "complete": true,
+  "assigner": "WPScan"
+ },
+ {
+  "cve": "CVE-2026-22879",
+  "record": "ok",
+  "published": "2026-06-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-06-26T13:35:46.846800Z",
+  "complete": true,
+  "assigner": "talos"
+ },
+ {
+  "cve": "CVE-2026-13907",
+  "record": "ok",
+  "published": "2026-06-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-01T01:52:55.540435Z",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-16332",
+  "record": "ok",
+  "published": "2026-07-21",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-23T14:32:35.503259Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-71014",
+  "record": "ok",
+  "published": "2026-08-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-22T03:46:06.853016Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-74941",
+  "record": "ok",
+  "published": "2026-08-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-20T00:00:00+00:00",
+  "complete": true,
+  "assigner": "mozilla"
+ },
+ {
+  "cve": "CVE-2026-50425",
+  "record": "ok",
+  "published": "2026-07-14",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-22T00:00:00+00:00",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-72260",
+  "record": "ok",
+  "published": "2026-08-15",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-16019",
+  "record": "ok",
+  "published": "2026-08-19",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-20T15:36:30.056963Z",
+  "complete": true,
+  "assigner": "TR-CERT"
+ },
+ {
+  "cve": "CVE-2026-58491",
+  "record": "ok",
+  "published": "2026-09-21",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-22T14:20:46.826766Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-68425",
+  "record": "ok",
+  "published": "2026-08-10",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-87486",
+  "record": "ok",
+  "published": "2026-09-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-09T19:44:36.934572Z",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-90404",
+  "record": "ok",
+  "published": "2026-09-17",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-60897",
+  "record": "ok",
+  "published": "2026-07-21",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-24T17:26:20.758818Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-74046",
+  "record": "ok",
+  "published": "2026-08-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-18T19:26:44.382567Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-54993",
+  "record": "ok",
+  "published": "2026-07-14",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-15T03:57:34.755126Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-101087",
+  "record": "ok",
+  "published": "2026-09-27",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-30T14:12:20.579702Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-14351",
+  "record": "ok",
+  "published": "2026-07-29",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-29T19:33:44.703173Z",
+  "complete": true,
+  "assigner": "GitLab"
+ },
+ {
+  "cve": "CVE-2026-102281",
+  "record": "ok",
+  "published": "2026-09-28",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-29T12:49:43.038730Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-17595",
+  "record": "ok",
+  "published": "2026-08-07",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-08T03:55:45.482884Z",
+  "complete": true,
+  "assigner": "Sonatype"
+ },
+ {
+  "cve": "CVE-2026-53792",
+  "record": "ok",
+  "published": "2026-08-13",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-14T15:55:27.241485Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-82821",
+  "record": "ok",
+  "published": "2026-08-31",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-31T19:00:39.819137Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-78981",
+  "record": "ok",
+  "published": "2026-08-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-26T18:23:11.889257Z",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-15610",
+  "record": "ok",
+  "published": "2026-07-16",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-16T12:36:39.621686Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-80932",
+  "record": "ok",
+  "published": "2026-09-11",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-68474",
+  "record": "ok",
+  "published": "2026-08-15",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-56681",
+  "record": "ok",
+  "published": "2026-09-22",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-28T19:31:39.694433Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-24260",
+  "record": "ok",
+  "published": "2026-07-01",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-01T00:00:00+00:00",
+  "complete": true,
+  "assigner": "nvidia"
+ },
+ {
+  "cve": "CVE-2026-46688",
+  "record": "ok",
+  "published": "2026-08-12",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-13T13:11:14.196139Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-27868",
+  "record": "ok",
+  "published": "2026-06-17",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-17T12:48:11.401061Z",
+  "complete": true,
+  "assigner": "HackRTU"
+ },
+ {
+  "cve": "CVE-2026-55611",
+  "record": "ok",
+  "published": "2026-06-24",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-24T18:30:51.957851Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-58424",
+  "record": "ok",
+  "published": "2026-07-03",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-06T15:08:57.826125Z",
+  "complete": true,
+  "assigner": "Gitea"
+ },
+ {
+  "cve": "CVE-2026-60862",
+  "record": "ok",
+  "published": "2026-07-21",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-24T17:41:13.336970Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-71192",
+  "record": "ok",
+  "published": "2026-08-05",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-05T13:31:24.534760Z",
+  "complete": true,
+  "assigner": "mitre"
+ },
+ {
+  "cve": "CVE-2026-72466",
+  "record": "ok",
+  "published": "2026-08-15",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-86309",
+  "record": "ok",
+  "published": "2026-09-07",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-08T12:55:09.916738Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-72174",
+  "record": "ok",
+  "published": "2026-08-15",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-85292",
+  "record": "ok",
+  "published": "2026-09-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-25T16:19:53.690399Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-93641",
+  "record": "ok",
+  "published": "2026-09-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-25T16:11:26.334455Z",
+  "complete": true,
+  "assigner": "rapid7"
+ },
+ {
+  "cve": "CVE-2026-17657",
+  "record": "ok",
+  "published": "2026-07-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-30T00:00:00+00:00",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-89656",
+  "record": "ok",
+  "published": "2026-09-11",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-81210",
+  "record": "ok",
+  "published": "2026-09-10",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-15T15:07:46.848658Z",
+  "complete": true,
+  "assigner": "ibm"
+ },
+ {
+  "cve": "CVE-2026-89034",
+  "record": "ok",
+  "published": "2026-09-16",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-19T01:59:57.762556Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-82809",
+  "record": "ok",
+  "published": "2026-08-31",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-31T17:47:08.347674Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-93257",
+  "record": "ok",
+  "published": "2026-09-24",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-74494",
+  "record": "ok",
+  "published": "2026-08-15",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-71398",
+  "record": "ok",
+  "published": "2026-08-11",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-13T14:20:58.807577Z",
+  "complete": true,
+  "assigner": "adobe"
+ },
+ {
+  "cve": "CVE-2026-50515",
+  "record": "ok",
+  "published": "2026-08-06",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-07T14:22:18.576299Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-18313",
+  "record": "ok",
+  "published": "2026-09-05",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-08T15:16:35.323875Z",
+  "complete": true,
+  "assigner": "Tcpdump"
+ },
+ {
+  "cve": "CVE-2026-68349",
+  "record": "ok",
+  "published": "2026-08-10",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-90850",
+  "record": "ok",
+  "published": "2026-09-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-15T13:42:00.879671Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-8464",
+  "record": "ok",
+  "published": "2026-06-11",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-11T12:11:55.899095Z",
+  "complete": true,
+  "assigner": "CERT-PL"
+ },
+ {
+  "cve": "CVE-2026-71805",
+  "record": "ok",
+  "published": "2026-09-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-10T15:22:05.857144Z",
+  "complete": true,
+  "assigner": "mitre"
+ },
+ {
+  "cve": "CVE-2025-13736",
+  "record": "ok",
+  "published": "2026-08-06",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-06T12:35:31.306851Z",
+  "complete": true,
+  "assigner": "WSO2"
+ },
+ {
+  "cve": "CVE-2026-28659",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-09T20:36:57.229963Z",
+  "complete": true,
+  "assigner": "google_android"
+ },
+ {
+  "cve": "CVE-2026-49096",
+  "record": "ok",
+  "published": "2026-08-13",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-13T19:29:13.486887Z",
+  "complete": true,
+  "assigner": "elastic"
+ },
+ {
+  "cve": "CVE-2026-55306",
+  "record": "ok",
+  "published": "2026-09-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-16T15:54:52.950528Z",
+  "complete": true,
+  "assigner": "Google_Devices"
+ },
+ {
+  "cve": "CVE-2026-62910",
+  "record": "ok",
+  "published": "2026-08-11",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-06T00:00:00+00:00",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-12066",
+  "record": "ok",
+  "published": "2026-06-12",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-12T13:34:10.930597Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-75684",
+  "record": "ok",
+  "published": "2026-09-22",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-26T22:38:37.286811Z",
+  "complete": true,
+  "assigner": "adobe"
+ },
+ {
+  "cve": "CVE-2026-70954",
+  "record": "ok",
+  "published": "2026-08-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-22T03:24:06.900006Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-50873",
+  "record": "ok",
+  "published": "2026-06-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-06-16T13:05:56.852547Z",
+  "complete": true,
+  "assigner": "mitre"
+ },
+ {
+  "cve": "CVE-2026-17494",
+  "record": "ok",
+  "published": "2026-08-19",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-21T00:00:00+00:00",
+  "complete": true,
+  "assigner": "ibm"
+ },
+ {
+  "cve": "CVE-2026-79213",
+  "record": "ok",
+  "published": "2026-08-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-28T18:43:30.175713Z",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-74726",
+  "record": "ok",
+  "published": "2026-08-22",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-86275",
+  "record": "ok",
+  "published": "2026-09-07",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-08T14:38:31.484224Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-61638",
+  "record": "ok",
+  "published": "2026-08-31",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-01T13:50:06.077068Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-21108",
+  "record": "ok",
+  "published": "2026-09-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-09T20:23:24.046639Z",
+  "complete": true,
+  "assigner": "SamsungMobile"
+ },
+ {
+  "cve": "CVE-2026-51366",
+  "record": "ok",
+  "published": "2026-08-19",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-24T19:57:04.114638Z",
+  "complete": true,
+  "assigner": "mitre"
+ },
+ {
+  "cve": "CVE-2026-47006",
+  "record": "ok",
+  "published": "2026-07-21",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-23T14:51:32.856539Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-39530",
+  "record": "ok",
+  "published": "2026-06-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-16T13:48:50.440862Z",
+  "complete": true,
+  "assigner": "Patchstack"
+ },
+ {
+  "cve": "CVE-2026-77267",
+  "record": "ok",
+  "published": "2026-09-22",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-28T17:18:42.777642Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-47263",
+  "record": "ok",
+  "published": "2026-06-12",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-15T18:46:57.427436Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-76353",
+  "record": "ok",
+  "published": "2026-08-19",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-20T16:14:36.704141Z",
+  "complete": true,
+  "assigner": "cisco"
+ },
+ {
+  "cve": "CVE-2026-78485",
+  "record": "ok",
+  "published": "2026-09-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-09T12:02:05.857610Z",
+  "complete": true,
+  "assigner": "dell"
+ },
+ {
+  "cve": "CVE-2026-3472",
+  "record": "ok",
+  "published": "2026-06-26",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-26T15:41:02.864491Z",
+  "complete": true,
+  "assigner": "Mattermost"
+ },
+ {
+  "cve": "CVE-2026-94095",
+  "record": "ok",
+  "published": "2026-09-20",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-21T19:39:08.272286Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-18604",
+  "record": "ok",
+  "published": "2026-08-03",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-03T20:06:46.005144Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-18891",
+  "record": "ok",
+  "published": "2026-08-28",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-31T13:52:35.677058Z",
+  "complete": true,
+  "assigner": "ibm"
+ },
+ {
+  "cve": "CVE-2026-47555",
+  "record": "ok",
+  "published": "2026-09-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-30T17:42:41.128885Z",
+  "complete": true,
+  "assigner": "nvidia"
+ },
+ {
+  "cve": "CVE-2026-11816",
+  "record": "ok",
+  "published": "2026-06-11",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-06-11T15:41:25.614048Z",
+  "complete": true,
+  "assigner": "@huntr_ai"
+ },
+ {
+  "cve": "CVE-2026-76607",
+  "record": "ok",
+  "published": "2026-08-22",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-24T12:41:03.657315Z",
+  "complete": true,
+  "assigner": "Joomla"
+ },
+ {
+  "cve": "CVE-2026-65404",
+  "record": "ok",
+  "published": "2026-09-14",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-15T18:28:22.777880Z",
+  "complete": true,
+  "assigner": "apple"
+ },
+ {
+  "cve": "CVE-2026-97298",
+  "record": "ok",
+  "published": "2026-09-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-30T13:02:32.245646Z",
+  "complete": true,
+  "assigner": "Patchstack"
+ },
+ {
+  "cve": "CVE-2026-70944",
+  "record": "ok",
+  "published": "2026-08-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-22T03:17:58.144331Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-54738",
+  "record": "ok",
+  "published": "2026-08-19",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-21T21:09:45.793083Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-59868",
+  "record": "ok",
+  "published": "2026-07-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-09T13:41:56.104624Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-50178",
+  "record": "ok",
+  "published": "2026-06-22",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-06-22T16:04:42.457578Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-90088",
+  "record": "ok",
+  "published": "2026-09-17",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-90957",
+  "record": "ok",
+  "published": "2026-09-14",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-14T13:58:18.267352Z",
+  "complete": true,
+  "assigner": "CIRCL"
+ },
+ {
+  "cve": "CVE-2026-48954",
+  "record": "ok",
+  "published": "2026-07-07",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-07T18:43:24.410096Z",
+  "complete": true,
+  "assigner": "Joomla"
+ },
+ {
+  "cve": "CVE-2026-76694",
+  "record": "ok",
+  "published": "2026-09-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-15T19:43:14.738616Z",
+  "complete": true,
+  "assigner": "hpe"
+ },
+ {
+  "cve": "CVE-2026-65096",
+  "record": "ok",
+  "published": "2026-08-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-26T14:44:52.964212Z",
+  "complete": true,
+  "assigner": "nvidia"
+ },
+ {
+  "cve": "CVE-2026-80736",
+  "record": "ok",
+  "published": "2026-09-03",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-46545",
+  "record": "ok",
+  "published": "2026-06-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-10T14:37:39.248704Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-18969",
+  "record": "ok",
+  "published": "2026-08-05",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-06T15:07:50.882902Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-93219",
+  "record": "ok",
+  "published": "2026-09-24",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-93839",
+  "record": "ok",
+  "published": "2026-09-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-22T15:21:53.284187Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-21083",
+  "record": "ok",
+  "published": "2026-08-10",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-10T17:45:05.471415Z",
+  "complete": true,
+  "assigner": "SamsungMobile"
+ },
+ {
+  "cve": "CVE-2026-15823",
+  "record": "ok",
+  "published": "2026-09-10",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-11T20:09:59.415098Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-64868",
+  "record": "ok",
+  "published": "2026-08-17",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-17T16:30:03.088827Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-11597",
+  "record": "ok",
+  "published": "2026-06-27",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-29T14:48:30.449594Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-76885",
+  "record": "ok",
+  "published": "2026-08-19",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-20T15:06:52.677644Z",
+  "complete": true,
+  "assigner": "GitLab"
+ },
+ {
+  "cve": "CVE-2026-60640",
+  "record": "ok",
+  "published": "2026-07-21",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-27T00:00:00+00:00",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-42164",
+  "record": "ok",
+  "published": "2026-08-17",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-18T12:20:40.081675Z",
+  "complete": true,
+  "assigner": "mitre"
+ },
+ {
+  "cve": "CVE-2026-28642",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-10T03:57:20.467727Z",
+  "complete": true,
+  "assigner": "google_android"
+ },
+ {
+  "cve": "CVE-2026-87113",
+  "record": "ok",
+  "published": "2026-09-16",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-17T16:09:41.958500Z",
+  "complete": true,
+  "assigner": "Tanium"
+ },
+ {
+  "cve": "CVE-2026-11975",
+  "record": "ok",
+  "published": "2026-06-17",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-17T15:03:11.260904Z",
+  "complete": true,
+  "assigner": "Checkmarx"
+ },
+ {
+  "cve": "CVE-2026-61317",
+  "record": "ok",
+  "published": "2026-08-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-19T00:00:00+00:00",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-19506",
+  "record": "ok",
+  "published": "2026-08-19",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-27T15:47:33.034497Z",
+  "complete": true,
+  "assigner": "certcc"
+ },
+ {
+  "cve": "CVE-2026-69630",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-09T04:18:21.406599Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-63971",
+  "record": "ok",
+  "published": "2026-07-19",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2024-34268",
+  "record": "ok",
+  "published": "2026-07-16",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-17T13:38:59.949620Z",
+  "complete": true,
+  "assigner": "mitre"
+ },
+ {
+  "cve": "CVE-2026-46686",
+  "record": "ok",
+  "published": "2026-07-16",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-16T17:52:54.907535Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-69356",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-10T14:18:13.298871Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-18251",
+  "record": "ok",
+  "published": "2026-09-14",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-14T20:07:38.423166Z",
+  "complete": true,
+  "assigner": "ibm"
+ },
+ {
+  "cve": "CVE-2026-18728",
+  "record": "ok",
+  "published": "2026-08-13",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-14T22:24:09.250067Z",
+  "complete": true,
+  "assigner": "redhat"
+ },
+ {
+  "cve": "CVE-2026-48940",
+  "record": "ok",
+  "published": "2026-06-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-25T18:47:21.595982Z",
+  "complete": true,
+  "assigner": "Joomla"
+ },
+ {
+  "cve": "CVE-2026-14924",
+  "record": "ok",
+  "published": "2026-07-28",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-28T13:15:35.625281Z",
+  "complete": true,
+  "assigner": "WPScan"
+ },
+ {
+  "cve": "CVE-2026-53741",
+  "record": "ok",
+  "published": "2026-06-10",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-11T14:40:55.865153Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-79747",
+  "record": "ok",
+  "published": "2026-08-31",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-31T19:35:52.738017Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-57498",
+  "record": "ok",
+  "published": "2026-06-29",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-06-30T14:24:55.710391Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-68886",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-08T19:48:19.154446Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-52693",
+  "record": "ok",
+  "published": "2026-06-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-15T21:35:48.590008Z",
+  "complete": true,
+  "assigner": "Patchstack"
+ },
+ {
+  "cve": "CVE-2026-72239",
+  "record": "ok",
+  "published": "2026-08-15",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-77620",
+  "record": "ok",
+  "published": "2026-09-22",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-22T15:40:58.864281Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-90130",
+  "record": "ok",
+  "published": "2026-09-17",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-19338",
+  "record": "ok",
+  "published": "2026-08-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-10T21:02:19.630324Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-80815",
+  "record": "ok",
+  "published": "2026-09-04",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-18303",
+  "record": "ok",
+  "published": "2026-08-20",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-21T03:57:20.764086Z",
+  "complete": true,
+  "assigner": "zdi"
+ },
+ {
+  "cve": "CVE-2026-39254",
+  "record": "ok",
+  "published": "2026-08-17",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-18T16:00:24.155316Z",
+  "complete": true,
+  "assigner": "mitre"
+ },
+ {
+  "cve": "CVE-2026-12463",
+  "record": "ok",
+  "published": "2026-06-17",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-17T13:17:18.327527Z",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-55991",
+  "record": "ok",
+  "published": "2026-07-22",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-22T14:01:59.779165Z",
+  "complete": true,
+  "assigner": "NLnet Labs"
+ },
+ {
+  "cve": "CVE-2026-20516",
+  "record": "ok",
+  "published": "2026-09-07",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-07T10:36:14.560696Z",
+  "complete": true,
+  "assigner": "MediaTek"
+ },
+ {
+  "cve": "CVE-2026-83291",
+  "record": "ok",
+  "published": "2026-09-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-17T12:50:29.461674Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-18031",
+  "record": "ok",
+  "published": "2026-08-19",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-19T17:05:36.578871Z",
+  "complete": true,
+  "assigner": "WPScan"
+ },
+ {
+  "cve": "CVE-2026-74771",
+  "record": "ok",
+  "published": "2026-08-26",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-27T15:24:08.846637Z",
+  "complete": true,
+  "assigner": "dell"
+ },
+ {
+  "cve": "CVE-2026-97427",
+  "record": "ok",
+  "published": "2026-09-24",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-25446",
+  "record": "ok",
+  "published": "2026-06-17",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-06-17T13:36:36.080780Z",
+  "complete": true,
+  "assigner": "Patchstack"
+ },
+ {
+  "cve": "CVE-2026-65798",
+  "record": "ok",
+  "published": "2026-08-11",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-07T00:00:00+00:00",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-67198",
+  "record": "ok",
+  "published": "2026-08-04",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-04T15:36:07.571751Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-64298",
+  "record": "ok",
+  "published": "2026-07-25",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-57024",
+  "record": "ok",
+  "published": "2026-07-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-10T14:31:42.431662Z",
+  "complete": true,
+  "assigner": "juniper"
+ },
+ {
+  "cve": "CVE-2026-6432",
+  "record": "ok",
+  "published": "2026-06-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-25T15:33:12.084091Z",
+  "complete": true,
+  "assigner": "Silabs"
+ },
+ {
+  "cve": "CVE-2026-93160",
+  "record": "ok",
+  "published": "2026-09-17",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-89148",
+  "record": "ok",
+  "published": "2026-09-11",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-11T12:49:10.677602Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-75668",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-11T13:30:57.783399Z",
+  "complete": true,
+  "assigner": "adobe"
+ },
+ {
+  "cve": "CVE-2026-88871",
+  "record": "ok",
+  "published": "2026-09-10",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-15T14:20:22.744775Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-97979",
+  "record": "ok",
+  "published": "2026-09-25",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-71918",
+  "record": "ok",
+  "published": "2026-08-24",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-26T15:57:00.742646Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-41694",
+  "record": "ok",
+  "published": "2026-06-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-10T18:54:16.996908Z",
+  "complete": true,
+  "assigner": "vmware"
+ },
+ {
+  "cve": "CVE-2026-19952",
+  "record": "ok",
+  "published": "2026-09-01",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-01T15:19:22.147620Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-70800",
+  "record": "ok",
+  "published": "2026-08-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-19T12:11:07.214575Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-53706",
+  "record": "ok",
+  "published": "2026-09-02",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-03T14:11:10.569706Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-53302",
+  "record": "ok",
+  "published": "2026-06-26",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-63801",
+  "record": "ok",
+  "published": "2026-07-19",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-78937",
+  "record": "ok",
+  "published": "2026-08-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-26T00:00:00+00:00",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-65565",
+  "record": "ok",
+  "published": "2026-08-06",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-06T15:26:12.819458Z",
+  "complete": true,
+  "assigner": "Patchstack"
+ },
+ {
+  "cve": "CVE-2026-47120",
+  "record": "ok",
+  "published": "2026-06-12",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-15T17:27:42.695212Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-14805",
+  "record": "ok",
+  "published": "2026-09-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-17T14:25:45.750508Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-61419",
+  "record": "ok",
+  "published": "2026-08-24",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-25T03:57:12.044435Z",
+  "complete": true,
+  "assigner": "dell"
+ },
+ {
+  "cve": "CVE-2026-69424",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-09T18:24:39.082791Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-76833",
+  "record": "ok",
+  "published": "2026-08-20",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-20T14:28:52.031389Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-15346",
+  "record": "ok",
+  "published": "2026-07-24",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-24T14:48:29.980445Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-77121",
+  "record": "ok",
+  "published": "2026-09-02",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-02T17:42:33.557222Z",
+  "complete": true,
+  "assigner": "Sonatype"
+ },
+ {
+  "cve": "CVE-2026-90134",
+  "record": "ok",
+  "published": "2026-09-17",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-83498",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-09T16:17:23.574453Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-53496",
+  "record": "ok",
+  "published": "2026-09-14",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-14T18:51:58.164120Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-100370",
+  "record": "ok",
+  "published": "2026-09-28",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-28T20:39:56.823996Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-80072",
+  "record": "ok",
+  "published": "2026-09-13",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-13T10:42:56.087675Z",
+  "complete": true,
+  "assigner": "WPScan"
+ },
+ {
+  "cve": "CVE-2026-13911",
+  "record": "ok",
+  "published": "2026-06-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-01T01:06:22.297054Z",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-56030",
+  "record": "ok",
+  "published": "2026-06-26",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-06-26T16:58:58.262350Z",
+  "complete": true,
+  "assigner": "Patchstack"
+ },
+ {
+  "cve": "CVE-2026-72910",
+  "record": "ok",
+  "published": "2026-08-10",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-11T17:10:46.388344Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-90551",
+  "record": "ok",
+  "published": "2026-09-12",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-21T16:14:16.930252Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-69189",
+  "record": "ok",
+  "published": "2026-08-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-18T15:32:05.859404Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-76902",
+  "record": "ok",
+  "published": "2026-09-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-21T16:31:34.556423Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2025-58952",
+  "record": "ok",
+  "published": "2026-06-17",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-06-17T13:43:33.160060Z",
+  "complete": true,
+  "assigner": "Patchstack"
+ },
+ {
+  "cve": "CVE-2026-14012",
+  "record": "ok",
+  "published": "2026-06-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-01T01:20:19.446513Z",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-82595",
+  "record": "ok",
+  "published": "2026-08-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-31T21:50:27.759732Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-46913",
+  "record": "ok",
+  "published": "2026-06-16",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-06-17T00:00:00+00:00",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-79083",
+  "record": "ok",
+  "published": "2026-08-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-26T00:00:00+00:00",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-16729",
+  "record": "ok",
+  "published": "2026-07-29",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-29T18:08:05.310961Z",
+  "complete": true,
+  "assigner": "openjs"
+ },
+ {
+  "cve": "CVE-2025-71325",
+  "record": "ok",
+  "published": "2026-06-17",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-06-17T17:27:40.928251Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-69339",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-08T19:53:24.068587Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-18382",
+  "record": "ok",
+  "published": "2026-07-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-30T13:05:28.952444Z",
+  "complete": true,
+  "assigner": "redhat"
+ },
+ {
+  "cve": "CVE-2026-90940",
+  "record": "ok",
+  "published": "2026-09-14",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-20T00:13:27.331352Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-81955",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-04T00:00:00+00:00",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-42663",
+  "record": "ok",
+  "published": "2026-06-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-16T13:29:47.001981Z",
+  "complete": true,
+  "assigner": "Patchstack"
+ },
+ {
+  "cve": "CVE-2026-56170",
+  "record": "ok",
+  "published": "2026-07-14",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-14T17:49:27.269476Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-68459",
+  "record": "ok",
+  "published": "2026-08-15",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-63229",
+  "record": "ok",
+  "published": "2026-07-29",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-29T19:15:59.121086Z",
+  "complete": true,
+  "assigner": "CSA"
+ },
+ {
+  "cve": "CVE-2026-84835",
+  "record": "ok",
+  "published": "2026-09-02",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-02T12:43:50.683774Z",
+  "complete": true,
+  "assigner": "Patchstack"
+ },
+ {
+  "cve": "CVE-2026-74021",
+  "record": "ok",
+  "published": "2026-08-20",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-20T15:42:45.592174Z",
+  "complete": true,
+  "assigner": "Patchstack"
+ },
+ {
+  "cve": "CVE-2026-61681",
+  "record": "ok",
+  "published": "2026-09-21",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-24T22:16:56.469427Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-83166",
+  "record": "ok",
+  "published": "2026-09-15",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-17T14:22:46.034839Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-71470",
+  "record": "ok",
+  "published": "2026-08-19",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-20T13:51:19.427708Z",
+  "complete": true,
+  "assigner": "redhat"
+ },
+ {
+  "cve": "CVE-2026-54199",
+  "record": "ok",
+  "published": "2026-08-07",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-10T11:26:52.812291Z",
+  "complete": true,
+  "assigner": "NCSC.ch"
+ },
+ {
+  "cve": "CVE-2026-21368",
+  "record": "ok",
+  "published": "2026-07-06",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-07T03:56:28.131457Z",
+  "complete": true,
+  "assigner": "qualcomm"
+ },
+ {
+  "cve": "CVE-2026-71348",
+  "record": "ok",
+  "published": "2026-09-08",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-11T14:54:22.658803Z",
+  "complete": true,
+  "assigner": "microsoft"
+ },
+ {
+  "cve": "CVE-2026-90598",
+  "record": "ok",
+  "published": "2026-09-13",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-16T14:17:14.265604Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-54025",
+  "record": "ok",
+  "published": "2026-06-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-25T18:02:07.544932Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-73533",
+  "record": "ok",
+  "published": "2026-08-13",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-17T15:07:55.305156Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-18185",
+  "record": "ok",
+  "published": "2026-09-23",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-23T16:28:09.195903Z",
+  "complete": true,
+  "assigner": "ibm"
+ },
+ {
+  "cve": "CVE-2026-34594",
+  "record": "ok",
+  "published": "2026-06-29",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-01T14:22:37.720820Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-55663",
+  "record": "ok",
+  "published": "2026-08-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-25T18:55:43.763697Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-11895",
+  "record": "ok",
+  "published": "2026-09-30",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-30T12:55:36.277279Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-66772",
+  "record": "ok",
+  "published": "2026-08-11",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-11T13:11:21.202679Z",
+  "complete": true,
+  "assigner": "sap"
+ },
+ {
+  "cve": "CVE-2026-79155",
+  "record": "ok",
+  "published": "2026-08-25",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-26T00:00:00+00:00",
+  "complete": true,
+  "assigner": "Chrome"
+ },
+ {
+  "cve": "CVE-2026-80649",
+  "record": "ok",
+  "published": "2026-08-28",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-86900",
+  "record": "ok",
+  "published": "2026-09-14",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-17T15:37:07.148842Z",
+  "complete": true,
+  "assigner": "apple"
+ },
+ {
+  "cve": "CVE-2026-61006",
+  "record": "ok",
+  "published": "2026-07-21",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-24T14:57:04.005073Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-42568",
+  "record": "ok",
+  "published": "2026-06-10",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-11T14:47:09.450504Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-94079",
+  "record": "ok",
+  "published": "2026-09-23",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-23T18:55:30.648371Z",
+  "complete": true,
+  "assigner": "Patchstack"
+ },
+ {
+  "cve": "CVE-2026-58471",
+  "record": "ok",
+  "published": "2026-07-07",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-07T20:32:14.930000Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-13392",
+  "record": "ok",
+  "published": "2026-07-31",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-31T16:49:47.679817Z",
+  "complete": true,
+  "assigner": "WPScan"
+ },
+ {
+  "cve": "CVE-2026-13529",
+  "record": "ok",
+  "published": "2026-06-29",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-06-29T12:58:03.187857Z",
+  "complete": true,
+  "assigner": "VulDB"
+ },
+ {
+  "cve": "CVE-2026-83530",
+  "record": "ok",
+  "published": "2026-09-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-09T15:15:05.009764Z",
+  "complete": true,
+  "assigner": "Google"
+ },
+ {
+  "cve": "CVE-2026-63928",
+  "record": "ok",
+  "published": "2026-07-19",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-71092",
+  "record": "ok",
+  "published": "2026-08-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-08-19T15:02:42.532851Z",
+  "complete": true,
+  "assigner": "oracle"
+ },
+ {
+  "cve": "CVE-2026-92956",
+  "record": "ok",
+  "published": "2026-09-17",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-09-17T19:18:13.498517Z",
+  "complete": true,
+  "assigner": "VulnCheck"
+ },
+ {
+  "cve": "CVE-2026-64132",
+  "record": "ok",
+  "published": "2026-07-19",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-18148",
+  "record": "ok",
+  "published": "2026-08-12",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-13T14:20:19.759104Z",
+  "complete": true,
+  "assigner": "ibm"
+ },
+ {
+  "cve": "CVE-2026-77268",
+  "record": "ok",
+  "published": "2026-09-22",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-23T14:10:18.373472Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-10849",
+  "record": "ok",
+  "published": "2026-08-03",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-04T19:29:17.471804Z",
+  "complete": true,
+  "assigner": "zephyr"
+ },
+ {
+  "cve": "CVE-2026-47831",
+  "record": "ok",
+  "published": "2026-07-09",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-07-09T12:50:29.796224Z",
+  "complete": true,
+  "assigner": "vmware"
+ },
+ {
+  "cve": "CVE-2026-38717",
+  "record": "ok",
+  "published": "2026-06-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "total"
+  },
+  "ssvc_timestamp": "2026-06-18T17:43:27.767643Z",
+  "complete": true,
+  "assigner": "mitre"
+ },
+ {
+  "cve": "CVE-2026-81516",
+  "record": "ok",
+  "published": "2026-09-17",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "yes",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-17T17:06:09.444746Z",
+  "complete": true,
+  "assigner": "GitHub_M"
+ },
+ {
+  "cve": "CVE-2026-9756",
+  "record": "ok",
+  "published": "2026-07-03",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-06T15:31:42.678533Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-15289",
+  "record": "ok",
+  "published": "2026-07-10",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-07-10T14:27:42.536496Z",
+  "complete": true,
+  "assigner": "Wordfence"
+ },
+ {
+  "cve": "CVE-2026-8166",
+  "record": "ok",
+  "published": "2026-08-06",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-08-06T12:21:34.054460Z",
+  "complete": true,
+  "assigner": "TR-CERT"
+ },
+ {
+  "cve": "CVE-2026-16689",
+  "record": "ok",
+  "published": "2026-09-04",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "none",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-08T17:33:01.791120Z",
+  "complete": true,
+  "assigner": "ibm"
+ },
+ {
+  "cve": "CVE-2026-74391",
+  "record": "ok",
+  "published": "2026-08-15",
+  "state": "PUBLISHED",
+  "cisa_adp": false,
+  "ssvc": {},
+  "complete": false,
+  "assigner": "Linux"
+ },
+ {
+  "cve": "CVE-2026-93531",
+  "record": "ok",
+  "published": "2026-09-18",
+  "state": "PUBLISHED",
+  "cisa_adp": true,
+  "ssvc": {
+   "Exploitation": "poc",
+   "Automatable": "no",
+   "Technical Impact": "partial"
+  },
+  "ssvc_timestamp": "2026-09-18T16:19:20.983950Z",
+  "complete": true,
+  "assigner": "VulDB"
+ }
+]

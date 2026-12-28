@@ -1,0 +1,1475 @@
+[
+ {
+  "repo": "crowdsecurity/crowdsec",
+  "lang": "Go",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:06:08Z",
+  "packages": 344,
+  "depends_on": 1706,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 1706,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "gophish/gophish",
+  "lang": "Go",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:06:10Z",
+  "packages": 744,
+  "depends_on": 1359,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 1359,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "jesseduffield/lazydocker",
+  "lang": "Go",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:06:11Z",
+  "packages": 80,
+  "depends_on": 79,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 79,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "ollama/ollama",
+  "lang": "Go",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:06:13Z",
+  "packages": 967,
+  "depends_on": 1922,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 1922,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "ory/kratos",
+  "lang": "Go",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:06:16Z",
+  "packages": 1254,
+  "depends_on": 4242,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 4242,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "projectdiscovery/katana",
+  "lang": "Go",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:06:18Z",
+  "packages": 192,
+  "depends_on": 1133,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 1133,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "stretchr/testify",
+  "lang": "Go",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:06:19Z",
+  "packages": 7,
+  "depends_on": 6,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 6,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "urfave/cli",
+  "lang": "Go",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:06:21Z",
+  "packages": 17,
+  "depends_on": 17,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 17,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "weaviate/weaviate",
+  "lang": "Go",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:06:23Z",
+  "packages": 636,
+  "depends_on": 4167,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 4167,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "yorukot/superfile",
+  "lang": "Go",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:06:25Z",
+  "packages": 543,
+  "depends_on": 1247,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 1247,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "Chalarangelo/30-seconds-of-code",
+  "lang": "JavaScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:07:07Z",
+  "packages": 532,
+  "depends_on": 928,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 928,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "auth0/node-jsonwebtoken",
+  "lang": "JavaScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:07:08Z",
+  "packages": 31,
+  "depends_on": 30,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 30,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "balderdashy/sails",
+  "lang": "JavaScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:07:10Z",
+  "packages": 63,
+  "depends_on": 62,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 62,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "eslint/eslint",
+  "lang": "JavaScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:07:11Z",
+  "packages": 147,
+  "depends_on": 146,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 146,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "jgraph/drawio-desktop",
+  "lang": "JavaScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:07:12Z",
+  "packages": 341,
+  "depends_on": 503,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 503,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "louislam/uptime-kuma",
+  "lang": "JavaScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:07:14Z",
+  "packages": 1207,
+  "depends_on": 2063,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 2063,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "moment/moment",
+  "lang": "JavaScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:07:16Z",
+  "packages": 368,
+  "depends_on": 548,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 548,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "ovity/octotree",
+  "lang": "JavaScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:07:18Z",
+  "packages": 769,
+  "depends_on": 1205,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 1205,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "ryanmcdermott/clean-code-javascript",
+  "lang": "JavaScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:07:20Z",
+  "packages": 1,
+  "depends_on": 0,
+  "orphans": 1,
+  "rho": 1.0,
+  "rel_types": {
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "zloirock/core-js",
+  "lang": "JavaScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:07:22Z",
+  "packages": 1796,
+  "depends_on": 2944,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 2944,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "AdguardTeam/AdGuardHome",
+  "lang": "TypeScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:08:07Z",
+  "packages": 2335,
+  "depends_on": 5339,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 5339,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "EveryInc/compound-engineering-plugin",
+  "lang": "TypeScript",
+  "error": true
+ },
+ {
+  "repo": "GrapesJS/grapesjs",
+  "lang": "TypeScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:08:10Z",
+  "packages": 2232,
+  "depends_on": 4956,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 4956,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "KeygraphHQ/shannon",
+  "lang": "TypeScript",
+  "error": true
+ },
+ {
+  "repo": "hexojs/hexo",
+  "lang": "TypeScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:08:13Z",
+  "packages": 656,
+  "depends_on": 1117,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 1117,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "immutable-js/immutable-js",
+  "lang": "TypeScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:08:16Z",
+  "packages": 985,
+  "depends_on": 2100,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 2100,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "marmelab/react-admin",
+  "lang": "TypeScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:08:18Z",
+  "packages": 2787,
+  "depends_on": 5449,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 5449,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "mihomo-party-org/clash-party",
+  "lang": "TypeScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:08:20Z",
+  "packages": 1246,
+  "depends_on": 3542,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 3542,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "slopus/happy",
+  "lang": "TypeScript",
+  "error": true
+ },
+ {
+  "repo": "xyflow/xyflow",
+  "lang": "TypeScript",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:08:23Z",
+  "packages": 1474,
+  "depends_on": 2870,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 2870,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+  "lang": "Python",
+  "error": true
+ },
+ {
+  "repo": "Textualize/rich",
+  "lang": "Python",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:09:09Z",
+  "packages": 67,
+  "depends_on": 82,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 82,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "deepseek-ai/DeepSeek-V3",
+  "lang": "Python",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:09:10Z",
+  "packages": 6,
+  "depends_on": 5,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 5,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "invoke-ai/InvokeAI",
+  "lang": "Python",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:09:12Z",
+  "packages": 1926,
+  "depends_on": 4456,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 4456,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "langchain-ai/langchain",
+  "lang": "Python",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:09:15Z",
+  "packages": 2608,
+  "depends_on": 5658,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 5658,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "microsoft/autogen",
+  "lang": "Python",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:09:18Z",
+  "packages": 2334,
+  "depends_on": 4482,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 4482,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "minimaxir/big-list-of-naughty-strings",
+  "lang": "Python",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:09:19Z",
+  "packages": 1,
+  "depends_on": 0,
+  "orphans": 1,
+  "rho": 1.0,
+  "rel_types": {
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "sansan0/TrendRadar",
+  "lang": "Python",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:09:20Z",
+  "packages": 115,
+  "depends_on": 190,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 190,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "stanfordnlp/dspy",
+  "lang": "Python",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:09:22Z",
+  "packages": 358,
+  "depends_on": 714,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 714,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "virgiliojr94/book-to-skill",
+  "lang": "Python",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:09:24Z",
+  "packages": 7,
+  "depends_on": 6,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 6,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "GcsSloop/AndroidNote",
+  "lang": "Java",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:10:10Z",
+  "packages": 1,
+  "depends_on": 0,
+  "orphans": 1,
+  "rho": 1.0,
+  "rel_types": {
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "KunMinX/Jetpack-MVVM-Best-Practice",
+  "lang": "Java",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:10:11Z",
+  "packages": 3,
+  "depends_on": 2,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 2,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "ZCShou/GoGoGo",
+  "lang": "Java",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:10:12Z",
+  "packages": 13,
+  "depends_on": 12,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 12,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "apache/cassandra",
+  "lang": "Java",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:10:13Z",
+  "packages": 20,
+  "depends_on": 19,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 19,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "apache/hadoop",
+  "lang": "Java",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:10:16Z",
+  "packages": 2480,
+  "depends_on": 4017,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 4017,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "apache/incubator-seata",
+  "lang": "Java",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:10:18Z",
+  "packages": 2179,
+  "depends_on": 4222,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 4222,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "awsdocs/aws-doc-sdk-examples",
+  "lang": "Java",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:10:21Z",
+  "packages": 11951,
+  "depends_on": 23187,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 23187,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "geekxh/hello-algorithm",
+  "lang": "Java",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:10:24Z",
+  "packages": 1,
+  "depends_on": 0,
+  "orphans": 1,
+  "rho": 1.0,
+  "rel_types": {
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "greenrobot/EventBus",
+  "lang": "Java",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:10:25Z",
+  "packages": 3,
+  "depends_on": 2,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 2,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "zaproxy/zaproxy",
+  "lang": "Java",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:10:26Z",
+  "packages": 21,
+  "depends_on": 20,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 20,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "ClementTsang/bottom",
+  "lang": "Rust",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:11:09Z",
+  "packages": 305,
+  "depends_on": 304,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 304,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "Morganamilo/paru",
+  "lang": "Rust",
+  "error": true
+ },
+ {
+  "repo": "RightNow-AI/openfang",
+  "lang": "Rust",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:11:12Z",
+  "packages": 883,
+  "depends_on": 882,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 882,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "bee-san/Ciphey",
+  "lang": "Rust",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:11:14Z",
+  "packages": 628,
+  "depends_on": 627,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 627,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "bevyengine/bevy",
+  "lang": "Rust",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:11:17Z",
+  "packages": 744,
+  "depends_on": 1002,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 1002,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "clash-verge-rev/clash-verge-rev",
+  "lang": "Rust",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:11:19Z",
+  "packages": 1014,
+  "depends_on": 1013,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 1013,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "gleam-lang/gleam",
+  "lang": "Rust",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:11:21Z",
+  "packages": 566,
+  "depends_on": 565,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 565,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "google/magika",
+  "lang": "Rust",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:11:23Z",
+  "packages": 2028,
+  "depends_on": 3927,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 3927,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "starship/starship",
+  "lang": "Rust",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:11:26Z",
+  "packages": 617,
+  "depends_on": 719,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 719,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "uutils/coreutils",
+  "lang": "Rust",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:11:29Z",
+  "packages": 434,
+  "depends_on": 433,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 433,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "BookStackApp/BookStack",
+  "lang": "PHP",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:12:12Z",
+  "packages": 833,
+  "depends_on": 1559,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 1559,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "DevinVinson/WordPress-Plugin-Boilerplate",
+  "lang": "PHP",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:12:13Z",
+  "packages": 1,
+  "depends_on": 0,
+  "orphans": 1,
+  "rho": 1.0,
+  "rel_types": {
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "PHP-CS-Fixer/PHP-CS-Fixer",
+  "lang": "PHP",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:12:15Z",
+  "packages": 94,
+  "depends_on": 93,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 93,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "aimeos/map",
+  "lang": "PHP",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:12:16Z",
+  "packages": 11,
+  "depends_on": 10,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 10,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "cakephp/phinx",
+  "lang": "PHP",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:12:17Z",
+  "packages": 21,
+  "depends_on": 20,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 20,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "guyueyingmu/avbook",
+  "lang": "PHP",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:12:18Z",
+  "packages": 990,
+  "depends_on": 1728,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 1728,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "koel/koel",
+  "lang": "PHP",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:12:21Z",
+  "packages": 1007,
+  "depends_on": 1479,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 1479,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "overtrue/pinyin",
+  "lang": "PHP",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:12:22Z",
+  "packages": 8,
+  "depends_on": 7,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 7,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "spatie/laravel-medialibrary",
+  "lang": "PHP",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:12:24Z",
+  "packages": 38,
+  "depends_on": 37,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 37,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "thephpleague/oauth2-server",
+  "lang": "PHP",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:12:25Z",
+  "packages": 40,
+  "depends_on": 39,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 39,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "carrierwaveuploader/carrierwave",
+  "lang": "Ruby",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:13:07Z",
+  "packages": 29,
+  "depends_on": 28,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 28,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "collectiveidea/audited",
+  "lang": "Ruby",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:13:09Z",
+  "packages": 20,
+  "depends_on": 19,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 19,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "diaspora/diaspora",
+  "lang": "Ruby",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:13:10Z",
+  "packages": 326,
+  "depends_on": 329,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 329,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "docusealco/docuseal",
+  "lang": "Ruby",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:13:12Z",
+  "packages": 1240,
+  "depends_on": 2184,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 2184,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "jnunemaker/httparty",
+  "lang": "Ruby",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:13:13Z",
+  "packages": 21,
+  "depends_on": 20,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 20,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "mina-deploy/mina",
+  "lang": "Ruby",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:13:15Z",
+  "packages": 34,
+  "depends_on": 33,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 33,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "noraj/OSCP-Exam-Report-Template-Markdown",
+  "lang": "Ruby",
+  "error": true
+ },
+ {
+  "repo": "rubysherpas/paranoia",
+  "lang": "Ruby",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:13:17Z",
+  "packages": 13,
+  "depends_on": 12,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 12,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "shrinerb/shrine",
+  "lang": "Ruby",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:13:19Z",
+  "packages": 1222,
+  "depends_on": 2714,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 2714,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "ubicloud/ubicloud",
+  "lang": "Ruby",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:13:21Z",
+  "packages": 555,
+  "depends_on": 954,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 954,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "Davidobot/BetterJoy",
+  "lang": "C#",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:14:06Z",
+  "packages": 5,
+  "depends_on": 4,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 4,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "JosefNemec/Playnite",
+  "lang": "C#",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:14:07Z",
+  "packages": 61,
+  "depends_on": 60,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 60,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "TheAlgorithms/C-Sharp",
+  "lang": "C#",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:14:08Z",
+  "packages": 13,
+  "depends_on": 12,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 12,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "aspnetboilerplate/aspnetboilerplate",
+  "lang": "C#",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:14:10Z",
+  "packages": 167,
+  "depends_on": 166,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 166,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "babalae/better-genshin-impact",
+  "lang": "C#",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:14:11Z",
+  "packages": 97,
+  "depends_on": 96,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 96,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "cobbr/Covenant",
+  "lang": "C#",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:14:12Z",
+  "packages": 25,
+  "depends_on": 24,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 24,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "mono/SkiaSharp",
+  "lang": "C#",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph",
+   "Tool: dependabot"
+  ],
+  "created": "2026-09-30T19:14:14Z",
+  "packages": 105,
+  "depends_on": 104,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 104,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "peass-ng/PEASS-ng",
+  "lang": "C#",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:14:15Z",
+  "packages": 85,
+  "depends_on": 84,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 84,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "seerge/g-helper",
+  "lang": "C#",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:14:16Z",
+  "packages": 16,
+  "depends_on": 15,
+  "orphans": 0,
+  "rho": 0.0,
+  "rel_types": {
+   "DEPENDS_ON": 15,
+   "DESCRIBES": 1
+  }
+ },
+ {
+  "repo": "sta/websocket-sharp",
+  "lang": "C#",
+  "creators": [
+   "Tool: protobom-v0.0.0-20260929134500-3b3d4804fe8e+dirty",
+   "Tool: GitHub.com-Dependency-Graph"
+  ],
+  "created": "2026-09-30T19:14:18Z",
+  "packages": 1,
+  "depends_on": 0,
+  "orphans": 1,
+  "rho": 1.0,
+  "rel_types": {
+   "DESCRIBES": 1
+  }
+ }
+]

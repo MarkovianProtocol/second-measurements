@@ -1,0 +1,6 @@
+OpenAI_Codex         aidev=  2069595 github_today=  1752878 ratio=0.847 incomplete=False
+Devin                aidev=    43298 github_today=    38072 ratio=0.879 incomplete=False
+Cursor               aidev=   212544 github_today=   183667 ratio=0.864 incomplete=False
+Claude_Code          aidev=    18232 github_today=    16065 ratio=0.881 incomplete=False
+Claude_Code footer   aidev=        - github_today=   171794 ratio=- incomplete=False
+Claude_Code union    aidev=        - github_today=   173066 ratio=- incomplete=False

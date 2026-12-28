@@ -1,0 +1,10 @@
+{
+ "giant_submitters": 21,
+ "giant_share": 80.29,
+ "bridge_payers": 67,
+ "payers_in_giant": 286,
+ "submitters_sharing_any_payer": 21,
+ "jaccard_median": 0.1132,
+ "jaccard_pairs_over_half": 0,
+ "jaccard_pairs": 210
+}

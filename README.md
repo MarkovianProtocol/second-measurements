@@ -1,6 +1,6 @@
 # second-measurements
 
-Public claims about logs and datasets, recomputed by a different path than the one that produced them. Each folder holds the scripts behind one paper on [markovianprotocol.com/measurements](https://markovianprotocol.com/measurements/). One row per check, with exhibits and log receipts: [the dataset on Hugging Face](https://huggingface.co/datasets/MarkovianProtocol/second-measurements).
+Public claims about logs and datasets, recomputed by a different path than the one that produced them. Each folder holds the scripts behind one paper on [markovianprotocol.com/measurements](https://markovianprotocol.com/measurements/). Where a folder has `inputs/`, it holds the saved data and a script that recomputes the paper's numbers offline. One row per check, with exhibits and log receipts: [the dataset on Hugging Face](https://huggingface.co/datasets/MarkovianProtocol/second-measurements).
 
 
 ## Rerun our checks yourself

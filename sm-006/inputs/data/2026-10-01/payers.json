@@ -1,0 +1,302 @@
+{
+ "state_block": 52049927,
+ "state_at_window_end": true,
+ "top40": [
+  {
+   "payer": "0x8000dce4a82e68053326c1f2853d00081084efeb",
+   "settlements": 6520,
+   "nonce": 242,
+   "contract": false,
+   "delegate": "0x7702cb554e6bfb442cb743a7df23154544a7176c",
+   "eth": 0.15056846156484469,
+   "usdc": 0.000519,
+   "usdc_in_window": 0.00074
+  },
+  {
+   "payer": "0x52ad2c4ed3a315a4ab6cc631cb5cf1a4428d1fee",
+   "settlements": 3336,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null,
+   "eth": 0.0,
+   "usdc": 1.986,
+   "usdc_in_window": 0.0
+  },
+  {
+   "payer": "0x102e3c4af5b144c4235ab73bfecd948bf7aaab43",
+   "settlements": 2873,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null,
+   "eth": 0.0,
+   "usdc": 2.237105,
+   "usdc_in_window": 4.977175
+  },
+  {
+   "payer": "0x105538b0d9744c9e2442b91dd26cc77c1abe5cf1",
+   "settlements": 2510,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null,
+   "eth": 0.0,
+   "usdc": 22.664357,
+   "usdc_in_window": 0.0
+  },
+  {
+   "payer": "0xec2abd3eda89bed90124736e317e847d5fb6d034",
+   "settlements": 2084,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null,
+   "eth": 0.0,
+   "usdc": 7.970844
+  },
+  {
+   "payer": "0xc48428ce61786d2c95e7308e3afb7f99ff5cef88",
+   "settlements": 1269,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x133243d447026345c2b368d7ffe435dbe3c566eb",
+   "settlements": 1001,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0xe080b3b9b3ab66bf59728f4e92ae763bd5eaa9fd",
+   "settlements": 963,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x9d3d9410be95fa1d230734b961997427fc61d837",
+   "settlements": 901,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0xb169562f64148616158722db029d6787e6550450",
+   "settlements": 811,
+   "nonce": 1,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0xcfa370b01125f985ca1be78bfda9fd790b3da8dc",
+   "settlements": 805,
+   "nonce": 1,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x30a6cb9170bf5dbb9e92614b1bf26a33920a641e",
+   "settlements": 718,
+   "nonce": 5853,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0xcc83159a6513e56778da45a2981f55f44ef8e9e2",
+   "settlements": 526,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x00cf9902a0c936d5342ac076a57047a2aaefddef",
+   "settlements": 487,
+   "nonce": 2,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x37067a223993884429c6e46413eacc8ac5763a9c",
+   "settlements": 480,
+   "nonce": 2,
+   "contract": false,
+   "delegate": "0x955d84139e7621bc571b117d8eb5d28a4a222c6f"
+  },
+  {
+   "payer": "0xcaa2e170fd319ce56985b7c46040bffdaddce16b",
+   "settlements": 474,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x98978c8926ac59325b74c7070d9b71fe8d8de042",
+   "settlements": 467,
+   "nonce": 192,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x5e95cd8d85d0dc7069a9eaa9e92017bc4903a55e",
+   "settlements": 457,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x4413041bf012c070075f7881c879d8335b2d68bc",
+   "settlements": 381,
+   "nonce": 3,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x113699604ab0d1dfb2cb10756c5b2bfaa5dadb51",
+   "settlements": 380,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0xf50c2763d909416a72545d392b993786d229b034",
+   "settlements": 360,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0xd97c63d0503b506b63cae11128cc09d7c1220093",
+   "settlements": 322,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x3ad2793cb99fb726dcdd7e418db213defe598141",
+   "settlements": 308,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x4472c0339326fde8f3b094f411bc00bb69e489cd",
+   "settlements": 304,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0xe2d9f62847f41141bacddd7d3cbdddc7973f83c0",
+   "settlements": 296,
+   "nonce": 2,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x2b360856f68d7452e44ca37a8ab0d6c88b86c773",
+   "settlements": 288,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x4c1b034a2264863b6c87130793f818f7f5484261",
+   "settlements": 274,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0xada3f7da6e71875f1e21e4880081e372e2d0c3cf",
+   "settlements": 258,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0xb646a104cc03404a2883eb160ead5d471cf56e56",
+   "settlements": 245,
+   "nonce": 1,
+   "contract": false,
+   "delegate": "0x63c0c19a282a1b52b07dd5a65b58948a07dae32b"
+  },
+  {
+   "payer": "0x3be9fd0ac95830558a994402d3d061dbd221575c",
+   "settlements": 228,
+   "nonce": 1,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0xc9c7b38c0942914fc8ea12063bc92dcd3b581670",
+   "settlements": 223,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x912261cf5ad0e09e3a65121d45110c5e2579f4ce",
+   "settlements": 211,
+   "nonce": 2,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x9ed1fdd10e2864d0ae7e8c6466e99c46f9f0c764",
+   "settlements": 208,
+   "nonce": 4,
+   "contract": false,
+   "delegate": "0x63c0c19a282a1b52b07dd5a65b58948a07dae32b"
+  },
+  {
+   "payer": "0x52af3e6d13f7c13ec887a2e69058a1432aa5b768",
+   "settlements": 206,
+   "nonce": 3,
+   "contract": false,
+   "delegate": "0x63c0c19a282a1b52b07dd5a65b58948a07dae32b"
+  },
+  {
+   "payer": "0xe594e5d97977906c8bb35134315951c35f039462",
+   "settlements": 201,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x5b2b12361cf46cb78945813f269ce505bc65f2b1",
+   "settlements": 196,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0xe71fca10c3dde0f49a0068ef3ebd5e7edae192ef",
+   "settlements": 196,
+   "nonce": 0,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x430f4ba3ffda98ea1814a2fdb3368e6c26f2fc54",
+   "settlements": 194,
+   "nonce": 6,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0x66c40946b0dffd04be467e18309857307ecd37cb",
+   "settlements": 193,
+   "nonce": 57346,
+   "contract": false,
+   "delegate": null
+  },
+  {
+   "payer": "0xa54dc4425190570cb5c841adf445bbecf3b249f5",
+   "settlements": 185,
+   "nonce": 65038,
+   "contract": false,
+   "delegate": null
+  }
+ ],
+ "busiest_sample": 150,
+ "busiest_submitters": 20
+}

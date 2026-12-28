@@ -1,0 +1,69 @@
+{
+ "sampled_blocks": 400,
+ "settlements": 837,
+ "distinct_submitters": 91,
+ "distinct_payers": 399,
+ "components": 54,
+ "top_components": [
+  {
+   "submitters": 21,
+   "payers": 286,
+   "settlements": 672,
+   "share": 80.29
+  },
+  {
+   "submitters": 1,
+   "payers": 19,
+   "settlements": 19,
+   "share": 2.27
+  },
+  {
+   "submitters": 13,
+   "payers": 1,
+   "settlements": 13,
+   "share": 1.55
+  },
+  {
+   "submitters": 1,
+   "payers": 11,
+   "settlements": 13,
+   "share": 1.55
+  },
+  {
+   "submitters": 1,
+   "payers": 8,
+   "settlements": 10,
+   "share": 1.19
+  },
+  {
+   "submitters": 1,
+   "payers": 8,
+   "settlements": 8,
+   "share": 0.96
+  },
+  {
+   "submitters": 1,
+   "payers": 2,
+   "settlements": 8,
+   "share": 0.96
+  },
+  {
+   "submitters": 1,
+   "payers": 2,
+   "settlements": 8,
+   "share": 0.96
+  },
+  {
+   "submitters": 1,
+   "payers": 3,
+   "settlements": 7,
+   "share": 0.84
+  },
+  {
+   "submitters": 1,
+   "payers": 6,
+   "settlements": 6,
+   "share": 0.72
+  }
+ ]
+}

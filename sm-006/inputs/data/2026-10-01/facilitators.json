@@ -1,0 +1,379 @@
+{
+ "window": {
+  "rpc": "https://mainnet.base.org",
+  "usdc": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "event": "AuthorizationUsed",
+  "topic0": "0x98de503528ee59b575ef0c0a2576a82497bfc029a5685b209e9ec333479b10a5",
+  "from_block": 52006727,
+  "to_block": 52049927,
+  "from_ts": 1790802801,
+  "to_ts": 1790889201,
+  "pulled_at": 1790889202
+ },
+ "sampled_blocks": 400,
+ "settlements_in_sample": 837,
+ "distinct_submitters": 91,
+ "top10_share": 45.64,
+ "submitters": [
+  {
+   "submitter": "0x68efafe862d89ce66dd3d7b07d5a3747a0871164",
+   "settlements": 45,
+   "share": 5.38,
+   "distinct_payers_served": 35
+  },
+  {
+   "submitter": "0x2a89407a98a0732b7fd578c4e156b7166540eb5a",
+   "settlements": 44,
+   "share": 5.26,
+   "distinct_payers_served": 35
+  },
+  {
+   "submitter": "0x4c934c63c786157fefd990945b25ea60a0fb0205",
+   "settlements": 41,
+   "share": 4.9,
+   "distinct_payers_served": 34
+  },
+  {
+   "submitter": "0x14fda13953fc30428938e6bf950d036e77214e52",
+   "settlements": 41,
+   "share": 4.9,
+   "distinct_payers_served": 32
+  },
+  {
+   "submitter": "0x67b9ce703d9ce658d7c4ac3c289cea112fe662af",
+   "settlements": 38,
+   "share": 4.54,
+   "distinct_payers_served": 29
+  },
+  {
+   "submitter": "0x97acce27d5069544480bde0f04d9f47d7422a016",
+   "settlements": 35,
+   "share": 4.18,
+   "distinct_payers_served": 27
+  },
+  {
+   "submitter": "0x59b7ebc67a3d627fabaf06768c818638452ae704",
+   "settlements": 35,
+   "share": 4.18,
+   "distinct_payers_served": 25
+  },
+  {
+   "submitter": "0xe74817f4cdc15844314812b2271276e64e890fae",
+   "settlements": 35,
+   "share": 4.18,
+   "distinct_payers_served": 21
+  },
+  {
+   "submitter": "0x42dd53906b49c202e8e934b059dc019e04634b00",
+   "settlements": 34,
+   "share": 4.06,
+   "distinct_payers_served": 28
+  },
+  {
+   "submitter": "0x68a96f41ff1e9f2e7b591a931a4ad224e7c07863",
+   "settlements": 34,
+   "share": 4.06,
+   "distinct_payers_served": 26
+  },
+  {
+   "submitter": "0xa32ccda98ba7529705a059bd2d213da8de10d101",
+   "settlements": 33,
+   "share": 3.94,
+   "distinct_payers_served": 25
+  },
+  {
+   "submitter": "0x772003a2e9c2ccc8af956870a37a66f64f8cec38",
+   "settlements": 32,
+   "share": 3.82,
+   "distinct_payers_served": 27
+  },
+  {
+   "submitter": "0x93f6601151ccb08f333ab4b1cccfb1e188c0be44",
+   "settlements": 31,
+   "share": 3.7,
+   "distinct_payers_served": 24
+  },
+  {
+   "submitter": "0x8cda367232d78c067116e3260da881d2da8ffa39",
+   "settlements": 31,
+   "share": 3.7,
+   "distinct_payers_served": 22
+  },
+  {
+   "submitter": "0x64cc42b1ce598e3abcfbb64df4688521ddbf1f0a",
+   "settlements": 30,
+   "share": 3.58,
+   "distinct_payers_served": 21
+  },
+  {
+   "submitter": "0xe72f0af4cf41356d433723547f1412ca27fbb1b8",
+   "settlements": 27,
+   "share": 3.23,
+   "distinct_payers_served": 21
+  },
+  {
+   "submitter": "0x8f5cb67b49555e614892b7233cfddebfb746e531",
+   "settlements": 27,
+   "share": 3.23,
+   "distinct_payers_served": 23
+  },
+  {
+   "submitter": "0x625d8a65134079f8faaac39a7947c73d93c6ac39",
+   "settlements": 27,
+   "share": 3.23,
+   "distinct_payers_served": 20
+  },
+  {
+   "submitter": "0xb87e1a2cc2b4643f2892768e80e41167f17c5860",
+   "settlements": 26,
+   "share": 3.11,
+   "distinct_payers_served": 21
+  },
+  {
+   "submitter": "0xca5e87f82b3fa093800e6ad67d621a427d79c70d",
+   "settlements": 24,
+   "share": 2.87,
+   "distinct_payers_served": 20
+  },
+  {
+   "submitter": "0x7f72a02c682e908d46a5677fe937cdb612d94a3b",
+   "settlements": 19,
+   "share": 2.27,
+   "distinct_payers_served": 19
+  },
+  {
+   "submitter": "0x950158b9be56b9893c77089e129b73ea62bbc677",
+   "settlements": 13,
+   "share": 1.55,
+   "distinct_payers_served": 11
+  },
+  {
+   "submitter": "0x103040545ac5031a11e8c03dd11324c7333a13c7",
+   "settlements": 10,
+   "share": 1.19,
+   "distinct_payers_served": 8
+  },
+  {
+   "submitter": "0x3e32f4746f22499ae938fa956b6fc259dc0b3ce7",
+   "settlements": 8,
+   "share": 0.96,
+   "distinct_payers_served": 8
+  },
+  {
+   "submitter": "0x0b44230e5a73fdd638e834deb4910e176dfc80fc",
+   "settlements": 8,
+   "share": 0.96,
+   "distinct_payers_served": 2
+  },
+  {
+   "submitter": "0x7c766f5fd9ab3dc09acad5ecfacc99c4781efe29",
+   "settlements": 8,
+   "share": 0.96,
+   "distinct_payers_served": 2
+  },
+  {
+   "submitter": "0x5e3bdbd087ecbbe0a4b3f794acda04610ff2c8a5",
+   "settlements": 7,
+   "share": 0.84,
+   "distinct_payers_served": 3
+  },
+  {
+   "submitter": "0x54f0358fb619b254d4b1f6de635180623eb47932",
+   "settlements": 6,
+   "share": 0.72,
+   "distinct_payers_served": 6
+  },
+  {
+   "submitter": "0x427af87c40760dc6769196c66d6d0b1b2c15b04e",
+   "settlements": 4,
+   "share": 0.48,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x12a9a43b97985f160b1ca4f28b4bb8fe359aa21b",
+   "settlements": 4,
+   "share": 0.48,
+   "distinct_payers_served": 2
+  },
+  {
+   "submitter": "0x66c40946b0dffd04be467e18309857307ecd37cb",
+   "settlements": 4,
+   "share": 0.48,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+   "settlements": 4,
+   "share": 0.48,
+   "distinct_payers_served": 3
+  },
+  {
+   "submitter": "0x6351c235e6f7e08f80974009d01829e5a8250d62",
+   "settlements": 4,
+   "share": 0.48,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x1fcf30fc7f6c4c5158cb6988e7d3c38b0202fa40",
+   "settlements": 3,
+   "share": 0.36,
+   "distinct_payers_served": 3
+  },
+  {
+   "submitter": "0x3210d7b21bfe1083c9dddbe17e8f947c9029a584",
+   "settlements": 3,
+   "share": 0.36,
+   "distinct_payers_served": 2
+  },
+  {
+   "submitter": "0x7e9957540bbb0f72cb4c6cee710b8916e1390988",
+   "settlements": 2,
+   "share": 0.24,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0xbcddd1bc8f3c0c24bedee41720287ff50a7b7148",
+   "settlements": 2,
+   "share": 0.24,
+   "distinct_payers_served": 2
+  },
+  {
+   "submitter": "0x4a15fc613c713fc52e907a77071ec2d0a392a584",
+   "settlements": 2,
+   "share": 0.24,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x07ae8551be970cb1cca11dd7a11f47ae82e70e67",
+   "settlements": 2,
+   "share": 0.24,
+   "distinct_payers_served": 2
+  },
+  {
+   "submitter": "0x9e25b67b641df8b72faa3607bffc01b0e3f10810",
+   "settlements": 2,
+   "share": 0.24,
+   "distinct_payers_served": 2
+  },
+  {
+   "submitter": "0x46616a055e7e0e059307a313a9d345e050a493fd",
+   "settlements": 2,
+   "share": 0.24,
+   "distinct_payers_served": 2
+  },
+  {
+   "submitter": "0x981d7f3c913c736a24d94413c004b700385afa81",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x8e4de63926678e2bb4cd5b327663444e82f498c0",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x323ae8934f15f8b75c0231364fb8b4afe870a4f2",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0xb97ab5da6fefbf66f9bf8d121739caa0f439ba2d",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x52ba6bf36a0bbc9f284fdc2e77561bf8d9db5177",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x97316fa4730bc7d3b295234f8e4d04a0a4c093e8",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x25e9775b674bd128fbd78c6fd24c3199b1d376f0",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x0dd93b39fb1c08a0ddc309a34db1e6a2645136a5",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x617fd3a9b1b3ba4ad07c783209071ef43232c06d",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0xbfb1381364e9ab9621cb290f189f21b636b75ca6",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x734713ed06d87b623c11ded486cfcec5728cd691",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x31fe6a3663114bad231a2f858e4f6d55c2b080c4",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x5a57dd9db4490f8cf9a5d439d646c740e7b22a9e",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x569e20c952eaeca9b5af8863db188cb9ed5e48f9",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x0245dda917806075ee805b1a26e263be8a62bb7b",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x705ff9178e23395f91923f5d7e951b74319b8eed",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x63f45d6d752e7f7c4917310b833eb354a929be01",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x03ea198037d2415010acd560f0fb5b703b90c2d4",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  },
+  {
+   "submitter": "0x2fb204fceca94e7568eb865bc9192638f657aefd",
+   "settlements": 1,
+   "share": 0.12,
+   "distinct_payers_served": 1
+  }
+ ]
+}

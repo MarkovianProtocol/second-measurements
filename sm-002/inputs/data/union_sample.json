@@ -1,0 +1,757 @@
+{
+ "samples": [
+  {
+   "url": "https://github.com/jackdamiels/viber/pull/2",
+   "created_at": "2025-10-23T10:43:29Z",
+   "hour_count": 140
+  },
+  {
+   "url": "https://github.com/sociotechnica-org/lifebuild/pull/127",
+   "created_at": "2025-08-15T14:47:27Z",
+   "hour_count": 85
+  },
+  {
+   "url": "https://github.com/HirakuArai/vpm-mini/pull/84",
+   "created_at": "2025-08-28T23:47:27Z",
+   "hour_count": 43
+  },
+  {
+   "url": "https://github.com/leesangbok1/vkc/pull/39",
+   "created_at": "2025-09-28T14:21:47Z",
+   "hour_count": 51
+  },
+  {
+   "url": "https://github.com/ikeike55momo/ReviewGenerator/pull/26",
+   "created_at": "2025-05-28T15:16:58Z",
+   "hour_count": 25
+  },
+  {
+   "url": "https://github.com/fikriauliya/sempoa/pull/3",
+   "created_at": "2025-06-28T03:39:12Z",
+   "hour_count": 51
+  },
+  {
+   "url": "https://github.com/ak-eyther/LCT-commit/pull/1",
+   "created_at": "2025-10-09T09:50:59Z",
+   "hour_count": 56
+  },
+  {
+   "url": "https://github.com/sammcvicker/ember/pull/95",
+   "created_at": "2025-10-22T14:36:32Z",
+   "hour_count": 171
+  },
+  {
+   "url": "https://github.com/gemwalletcom/gem-ios/pull/1214",
+   "created_at": "2025-09-25T15:19:05Z",
+   "hour_count": 65
+  },
+  {
+   "url": "https://github.com/delano/familia/pull/155",
+   "created_at": "2025-10-05T22:27:25Z",
+   "hour_count": 38
+  },
+  {
+   "url": "https://github.com/TexasCoding/project-x-py/pull/53",
+   "created_at": "2025-08-22T22:53:34Z",
+   "hour_count": 53
+  },
+  {
+   "url": "https://github.com/Shinpeim/nekogata-score-manager/pull/128",
+   "created_at": "2025-06-18T05:27:01Z",
+   "hour_count": 28
+  },
+  {
+   "url": "https://github.com/uspark-hq/uspark/pull/169",
+   "created_at": "2025-09-06T04:23:10Z",
+   "hour_count": 47
+  },
+  {
+   "url": "https://github.com/coleam00/Archon/pull/565",
+   "created_at": "2025-09-02T20:52:48Z",
+   "hour_count": 44
+  },
+  {
+   "url": "https://github.com/tuvens/tuvens-docs/pull/264",
+   "created_at": "2025-08-22T16:10:14Z",
+   "hour_count": 50
+  },
+  {
+   "url": "https://github.com/jmsaavedra/katachi-gen/pull/11",
+   "created_at": "2025-08-25T00:56:41Z",
+   "hour_count": 48
+  },
+  {
+   "url": "https://github.com/chroju/jotflowy/pull/6",
+   "created_at": "2025-08-07T10:40:31Z",
+   "hour_count": 49
+  },
+  {
+   "url": "https://github.com/ltngt-ai/mind-swarm-web-ui/pull/51",
+   "created_at": "2025-06-23T13:28:47Z",
+   "hour_count": 65
+  },
+  {
+   "url": "https://github.com/tommy-ca/research/pull/2",
+   "created_at": "2025-08-19T21:06:03Z",
+   "hour_count": 62
+  },
+  {
+   "url": "https://github.com/itdojp/ai-communication-book/pull/3",
+   "created_at": "2025-07-20T21:43:08Z",
+   "hour_count": 38
+  },
+  {
+   "url": "https://github.com/ryancheley/yt-cli/pull/59",
+   "created_at": "2025-07-05T20:21:38Z",
+   "hour_count": 34
+  },
+  {
+   "url": "https://github.com/fujiwara/jsonnet-armed/pull/12",
+   "created_at": "2025-09-06T02:13:39Z",
+   "hour_count": 29
+  },
+  {
+   "url": "https://github.com/jmezalon/all-about-Max/pull/3",
+   "created_at": "2025-10-20T22:31:02Z",
+   "hour_count": 146
+  },
+  {
+   "url": "https://github.com/laurenkt/gh-menubar/pull/38",
+   "created_at": "2025-08-14T21:36:26Z",
+   "hour_count": 39
+  },
+  {
+   "url": "https://github.com/hulk-higakijin/music-profile-app/pull/9",
+   "created_at": "2025-06-12T14:53:30Z",
+   "hour_count": 53
+  },
+  {
+   "url": "https://github.com/sdbx/Utils/pull/47",
+   "created_at": "2025-07-18T08:39:07Z",
+   "hour_count": 52
+  },
+  {
+   "url": "https://github.com/brendanwilliam/basketball-pbp/pull/13",
+   "created_at": "2025-09-04T21:39:39Z",
+   "hour_count": 31
+  },
+  {
+   "url": "https://github.com/StefanMaron/AL-Dependency-MCP-Server/pull/1",
+   "created_at": "2025-09-01T09:28:46Z",
+   "hour_count": 48
+  },
+  {
+   "url": "https://github.com/tonkotsuboy/zenn-articles/pull/76",
+   "created_at": "2025-07-16T12:59:22Z",
+   "hour_count": 50
+  },
+  {
+   "url": "https://github.com/ben-elliot-nice/cognigy-extensions-rich-content/pull/4",
+   "created_at": "2025-10-07T06:43:53Z",
+   "hour_count": 49
+  },
+  {
+   "url": "https://github.com/rayners/foundry-docs/pull/3",
+   "created_at": "2025-09-17T05:21:37Z",
+   "hour_count": 34
+  },
+  {
+   "url": "https://github.com/erans/thumbla/pull/6",
+   "created_at": "2025-09-26T20:16:38Z",
+   "hour_count": 39
+  },
+  {
+   "url": "https://github.com/visual-layer/VL-documentation/pull/23",
+   "created_at": "2025-07-24T17:53:47Z",
+   "hour_count": 41
+  },
+  {
+   "url": "https://github.com/justinmoon/nrc/pull/33",
+   "created_at": "2025-09-08T09:55:47Z",
+   "hour_count": 44
+  },
+  {
+   "url": "https://github.com/DanMarshall909/WorkFlo/pull/333",
+   "created_at": "2025-08-04T05:51:01Z",
+   "hour_count": 38
+  },
+  {
+   "url": "https://github.com/ben-elliot-nice/cxone-expert-enhancements/pull/29",
+   "created_at": "2025-10-23T09:16:54Z",
+   "hour_count": 119
+  },
+  {
+   "url": "https://github.com/microsoft/amplifier/pull/29",
+   "created_at": "2025-09-28T04:30:04Z",
+   "hour_count": 36
+  },
+  {
+   "url": "https://github.com/nandemo-ya/kecs/pull/106",
+   "created_at": "2025-06-12T01:48:05Z",
+   "hour_count": 18
+  },
+  {
+   "url": "https://github.com/harusame0616/bingo-bang-online/pull/86",
+   "created_at": "2025-10-19T22:41:16Z",
+   "hour_count": 53
+  },
+  {
+   "url": "https://github.com/mindersec/minder/pull/5913",
+   "created_at": "2025-10-15T08:30:43Z",
+   "hour_count": 79
+  },
+  {
+   "url": "https://github.com/sinthomeinternational/sinthome_website/pull/9",
+   "created_at": "2025-09-22T08:08:32Z",
+   "hour_count": 47
+  },
+  {
+   "url": "https://github.com/DollhouseMCP/mcp-server/pull/247",
+   "created_at": "2025-07-12T20:14:08Z",
+   "hour_count": 47
+  },
+  {
+   "url": "https://github.com/kikukawayuya/gen-music-for-airports/pull/4",
+   "created_at": "2025-06-01T13:51:07Z",
+   "hour_count": 26
+  },
+  {
+   "url": "https://github.com/HikaruYam/LocationWeatherForcast/pull/29",
+   "created_at": "2025-06-14T14:10:04Z",
+   "hour_count": 45
+  },
+  {
+   "url": "https://github.com/mizzy/playground/pull/16",
+   "created_at": "2025-08-14T00:16:36Z",
+   "hour_count": 57
+  },
+  {
+   "url": "https://github.com/fshowalter/booklog/pull/752",
+   "created_at": "2025-08-08T02:02:10Z",
+   "hour_count": 60
+  },
+  {
+   "url": "https://github.com/ithacaxyz/porto/pull/478",
+   "created_at": "2025-06-18T13:53:44Z",
+   "hour_count": 32
+  },
+  {
+   "url": "https://github.com/imedwei/railway-postgres-backup/pull/5",
+   "created_at": "2025-07-31T04:33:18Z",
+   "hour_count": 46
+  },
+  {
+   "url": "https://github.com/juloung123/valux-frontend/pull/5",
+   "created_at": "2025-07-13T08:50:58Z",
+   "hour_count": 61
+  },
+  {
+   "url": "https://github.com/amandafusuma/geekathon/pull/1",
+   "created_at": "2025-09-20T16:09:42Z",
+   "hour_count": 32
+  },
+  {
+   "url": "https://github.com/fcoury/huskog/pull/22",
+   "created_at": "2025-06-27T19:16:20Z",
+   "hour_count": 33
+  },
+  {
+   "url": "https://github.com/uemue/advanced-todo-list-with-timers/pull/34",
+   "created_at": "2025-09-30T07:59:49Z",
+   "hour_count": 56
+  },
+  {
+   "url": "https://github.com/corcked/KreditScoreBot/pull/1",
+   "created_at": "2025-07-17T19:52:37Z",
+   "hour_count": 56
+  },
+  {
+   "url": "https://github.com/knishioka/simple-bookkeeping/pull/513",
+   "created_at": "2025-10-03T11:25:57Z",
+   "hour_count": 124
+  },
+  {
+   "url": "https://github.com/safety-research/crosscoder_emergent_misalignment/pull/354",
+   "created_at": "2025-07-08T17:53:46Z",
+   "hour_count": 32
+  },
+  {
+   "url": "https://github.com/rafters-studio/rafters/pull/46",
+   "created_at": "2025-08-09T22:49:19Z",
+   "hour_count": 42
+  },
+  {
+   "url": "https://github.com/Biogenics-Traceability/BOOST/pull/232",
+   "created_at": "2025-08-13T20:21:05Z",
+   "hour_count": 56
+  },
+  {
+   "url": "https://github.com/laurenkt/sprout/pull/3",
+   "created_at": "2025-08-06T18:36:34Z",
+   "hour_count": 48
+  },
+  {
+   "url": "https://github.com/srhoton/steverhoton-work-order/pull/3",
+   "created_at": "2025-07-21T15:41:15Z",
+   "hour_count": 54
+  },
+  {
+   "url": "https://github.com/matin/garth-mcp-server/pull/10",
+   "created_at": "2025-08-19T01:00:40Z",
+   "hour_count": 57
+  },
+  {
+   "url": "https://github.com/baleen37/dotfiles/pull/586",
+   "created_at": "2025-09-01T01:31:45Z",
+   "hour_count": 43
+  },
+  {
+   "url": "https://github.com/hatappi/gomodoro/pull/285",
+   "created_at": "2025-08-05T13:56:48Z",
+   "hour_count": 47
+  },
+  {
+   "url": "https://github.com/netsgo0319/ecomm-review-agent/pull/15",
+   "created_at": "2025-09-30T16:28:23Z",
+   "hour_count": 81
+  },
+  {
+   "url": "https://github.com/irsiksoftware/LogSmith/pull/63",
+   "created_at": "2025-10-01T09:54:31Z",
+   "hour_count": 67
+  },
+  {
+   "url": "https://github.com/ksyunnnn/slash-commands/pull/14",
+   "created_at": "2025-08-30T06:00:44Z",
+   "hour_count": 42
+  },
+  {
+   "url": "https://github.com/openstax/cookbook/pull/419",
+   "created_at": "2025-09-09T20:31:05Z",
+   "hour_count": 58
+  },
+  {
+   "url": "https://github.com/dekokun/google-cloud-subnet-checker/pull/1",
+   "created_at": "2025-08-06T07:41:33Z",
+   "hour_count": 50
+  },
+  {
+   "url": "https://github.com/rishigundakaram/cadquery-mcp-server/pull/10",
+   "created_at": "2025-06-25T05:01:28Z",
+   "hour_count": 40
+  },
+  {
+   "url": "https://github.com/Babas10/petrolTracker/pull/145",
+   "created_at": "2025-09-17T21:12:53Z",
+   "hour_count": 52
+  },
+  {
+   "url": "https://github.com/justinpearson/kidpix/pull/22",
+   "created_at": "2025-06-26T13:36:15Z",
+   "hour_count": 41
+  },
+  {
+   "url": "https://github.com/oven-sh/bun/pull/21135",
+   "created_at": "2025-07-17T15:17:09Z",
+   "hour_count": 74
+  },
+  {
+   "url": "https://github.com/Connektn/pulseboard/pull/52",
+   "created_at": "2025-10-04T14:54:12Z",
+   "hour_count": 56
+  },
+  {
+   "url": "https://github.com/jbmiller10/ccflare-hacks/pull/15",
+   "created_at": "2025-08-23T14:12:44Z",
+   "hour_count": 52
+  },
+  {
+   "url": "https://github.com/endersclarity/FitForge-archive/pull/31",
+   "created_at": "2025-06-04T17:22:09Z",
+   "hour_count": 23
+  },
+  {
+   "url": "https://github.com/aiandrox/match-party/pull/2",
+   "created_at": "2025-07-11T13:03:41Z",
+   "hour_count": 54
+  },
+  {
+   "url": "https://github.com/accorvin/google_workspace_mcp/pull/1",
+   "created_at": "2025-10-07T15:19:30Z",
+   "hour_count": 63
+  },
+  {
+   "url": "https://github.com/Hanalyx/OpenWatch/pull/47",
+   "created_at": "2025-09-12T16:19:19Z",
+   "hour_count": 55
+  },
+  {
+   "url": "https://github.com/Otoriha/Tiramisu-app/pull/65",
+   "created_at": "2025-06-30T23:48:47Z",
+   "hour_count": 30
+  },
+  {
+   "url": "https://github.com/takashabe/wkit/pull/6",
+   "created_at": "2025-06-12T09:13:41Z",
+   "hour_count": 25
+  },
+  {
+   "url": "https://github.com/floriangrousset/opnsense-mcp-server/pull/54",
+   "created_at": "2025-10-06T05:58:25Z",
+   "hour_count": 32
+  },
+  {
+   "url": "https://github.com/UltimatePea/chinese-ocaml/pull/1598",
+   "created_at": "2025-07-28T18:15:59Z",
+   "hour_count": 38
+  },
+  {
+   "url": "https://github.com/junyan21/chrome-extension-vinyl-lens/pull/4",
+   "created_at": "2025-07-02T02:27:49Z",
+   "hour_count": 49
+  },
+  {
+   "url": "https://github.com/veb86/zcadvelecAI/pull/261",
+   "created_at": "2025-10-18T06:20:58Z",
+   "hour_count": 57
+  },
+  {
+   "url": "https://github.com/andepants/figma-clone/pull/39",
+   "created_at": "2025-10-20T01:53:30Z",
+   "hour_count": 49
+  },
+  {
+   "url": "https://github.com/prebid/salesagent/pull/227",
+   "created_at": "2025-10-04T00:16:22Z",
+   "hour_count": 42
+  },
+  {
+   "url": "https://github.com/fukubaka0825/portfolio-gatsby/pull/22",
+   "created_at": "2025-05-30T17:12:49Z",
+   "hour_count": 11
+  },
+  {
+   "url": "https://github.com/TJC-LP/xlcr/pull/36",
+   "created_at": "2025-07-11T19:55:47Z",
+   "hour_count": 34
+  },
+  {
+   "url": "https://github.com/jdx/mise/pull/6194",
+   "created_at": "2025-09-05T15:19:49Z",
+   "hour_count": 59
+  },
+  {
+   "url": "https://github.com/TheEagleByte/scrumkit/pull/43",
+   "created_at": "2025-09-28T19:19:33Z",
+   "hour_count": 29
+  },
+  {
+   "url": "https://github.com/jedmund/hensei-web/pull/433",
+   "created_at": "2025-09-03T23:03:01Z",
+   "hour_count": 40
+  },
+  {
+   "url": "https://github.com/mt114ran/mt114ran.github.io/pull/20",
+   "created_at": "2025-08-03T16:06:34Z",
+   "hour_count": 73
+  },
+  {
+   "url": "https://github.com/moov-io/wire20022/pull/33",
+   "created_at": "2025-06-14T20:50:45Z",
+   "hour_count": 24
+  },
+  {
+   "url": "https://github.com/wallstop/jason-storey-powershell-magic/pull/2",
+   "created_at": "2025-09-27T15:40:06Z",
+   "hour_count": 48
+  },
+  {
+   "url": "https://github.com/mnuck/torn_rw_stats/pull/51",
+   "created_at": "2025-10-23T02:57:59Z",
+   "hour_count": 125
+  },
+  {
+   "url": "https://github.com/endo-ly/harmonic-orbit/pull/56",
+   "created_at": "2025-08-18T11:35:49Z",
+   "hour_count": 63
+  },
+  {
+   "url": "https://github.com/giselles-ai/giselle/pull/695",
+   "created_at": "2025-04-11T03:56:43Z",
+   "hour_count": 2
+  },
+  {
+   "url": "https://github.com/dailydotdev/apps/pull/4703",
+   "created_at": "2025-07-17T06:09:17Z",
+   "hour_count": 47
+  },
+  {
+   "url": "https://github.com/shimamorieiki/smec_study/pull/365",
+   "created_at": "2025-06-23T04:48:00Z",
+   "hour_count": 73
+  },
+  {
+   "url": "https://github.com/takumi12311123/dotfiles/pull/137",
+   "created_at": "2025-08-14T07:43:51Z",
+   "hour_count": 57
+  },
+  {
+   "url": "https://github.com/ebal5/dotfiles-chezmoi/pull/72",
+   "created_at": "2025-05-27T17:08:42Z",
+   "hour_count": 27
+  },
+  {
+   "url": "https://github.com/adamalix/vanessa-games/pull/12",
+   "created_at": "2025-06-23T02:50:26Z",
+   "hour_count": 40
+  },
+  {
+   "url": "https://github.com/jomcgi-org/homelab/pull/21",
+   "created_at": "2025-10-24T22:41:53Z",
+   "hour_count": 109
+  },
+  {
+   "url": "https://github.com/kilometers-ai/kilometers-cli/pull/19",
+   "created_at": "2025-09-10T01:20:07Z",
+   "hour_count": 45
+  },
+  {
+   "url": "https://github.com/alvinunreal/tmuxai/pull/83",
+   "created_at": "2025-10-12T12:24:08Z",
+   "hour_count": 44
+  },
+  {
+   "url": "https://github.com/QingqiShi/shiqingqi.com/pull/1333",
+   "created_at": "2025-09-17T15:28:44Z",
+   "hour_count": 63
+  },
+  {
+   "url": "https://github.com/hirata97/refeel/pull/179",
+   "created_at": "2025-08-31T08:59:32Z",
+   "hour_count": 38
+  },
+  {
+   "url": "https://github.com/goldenfocus/vibelog/pull/32",
+   "created_at": "2025-09-16T09:07:18Z",
+   "hour_count": 37
+  },
+  {
+   "url": "https://github.com/pranaysuyash/Waste-Segregation-App/pull/163",
+   "created_at": "2025-06-16T13:28:25Z",
+   "hour_count": 49
+  },
+  {
+   "url": "https://github.com/ALGSOFTWARE/agent-orchestrator/pull/12",
+   "created_at": "2025-08-27T03:00:16Z",
+   "hour_count": 46
+  },
+  {
+   "url": "https://github.com/r0227n/flutter_template_project/pull/12",
+   "created_at": "2025-06-21T15:36:09Z",
+   "hour_count": 64
+  },
+  {
+   "url": "https://github.com/itdojp/ITDO_ERP2/pull/117",
+   "created_at": "2025-07-12T01:28:07Z",
+   "hour_count": 32
+  },
+  {
+   "url": "https://github.com/open-cluster-management-io/ocm/pull/1206",
+   "created_at": "2025-10-10T08:28:14Z",
+   "hour_count": 50
+  },
+  {
+   "url": "https://github.com/ryosuke-horie/genryo-ai/pull/70",
+   "created_at": "2025-05-24T05:05:48Z",
+   "hour_count": 10
+  },
+  {
+   "url": "https://github.com/eenlars/lucky/pull/193",
+   "created_at": "2025-10-13T19:16:42Z",
+   "hour_count": 73
+  },
+  {
+   "url": "https://github.com/jlundgrenedge/baseball/pull/1",
+   "created_at": "2025-10-24T03:32:00Z",
+   "hour_count": 138
+  },
+  {
+   "url": "https://github.com/Apexphere-Consultancy-Limited/chess-online/pull/27",
+   "created_at": "2025-10-09T22:17:36Z",
+   "hour_count": 62
+  },
+  {
+   "url": "https://github.com/superagent-ai/vibekit/pull/237",
+   "created_at": "2025-09-13T20:27:59Z",
+   "hour_count": 71
+  },
+  {
+   "url": "https://github.com/tuvens/tuvens-docs/pull/413",
+   "created_at": "2025-08-29T19:12:55Z",
+   "hour_count": 64
+  },
+  {
+   "url": "https://github.com/dougsko/brutal-patches/pull/32",
+   "created_at": "2025-08-06T12:17:55Z",
+   "hour_count": 51
+  },
+  {
+   "url": "https://github.com/void2610/merge-rogue/pull/8",
+   "created_at": "2025-06-05T09:48:21Z",
+   "hour_count": 16
+  },
+  {
+   "url": "https://github.com/Nave-wata/claude-sandbox_shell_archived/pull/4",
+   "created_at": "2025-07-21T09:10:48Z",
+   "hour_count": 33
+  },
+  {
+   "url": "https://github.com/baleen37/dotfiles/pull/489",
+   "created_at": "2025-08-08T00:43:23Z",
+   "hour_count": 49
+  },
+  {
+   "url": "https://github.com/ranuka-laksika/docs-apim/pull/723",
+   "created_at": "2025-09-12T06:24:23Z",
+   "hour_count": 54
+  },
+  {
+   "url": "https://github.com/mnapoleon/actimes-dj/pull/3",
+   "created_at": "2025-07-20T13:32:25Z",
+   "hour_count": 58
+  },
+  {
+   "url": "https://github.com/Kuchitama/meeting-transcription-suite/pull/2",
+   "created_at": "2025-07-24T16:16:01Z",
+   "hour_count": 64
+  },
+  {
+   "url": "https://github.com/takuyakubo/transfer-learning-slides/pull/15",
+   "created_at": "2025-07-27T23:33:43Z",
+   "hour_count": 48
+  },
+  {
+   "url": "https://github.com/rysweet/azlin/pull/49",
+   "created_at": "2025-10-17T01:52:01Z",
+   "hour_count": 90
+  },
+  {
+   "url": "https://github.com/trzy/robot-arm/pull/3",
+   "created_at": "2025-09-03T16:41:04Z",
+   "hour_count": 62
+  },
+  {
+   "url": "https://github.com/united-manufacturing-hub/benthos-umh/pull/208",
+   "created_at": "2025-09-16T07:15:14Z",
+   "hour_count": 44
+  },
+  {
+   "url": "https://github.com/mirinodev/maestro/pull/131",
+   "created_at": "2025-07-27T17:31:43Z",
+   "hour_count": 43
+  },
+  {
+   "url": "https://github.com/sahithvibudhi/vibe-tree/pull/64",
+   "created_at": "2025-10-23T10:05:42Z",
+   "hour_count": 140
+  },
+  {
+   "url": "https://github.com/JavM1212/claude-reviews/pull/4",
+   "created_at": "2025-10-10T23:17:42Z",
+   "hour_count": 46
+  },
+  {
+   "url": "https://github.com/opensupplyhub/open-supply-hub/pull/754",
+   "created_at": "2025-09-20T04:44:44Z",
+   "hour_count": 34
+  },
+  {
+   "url": "https://github.com/T-Minus-15/book/pull/65",
+   "created_at": "2025-06-16T18:13:28Z",
+   "hour_count": 32
+  },
+  {
+   "url": "https://github.com/blues/notecard-schema/pull/195",
+   "created_at": "2025-08-13T13:23:51Z",
+   "hour_count": 64
+  },
+  {
+   "url": "https://github.com/christopherdebeer/machine/pull/214",
+   "created_at": "2025-10-22T13:54:39Z",
+   "hour_count": 150
+  },
+  {
+   "url": "https://github.com/hamworks/cover-responsive-focal/pull/20",
+   "created_at": "2025-07-25T08:03:57Z",
+   "hour_count": 52
+  },
+  {
+   "url": "https://github.com/open-feature/go-sdk-contrib/pull/732",
+   "created_at": "2025-08-09T09:52:18Z",
+   "hour_count": 26
+  },
+  {
+   "url": "https://github.com/celosystems/url4irl/pull/4",
+   "created_at": "2025-06-11T18:09:55Z",
+   "hour_count": 24
+  },
+  {
+   "url": "https://github.com/netzbegruenung/Gruenerator/pull/324",
+   "created_at": "2025-10-16T22:57:17Z",
+   "hour_count": 70
+  },
+  {
+   "url": "https://github.com/lambdalisue/vim-guise/pull/21",
+   "created_at": "2025-09-22T12:15:03Z",
+   "hour_count": 38
+  },
+  {
+   "url": "https://github.com/bromigos-org/GhostWriter/pull/19",
+   "created_at": "2025-08-22T20:40:08Z",
+   "hour_count": 66
+  },
+  {
+   "url": "https://github.com/mik1264/gnome-adventure/pull/1",
+   "created_at": "2025-10-21T12:56:27Z",
+   "hour_count": 151
+  },
+  {
+   "url": "https://github.com/basilesportif/hypermap-etl/pull/4",
+   "created_at": "2025-04-06T16:30:07Z",
+   "hour_count": 7
+  },
+  {
+   "url": "https://github.com/iongpt/boxarr/pull/10",
+   "created_at": "2025-08-29T13:58:25Z",
+   "hour_count": 42
+  },
+  {
+   "url": "https://github.com/hey-nicolasklein/nico-so/pull/5",
+   "created_at": "2025-10-23T10:57:11Z",
+   "hour_count": 140
+  },
+  {
+   "url": "https://github.com/planetaryescape/interviewoptimiser/pull/425",
+   "created_at": "2025-07-11T18:04:19Z",
+   "hour_count": 27
+  },
+  {
+   "url": "https://github.com/cartridge-gg/controller/pull/1916",
+   "created_at": "2025-08-18T19:40:12Z",
+   "hour_count": 65
+  },
+  {
+   "url": "https://github.com/ao-39/mcp-server-learning/pull/4",
+   "created_at": "2025-06-23T14:33:07Z",
+   "hour_count": 72
+  },
+  {
+   "url": "https://github.com/Paul-Bonneville-Labs/arrgh-fastapi/pull/8",
+   "created_at": "2025-06-25T00:31:48Z",
+   "hour_count": 45
+  }
+ ],
+ "tries": 792,
+ "hours_over_M": 2,
+ "M": 150
+}
