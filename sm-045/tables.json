@@ -1,0 +1,168 @@
+{
+ "headline": {
+  "releases": 430,
+  "missed": 103,
+  "pct": 24.0,
+  "on_time": 327,
+  "late": 89,
+  "never": 14
+ },
+ "with_lines_not_yet_carried": {
+  "releases": 452,
+  "missed": 117,
+  "pct": 25.9
+ },
+ "by_language": {
+  "node": {
+   "releases": 117,
+   "missed": 16,
+   "pct": 13.7
+  },
+  "python": {
+   "releases": 56,
+   "missed": 11,
+   "pct": 19.6
+  },
+  "php": {
+   "releases": 77,
+   "missed": 16,
+   "pct": 20.8
+  },
+  "go": {
+   "releases": 55,
+   "missed": 8,
+   "pct": 14.5
+  },
+  "rust": {
+   "releases": 27,
+   "missed": 6,
+   "pct": 22.2
+  },
+  "ruby": {
+   "releases": 36,
+   "missed": 5,
+   "pct": 13.9
+  },
+  "elixir": {
+   "releases": 12,
+   "missed": 3,
+   "pct": 25.0
+  },
+  "openjdk": {
+   "releases": 42,
+   "missed": 32,
+   "pct": 76.2
+  },
+  "clojure": {
+   "releases": 8,
+   "missed": 6,
+   "pct": 75.0
+  }
+ },
+ "by_half_year": {
+  "2025H1": {
+   "all": {
+    "releases": 95,
+    "missed": 16,
+    "pct": 16.8
+   },
+   "without_openjdk": {
+    "releases": 86,
+    "missed": 12,
+    "pct": 14.0
+   }
+  },
+  "2025H2": {
+   "all": {
+    "releases": 98,
+    "missed": 40,
+    "pct": 40.8
+   },
+   "without_openjdk": {
+    "releases": 88,
+    "missed": 33,
+    "pct": 37.5
+   }
+  },
+  "2026H1": {
+   "all": {
+    "releases": 98,
+    "missed": 29,
+    "pct": 29.6
+   },
+   "without_openjdk": {
+    "releases": 88,
+    "missed": 19,
+    "pct": 21.6
+   }
+  },
+  "2026H2": {
+   "all": {
+    "releases": 139,
+    "missed": 18,
+    "pct": 12.9
+   },
+   "without_openjdk": {
+    "releases": 126,
+    "missed": 7,
+    "pct": 5.6
+   }
+  }
+ },
+ "release_events": {
+  "events": 214,
+  "with_a_miss": 50,
+  "pct": 23.4
+ },
+ "favourable_before_dropping": {
+  "releases": 422,
+  "missed": 78,
+  "pct": 18.5
+ },
+ "favourable": {
+  "releases": 369,
+  "missed": 63,
+  "pct": 17.1
+ },
+ "favourable_without_openjdk": {
+  "releases": 332,
+  "missed": 39,
+  "pct": 11.7
+ },
+ "second_count": {
+  "shared": 446,
+  "agree": 441,
+  "differ": [
+   [
+    "python",
+    "3.12.15",
+    "on_time",
+    "late"
+   ],
+   [
+    "python",
+    "3.13.16",
+    "on_time",
+    "late"
+   ],
+   [
+    "go",
+    "1.26.11",
+    "on_time",
+    "late"
+   ],
+   [
+    "rust",
+    "1.101.0",
+    "too_recent",
+    "never"
+   ],
+   [
+    "ruby",
+    "4.1.0",
+    "too_recent",
+    "never"
+   ]
+  ]
+ }
+}

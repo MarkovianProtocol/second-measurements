@@ -1,0 +1,1146 @@
+[
+{
+"name": "Python 2.0.1",
+"release_date": "2001-06-22T00:00:00Z"
+},
+{
+"name": "Python 2.1.3",
+"release_date": "2002-04-09T00:00:00Z"
+},
+{
+"name": "Python 2.2.0",
+"release_date": "2001-12-21T00:00:00Z"
+},
+{
+"name": "Python 2.2.1",
+"release_date": "2002-04-10T00:00:00Z"
+},
+{
+"name": "Python 2.2.2",
+"release_date": "2002-10-14T00:00:00Z"
+},
+{
+"name": "Python 2.2.3",
+"release_date": "2003-05-30T00:00:00Z"
+},
+{
+"name": "Python 2.3.0",
+"release_date": "2003-07-29T00:00:00Z"
+},
+{
+"name": "Python 2.3.1",
+"release_date": "2003-09-23T00:00:00Z"
+},
+{
+"name": "Python 2.3.2",
+"release_date": "2003-10-03T00:00:00Z"
+},
+{
+"name": "Python 2.3.3",
+"release_date": "2003-12-19T00:00:00Z"
+},
+{
+"name": "Python 2.3.4",
+"release_date": "2004-05-27T00:00:00Z"
+},
+{
+"name": "Python 2.3.5",
+"release_date": "2005-02-08T00:00:00Z"
+},
+{
+"name": "Python 2.3.6",
+"release_date": "2006-11-01T00:00:00Z"
+},
+{
+"name": "Python 2.3.7",
+"release_date": "2008-03-11T00:00:00Z"
+},
+{
+"name": "Python 2.4.0",
+"release_date": "2004-11-30T00:00:00Z"
+},
+{
+"name": "Python 2.4.1",
+"release_date": "2005-03-30T00:00:00Z"
+},
+{
+"name": "Python 2.4.2",
+"release_date": "2005-09-27T00:00:00Z"
+},
+{
+"name": "Python 2.4.3",
+"release_date": "2006-04-15T00:00:00Z"
+},
+{
+"name": "Python 2.4.4",
+"release_date": "2006-10-18T00:00:00Z"
+},
+{
+"name": "Python 2.4.5",
+"release_date": "2008-03-11T00:00:00Z"
+},
+{
+"name": "Python 2.4.6",
+"release_date": "2008-12-19T00:00:00Z"
+},
+{
+"name": "Python 2.5.0",
+"release_date": "2006-09-19T00:00:00Z"
+},
+{
+"name": "Python 2.5.1",
+"release_date": "2007-04-19T00:00:00Z"
+},
+{
+"name": "Python 2.5.2",
+"release_date": "2008-02-21T00:00:00Z"
+},
+{
+"name": "Python 2.5.3",
+"release_date": "2008-12-19T00:00:00Z"
+},
+{
+"name": "Python 2.5.4",
+"release_date": "2008-12-23T00:00:00Z"
+},
+{
+"name": "Python 2.5.5",
+"release_date": "2010-01-31T00:00:00Z"
+},
+{
+"name": "Python 2.5.6",
+"release_date": "2011-05-26T00:00:00Z"
+},
+{
+"name": "Python 2.6.0",
+"release_date": "2008-10-02T00:00:00Z"
+},
+{
+"name": "Python 2.6.1",
+"release_date": "2008-12-04T00:00:00Z"
+},
+{
+"name": "Python 2.6.2",
+"release_date": "2009-04-14T00:00:00Z"
+},
+{
+"name": "Python 2.6.3",
+"release_date": "2009-10-02T00:00:00Z"
+},
+{
+"name": "Python 2.6.4",
+"release_date": "2009-10-26T00:00:00Z"
+},
+{
+"name": "Python 2.6.5",
+"release_date": "2010-03-18T00:00:00Z"
+},
+{
+"name": "Python 2.6.6",
+"release_date": "2010-08-24T00:00:00Z"
+},
+{
+"name": "Python 2.6.7",
+"release_date": "2011-06-03T00:00:00Z"
+},
+{
+"name": "Python 2.6.8",
+"release_date": "2012-04-10T00:00:00Z"
+},
+{
+"name": "Python 2.6.9",
+"release_date": "2013-10-29T00:00:00Z"
+},
+{
+"name": "Python 2.7.0",
+"release_date": "2010-07-03T00:00:00Z"
+},
+{
+"name": "Python 2.7.1",
+"release_date": "2010-11-27T00:00:00Z"
+},
+{
+"name": "Python 2.7.10",
+"release_date": "2015-05-23T23:37:37Z"
+},
+{
+"name": "Python 2.7.11",
+"release_date": "2015-12-05T22:03:05Z"
+},
+{
+"name": "Python 2.7.12",
+"release_date": "2016-06-25T04:17:44Z"
+},
+{
+"name": "Python 2.7.13",
+"release_date": "2016-12-17T21:29:04Z"
+},
+{
+"name": "Python 2.7.14",
+"release_date": "2017-09-16T18:29:18Z"
+},
+{
+"name": "Python 2.7.15",
+"release_date": "2018-05-01T03:35:28Z"
+},
+{
+"name": "Python 2.7.16",
+"release_date": "2019-03-04T03:14:07Z"
+},
+{
+"name": "Python 2.7.17",
+"release_date": "2019-10-19T22:31:35Z"
+},
+{
+"name": "Python 2.7.18",
+"release_date": "2020-04-20T14:18:29Z"
+},
+{
+"name": "Python 2.7.2",
+"release_date": "2011-06-11T00:00:00Z"
+},
+{
+"name": "Python 2.7.3",
+"release_date": "2012-04-09T00:00:00Z"
+},
+{
+"name": "Python 2.7.4",
+"release_date": "2013-04-06T00:00:00Z"
+},
+{
+"name": "Python 2.7.5",
+"release_date": "2013-05-12T00:00:00Z"
+},
+{
+"name": "Python 2.7.6",
+"release_date": "2013-11-10T00:00:00Z"
+},
+{
+"name": "Python 2.7.7",
+"release_date": "2014-06-01T20:06:46Z"
+},
+{
+"name": "Python 2.7.8",
+"release_date": "2014-07-02T04:42:26Z"
+},
+{
+"name": "Python 2.7.9",
+"release_date": "2014-12-10T16:12:27Z"
+},
+{
+"name": "Python 3.0.0",
+"release_date": "2008-12-03T00:00:00Z"
+},
+{
+"name": "Python 3.0.1",
+"release_date": "2009-02-13T00:00:00Z"
+},
+{
+"name": "Python 3.1.0",
+"release_date": "2009-06-26T00:00:00Z"
+},
+{
+"name": "Python 3.1.1",
+"release_date": "2009-08-17T00:00:00Z"
+},
+{
+"name": "Python 3.1.2",
+"release_date": "2010-03-20T00:00:00Z"
+},
+{
+"name": "Python 3.1.3",
+"release_date": "2010-11-27T00:00:00Z"
+},
+{
+"name": "Python 3.1.4",
+"release_date": "2011-06-11T00:00:00Z"
+},
+{
+"name": "Python 3.1.5",
+"release_date": "2012-04-09T00:00:00Z"
+},
+{
+"name": "Python 3.10.0",
+"release_date": "2021-10-04T18:36:01Z"
+},
+{
+"name": "Python 3.10.1",
+"release_date": "2021-12-06T18:47:27Z"
+},
+{
+"name": "Python 3.10.10",
+"release_date": "2023-02-08T09:59:01Z"
+},
+{
+"name": "Python 3.10.11",
+"release_date": "2023-04-05T11:19:21Z"
+},
+{
+"name": "Python 3.10.12",
+"release_date": "2023-06-06T22:46:42Z"
+},
+{
+"name": "Python 3.10.13",
+"release_date": "2023-08-24T20:21:16Z"
+},
+{
+"name": "Python 3.10.14",
+"release_date": "2024-03-19T22:44:19Z"
+},
+{
+"name": "Python 3.10.15",
+"release_date": "2024-09-07T00:44:48Z"
+},
+{
+"name": "Python 3.10.16",
+"release_date": "2024-12-03T18:12:06Z"
+},
+{
+"name": "Python 3.10.17",
+"release_date": "2025-04-08T13:26:34Z"
+},
+{
+"name": "Python 3.10.18",
+"release_date": "2025-06-03T19:00:54Z"
+},
+{
+"name": "Python 3.10.19",
+"release_date": "2025-10-09T16:05:34Z"
+},
+{
+"name": "Python 3.10.2",
+"release_date": "2022-01-14T19:17:45Z"
+},
+{
+"name": "Python 3.10.20",
+"release_date": "2026-03-03T01:10:39Z"
+},
+{
+"name": "Python 3.10.21",
+"release_date": "2026-08-12T23:37:50Z"
+},
+{
+"name": "Python 3.10.22",
+"release_date": "2026-10-01T01:19:11Z"
+},
+{
+"name": "Python 3.10.3",
+"release_date": "2022-03-16T14:28:05Z"
+},
+{
+"name": "Python 3.10.4",
+"release_date": "2022-03-24T10:29:52Z"
+},
+{
+"name": "Python 3.10.5",
+"release_date": "2022-06-06T17:12:22Z"
+},
+{
+"name": "Python 3.10.6",
+"release_date": "2022-08-02T10:02:05Z"
+},
+{
+"name": "Python 3.10.7",
+"release_date": "2022-09-06T09:14:59Z"
+},
+{
+"name": "Python 3.10.8",
+"release_date": "2022-10-11T17:26:03Z"
+},
+{
+"name": "Python 3.10.9",
+"release_date": "2022-12-06T20:30:39Z"
+},
+{
+"name": "Python 3.11.0",
+"release_date": "2022-10-24T19:19:12Z"
+},
+{
+"name": "Python 3.11.1",
+"release_date": "2022-12-06T21:04:21Z"
+},
+{
+"name": "Python 3.11.10",
+"release_date": "2024-09-07T01:32:54Z"
+},
+{
+"name": "Python 3.11.11",
+"release_date": "2024-12-03T18:23:23Z"
+},
+{
+"name": "Python 3.11.12",
+"release_date": "2025-04-08T15:05:29Z"
+},
+{
+"name": "Python 3.11.13",
+"release_date": "2025-06-03T19:30:22Z"
+},
+{
+"name": "Python 3.11.14",
+"release_date": "2025-10-09T17:08:22Z"
+},
+{
+"name": "Python 3.11.15",
+"release_date": "2026-03-03T01:05:56Z"
+},
+{
+"name": "Python 3.11.16",
+"release_date": "2026-08-12T23:38:19Z"
+},
+{
+"name": "Python 3.11.17",
+"release_date": "2026-10-01T01:19:41Z"
+},
+{
+"name": "Python 3.11.18",
+"release_date": "2026-10-25T21:02:29Z"
+},
+{
+"name": "Python 3.11.2",
+"release_date": "2023-02-08T09:54:47Z"
+},
+{
+"name": "Python 3.11.3",
+"release_date": "2023-04-05T11:15:13Z"
+},
+{
+"name": "Python 3.11.4",
+"release_date": "2023-06-06T22:20:35Z"
+},
+{
+"name": "Python 3.11.5",
+"release_date": "2023-08-24T20:37:01Z"
+},
+{
+"name": "Python 3.11.6",
+"release_date": "2023-10-02T11:20:51Z"
+},
+{
+"name": "Python 3.11.7",
+"release_date": "2023-12-04T21:46:07Z"
+},
+{
+"name": "Python 3.11.8",
+"release_date": "2024-02-06T23:36:24Z"
+},
+{
+"name": "Python 3.11.9",
+"release_date": "2024-04-02T13:36:13Z"
+},
+{
+"name": "Python 3.12.0",
+"release_date": "2023-10-02T12:50:09Z"
+},
+{
+"name": "Python 3.12.1",
+"release_date": "2023-12-08T00:30:24Z"
+},
+{
+"name": "Python 3.12.10",
+"release_date": "2025-04-08T14:08:52Z"
+},
+{
+"name": "Python 3.12.11",
+"release_date": "2025-06-03T18:18:29Z"
+},
+{
+"name": "Python 3.12.12",
+"release_date": "2025-10-09T11:11:14Z"
+},
+{
+"name": "Python 3.12.13",
+"release_date": "2026-03-03T13:01:42Z"
+},
+{
+"name": "Python 3.12.14",
+"release_date": "2026-08-12T15:23:33Z"
+},
+{
+"name": "Python 3.12.15",
+"release_date": "2026-09-30T22:23:24Z"
+},
+{
+"name": "Python 3.12.16",
+"release_date": "2026-10-25T18:35:25Z"
+},
+{
+"name": "Python 3.12.2",
+"release_date": "2024-02-06T21:40:35Z"
+},
+{
+"name": "Python 3.12.3",
+"release_date": "2024-04-09T15:21:48Z"
+},
+{
+"name": "Python 3.12.4",
+"release_date": "2024-06-06T22:21:29Z"
+},
+{
+"name": "Python 3.12.5",
+"release_date": "2024-08-06T21:02:39Z"
+},
+{
+"name": "Python 3.12.6",
+"release_date": "2024-09-06T22:01:45Z"
+},
+{
+"name": "Python 3.12.7",
+"release_date": "2024-10-01T04:50:32Z"
+},
+{
+"name": "Python 3.12.8",
+"release_date": "2024-12-03T20:17:39Z"
+},
+{
+"name": "Python 3.12.9",
+"release_date": "2025-02-04T18:46:07Z"
+},
+{
+"name": "Python 3.13.0",
+"release_date": "2024-10-07T15:18:24Z"
+},
+{
+"name": "Python 3.13.1",
+"release_date": "2024-12-03T19:11:52Z"
+},
+{
+"name": "Python 3.13.10",
+"release_date": "2025-12-02T15:35:27Z"
+},
+{
+"name": "Python 3.13.11",
+"release_date": "2025-12-05T19:24:49Z"
+},
+{
+"name": "Python 3.13.12",
+"release_date": "2026-02-03T21:17:10Z"
+},
+{
+"name": "Python 3.13.13",
+"release_date": "2026-04-07T18:20:00Z"
+},
+{
+"name": "Python 3.13.14",
+"release_date": "2026-06-10T16:00:00Z"
+},
+{
+"name": "Python 3.13.15",
+"release_date": "2026-08-05T13:19:06Z"
+},
+{
+"name": "Python 3.13.16",
+"release_date": "2026-09-30T21:05:15Z"
+},
+{
+"name": "Python 3.13.17",
+"release_date": "2026-10-21T14:22:30Z"
+},
+{
+"name": "Python 3.13.18",
+"release_date": "2026-10-25T19:09:44Z"
+},
+{
+"name": "Python 3.13.2",
+"release_date": "2025-02-04T18:49:48Z"
+},
+{
+"name": "Python 3.13.3",
+"release_date": "2025-04-08T14:15:28Z"
+},
+{
+"name": "Python 3.13.4",
+"release_date": "2025-06-03T18:31:37Z"
+},
+{
+"name": "Python 3.13.5",
+"release_date": "2025-06-11T21:15:55Z"
+},
+{
+"name": "Python 3.13.6",
+"release_date": "2025-08-06T21:00:57Z"
+},
+{
+"name": "Python 3.13.7",
+"release_date": "2025-08-14T18:06:18Z"
+},
+{
+"name": "Python 3.13.8",
+"release_date": "2025-10-07T12:11:14Z"
+},
+{
+"name": "Python 3.13.9",
+"release_date": "2025-10-14T13:58:56Z"
+},
+{
+"name": "Python 3.14.0",
+"release_date": "2025-10-07T14:13:54Z"
+},
+{
+"name": "Python 3.14.1",
+"release_date": "2025-12-02T16:28:32Z"
+},
+{
+"name": "Python 3.14.10",
+"release_date": "2026-10-25T04:15:45Z"
+},
+{
+"name": "Python 3.14.11",
+"release_date": "2026-12-08T15:41:14Z"
+},
+{
+"name": "Python 3.14.2",
+"release_date": "2025-12-05T19:54:40Z"
+},
+{
+"name": "Python 3.14.3",
+"release_date": "2026-02-03T18:27:43Z"
+},
+{
+"name": "Python 3.14.4",
+"release_date": "2026-04-07T17:34:41Z"
+},
+{
+"name": "Python 3.14.5",
+"release_date": "2026-05-10T12:24:58Z"
+},
+{
+"name": "Python 3.14.6",
+"release_date": "2026-06-10T13:13:18Z"
+},
+{
+"name": "Python 3.14.7",
+"release_date": "2026-08-05T12:40:32Z"
+},
+{
+"name": "Python 3.14.8",
+"release_date": "2026-09-30T21:32:03Z"
+},
+{
+"name": "Python 3.14.9",
+"release_date": "2026-10-21T13:08:09Z"
+},
+{
+"name": "Python 3.15.0",
+"release_date": "2026-10-09T13:54:59Z"
+},
+{
+"name": "Python 3.15.1",
+"release_date": "2026-10-21T09:59:50Z"
+},
+{
+"name": "Python 3.15.2",
+"release_date": "2026-10-25T04:15:38Z"
+},
+{
+"name": "Python 3.15.3",
+"release_date": "2026-12-08T15:34:24Z"
+},
+{
+"name": "Python 3.2.0",
+"release_date": "2011-02-20T00:00:00Z"
+},
+{
+"name": "Python 3.2.1",
+"release_date": "2011-07-09T00:00:00Z"
+},
+{
+"name": "Python 3.2.2",
+"release_date": "2011-09-03T00:00:00Z"
+},
+{
+"name": "Python 3.2.3",
+"release_date": "2012-04-10T00:00:00Z"
+},
+{
+"name": "Python 3.2.4",
+"release_date": "2013-04-06T00:00:00Z"
+},
+{
+"name": "Python 3.2.5",
+"release_date": "2013-05-15T00:00:00Z"
+},
+{
+"name": "Python 3.2.6",
+"release_date": "2014-10-12T07:13:35Z"
+},
+{
+"name": "Python 3.3.0",
+"release_date": "2012-09-29T00:00:00Z"
+},
+{
+"name": "Python 3.3.1",
+"release_date": "2013-04-06T00:00:00Z"
+},
+{
+"name": "Python 3.3.2",
+"release_date": "2013-05-15T00:00:00Z"
+},
+{
+"name": "Python 3.3.3",
+"release_date": "2013-11-17T00:00:00Z"
+},
+{
+"name": "Python 3.3.4",
+"release_date": "2014-02-09T00:00:00Z"
+},
+{
+"name": "Python 3.3.5",
+"release_date": "2014-03-09T11:00:00Z"
+},
+{
+"name": "Python 3.3.6",
+"release_date": "2014-10-12T07:17:26Z"
+},
+{
+"name": "Python 3.3.7",
+"release_date": "2017-09-19T08:49:42Z"
+},
+{
+"name": "Python 3.4.0",
+"release_date": "2014-03-17T06:33:56Z"
+},
+{
+"name": "Python 3.4.1",
+"release_date": "2014-05-19T05:28:37Z"
+},
+{
+"name": "Python 3.4.10",
+"release_date": "2019-03-18T20:16:38Z"
+},
+{
+"name": "Python 3.4.2",
+"release_date": "2014-10-13T08:45:59Z"
+},
+{
+"name": "Python 3.4.3",
+"release_date": "2015-02-25T12:37:55Z"
+},
+{
+"name": "Python 3.4.4",
+"release_date": "2015-12-21T06:23:24Z"
+},
+{
+"name": "Python 3.4.5",
+"release_date": "2016-06-27T02:15:57Z"
+},
+{
+"name": "Python 3.4.6",
+"release_date": "2017-01-17T08:24:03Z"
+},
+{
+"name": "Python 3.4.7",
+"release_date": "2017-08-09T07:26:45Z"
+},
+{
+"name": "Python 3.4.8",
+"release_date": "2018-02-05T00:27:10Z"
+},
+{
+"name": "Python 3.4.9",
+"release_date": "2018-08-02T13:29:41Z"
+},
+{
+"name": "Python 3.5.0",
+"release_date": "2015-09-13T14:07:58Z"
+},
+{
+"name": "Python 3.5.1",
+"release_date": "2015-12-07T02:58:42Z"
+},
+{
+"name": "Python 3.5.10",
+"release_date": "2020-09-05T08:43:10Z"
+},
+{
+"name": "Python 3.5.2",
+"release_date": "2016-06-27T02:14:53Z"
+},
+{
+"name": "Python 3.5.3",
+"release_date": "2017-01-17T08:24:00Z"
+},
+{
+"name": "Python 3.5.4",
+"release_date": "2017-08-08T10:52:00Z"
+},
+{
+"name": "Python 3.5.5",
+"release_date": "2018-02-05T00:27:09Z"
+},
+{
+"name": "Python 3.5.6",
+"release_date": "2018-08-02T13:29:46Z"
+},
+{
+"name": "Python 3.5.7",
+"release_date": "2019-03-18T20:16:34Z"
+},
+{
+"name": "Python 3.5.8",
+"release_date": "2019-10-29T05:15:13Z"
+},
+{
+"name": "Python 3.5.9",
+"release_date": "2019-11-02T00:30:51Z"
+},
+{
+"name": "Python 3.6.0",
+"release_date": "2016-12-23T09:30:00Z"
+},
+{
+"name": "Python 3.6.1",
+"release_date": "2017-03-21T23:00:00Z"
+},
+{
+"name": "Python 3.6.10",
+"release_date": "2019-12-18T20:00:00Z"
+},
+{
+"name": "Python 3.6.11",
+"release_date": "2020-06-27T12:45:00Z"
+},
+{
+"name": "Python 3.6.12",
+"release_date": "2020-08-17T21:30:00Z"
+},
+{
+"name": "Python 3.6.13",
+"release_date": "2021-02-15T23:55:00Z"
+},
+{
+"name": "Python 3.6.14",
+"release_date": "2021-06-28T18:00:00Z"
+},
+{
+"name": "Python 3.6.15",
+"release_date": "2021-09-04T22:00:00Z"
+},
+{
+"name": "Python 3.6.2",
+"release_date": "2017-07-17T00:30:00Z"
+},
+{
+"name": "Python 3.6.3",
+"release_date": "2017-10-03T19:30:00Z"
+},
+{
+"name": "Python 3.6.4",
+"release_date": "2017-12-19T06:00:00Z"
+},
+{
+"name": "Python 3.6.5",
+"release_date": "2018-03-28T19:30:00Z"
+},
+{
+"name": "Python 3.6.6",
+"release_date": "2018-06-27T21:00:00Z"
+},
+{
+"name": "Python 3.6.7",
+"release_date": "2018-10-20T12:00:00Z"
+},
+{
+"name": "Python 3.6.8",
+"release_date": "2018-12-24T10:25:00Z"
+},
+{
+"name": "Python 3.6.9",
+"release_date": "2019-07-02T21:00:00Z"
+},
+{
+"name": "Python 3.7.0",
+"release_date": "2018-06-27T22:00:00Z"
+},
+{
+"name": "Python 3.7.1",
+"release_date": "2018-10-20T12:00:01Z"
+},
+{
+"name": "Python 3.7.10",
+"release_date": "2021-02-15T23:45:00Z"
+},
+{
+"name": "Python 3.7.11",
+"release_date": "2021-06-28T18:00:00Z"
+},
+{
+"name": "Python 3.7.12",
+"release_date": "2021-09-04T22:01:00Z"
+},
+{
+"name": "Python 3.7.13",
+"release_date": "2022-03-16T12:00:00Z"
+},
+{
+"name": "Python 3.7.14",
+"release_date": "2022-09-06T22:13:59Z"
+},
+{
+"name": "Python 3.7.15",
+"release_date": "2022-10-11T08:00:00Z"
+},
+{
+"name": "Python 3.7.16",
+"release_date": "2022-12-06T19:00:18Z"
+},
+{
+"name": "Python 3.7.17",
+"release_date": "2023-06-06T15:00:00Z"
+},
+{
+"name": "Python 3.7.2",
+"release_date": "2018-12-24T10:30:00Z"
+},
+{
+"name": "Python 3.7.3",
+"release_date": "2019-03-25T19:30:00Z"
+},
+{
+"name": "Python 3.7.4",
+"release_date": "2019-07-08T22:00:00Z"
+},
+{
+"name": "Python 3.7.5",
+"release_date": "2019-10-15T18:00:00Z"
+},
+{
+"name": "Python 3.7.6",
+"release_date": "2019-12-18T22:00:00Z"
+},
+{
+"name": "Python 3.7.7",
+"release_date": "2020-03-10T12:00:00Z"
+},
+{
+"name": "Python 3.7.8",
+"release_date": "2020-06-27T12:55:01Z"
+},
+{
+"name": "Python 3.7.9",
+"release_date": "2020-08-17T22:00:00Z"
+},
+{
+"name": "Python 3.8.0",
+"release_date": "2019-10-14T12:33:40Z"
+},
+{
+"name": "Python 3.8.1",
+"release_date": "2019-12-18T22:42:04Z"
+},
+{
+"name": "Python 3.8.10",
+"release_date": "2021-05-03T12:53:48Z"
+},
+{
+"name": "Python 3.8.11",
+"release_date": "2021-06-28T19:04:53Z"
+},
+{
+"name": "Python 3.8.12",
+"release_date": "2021-08-30T17:12:49Z"
+},
+{
+"name": "Python 3.8.13",
+"release_date": "2022-03-16T13:04:43Z"
+},
+{
+"name": "Python 3.8.14",
+"release_date": "2022-09-06T21:43:49Z"
+},
+{
+"name": "Python 3.8.15",
+"release_date": "2022-10-11T18:10:23Z"
+},
+{
+"name": "Python 3.8.16",
+"release_date": "2022-12-06T19:30:16Z"
+},
+{
+"name": "Python 3.8.17",
+"release_date": "2023-06-06T13:23:53Z"
+},
+{
+"name": "Python 3.8.18",
+"release_date": "2023-08-24T18:24:03Z"
+},
+{
+"name": "Python 3.8.19",
+"release_date": "2024-03-19T16:39:29Z"
+},
+{
+"name": "Python 3.8.2",
+"release_date": "2020-02-24T20:23:59Z"
+},
+{
+"name": "Python 3.8.20",
+"release_date": "2024-09-06T19:37:28Z"
+},
+{
+"name": "Python 3.8.3",
+"release_date": "2020-05-13T21:47:47Z"
+},
+{
+"name": "Python 3.8.4",
+"release_date": "2020-07-13T13:32:31Z"
+},
+{
+"name": "Python 3.8.5",
+"release_date": "2020-07-20T16:57:40Z"
+},
+{
+"name": "Python 3.8.6",
+"release_date": "2020-09-24T10:33:34Z"
+},
+{
+"name": "Python 3.8.7",
+"release_date": "2020-12-21T18:20:49Z"
+},
+{
+"name": "Python 3.8.8",
+"release_date": "2021-02-19T12:47:16Z"
+},
+{
+"name": "Python 3.8.9",
+"release_date": "2021-04-02T17:25:41Z"
+},
+{
+"name": "Python 3.9.0",
+"release_date": "2020-10-05T17:56:01Z"
+},
+{
+"name": "Python 3.9.1",
+"release_date": "2020-12-07T23:57:18Z"
+},
+{
+"name": "Python 3.9.10",
+"release_date": "2022-01-14T21:58:12Z"
+},
+{
+"name": "Python 3.9.11",
+"release_date": "2022-03-16T14:04:11Z"
+},
+{
+"name": "Python 3.9.12",
+"release_date": "2022-03-23T23:32:04Z"
+},
+{
+"name": "Python 3.9.13",
+"release_date": "2022-05-17T14:32:13Z"
+},
+{
+"name": "Python 3.9.14",
+"release_date": "2022-09-06T21:34:10Z"
+},
+{
+"name": "Python 3.9.15",
+"release_date": "2022-10-11T18:46:32Z"
+},
+{
+"name": "Python 3.9.16",
+"release_date": "2022-12-06T20:03:20Z"
+},
+{
+"name": "Python 3.9.17",
+"release_date": "2023-06-06T12:57:04Z"
+},
+{
+"name": "Python 3.9.18",
+"release_date": "2023-08-24T19:24:03Z"
+},
+{
+"name": "Python 3.9.19",
+"release_date": "2024-03-19T16:51:15Z"
+},
+{
+"name": "Python 3.9.2",
+"release_date": "2021-02-19T12:50:40Z"
+},
+{
+"name": "Python 3.9.20",
+"release_date": "2024-09-06T20:05:36Z"
+},
+{
+"name": "Python 3.9.21",
+"release_date": "2024-12-03T18:06:58Z"
+},
+{
+"name": "Python 3.9.22",
+"release_date": "2025-04-08T16:15:57Z"
+},
+{
+"name": "Python 3.9.23",
+"release_date": "2025-06-03T19:16:58Z"
+},
+{
+"name": "Python 3.9.24",
+"release_date": "2025-10-09T12:36:24Z"
+},
+{
+"name": "Python 3.9.25",
+"release_date": "2025-10-31T19:03:29Z"
+},
+{
+"name": "Python 3.9.3",
+"release_date": "2021-04-02T17:32:13Z"
+},
+{
+"name": "Python 3.9.4",
+"release_date": "2021-04-04T13:22:44Z"
+},
+{
+"name": "Python 3.9.5",
+"release_date": "2021-05-03T13:39:48Z"
+},
+{
+"name": "Python 3.9.6",
+"release_date": "2021-06-28T19:14:11Z"
+},
+{
+"name": "Python 3.9.7",
+"release_date": "2021-08-30T21:12:00Z"
+},
+{
+"name": "Python 3.9.8",
+"release_date": "2021-11-05T21:22:58Z"
+},
+{
+"name": "Python 3.9.9",
+"release_date": "2021-11-15T21:41:58Z"
+},
+{
+"name": "Python install manager 25.0",
+"release_date": "2025-10-08T13:59:14Z"
+},
+{
+"name": "Python install manager 25.1",
+"release_date": "2025-12-02T19:56:58Z"
+},
+{
+"name": "Python install manager 25.2",
+"release_date": "2025-12-05T19:37:29Z"
+},
+{
+"name": "Python install manager 26.0",
+"release_date": "2026-02-23T21:51:08Z"
+},
+{
+"name": "Python install manager 26.1",
+"release_date": "2026-03-31T22:30:18Z"
+},
+{
+"name": "Python install manager 26.2",
+"release_date": "2026-05-11T21:33:48Z"
+},
+{
+"name": "Python install manager 26.3",
+"release_date": "2026-06-30T16:40:57Z"
+},
+{
+"name": "Python install manager 26.4",
+"release_date": "2026-10-09T14:58:02Z"
+},
+{
+"name": "Python install manager 26.5",
+"release_date": "2026-12-08T19:54:11Z"
+}
+]

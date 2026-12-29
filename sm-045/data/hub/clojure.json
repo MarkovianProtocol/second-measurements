@@ -1,0 +1,1005 @@
+{
+"read_at": "2026-12-29T13:00:37Z",
+"tags": [
+{
+"name": "1.12.8-openjdk-8.0-node",
+"tag_last_pushed": "2026-12-18T21:51:11.031103Z",
+"digest": "sha256:b5f8f1f458b69417e106ddf49e2c3c42f47e377b757871a49072d67d64f92c93"
+},
+{
+"name": "1.12.8-openjdk-8.0-browsers",
+"tag_last_pushed": "2026-12-18T21:51:09.265139Z",
+"digest": "sha256:cf555934323574bbcd14fb9c2ea6d0f67cf28cee5d9e8b20c27f36697c9469c2"
+},
+{
+"name": "1.12.8-openjdk-8.0",
+"tag_last_pushed": "2026-12-18T21:51:07.5186Z",
+"digest": "sha256:5c2b9ff54059ad8e26ae5f0f9806d08840ab98051ea99c617ec8cd3dc2f54b30"
+},
+{
+"name": "1.12.8-openjdk-25.0-node",
+"tag_last_pushed": "2026-12-18T21:51:05.797318Z",
+"digest": "sha256:5de634293197f3def3d68da4978f5199fddafae8e35162e04b7cb17459b104e0"
+},
+{
+"name": "1.12.8-openjdk-25.0-browsers",
+"tag_last_pushed": "2026-12-18T21:51:03.963056Z",
+"digest": "sha256:6cabbfa90e4a73fe2a559bbf4db412ca72387f3d6247036fb8a744f9e1185a92"
+},
+{
+"name": "1.12.8-openjdk-25.0",
+"tag_last_pushed": "2026-12-18T21:51:02.165109Z",
+"digest": "sha256:e35b60a7b054e877529cf38b7bb4f77eb6882fafafe45ce72f83178a245ef6ed"
+},
+{
+"name": "1.12.8-openjdk-21.0-node",
+"tag_last_pushed": "2026-12-18T21:51:00.444513Z",
+"digest": "sha256:d5e396a1b61e5fa0b496cc36c1584c34fcf5e76a4a3525eabf80f24ac2d83f41"
+},
+{
+"name": "1.12.8-openjdk-21.0-browsers",
+"tag_last_pushed": "2026-12-18T21:50:58.68064Z",
+"digest": "sha256:2e86bf1c1c615084ff70f4685e8ad419baefd4348ea09fc02846e3f11b67106f"
+},
+{
+"name": "1.12.8-openjdk-21.0",
+"tag_last_pushed": "2026-12-18T21:50:56.926372Z",
+"digest": "sha256:f892f63b870af7eb6242be48b478a9b40f985af49fa90c7bc49de86bab570077"
+},
+{
+"name": "1.12.8-openjdk-17.0-node",
+"tag_last_pushed": "2026-12-18T21:50:55.259038Z",
+"digest": "sha256:957034f001f079da8f08ec6e1e3184ac2df467a819c1721344e3c38b42cca7b1"
+},
+{
+"name": "1.12.8-openjdk-17.0-browsers",
+"tag_last_pushed": "2026-12-18T21:50:53.543053Z",
+"digest": "sha256:6e2bb6a1f8f974ccd5166dfd5da0fc8cb82ee84359103b116acf17ad6a8c277b"
+},
+{
+"name": "1.12.8-openjdk-17.0",
+"tag_last_pushed": "2026-12-18T21:50:51.697012Z",
+"digest": "sha256:c9531e6eefc1769787b5f44b6deb21380ca8e7e46ce5e61a56bfbd6dfd9b3844"
+},
+{
+"name": "1.12.8-openjdk-11.0-node",
+"tag_last_pushed": "2026-12-18T21:50:49.986893Z",
+"digest": "sha256:3f8088bfb0a286e843953cd66e71e1ed7133e82a685fe1a94d83e72656ed0e82"
+},
+{
+"name": "1.12.8-openjdk-11.0-browsers",
+"tag_last_pushed": "2026-12-18T21:50:48.178339Z",
+"digest": "sha256:808b8ca830d08beb9f5b736eb14fc3b1922c9b3399d4cc0eb21fe79ebb0ad912"
+},
+{
+"name": "1.12.8-openjdk-11.0",
+"tag_last_pushed": "2026-12-18T21:50:46.386556Z",
+"digest": "sha256:284867d6f11574d652be77ad92ad0a92d0fcbe6664d1c82e7296ceb788ace15f"
+},
+{
+"name": "1.12-openjdk-8.0-node",
+"tag_last_pushed": "2026-12-18T21:50:44.621003Z",
+"digest": "sha256:b5f8f1f458b69417e106ddf49e2c3c42f47e377b757871a49072d67d64f92c93"
+},
+{
+"name": "1.12-openjdk-8.0-browsers",
+"tag_last_pushed": "2026-12-18T21:50:42.761505Z",
+"digest": "sha256:cf555934323574bbcd14fb9c2ea6d0f67cf28cee5d9e8b20c27f36697c9469c2"
+},
+{
+"name": "1.12-openjdk-8.0",
+"tag_last_pushed": "2026-12-18T21:50:40.549697Z",
+"digest": "sha256:5c2b9ff54059ad8e26ae5f0f9806d08840ab98051ea99c617ec8cd3dc2f54b30"
+},
+{
+"name": "1.12-openjdk-25.0-node",
+"tag_last_pushed": "2026-12-18T21:50:38.369083Z",
+"digest": "sha256:5de634293197f3def3d68da4978f5199fddafae8e35162e04b7cb17459b104e0"
+},
+{
+"name": "1.12-openjdk-25.0-browsers",
+"tag_last_pushed": "2026-12-18T21:50:36.502196Z",
+"digest": "sha256:6cabbfa90e4a73fe2a559bbf4db412ca72387f3d6247036fb8a744f9e1185a92"
+},
+{
+"name": "1.12-openjdk-25.0",
+"tag_last_pushed": "2026-12-18T21:50:34.336236Z",
+"digest": "sha256:e35b60a7b054e877529cf38b7bb4f77eb6882fafafe45ce72f83178a245ef6ed"
+},
+{
+"name": "1.12-openjdk-21.0-node",
+"tag_last_pushed": "2026-12-18T21:50:32.406301Z",
+"digest": "sha256:d5e396a1b61e5fa0b496cc36c1584c34fcf5e76a4a3525eabf80f24ac2d83f41"
+},
+{
+"name": "1.12-openjdk-21.0-browsers",
+"tag_last_pushed": "2026-12-18T21:50:30.476112Z",
+"digest": "sha256:2e86bf1c1c615084ff70f4685e8ad419baefd4348ea09fc02846e3f11b67106f"
+},
+{
+"name": "1.12-openjdk-21.0",
+"tag_last_pushed": "2026-12-18T21:50:28.213775Z",
+"digest": "sha256:f892f63b870af7eb6242be48b478a9b40f985af49fa90c7bc49de86bab570077"
+},
+{
+"name": "1.12-openjdk-17.0-node",
+"tag_last_pushed": "2026-12-18T21:50:26.236234Z",
+"digest": "sha256:957034f001f079da8f08ec6e1e3184ac2df467a819c1721344e3c38b42cca7b1"
+},
+{
+"name": "1.12-openjdk-17.0-browsers",
+"tag_last_pushed": "2026-12-18T21:50:24.307941Z",
+"digest": "sha256:6e2bb6a1f8f974ccd5166dfd5da0fc8cb82ee84359103b116acf17ad6a8c277b"
+},
+{
+"name": "1.12-openjdk-17.0",
+"tag_last_pushed": "2026-12-18T21:50:22.112184Z",
+"digest": "sha256:c9531e6eefc1769787b5f44b6deb21380ca8e7e46ce5e61a56bfbd6dfd9b3844"
+},
+{
+"name": "1.12-openjdk-11.0-node",
+"tag_last_pushed": "2026-12-18T21:50:20.022224Z",
+"digest": "sha256:3f8088bfb0a286e843953cd66e71e1ed7133e82a685fe1a94d83e72656ed0e82"
+},
+{
+"name": "1.12-openjdk-11.0-browsers",
+"tag_last_pushed": "2026-12-18T21:50:18.070231Z",
+"digest": "sha256:808b8ca830d08beb9f5b736eb14fc3b1922c9b3399d4cc0eb21fe79ebb0ad912"
+},
+{
+"name": "1.12-openjdk-11.0",
+"tag_last_pushed": "2026-12-18T21:50:15.815328Z",
+"digest": "sha256:284867d6f11574d652be77ad92ad0a92d0fcbe6664d1c82e7296ceb788ace15f"
+},
+{
+"name": "1.12.7-openjdk-8.0-node",
+"tag_last_pushed": "2026-11-19T15:03:04.603049Z",
+"digest": "sha256:cfabce624bd0a93d5bc790b57d31a40372d8c15bcdd1e2c96a51aa5d61611cf4"
+},
+{
+"name": "1.12.7-openjdk-8.0-browsers",
+"tag_last_pushed": "2026-11-19T15:03:02.856265Z",
+"digest": "sha256:bf65a05dbb866b139912f32852ae7f7fcb66327412acd93236f8b04e233b88f6"
+},
+{
+"name": "1.12.7-openjdk-8.0",
+"tag_last_pushed": "2026-11-19T15:03:01.061632Z",
+"digest": "sha256:31b3b8ca2c2f1a497d1b5d1d086c1ddec644445cd419b7a37ae51894c916c1e4"
+},
+{
+"name": "1.12.7-openjdk-25.0-node",
+"tag_last_pushed": "2026-11-19T15:02:59.349901Z",
+"digest": "sha256:e815b7f80269ecf8f9ce1ce2450f5acce214d0a3602627c48563a52bcb1b12ce"
+},
+{
+"name": "1.12.7-openjdk-25.0-browsers",
+"tag_last_pushed": "2026-11-19T15:02:57.544395Z",
+"digest": "sha256:df8a9e052b73ed16ab5bde7dcbb04745008667a4574f555e28654f1d26855fdd"
+},
+{
+"name": "1.12.7-openjdk-25.0",
+"tag_last_pushed": "2026-11-19T15:02:55.704479Z",
+"digest": "sha256:88ee77d5ebee569c995398c6174111219195d9d51bdec90f9835d71fad40b3af"
+},
+{
+"name": "1.12.7-openjdk-21.0-node",
+"tag_last_pushed": "2026-11-19T15:02:54.025155Z",
+"digest": "sha256:0a8452174025d39c1ab2e9341e6239af7b5b6676bc8f3d168b79981eea64b3f0"
+},
+{
+"name": "1.12.7-openjdk-21.0-browsers",
+"tag_last_pushed": "2026-11-19T15:02:52.215868Z",
+"digest": "sha256:c74e1be91430b3c7e0aec3335e09693dbc75221f9d1c06be785b6b5794e52e4d"
+},
+{
+"name": "1.12.7-openjdk-21.0",
+"tag_last_pushed": "2026-11-19T15:02:50.441558Z",
+"digest": "sha256:6eb1a7fd301d26966b9f7c378c6d2e0f486a41c69c2e8125959b90fdb96a127e"
+},
+{
+"name": "1.12.7-openjdk-17.0-node",
+"tag_last_pushed": "2026-11-19T15:02:48.632181Z",
+"digest": "sha256:c1da653bf16899821dcb8578dfdfa645c7a419caffe389507c157148bc32d9ff"
+},
+{
+"name": "1.12.7-openjdk-17.0-browsers",
+"tag_last_pushed": "2026-11-19T15:02:46.845191Z",
+"digest": "sha256:58d9315d89c024e4ac255cb7f1e08171e777d5a4b219b0b1aad5ab2be1e0c82e"
+},
+{
+"name": "1.12.7-openjdk-17.0",
+"tag_last_pushed": "2026-11-19T15:02:44.994601Z",
+"digest": "sha256:90a5b69d323a4e7c5f98c45cc41c6135dff200121a7e7e97f71dd3b9f2280dc4"
+},
+{
+"name": "1.12.7-openjdk-11.0-node",
+"tag_last_pushed": "2026-11-19T15:02:43.316306Z",
+"digest": "sha256:7e890dffeab72a5b14904dd0b458b920f6dc030973998c059d892eb594c4f367"
+},
+{
+"name": "1.12.7-openjdk-11.0-browsers",
+"tag_last_pushed": "2026-11-19T15:02:41.556104Z",
+"digest": "sha256:96ed9cac09d279f9bab0a7dcecd22a9324511723576aab172d2c760bd4cf8337"
+},
+{
+"name": "1.12.7-openjdk-11.0",
+"tag_last_pushed": "2026-11-19T15:02:39.716417Z",
+"digest": "sha256:608b33cdac826df4e07e3ec4fa1a058cb4debf61c65beaf711697f3ce6376e54"
+},
+{
+"name": "1.12.6-openjdk-8.0-node",
+"tag_last_pushed": "2026-11-18T20:40:36.078372Z",
+"digest": "sha256:e7c72b774b582901ada0b9fb143387ee7a655b846b5ae4af9f510240ed1cc87c"
+},
+{
+"name": "1.12.6-openjdk-8.0-browsers",
+"tag_last_pushed": "2026-11-18T20:40:34.253303Z",
+"digest": "sha256:6f7f7e634c6f28723a9a483ad6d0dd35c1fc303be9929a4248a383a23f6d7b9f"
+},
+{
+"name": "1.12.6-openjdk-8.0",
+"tag_last_pushed": "2026-11-18T20:40:32.362107Z",
+"digest": "sha256:c2c36af130375c4b9f9617b99271f18144d84f50bfd337d5dd4a183015f7c535"
+},
+{
+"name": "1.12.6-openjdk-25.0-node",
+"tag_last_pushed": "2026-11-18T20:40:30.54087Z",
+"digest": "sha256:3162ed1fc4fae5cedf6af7b86b15f36a09303d062d6e0ad8337add2d1bdbe98e"
+},
+{
+"name": "1.12.6-openjdk-25.0-browsers",
+"tag_last_pushed": "2026-11-18T20:40:28.674359Z",
+"digest": "sha256:4d59d3663ad34d9ef8a0aa781a545db7f2267f76ce793ab16cddcaacb1b5a76f"
+},
+{
+"name": "1.12.6-openjdk-25.0",
+"tag_last_pushed": "2026-11-18T20:40:26.794605Z",
+"digest": "sha256:d8b08e5187a8fd72a13be4bb4e077eed91be5778c9c4230eed779467d68fecbb"
+},
+{
+"name": "1.12.6-openjdk-21.0-node",
+"tag_last_pushed": "2026-11-18T20:40:24.927716Z",
+"digest": "sha256:4a2778cd927ab2bd5013f8b201c1f62e577883c4ba5bffaba55af26b09251d11"
+},
+{
+"name": "1.12.6-openjdk-21.0-browsers",
+"tag_last_pushed": "2026-11-18T20:40:22.98766Z",
+"digest": "sha256:2819fad7337d06fd1629b66a56af3fc6838db3b8640531f5d8de2c8e5c846030"
+},
+{
+"name": "1.12.6-openjdk-21.0",
+"tag_last_pushed": "2026-11-18T20:40:21.008483Z",
+"digest": "sha256:a22e1b8e487cabb2ff6e631df5ded1d577a453b3033cbdb2c58126bd113e17a4"
+},
+{
+"name": "1.12.6-openjdk-17.0-node",
+"tag_last_pushed": "2026-11-18T20:40:19.189066Z",
+"digest": "sha256:ae614312b20aa8c9ab98a83a8bc0e6fe029589a9ca9125029d40db3614e01892"
+},
+{
+"name": "1.12.6-openjdk-17.0-browsers",
+"tag_last_pushed": "2026-11-18T20:40:17.370076Z",
+"digest": "sha256:ac5bb236cea2ab2f6ee534f9dbadbca13b8d898c5f3543cb8259d40678cbe0e4"
+},
+{
+"name": "1.12.6-openjdk-17.0",
+"tag_last_pushed": "2026-11-18T20:40:15.476346Z",
+"digest": "sha256:269d3d7f4a0a40e536c8f23552a2febc8b978154c339bb20799ce608bf07c8bc"
+},
+{
+"name": "1.12.6-openjdk-11.0-node",
+"tag_last_pushed": "2026-11-18T20:40:13.67561Z",
+"digest": "sha256:ab7a9cff8d58b733b1000fbb486d6cf61d58546a0e3b588c6134132bf8913bf0"
+},
+{
+"name": "1.12.6-openjdk-11.0-browsers",
+"tag_last_pushed": "2026-11-18T20:40:11.821246Z",
+"digest": "sha256:61e35ba3c0b94e4eba41ad9c747037e9e196c4f7fb6dde4e12a19a2ac99b54b1"
+},
+{
+"name": "1.12.6-openjdk-11.0",
+"tag_last_pushed": "2026-11-18T20:40:09.970509Z",
+"digest": "sha256:5b5cd0d370ac4fb455ce4f1ea253480e5fe25253bb4c4120e549ac401b93e624"
+},
+{
+"name": "1.12.5-openjdk-8.0-node",
+"tag_last_pushed": "2026-07-09T18:34:50.269629Z",
+"digest": "sha256:e0c4f898209136c662d9f6e4f4ca3273a0f8e3287a9f7af8382eab0c12c9fe36"
+},
+{
+"name": "1.12.5-openjdk-8.0-browsers",
+"tag_last_pushed": "2026-07-09T18:34:48.563886Z",
+"digest": "sha256:3c02dd79b2b314699b799abbe880b5a2fad9bde7c866e0922120851417a85eaf"
+},
+{
+"name": "1.12.5-openjdk-8.0",
+"tag_last_pushed": "2026-07-09T18:34:46.748459Z",
+"digest": "sha256:f6712758d181afa003126fc8610ea597756888737459958b18cb8a99774b7645"
+},
+{
+"name": "1.12.5-openjdk-25.0-node",
+"tag_last_pushed": "2026-07-09T18:34:45.072794Z",
+"digest": "sha256:6b0a4906d7a8a447f1cd3b757f441b787a7aa737d9e8d7cede3462d93e1e0fce"
+},
+{
+"name": "1.12.5-openjdk-25.0-browsers",
+"tag_last_pushed": "2026-07-09T18:34:43.269256Z",
+"digest": "sha256:44de0a8f8e660afe056e66c87471064cb9b31a6735ebf661a113a81b856b17f4"
+},
+{
+"name": "1.12.5-openjdk-25.0",
+"tag_last_pushed": "2026-07-09T18:34:41.460817Z",
+"digest": "sha256:a362ec6816dad6791109b660be4bc20059a73f6e82e9ba744a1117fcbabc0d68"
+},
+{
+"name": "1.12.5-openjdk-21.0-node",
+"tag_last_pushed": "2026-07-09T18:34:39.729134Z",
+"digest": "sha256:f92d486c3ab396e963cdf30dbdb412531f9c274b42d7ab355bda97fd0e9711b2"
+},
+{
+"name": "1.12.5-openjdk-21.0-browsers",
+"tag_last_pushed": "2026-07-09T18:34:38.012938Z",
+"digest": "sha256:80b803bc08d34d29ddd07d12aba313ddd6c6161085dc71612268ecbd1530e9d0"
+},
+{
+"name": "1.12.5-openjdk-21.0",
+"tag_last_pushed": "2026-07-09T18:34:36.047907Z",
+"digest": "sha256:d3a4c0b3e05e454a62d26f1743b13cda53e3cae190827f9554e837c31698e27d"
+},
+{
+"name": "1.12.5-openjdk-17.0-node",
+"tag_last_pushed": "2026-07-09T18:34:34.312189Z",
+"digest": "sha256:1cb9c26f9e91b627d2f80473c70af238504b61b693f4200a8ae40b41b4d348c2"
+},
+{
+"name": "1.12.5-openjdk-17.0-browsers",
+"tag_last_pushed": "2026-07-09T18:34:32.574372Z",
+"digest": "sha256:01cf637f4e1313a968253dae77e4c8683aafc1a63929f184d6716b4340aebc07"
+},
+{
+"name": "1.12.5-openjdk-17.0",
+"tag_last_pushed": "2026-07-09T18:34:30.572736Z",
+"digest": "sha256:6f5bfaba0cc2defe8aaeca30105de8603be83ef80a5164abaefc7003c9df8014"
+},
+{
+"name": "1.12.5-openjdk-11.0-node",
+"tag_last_pushed": "2026-07-09T18:34:28.865177Z",
+"digest": "sha256:640819b5ae4a1251295f4ad8b77c50b54960693517be00cdc42488b43d016d33"
+},
+{
+"name": "1.12.5-openjdk-11.0-browsers",
+"tag_last_pushed": "2026-07-09T18:34:27.11469Z",
+"digest": "sha256:30d4873c0c64385b1edbe9aeb4e7f00db29fae337c068254a93cc35084dc5e5e"
+},
+{
+"name": "1.12.5-openjdk-11.0",
+"tag_last_pushed": "2026-07-09T18:34:25.264841Z",
+"digest": "sha256:029d52a88f0e2bded8bab85fc92167e013ce55e1bb85382b4e5232e7757670ce"
+},
+{
+"name": "1.12.4-openjdk-8.0-node",
+"tag_last_pushed": "2026-07-09T18:12:08.583252Z",
+"digest": "sha256:c43aa91e0d885911815a174e0c66d0175a975014f8037df72ecab78efaef4eed"
+},
+{
+"name": "1.12.4-openjdk-8.0-browsers",
+"tag_last_pushed": "2026-07-09T18:12:06.685049Z",
+"digest": "sha256:b67148a74559b345a8e55277668c601ead064265ef6e64b249c7a8f56f6e3446"
+},
+{
+"name": "1.12.4-openjdk-8.0",
+"tag_last_pushed": "2026-07-09T18:12:04.833012Z",
+"digest": "sha256:91570d2ca616b58f09330d968cd36d0027430f23c3e975ec2e97b6c096469786"
+},
+{
+"name": "1.12.4-openjdk-25.0-node",
+"tag_last_pushed": "2026-07-09T18:12:03.162695Z",
+"digest": "sha256:1e8654949d35e68c3cad31bae46ac09a82620aed3da8b9f011ac9e678085d1cc"
+},
+{
+"name": "1.12.4-openjdk-25.0-browsers",
+"tag_last_pushed": "2026-07-09T18:12:01.443608Z",
+"digest": "sha256:84afd64e25d7e5c95d62a4ac828bed8049b572c4356a7598a2b02812a1d090d7"
+},
+{
+"name": "1.12.4-openjdk-25.0",
+"tag_last_pushed": "2026-07-09T18:11:59.59686Z",
+"digest": "sha256:2914f9a80b033ef230a57f85ab0e42d626b8d6c25894a61762756c69c9d2e99a"
+},
+{
+"name": "1.12.4-openjdk-21.0-node",
+"tag_last_pushed": "2026-07-09T18:11:57.915777Z",
+"digest": "sha256:7a3ad3d2c2e9d4349005a7fa1db842252829f80a1b6ae13a96a1ad0f03c566ab"
+},
+{
+"name": "1.12.4-openjdk-21.0-browsers",
+"tag_last_pushed": "2026-07-09T18:11:56.187887Z",
+"digest": "sha256:091bbd5720e94cf15a314523d17650a4771d30d14f427941db5a8420c1e8ce68"
+},
+{
+"name": "1.12.4-openjdk-21.0",
+"tag_last_pushed": "2026-07-09T18:11:54.487205Z",
+"digest": "sha256:23c41c861156173e8a1a20e2616a82f7ea22fd1c0c771a6e84a3f549258d41d8"
+},
+{
+"name": "1.12.4-openjdk-17.0-node",
+"tag_last_pushed": "2026-07-09T18:11:52.835595Z",
+"digest": "sha256:7a2c0a8f071189182dc65e8c34186f15b4cce59bbae581d0cbc5fa97b1f87dc2"
+},
+{
+"name": "1.12.4-openjdk-17.0-browsers",
+"tag_last_pushed": "2026-07-09T18:11:51.098224Z",
+"digest": "sha256:08475ffbf32fe480199625d0d61652319d4093359ab0ffec320f93fe566b899d"
+},
+{
+"name": "1.12.4-openjdk-17.0",
+"tag_last_pushed": "2026-07-09T18:11:49.159154Z",
+"digest": "sha256:0f592a5dba9b995f7cb79b94331a41c3316af5e5411f824dc9eba3d71b2e4d44"
+},
+{
+"name": "1.12.4-openjdk-11.0-node",
+"tag_last_pushed": "2026-07-09T18:11:47.438674Z",
+"digest": "sha256:73779803fcfea69514743bfec6524a806434ae9bb851c8cf8f0446e5956fafdc"
+},
+{
+"name": "1.12.4-openjdk-11.0-browsers",
+"tag_last_pushed": "2026-07-09T18:11:45.594399Z",
+"digest": "sha256:6a45a6b16ee8b7c729f7a145c76c002d498ef89d20131bda11a41e6f029f5662"
+},
+{
+"name": "1.12.4-openjdk-11.0",
+"tag_last_pushed": "2026-07-09T18:11:43.896315Z",
+"digest": "sha256:bf976162f6240d012fb33a0e3d2b61598c152a7c662a3adc9e7f97c515f4ea5b"
+},
+{
+"name": "1.12.3-openjdk-8.0-node",
+"tag_last_pushed": "2026-07-09T17:47:12.912327Z",
+"digest": "sha256:ff252d757571a087b3501fbe2f6dbcf7e2bfb481f1e2ef8fd2a7f16f27d6a26f"
+},
+{
+"name": "1.12.3-openjdk-8.0-browsers",
+"tag_last_pushed": "2026-07-09T17:47:11.108392Z",
+"digest": "sha256:07abc50bcf7d68d786c3f4c3481f537497cde978edec25b7470cb08e5aebd5bb"
+},
+{
+"name": "1.12.3-openjdk-8.0",
+"tag_last_pushed": "2026-07-09T17:47:09.316633Z",
+"digest": "sha256:246f3b02892021e78c3290a6bb4c6e2c101a6377a4a998f65c9c64e9a3f939f8"
+},
+{
+"name": "1.12.3-openjdk-25.0-node",
+"tag_last_pushed": "2026-07-09T17:47:07.602642Z",
+"digest": "sha256:b10c33d1252ea1f6ae1f67910bb2e595365df9482aedf4cf993a3f5894ba4435"
+},
+{
+"name": "1.12.3-openjdk-25.0-browsers",
+"tag_last_pushed": "2026-07-09T17:47:05.731618Z",
+"digest": "sha256:d763513fd24afb7472f6decb2457e0f34eab0419f5c77f89f418d91a319fd29d"
+},
+{
+"name": "1.12.3-openjdk-25.0",
+"tag_last_pushed": "2026-07-09T17:47:03.870523Z",
+"digest": "sha256:5a7cb167de194f2554988c6670f06789d8853b577726f4a3c53d122973c0a675"
+},
+{
+"name": "1.12.3-openjdk-21.0-node",
+"tag_last_pushed": "2026-07-09T17:47:02.180027Z",
+"digest": "sha256:ce7341571984b41e7befd00f6a3e4df4671b7b225a360ff3fc65d9e7e798bbdd"
+},
+{
+"name": "1.12.3-openjdk-21.0-browsers",
+"tag_last_pushed": "2026-07-09T17:47:00.298566Z",
+"digest": "sha256:efe6249704274cdaeae48f9da12a90eb8e8d0aa50bf73aeb05d1c46a875abbe1"
+},
+{
+"name": "1.12.3-openjdk-21.0",
+"tag_last_pushed": "2026-07-09T17:46:58.582911Z",
+"digest": "sha256:cb5ca870b60a39daf240376685365d51d5df97d30fc6910935b39919a28161df"
+},
+{
+"name": "1.12.3-openjdk-17.0-node",
+"tag_last_pushed": "2026-07-09T17:46:56.711831Z",
+"digest": "sha256:8076a839cdcc332b2c73bcc6d92728332960b060a82198736528a5441eac4461"
+},
+{
+"name": "1.12.3-openjdk-17.0-browsers",
+"tag_last_pushed": "2026-07-09T17:46:54.836533Z",
+"digest": "sha256:f25b214188d6b97e0d1120b7422aa6e7a80c1a3c77b93a97bd8162fdef5ba75a"
+},
+{
+"name": "1.12.3-openjdk-17.0",
+"tag_last_pushed": "2026-07-09T17:46:53.078182Z",
+"digest": "sha256:bbd2f5eaa6f0b2eba549cf27711ca233adf96511d4583b0708f555415e3ba6f6"
+},
+{
+"name": "1.12.3-openjdk-11.0-node",
+"tag_last_pushed": "2026-07-09T17:46:51.339689Z",
+"digest": "sha256:cc29c82cf8c851d8b9e6f82a4392aa07a5cda0565a4be88aba68c9e8f09af8ef"
+},
+{
+"name": "1.12.3-openjdk-11.0-browsers",
+"tag_last_pushed": "2026-07-09T17:46:49.671907Z",
+"digest": "sha256:122b5b7adbd4e430b947ff8ae40f1ae20063b86fb8c31d94ca90456b7ec7c3ad"
+},
+{
+"name": "1.12.3-openjdk-11.0",
+"tag_last_pushed": "2026-07-09T17:46:47.849035Z",
+"digest": "sha256:e50f92570c1833d65f79adc1e9c1fae9cc34cbb9f3457a865aad52df9c2d1a2e"
+},
+{
+"name": "1.12.2-openjdk-8.0-node",
+"tag_last_pushed": "2026-07-09T17:27:30.305609Z",
+"digest": "sha256:4a60c3b2c59c39493280a99f69d2d8a63ebd1918c38a16a694cad44571f0f5b1"
+},
+{
+"name": "1.12.2-openjdk-8.0-browsers",
+"tag_last_pushed": "2026-07-09T17:27:28.552229Z",
+"digest": "sha256:e2b50a67284e26f6fef48f14098fee39ce2b9cce4595830b35a54ce0ad345098"
+},
+{
+"name": "1.12.2-openjdk-8.0",
+"tag_last_pushed": "2026-07-09T17:27:26.793633Z",
+"digest": "sha256:87073979ac76ab65b7afa5132251f771ec36d7f7d1b43022a0860a3e0961e8bf"
+},
+{
+"name": "1.12.2-openjdk-25.0-node",
+"tag_last_pushed": "2026-07-09T17:27:25.138404Z",
+"digest": "sha256:a7743752a864b19e4f94d3c1bd0bb76b98334ed935899e07d6e1105a5928f4d4"
+},
+{
+"name": "1.12.2-openjdk-25.0-browsers",
+"tag_last_pushed": "2026-07-09T17:27:23.411538Z",
+"digest": "sha256:5ca88c4a458d9c369c4f17f9a5af00c191c1150e5b37e4340fa3ec5d0ec5a667"
+},
+{
+"name": "1.12.2-openjdk-25.0",
+"tag_last_pushed": "2026-07-09T17:27:21.597834Z",
+"digest": "sha256:6ed80788c1570dbe908d7085b0d56ba4eb90de25401d163bc64b04ccbe021328"
+},
+{
+"name": "1.12.2-openjdk-21.0-node",
+"tag_last_pushed": "2026-07-09T17:27:19.914704Z",
+"digest": "sha256:08af1e05f19a760dbdd120fed6336d653a434adab54efe16513c9c9ff1e306b6"
+},
+{
+"name": "1.12.2-openjdk-21.0-browsers",
+"tag_last_pushed": "2026-07-09T17:27:18.149519Z",
+"digest": "sha256:e07193a5540c49df306248a2379e75e05f25c1338fba4a3308f2e3c1ebb060ad"
+},
+{
+"name": "1.12.2-openjdk-21.0",
+"tag_last_pushed": "2026-07-09T17:27:16.360207Z",
+"digest": "sha256:0a5ac11b762d3197f055d2d84fa75518d85825e065ba54b4abcf6e3e505f3d1a"
+},
+{
+"name": "1.12.2-openjdk-17.0-node",
+"tag_last_pushed": "2026-07-09T17:27:14.577576Z",
+"digest": "sha256:861ef7fc8ef623a5582404b8564993ac9dbd43748acc9e85682d6af61425a836"
+},
+{
+"name": "1.12.2-openjdk-17.0-browsers",
+"tag_last_pushed": "2026-07-09T17:27:12.855797Z",
+"digest": "sha256:f7969c40eff39618a697a6fc77aed96849d5244f72cf2af2e875380f204ba90e"
+},
+{
+"name": "1.12.2-openjdk-17.0",
+"tag_last_pushed": "2026-07-09T17:27:11.117902Z",
+"digest": "sha256:22e08333b44dd066f204f89d53d141df5964e759cefb0ff3cbe80e9937a747cf"
+},
+{
+"name": "1.12.2-openjdk-11.0-node",
+"tag_last_pushed": "2026-07-09T17:27:09.364764Z",
+"digest": "sha256:9f2dbbf4d5284dc2ed8dfed1f0d72cd83fbbe0780eea4f02fb5f9f40a22e5692"
+},
+{
+"name": "1.12.2-openjdk-11.0-browsers",
+"tag_last_pushed": "2026-07-09T17:27:07.567521Z",
+"digest": "sha256:e7a80221833a5567fbdb494eb98a7fc3a83ed561422d287f6909f47706a477c2"
+},
+{
+"name": "1.12.2-openjdk-11.0",
+"tag_last_pushed": "2026-07-09T17:27:05.747898Z",
+"digest": "sha256:98cc79b696adc618ebeece69bdad3533db012fa377bf327ff3109154a6db501a"
+},
+{
+"name": "1.12.1-openjdk-8.0-node",
+"tag_last_pushed": "2026-07-09T17:10:11.276323Z",
+"digest": "sha256:4146399bbafdf9592a05e5c76100b03d7d42123eb0bc9e94bc96098f77da2e04"
+},
+{
+"name": "1.12.1-openjdk-8.0-browsers",
+"tag_last_pushed": "2026-07-09T17:10:09.564307Z",
+"digest": "sha256:ce102f59ba144a881d0a7979ea527ce86664fc34ea4d705c4f72e3e00e2d687b"
+},
+{
+"name": "1.12.1-openjdk-8.0",
+"tag_last_pushed": "2026-07-09T17:10:07.76219Z",
+"digest": "sha256:5874cc55fb7f7da3a8c3c51455c7328dc5496cf3f2bdcf6bfe27b3e386fd71d8"
+},
+{
+"name": "1.12.1-openjdk-25.0-node",
+"tag_last_pushed": "2026-07-09T17:10:06.060007Z",
+"digest": "sha256:7af1f7680256fb16d7fcdfb98ff2cc2d4fb78768aa69b7ce35bff87e79ad42ac"
+},
+{
+"name": "1.12.1-openjdk-25.0-browsers",
+"tag_last_pushed": "2026-07-09T17:10:04.3177Z",
+"digest": "sha256:a2a1073236eb9b68acfb57547c494787045d2e82f0204357b9f2b7ca912e7b23"
+},
+{
+"name": "1.12.1-openjdk-25.0",
+"tag_last_pushed": "2026-07-09T17:10:02.553476Z",
+"digest": "sha256:5c9d3cf13c25394ac2cfc62108cdda4da34018ee63b1b8b074ce8a3d58a935db"
+},
+{
+"name": "1.12.1-openjdk-21.0-node",
+"tag_last_pushed": "2026-07-09T17:10:00.861164Z",
+"digest": "sha256:7f6aff085d215d97cda6b8df335604b50158b94b798c7000b560dcd17429dce1"
+},
+{
+"name": "1.12.1-openjdk-21.0-browsers",
+"tag_last_pushed": "2026-07-09T17:09:59.160001Z",
+"digest": "sha256:78637b6a61ffd24f15b4422d917679e82b1b21ebd1a0b3ebe082f7c7994d40a7"
+},
+{
+"name": "1.12.1-openjdk-21.0",
+"tag_last_pushed": "2026-07-09T17:09:57.378956Z",
+"digest": "sha256:1b1e2a4e07a420fe5af7f4ba31de21e57112c810a9a90149a9060e5375339276"
+},
+{
+"name": "1.12.1-openjdk-17.0-node",
+"tag_last_pushed": "2026-07-09T17:09:55.616496Z",
+"digest": "sha256:8885c0220bca430831a0aefe838bacdb21912a79a1dbc3821fdfb7615d0e066f"
+},
+{
+"name": "1.12.1-openjdk-17.0-browsers",
+"tag_last_pushed": "2026-07-09T17:09:53.851934Z",
+"digest": "sha256:73ac353870832114fd96b6e8ef2e5481de5b14b4e85e300ab3bc00a3ff168e8e"
+},
+{
+"name": "1.12.1-openjdk-17.0",
+"tag_last_pushed": "2026-07-09T17:09:52.050536Z",
+"digest": "sha256:5a2ef9e28a56b7cb46e1cd66dbf7acf067aed43581d7051bb072af5d2156af93"
+},
+{
+"name": "1.12.1-openjdk-11.0-node",
+"tag_last_pushed": "2026-07-09T17:09:50.178694Z",
+"digest": "sha256:f74e7c4a552206dcf1e9735809162b1f9b641536a5f72bda8fa133d97594dc17"
+},
+{
+"name": "1.12.1-openjdk-11.0-browsers",
+"tag_last_pushed": "2026-07-09T17:09:48.50001Z",
+"digest": "sha256:911a2a0115eb9cc9e86bb3b9bec935174580119ce47da914cbc20b179b9d4608"
+},
+{
+"name": "1.12.1-openjdk-11.0",
+"tag_last_pushed": "2026-07-09T17:09:46.708056Z",
+"digest": "sha256:982c57bb263293c158b2f3b8c98d6d887e021541c24a48850167d9dc36c957f5"
+},
+{
+"name": "1.11.4-openjdk-8.0-node",
+"tag_last_pushed": "2025-03-07T17:31:06.440528Z",
+"digest": "sha256:e301480ddd32748fbe7678696a97b3da00dc18d975613582fef0f18959c4c6f0"
+},
+{
+"name": "1.11.4-openjdk-8.0-browsers",
+"tag_last_pushed": "2025-03-07T17:31:05.346718Z",
+"digest": "sha256:2f43fcc617c3b6ed9815c27d1093de976c661d827e5e54da47b141055b9873cb"
+},
+{
+"name": "1.11.4-openjdk-8.0",
+"tag_last_pushed": "2025-03-07T17:31:04.282863Z",
+"digest": "sha256:729cd193b2e0f7045a043288b5f429176688e1177a6ba3bd54fc5b6064d077fd"
+},
+{
+"name": "1.11.4-openjdk-21.0-node",
+"tag_last_pushed": "2025-03-07T17:31:03.264946Z",
+"digest": "sha256:5f05563dd3a0acb9475c115579ca9c0a00e5715f0de7869a56201c7e39eb0449"
+},
+{
+"name": "1.11.4-openjdk-21.0-browsers",
+"tag_last_pushed": "2025-03-07T17:31:02.370063Z",
+"digest": "sha256:a29394cc0f6f51ba2f8e43e001d27772d194e3e0f45d23d690f62f4dc97eb4d4"
+},
+{
+"name": "1.11.4-openjdk-21.0",
+"tag_last_pushed": "2025-03-07T17:31:01.280493Z",
+"digest": "sha256:8b7b6bf438815e2038620efc527d7f47b84518057a62e950cf3186a1ace717c1"
+},
+{
+"name": "1.11.4-openjdk-17.0-node",
+"tag_last_pushed": "2025-03-07T17:31:00.349232Z",
+"digest": "sha256:d8003e5d0469209742c1a31183a7742e28f50cb472e188e6db69b251d1e61194"
+},
+{
+"name": "1.11.4-openjdk-17.0-browsers",
+"tag_last_pushed": "2025-03-07T17:30:59.380579Z",
+"digest": "sha256:79e097103e422ebf95b5550593677001b085c77050e9f47475ec5fc7fd7ca5a8"
+},
+{
+"name": "1.11.4-openjdk-17.0",
+"tag_last_pushed": "2025-03-07T17:30:58.423737Z",
+"digest": "sha256:e8349c9cbc572994252678a0e536dfd7fddd1f8b0ed3c67adf8dbe64b436ac35"
+},
+{
+"name": "1.11.4-openjdk-11.0-node",
+"tag_last_pushed": "2025-03-07T17:30:57.468532Z",
+"digest": "sha256:0239eb88a2dd24b72e61f89fdee80652c61d337d96aae9f81a81f7757a0f2797"
+},
+{
+"name": "1.11.4-openjdk-11.0-browsers",
+"tag_last_pushed": "2025-03-07T17:30:56.496972Z",
+"digest": "sha256:81e089675f0c3fdbc0e7431a667f05bf8ca2b39c90730629d456a61965391ce5"
+},
+{
+"name": "1.11.4-openjdk-11.0",
+"tag_last_pushed": "2025-03-07T17:30:55.495974Z",
+"digest": "sha256:d9ffb2895effb976a72edd1bea02c352af20a07607fefe6eebaf05b858a9eab2"
+},
+{
+"name": "1.11-openjdk-8.0-node",
+"tag_last_pushed": "2025-03-07T17:30:54.437127Z",
+"digest": "sha256:e301480ddd32748fbe7678696a97b3da00dc18d975613582fef0f18959c4c6f0"
+},
+{
+"name": "1.11-openjdk-8.0-browsers",
+"tag_last_pushed": "2025-03-07T17:30:53.481854Z",
+"digest": "sha256:2f43fcc617c3b6ed9815c27d1093de976c661d827e5e54da47b141055b9873cb"
+},
+{
+"name": "1.11-openjdk-8.0",
+"tag_last_pushed": "2025-03-07T17:30:52.071189Z",
+"digest": "sha256:729cd193b2e0f7045a043288b5f429176688e1177a6ba3bd54fc5b6064d077fd"
+},
+{
+"name": "1.11-openjdk-21.0-node",
+"tag_last_pushed": "2025-03-07T17:30:50.932842Z",
+"digest": "sha256:5f05563dd3a0acb9475c115579ca9c0a00e5715f0de7869a56201c7e39eb0449"
+},
+{
+"name": "1.11-openjdk-21.0-browsers",
+"tag_last_pushed": "2025-03-07T17:30:49.897015Z",
+"digest": "sha256:a29394cc0f6f51ba2f8e43e001d27772d194e3e0f45d23d690f62f4dc97eb4d4"
+},
+{
+"name": "1.11-openjdk-21.0",
+"tag_last_pushed": "2025-03-07T17:30:48.07061Z",
+"digest": "sha256:8b7b6bf438815e2038620efc527d7f47b84518057a62e950cf3186a1ace717c1"
+},
+{
+"name": "1.11-openjdk-17.0-node",
+"tag_last_pushed": "2025-03-07T17:30:46.927817Z",
+"digest": "sha256:d8003e5d0469209742c1a31183a7742e28f50cb472e188e6db69b251d1e61194"
+},
+{
+"name": "1.11-openjdk-17.0-browsers",
+"tag_last_pushed": "2025-03-07T17:30:45.871251Z",
+"digest": "sha256:79e097103e422ebf95b5550593677001b085c77050e9f47475ec5fc7fd7ca5a8"
+},
+{
+"name": "1.11-openjdk-17.0",
+"tag_last_pushed": "2025-03-07T17:30:44.544191Z",
+"digest": "sha256:e8349c9cbc572994252678a0e536dfd7fddd1f8b0ed3c67adf8dbe64b436ac35"
+},
+{
+"name": "1.11-openjdk-11.0-node",
+"tag_last_pushed": "2025-03-07T17:30:43.430353Z",
+"digest": "sha256:0239eb88a2dd24b72e61f89fdee80652c61d337d96aae9f81a81f7757a0f2797"
+},
+{
+"name": "1.11-openjdk-11.0-browsers",
+"tag_last_pushed": "2025-03-07T17:30:42.468898Z",
+"digest": "sha256:81e089675f0c3fdbc0e7431a667f05bf8ca2b39c90730629d456a61965391ce5"
+},
+{
+"name": "1.11-openjdk-11.0",
+"tag_last_pushed": "2025-03-07T17:30:41.059792Z",
+"digest": "sha256:d9ffb2895effb976a72edd1bea02c352af20a07607fefe6eebaf05b858a9eab2"
+},
+{
+"name": "1.11.3-openjdk-8.0-node",
+"tag_last_pushed": "2025-03-07T16:56:34.711528Z",
+"digest": "sha256:872f9c686c65150fbe814181a38df85ee965e4601cbba3741e71d0da63a9f1ec"
+},
+{
+"name": "1.11.3-openjdk-8.0-browsers",
+"tag_last_pushed": "2025-03-07T16:56:33.831291Z",
+"digest": "sha256:92452e860f51c170ea49198713767d2b692bf11b34584ba363d5c58b7f43ca4c"
+},
+{
+"name": "1.11.3-openjdk-8.0",
+"tag_last_pushed": "2025-03-07T16:56:32.863192Z",
+"digest": "sha256:57663bddfe764f5075c9f1f5b18af8cb45834389f925cc0424d1b7a177c1bc99"
+},
+{
+"name": "1.11.3-openjdk-21.0-node",
+"tag_last_pushed": "2025-03-07T16:56:31.896187Z",
+"digest": "sha256:f4320e25a333721c3f9665b75b801c5437e763d9340904bc760438d429045ded"
+},
+{
+"name": "1.11.3-openjdk-21.0-browsers",
+"tag_last_pushed": "2025-03-07T16:56:31.001805Z",
+"digest": "sha256:f2084a871cac2c4e10d4920a6fc537254e94ed1e3b72b2af17d5bb3a8dd5eb66"
+},
+{
+"name": "1.11.3-openjdk-21.0",
+"tag_last_pushed": "2025-03-07T16:56:30.034034Z",
+"digest": "sha256:9930d3a80f2100dacbe56195b4a5b39d39e639cdaf98ef871c498e6c10fb07d4"
+},
+{
+"name": "1.11.3-openjdk-17.0-node",
+"tag_last_pushed": "2025-03-07T16:56:29.257166Z",
+"digest": "sha256:567dbf643f42efd41676d8ab3f53a06435be35352c34c511cada64f92095cd78"
+},
+{
+"name": "1.11.3-openjdk-17.0-browsers",
+"tag_last_pushed": "2025-03-07T16:56:28.315809Z",
+"digest": "sha256:c958891322631371b081de11eb60da93a3747630b5906d1135c2611c81e12d8a"
+},
+{
+"name": "1.11.3-openjdk-17.0",
+"tag_last_pushed": "2025-03-07T16:56:27.433992Z",
+"digest": "sha256:e51ca5378519143e14d521f21295c9a4f499e014fc1425b30cbe76f8c9f0b2c4"
+},
+{
+"name": "1.11.3-openjdk-11.0-node",
+"tag_last_pushed": "2025-03-07T16:56:26.573242Z",
+"digest": "sha256:27c7244eae65b4da027c1816522b03e359b035114ec51f1698f45a91efc548d3"
+},
+{
+"name": "1.11.3-openjdk-11.0-browsers",
+"tag_last_pushed": "2025-03-07T16:56:25.563795Z",
+"digest": "sha256:9d2428c7a7448c8fef592fd1f59e277343548385b366a94e7a041f073b15040c"
+},
+{
+"name": "1.11.3-openjdk-11.0",
+"tag_last_pushed": "2025-03-07T16:56:24.628975Z",
+"digest": "sha256:8e31c3a9284893784e653ba0af7346bd58b99e40412bb8162848ebeff2641e00"
+},
+{
+"name": "1.12.0-openjdk-8.0-node",
+"tag_last_pushed": "2025-03-07T16:04:09.771643Z",
+"digest": "sha256:571e384a12e104fdee3f4e0951080fd0fdfcbc1fb619f0eeaae486996b9211f6"
+},
+{
+"name": "1.12.0-openjdk-8.0-browsers",
+"tag_last_pushed": "2025-03-07T16:04:08.889403Z",
+"digest": "sha256:9ec8d1c37d1aaaba9f5ee521738fb207644a596225cc84cff2a9ad9c070ac6d1"
+},
+{
+"name": "1.12.0-openjdk-8.0",
+"tag_last_pushed": "2025-03-07T16:04:07.945353Z",
+"digest": "sha256:4f7e288a326f4922b5e23636a137b5e37580c87195c8d10ed1cd741958cccb6c"
+},
+{
+"name": "1.12.0-openjdk-21.0-node",
+"tag_last_pushed": "2025-03-07T16:04:07.122543Z",
+"digest": "sha256:bd3034d55ddae0866b195f6e5e7ca3836f85e7392d4b84d41256d6f6cb0c00fe"
+},
+{
+"name": "1.12.0-openjdk-21.0-browsers",
+"tag_last_pushed": "2025-03-07T16:04:06.197908Z",
+"digest": "sha256:b956d99b1c3dbb1a42178a2d3ee2dc4ee795592f989e09a9670007351a8f1c31"
+},
+{
+"name": "1.12.0-openjdk-21.0",
+"tag_last_pushed": "2025-03-07T16:04:05.234533Z",
+"digest": "sha256:5a7d294dfbee58704b741a578b4038b65292cfc3177a2f4bbd28e318a29f58a4"
+},
+{
+"name": "1.12.0-openjdk-17.0-node",
+"tag_last_pushed": "2025-03-07T16:04:04.289103Z",
+"digest": "sha256:79fb2283e371b947642a2c1b04a1810073127d510b00a268a109496514acf9ec"
+},
+{
+"name": "1.12.0-openjdk-17.0-browsers",
+"tag_last_pushed": "2025-03-07T16:04:03.370883Z",
+"digest": "sha256:3137710e0f7883c884319bc3934ea26223cdec0c56b5de577b72111d3919b6b8"
+},
+{
+"name": "1.12.0-openjdk-17.0",
+"tag_last_pushed": "2025-03-07T16:04:02.3814Z",
+"digest": "sha256:71350f3b4081392b4b02051dc7a5ed35cecb0c1d268815d86273ae5c7b70b550"
+},
+{
+"name": "1.12.0-openjdk-11.0-node",
+"tag_last_pushed": "2025-03-07T16:04:01.526937Z",
+"digest": "sha256:7e1b79b784714df21a0f5818a8d9a2dff7dc29c0a14555d5a167fdde4abb5996"
+},
+{
+"name": "1.12.0-openjdk-11.0-browsers",
+"tag_last_pushed": "2025-03-07T16:04:00.559926Z",
+"digest": "sha256:8e0abed03873661ea77956d8e820df0dda0c5bfcbda535cea44254c6cca3ad75"
+},
+{
+"name": "1.12.0-openjdk-11.0",
+"tag_last_pushed": "2025-03-07T16:03:59.657372Z",
+"digest": "sha256:40093167099a89cfadd799346876a8d1f2c326f6fdffaabafd00813a0a3ceb4f"
+},
+{
+"name": "1.11.2-openjdk-8.0-node",
+"tag_last_pushed": "2025-03-07T16:03:46.080063Z",
+"digest": "sha256:66796cc1e5a150d04938ac396ef822f86d6bf694444d24a298547e6b555dd37e"
+},
+{
+"name": "1.11.2-openjdk-8.0-browsers",
+"tag_last_pushed": "2025-03-07T16:03:45.12366Z",
+"digest": "sha256:819f5c21de67b7dfdbdce8ac976e1b3b7e34eb42fc9f9c742338e85e452b6fe9"
+},
+{
+"name": "1.11.2-openjdk-8.0",
+"tag_last_pushed": "2025-03-07T16:03:44.053847Z",
+"digest": "sha256:905b3b9ee463d736dab2aab4da2eb4e8119fd4a4e340ac0423fe503c98f3a6ec"
+},
+{
+"name": "1.11.2-openjdk-21.0-node",
+"tag_last_pushed": "2025-03-07T16:03:43.197816Z",
+"digest": "sha256:53c340496d1acb7e2f55861ca6a26f13c925736e8645727169267df5090f655b"
+},
+{
+"name": "1.11.2-openjdk-21.0-browsers",
+"tag_last_pushed": "2025-03-07T16:03:42.141973Z",
+"digest": "sha256:5ffa80504fa374a33bee1d156ae87e7ccfe9074cefce18dae41f960cb52582d5"
+},
+{
+"name": "1.11.2-openjdk-21.0",
+"tag_last_pushed": "2025-03-07T16:03:41.224144Z",
+"digest": "sha256:19a17ae70066840b981a87d716b7e80575057f6c16a2f6a959d214bfb56cde28"
+},
+{
+"name": "1.11.2-openjdk-17.0-node",
+"tag_last_pushed": "2025-03-07T16:03:40.377714Z",
+"digest": "sha256:85756352bbad565ff66398b6179841cd387cff5e86340c95349c7f5d53e8b63c"
+},
+{
+"name": "1.11.2-openjdk-17.0-browsers",
+"tag_last_pushed": "2025-03-07T16:03:39.383765Z",
+"digest": "sha256:629eb0867e2a983f59f34500a44ee8206141d0b82167bd9548b5733a3ee2f179"
+},
+{
+"name": "1.11.2-openjdk-17.0",
+"tag_last_pushed": "2025-03-07T16:03:38.324592Z",
+"digest": "sha256:91ec4c2e02c0f4a09811db9b864ee366b5a13f25663881fd2d65cf6c397d4e66"
+},
+{
+"name": "1.11.2-openjdk-11.0-node",
+"tag_last_pushed": "2025-03-07T16:03:37.409853Z",
+"digest": "sha256:42c7f9ec94c040335c0974a69f0e6f1b5403175d1cf0e56239e3d94d907650b9"
+},
+{
+"name": "1.11.2-openjdk-11.0-browsers",
+"tag_last_pushed": "2025-03-07T16:03:36.397057Z",
+"digest": "sha256:750c813c1e643b50ae77fd2d25d038c908f6e0b2d440e5b67ab75c18b895c77f"
+},
+{
+"name": "1.11.2-openjdk-11.0",
+"tag_last_pushed": "2025-03-07T16:03:35.422492Z",
+"digest": "sha256:f749465aeba3b815f072c4bdcb24abdb57d41568d03b7f98ca2919625900d143"
+},
+{
+"name": "1.11.1-browsers",
+"tag_last_pushed": "2022-11-28T18:32:25.873515Z",
+"digest": "sha256:24248ace08b44d87680ddf7992ad83e3abcff4ffe87c1b0b7982f3dc29736aac"
+},
+{
+"name": "1.11-browsers",
+"tag_last_pushed": "2022-11-28T18:32:25.449567Z",
+"digest": "sha256:24248ace08b44d87680ddf7992ad83e3abcff4ffe87c1b0b7982f3dc29736aac"
+},
+{
+"name": "1.11.1-openjdk-17.0-browsers",
+"tag_last_pushed": "2022-11-28T18:32:24.932555Z",
+"digest": "sha256:24248ace08b44d87680ddf7992ad83e3abcff4ffe87c1b0b7982f3dc29736aac"
+},
+{
+"name": "1.11.1-node",
+"tag_last_pushed": "2022-11-28T18:31:52.943983Z",
+"digest": "sha256:a96c2ca9ca1ba1d47e07b0c284a14fafd829bbc84faf2655c0e3f449a0d6f655"
+},
+{
+"name": "1.11-node",
+"tag_last_pushed": "2022-11-28T18:31:52.578706Z",
+"digest": "sha256:a96c2ca9ca1ba1d47e07b0c284a14fafd829bbc84faf2655c0e3f449a0d6f655"
+}
+]
+}

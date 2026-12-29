@@ -1,0 +1,1113 @@
+{
+ "headline": {
+  "both": {
+   "n": 452,
+   "on_time": 335,
+   "late": 100,
+   "never": 17,
+   "missed": 117,
+   "missed_pct": 25.9,
+   "median_lag_h": 15.9,
+   "over_7d": 44
+  },
+  "2025": {
+   "n": 205,
+   "on_time": 141,
+   "late": 56,
+   "never": 8,
+   "missed": 64,
+   "missed_pct": 31.2,
+   "median_lag_h": 19.1,
+   "over_7d": 21
+  },
+  "2026": {
+   "n": 247,
+   "on_time": 194,
+   "late": 44,
+   "never": 9,
+   "missed": 53,
+   "missed_pct": 21.5,
+   "median_lag_h": 13.6,
+   "over_7d": 23
+  }
+ },
+ "too_recent": [
+  [
+   "rust",
+   "1.101.0",
+   "2026-12-24T14:03:34Z"
+  ],
+  [
+   "ruby",
+   "4.1.0",
+   "2026-12-25T20:26:14Z"
+  ]
+ ],
+ "by_language": {
+  "node": {
+   "both": {
+    "n": 120,
+    "on_time": 104,
+    "late": 16,
+    "never": 0,
+    "missed": 16,
+    "missed_pct": 13.3,
+    "median_lag_h": 16.3,
+    "over_7d": 3
+   },
+   "2025": {
+    "n": 54,
+    "on_time": 47,
+    "late": 7,
+    "never": 0,
+    "missed": 7,
+    "missed_pct": 13.0,
+    "median_lag_h": 17.6,
+    "over_7d": 3
+   },
+   "2026": {
+    "n": 66,
+    "on_time": 57,
+    "late": 9,
+    "never": 0,
+    "missed": 9,
+    "missed_pct": 13.6,
+    "median_lag_h": 6.9,
+    "over_7d": 0
+   }
+  },
+  "python": {
+   "both": {
+    "n": 58,
+    "on_time": 46,
+    "late": 11,
+    "never": 1,
+    "missed": 12,
+    "missed_pct": 20.7,
+    "median_lag_h": 30.2,
+    "over_7d": 3
+   },
+   "2025": {
+    "n": 27,
+    "on_time": 20,
+    "late": 7,
+    "never": 0,
+    "missed": 7,
+    "missed_pct": 25.9,
+    "median_lag_h": 44.0,
+    "over_7d": 1
+   },
+   "2026": {
+    "n": 31,
+    "on_time": 26,
+    "late": 4,
+    "never": 1,
+    "missed": 5,
+    "missed_pct": 16.1,
+    "median_lag_h": 23.7,
+    "over_7d": 2
+   }
+  },
+  "php": {
+   "both": {
+    "n": 77,
+    "on_time": 61,
+    "late": 12,
+    "never": 4,
+    "missed": 16,
+    "missed_pct": 20.8,
+    "median_lag_h": -29.5,
+    "over_7d": 8
+   },
+   "2025": {
+    "n": 34,
+    "on_time": 24,
+    "late": 8,
+    "never": 2,
+    "missed": 10,
+    "missed_pct": 29.4,
+    "median_lag_h": -33.0,
+    "over_7d": 4
+   },
+   "2026": {
+    "n": 43,
+    "on_time": 37,
+    "late": 4,
+    "never": 2,
+    "missed": 6,
+    "missed_pct": 14.0,
+    "median_lag_h": -4.1,
+    "over_7d": 4
+   }
+  },
+  "go": {
+   "both": {
+    "n": 58,
+    "on_time": 50,
+    "late": 8,
+    "never": 0,
+    "missed": 8,
+    "missed_pct": 13.8,
+    "median_lag_h": 14.4,
+    "over_7d": 2
+   },
+   "2025": {
+    "n": 28,
+    "on_time": 22,
+    "late": 6,
+    "never": 0,
+    "missed": 6,
+    "missed_pct": 21.4,
+    "median_lag_h": 14.9,
+    "over_7d": 2
+   },
+   "2026": {
+    "n": 30,
+    "on_time": 28,
+    "late": 2,
+    "never": 0,
+    "missed": 2,
+    "missed_pct": 6.7,
+    "median_lag_h": 14.1,
+    "over_7d": 0
+   }
+  },
+  "rust": {
+   "both": {
+    "n": 27,
+    "on_time": 21,
+    "late": 6,
+    "never": 0,
+    "missed": 6,
+    "missed_pct": 22.2,
+    "median_lag_h": 17.5,
+    "over_7d": 0
+   },
+   "2025": {
+    "n": 12,
+    "on_time": 7,
+    "late": 5,
+    "never": 0,
+    "missed": 5,
+    "missed_pct": 41.7,
+    "median_lag_h": 23.2,
+    "over_7d": 0
+   },
+   "2026": {
+    "n": 15,
+    "on_time": 14,
+    "late": 1,
+    "never": 0,
+    "missed": 1,
+    "missed_pct": 6.7,
+    "median_lag_h": 9.5,
+    "over_7d": 0
+   }
+  },
+  "ruby": {
+   "both": {
+    "n": 37,
+    "on_time": 31,
+    "late": 6,
+    "never": 0,
+    "missed": 6,
+    "missed_pct": 16.2,
+    "median_lag_h": 12.8,
+    "over_7d": 3
+   },
+   "2025": {
+    "n": 16,
+    "on_time": 11,
+    "late": 5,
+    "never": 0,
+    "missed": 5,
+    "missed_pct": 31.2,
+    "median_lag_h": 13.6,
+    "over_7d": 2
+   },
+   "2026": {
+    "n": 21,
+    "on_time": 20,
+    "late": 1,
+    "never": 0,
+    "missed": 1,
+    "missed_pct": 4.8,
+    "median_lag_h": 12.3,
+    "over_7d": 1
+   }
+  },
+  "elixir": {
+   "both": {
+    "n": 19,
+    "on_time": 10,
+    "late": 9,
+    "never": 0,
+    "missed": 9,
+    "missed_pct": 47.4,
+    "median_lag_h": 46.1,
+    "over_7d": 5
+   },
+   "2025": {
+    "n": 8,
+    "on_time": 2,
+    "late": 6,
+    "never": 0,
+    "missed": 6,
+    "missed_pct": 75.0,
+    "median_lag_h": 66.0,
+    "over_7d": 2
+   },
+   "2026": {
+    "n": 11,
+    "on_time": 8,
+    "late": 3,
+    "never": 0,
+    "missed": 3,
+    "missed_pct": 27.3,
+    "median_lag_h": 30.3,
+    "over_7d": 3
+   }
+  },
+  "openjdk": {
+   "both": {
+    "n": 48,
+    "on_time": 10,
+    "late": 26,
+    "never": 12,
+    "missed": 38,
+    "missed_pct": 79.2,
+    "median_lag_h": 148.8,
+    "over_7d": 14
+   },
+   "2025": {
+    "n": 22,
+    "on_time": 8,
+    "late": 8,
+    "never": 6,
+    "missed": 14,
+    "missed_pct": 63.6,
+    "median_lag_h": 36.5,
+    "over_7d": 3
+   },
+   "2026": {
+    "n": 26,
+    "on_time": 2,
+    "late": 18,
+    "never": 6,
+    "missed": 24,
+    "missed_pct": 92.3,
+    "median_lag_h": 221.4,
+    "over_7d": 11
+   }
+  },
+  "clojure": {
+   "both": {
+    "n": 8,
+    "on_time": 2,
+    "late": 6,
+    "never": 0,
+    "missed": 6,
+    "missed_pct": 75.0,
+    "median_lag_h": 3226.6,
+    "over_7d": 6
+   },
+   "2025": {
+    "n": 4,
+    "on_time": 0,
+    "late": 4,
+    "never": 0,
+    "missed": 4,
+    "missed_pct": 100.0,
+    "median_lag_h": 7247.9,
+    "over_7d": 4
+   },
+   "2026": {
+    "n": 4,
+    "on_time": 2,
+    "late": 2,
+    "never": 0,
+    "missed": 2,
+    "missed_pct": 50.0,
+    "median_lag_h": 192.9,
+    "over_7d": 2
+   }
+  }
+ },
+ "sensitivities": {
+  "weekend hours excluded": {
+   "both": {
+    "n": 452,
+    "on_time": 349,
+    "late": 86,
+    "never": 17,
+    "missed": 103,
+    "missed_pct": 22.8,
+    "median_lag_h": 15.9,
+    "over_7d": 44
+   },
+   "2025": {
+    "n": 205,
+    "on_time": 152,
+    "late": 45,
+    "never": 8,
+    "missed": 53,
+    "missed_pct": 25.9,
+    "median_lag_h": 19.1,
+    "over_7d": 21
+   },
+   "2026": {
+    "n": 247,
+    "on_time": 197,
+    "late": 41,
+    "never": 9,
+    "missed": 50,
+    "missed_pct": 20.2,
+    "median_lag_h": 13.6,
+    "over_7d": 23
+   }
+  },
+  "holidays excluded": {
+   "both": {
+    "n": 452,
+    "on_time": 336,
+    "late": 99,
+    "never": 17,
+    "missed": 116,
+    "missed_pct": 25.7,
+    "median_lag_h": 15.9,
+    "over_7d": 44
+   },
+   "2025": {
+    "n": 205,
+    "on_time": 142,
+    "late": 55,
+    "never": 8,
+    "missed": 63,
+    "missed_pct": 30.7,
+    "median_lag_h": 19.1,
+    "over_7d": 21
+   },
+   "2026": {
+    "n": 247,
+    "on_time": 194,
+    "late": 44,
+    "never": 9,
+    "missed": 53,
+    "missed_pct": 21.5,
+    "median_lag_h": 13.6,
+    "over_7d": 23
+   }
+  },
+  "weekends and holidays excluded": {
+   "both": {
+    "n": 452,
+    "on_time": 352,
+    "late": 83,
+    "never": 17,
+    "missed": 100,
+    "missed_pct": 22.1,
+    "median_lag_h": 15.9,
+    "over_7d": 44
+   },
+   "2025": {
+    "n": 205,
+    "on_time": 152,
+    "late": 45,
+    "never": 8,
+    "missed": 53,
+    "missed_pct": 25.9,
+    "median_lag_h": 19.1,
+    "over_7d": 21
+   },
+   "2026": {
+    "n": 247,
+    "on_time": 200,
+    "late": 38,
+    "never": 9,
+    "missed": 47,
+    "missed_pct": 19.0,
+    "median_lag_h": 13.6,
+    "over_7d": 23
+   }
+  },
+  "over 72 h": {
+   "both": {
+    "n": 452,
+    "on_time": 346,
+    "late": 89,
+    "never": 17,
+    "missed": 106,
+    "missed_pct": 23.5,
+    "median_lag_h": 15.9,
+    "over_7d": 44
+   },
+   "2025": {
+    "n": 205,
+    "on_time": 148,
+    "late": 49,
+    "never": 8,
+    "missed": 57,
+    "missed_pct": 27.8,
+    "median_lag_h": 19.1,
+    "over_7d": 21
+   },
+   "2026": {
+    "n": 247,
+    "on_time": 198,
+    "late": 40,
+    "never": 9,
+    "missed": 49,
+    "missed_pct": 19.8,
+    "median_lag_h": 13.6,
+    "over_7d": 23
+   }
+  },
+  "over 7 days": {
+   "both": {
+    "n": 452,
+    "on_time": 391,
+    "late": 44,
+    "never": 17,
+    "missed": 61,
+    "missed_pct": 13.5,
+    "median_lag_h": 15.9,
+    "over_7d": 44
+   },
+   "2025": {
+    "n": 205,
+    "on_time": 176,
+    "late": 21,
+    "never": 8,
+    "missed": 29,
+    "missed_pct": 14.1,
+    "median_lag_h": 19.1,
+    "over_7d": 21
+   },
+   "2026": {
+    "n": 247,
+    "on_time": 215,
+    "late": 23,
+    "never": 9,
+    "missed": 32,
+    "missed_pct": 13.0,
+    "median_lag_h": 13.6,
+    "over_7d": 23
+   }
+  },
+  "x.y.0 releases only": {
+   "both": {
+    "n": 103,
+    "on_time": 82,
+    "late": 19,
+    "never": 2,
+    "missed": 21,
+    "missed_pct": 20.4,
+    "median_lag_h": 16.5,
+    "over_7d": 4
+   },
+   "2025": {
+    "n": 49,
+    "on_time": 39,
+    "late": 9,
+    "never": 1,
+    "missed": 10,
+    "missed_pct": 20.4,
+    "median_lag_h": 18.4,
+    "over_7d": 2
+   },
+   "2026": {
+    "n": 54,
+    "on_time": 43,
+    "late": 10,
+    "never": 1,
+    "missed": 11,
+    "missed_pct": 20.4,
+    "median_lag_h": 7.2,
+    "over_7d": 2
+   }
+  },
+  "without openjdk": {
+   "both": {
+    "n": 404,
+    "on_time": 325,
+    "late": 74,
+    "never": 5,
+    "missed": 79,
+    "missed_pct": 19.6,
+    "median_lag_h": 14.5,
+    "over_7d": 30
+   },
+   "2025": {
+    "n": 183,
+    "on_time": 133,
+    "late": 48,
+    "never": 2,
+    "missed": 50,
+    "missed_pct": 27.3,
+    "median_lag_h": 18.8,
+    "over_7d": 18
+   },
+   "2026": {
+    "n": 221,
+    "on_time": 192,
+    "late": 26,
+    "never": 3,
+    "missed": 29,
+    "missed_pct": 13.1,
+    "median_lag_h": 12.9,
+    "over_7d": 12
+   }
+  },
+  "without clojure": {
+   "both": {
+    "n": 444,
+    "on_time": 333,
+    "late": 94,
+    "never": 17,
+    "missed": 111,
+    "missed_pct": 25.0,
+    "median_lag_h": 14.9,
+    "over_7d": 38
+   },
+   "2025": {
+    "n": 201,
+    "on_time": 141,
+    "late": 52,
+    "never": 8,
+    "missed": 60,
+    "missed_pct": 29.9,
+    "median_lag_h": 18.9,
+    "over_7d": 17
+   },
+   "2026": {
+    "n": 243,
+    "on_time": 192,
+    "late": 42,
+    "never": 9,
+    "missed": 51,
+    "missed_pct": 21.0,
+    "median_lag_h": 13.6,
+    "over_7d": 21
+   }
+  },
+  "without openjdk and clojure": {
+   "both": {
+    "n": 396,
+    "on_time": 323,
+    "late": 68,
+    "never": 5,
+    "missed": 73,
+    "missed_pct": 18.4,
+    "median_lag_h": 14.4,
+    "over_7d": 24
+   },
+   "2025": {
+    "n": 179,
+    "on_time": 133,
+    "late": 44,
+    "never": 2,
+    "missed": 46,
+    "missed_pct": 25.7,
+    "median_lag_h": 18.4,
+    "over_7d": 14
+   },
+   "2026": {
+    "n": 217,
+    "on_time": 190,
+    "late": 24,
+    "never": 3,
+    "missed": 27,
+    "missed_pct": 12.4,
+    "median_lag_h": 12.7,
+    "over_7d": 10
+   }
+  },
+  "security releases only": {
+   "both": {
+    "n": 214,
+    "on_time": 148,
+    "late": 53,
+    "never": 13,
+    "missed": 66,
+    "missed_pct": 30.8,
+    "median_lag_h": 15.9,
+    "over_7d": 27
+   },
+   "2025": {
+    "n": 73,
+    "on_time": 48,
+    "late": 18,
+    "never": 7,
+    "missed": 25,
+    "missed_pct": 34.2,
+    "median_lag_h": 15.9,
+    "over_7d": 9
+   },
+   "2026": {
+    "n": 141,
+    "on_time": 100,
+    "late": 35,
+    "never": 6,
+    "missed": 41,
+    "missed_pct": 29.1,
+    "median_lag_h": 14.4,
+    "over_7d": 18
+   }
+  },
+  "security, without openjdk": {
+   "both": {
+    "n": 170,
+    "on_time": 138,
+    "late": 29,
+    "never": 3,
+    "missed": 32,
+    "missed_pct": 18.8,
+    "median_lag_h": 14.1,
+    "over_7d": 14
+   },
+   "2025": {
+    "n": 53,
+    "on_time": 40,
+    "late": 11,
+    "never": 2,
+    "missed": 13,
+    "missed_pct": 24.5,
+    "median_lag_h": 15.9,
+    "over_7d": 6
+   },
+   "2026": {
+    "n": 117,
+    "on_time": 98,
+    "late": 18,
+    "never": 1,
+    "missed": 19,
+    "missed_pct": 16.2,
+    "median_lag_h": 13.6,
+    "over_7d": 8
+   }
+  },
+  "without upstream releases of 1 Apr-18 May 2026": {
+   "both": {
+    "n": 424,
+    "on_time": 323,
+    "late": 87,
+    "never": 14,
+    "missed": 101,
+    "missed_pct": 23.8,
+    "median_lag_h": 14.9,
+    "over_7d": 31
+   },
+   "2025": {
+    "n": 205,
+    "on_time": 141,
+    "late": 56,
+    "never": 8,
+    "missed": 64,
+    "missed_pct": 31.2,
+    "median_lag_h": 19.1,
+    "over_7d": 21
+   },
+   "2026": {
+    "n": 219,
+    "on_time": 182,
+    "late": 31,
+    "never": 6,
+    "missed": 37,
+    "missed_pct": 16.9,
+    "median_lag_h": 12.8,
+    "over_7d": 10
+   }
+  },
+  "only 1 Apr-18 May 2026": {
+   "both": {
+    "n": 28,
+    "on_time": 12,
+    "late": 13,
+    "never": 3,
+    "missed": 16,
+    "missed_pct": 57.1,
+    "median_lag_h": 259.9,
+    "over_7d": 13
+   },
+   "2025": {
+    "n": 0,
+    "on_time": 0,
+    "late": 0,
+    "never": 0,
+    "missed": 0,
+    "missed_pct": null,
+    "median_lag_h": null,
+    "over_7d": 0
+   },
+   "2026": {
+    "n": 28,
+    "on_time": 12,
+    "late": 13,
+    "never": 3,
+    "missed": 16,
+    "missed_pct": 57.1,
+    "median_lag_h": 259.9,
+    "over_7d": 13
+   }
+  },
+  "lines already carried at release": {
+   "both": {
+    "n": 430,
+    "on_time": 327,
+    "late": 89,
+    "never": 14,
+    "missed": 103,
+    "missed_pct": 24.0,
+    "median_lag_h": 14.9,
+    "over_7d": 37
+   },
+   "2025": {
+    "n": 193,
+    "on_time": 137,
+    "late": 50,
+    "never": 6,
+    "missed": 56,
+    "missed_pct": 29.0,
+    "median_lag_h": 18.8,
+    "over_7d": 19
+   },
+   "2026": {
+    "n": 237,
+    "on_time": 190,
+    "late": 39,
+    "never": 8,
+    "missed": 47,
+    "missed_pct": 19.8,
+    "median_lag_h": 13.5,
+    "over_7d": 18
+   }
+  },
+  "without openjdk, weekends and holidays excluded": {
+   "both": {
+    "n": 404,
+    "on_time": 340,
+    "late": 59,
+    "never": 5,
+    "missed": 64,
+    "missed_pct": 15.8,
+    "median_lag_h": 14.5,
+    "over_7d": 30
+   },
+   "2025": {
+    "n": 183,
+    "on_time": 144,
+    "late": 37,
+    "never": 2,
+    "missed": 39,
+    "missed_pct": 21.3,
+    "median_lag_h": 18.8,
+    "over_7d": 18
+   },
+   "2026": {
+    "n": 221,
+    "on_time": 196,
+    "late": 22,
+    "never": 3,
+    "missed": 25,
+    "missed_pct": 11.3,
+    "median_lag_h": 12.9,
+    "over_7d": 12
+   }
+  }
+ },
+ "with_four_part_temurin": {
+  "four_part": 11,
+  "tagged": 0,
+  "n": 463,
+  "missed": 128,
+  "missed_pct": 27.6
+ },
+ "by_half_year": {
+  "2025H1": {
+   "all": {
+    "n": 100,
+    "on_time": 81,
+    "late": 13,
+    "never": 6,
+    "missed": 19,
+    "missed_pct": 19.0,
+    "median_lag_h": 16.2,
+    "over_7d": 2
+   },
+   "without_openjdk": {
+    "n": 89,
+    "on_time": 76,
+    "late": 13,
+    "never": 0,
+    "missed": 13,
+    "missed_pct": 14.6,
+    "median_lag_h": 17.3,
+    "over_7d": 2
+   }
+  },
+  "2025H2": {
+   "all": {
+    "n": 105,
+    "on_time": 60,
+    "late": 43,
+    "never": 2,
+    "missed": 45,
+    "missed_pct": 42.9,
+    "median_lag_h": 20.6,
+    "over_7d": 19
+   },
+   "without_openjdk": {
+    "n": 94,
+    "on_time": 57,
+    "late": 35,
+    "never": 2,
+    "missed": 37,
+    "missed_pct": 39.4,
+    "median_lag_h": 18.9,
+    "over_7d": 16
+   }
+  },
+  "2026H1": {
+   "all": {
+    "n": 105,
+    "on_time": 71,
+    "late": 25,
+    "never": 9,
+    "missed": 34,
+    "missed_pct": 32.4,
+    "median_lag_h": 16.0,
+    "over_7d": 17
+   },
+   "without_openjdk": {
+    "n": 93,
+    "on_time": 71,
+    "late": 19,
+    "never": 3,
+    "missed": 22,
+    "missed_pct": 23.7,
+    "median_lag_h": 14.4,
+    "over_7d": 11
+   }
+  },
+  "2026H2": {
+   "all": {
+    "n": 142,
+    "on_time": 123,
+    "late": 19,
+    "never": 0,
+    "missed": 19,
+    "missed_pct": 13.4,
+    "median_lag_h": 11.4,
+    "over_7d": 6
+   },
+   "without_openjdk": {
+    "n": 128,
+    "on_time": 121,
+    "late": 7,
+    "never": 0,
+    "missed": 7,
+    "missed_pct": 5.5,
+    "median_lag_h": 9.5,
+    "over_7d": 1
+   }
+  }
+ },
+ "never": [
+  [
+   "python",
+   "3.14.4",
+   "2026-04-08T15:08:59Z",
+   "security",
+   "3.14.5",
+   "2026-05-12T13:09:44Z"
+  ],
+  [
+   "php",
+   "8.3.23",
+   "2025-07-03T23:59:59Z",
+   "security",
+   "8.3.24",
+   "2025-07-30T13:29:09Z"
+  ],
+  [
+   "php",
+   "8.4.10",
+   "2025-07-03T23:59:59Z",
+   "security",
+   "8.4.11",
+   "2025-07-30T13:29:09Z"
+  ],
+  [
+   "php",
+   "8.4.20",
+   "2026-04-09T23:59:59Z",
+   "",
+   "8.4.21",
+   "2026-05-18T19:56:00Z"
+  ],
+  [
+   "php",
+   "8.5.5",
+   "2026-04-09T23:59:59Z",
+   "",
+   "8.5.6",
+   "2026-05-18T19:56:00Z"
+  ],
+  [
+   "openjdk",
+   "8.0.452",
+   "2025-04-17T20:32:55Z",
+   "security",
+   "8.0.462",
+   "2025-07-30T17:40:27Z"
+  ],
+  [
+   "openjdk",
+   "8.0.482",
+   "2026-02-02T16:20:37Z",
+   "security",
+   "8.0.492",
+   "2026-05-18T22:24:56Z"
+  ],
+  [
+   "openjdk",
+   "11.0.27",
+   "2025-04-17T10:44:55Z",
+   "security",
+   "11.0.28",
+   "2025-07-30T17:40:27Z"
+  ],
+  [
+   "openjdk",
+   "11.0.30",
+   "2026-02-03T16:23:08Z",
+   "security",
+   "11.0.31",
+   "2026-05-18T22:24:56Z"
+  ],
+  [
+   "openjdk",
+   "17.0.15",
+   "2025-04-16T19:56:16Z",
+   "security",
+   "17.0.16",
+   "2025-07-30T17:40:27Z"
+  ],
+  [
+   "openjdk",
+   "17.0.18",
+   "2026-01-29T16:19:20Z",
+   "security",
+   "17.0.19",
+   "2026-05-18T22:42:54Z"
+  ],
+  [
+   "openjdk",
+   "21.0.7",
+   "2025-04-17T14:47:01Z",
+   "security",
+   "21.0.8",
+   "2025-07-30T17:40:27Z"
+  ],
+  [
+   "openjdk",
+   "21.0.10",
+   "2026-01-28T16:40:29Z",
+   "security",
+   "21.0.11",
+   "2026-05-18T22:42:54Z"
+  ],
+  [
+   "openjdk",
+   "24.0",
+   "2025-03-20T13:32:47Z",
+   "",
+   "24.0.2",
+   "2025-07-23T17:10:32Z"
+  ],
+  [
+   "openjdk",
+   "24.0.1",
+   "2025-04-16T23:38:16Z",
+   "security",
+   "24.0.2",
+   "2025-07-23T17:10:32Z"
+  ],
+  [
+   "openjdk",
+   "25.0.2",
+   "2026-01-29T16:16:25Z",
+   "security",
+   "25.0.3",
+   "2026-05-18T22:42:54Z"
+  ],
+  [
+   "openjdk",
+   "26.0",
+   "2026-03-31T10:21:52Z",
+   "",
+   "26.0.1",
+   "2026-05-18T22:49:25Z"
+  ]
+ ],
+ "four_part_temurin": {
+  "11.0.32.1": "2026-08-24T14:56:39Z",
+  "11.0.33.1": "2026-11-23T18:43:13Z",
+  "17.0.20.1": "2026-09-01T07:49:05Z",
+  "17.0.21.1": "2026-11-20T21:53:27Z",
+  "21.0.12.1": "2026-08-21T11:45:17Z",
+  "21.0.13.1": "2026-11-21T12:15:05Z",
+  "25.0.4.1": "2026-08-21T11:42:25Z",
+  "25.0.5.1": "2026-11-20T11:09:33Z",
+  "26.0.2.1": "2026-08-27T11:59:38Z",
+  "27.0.1.0.2": "2026-10-28T10:44:15Z",
+  "27.0.1.1": "2026-11-23T15:03:30Z"
+ },
+ "published_by_cimg_not_in_upstream_list": [
+  [
+   "php",
+   "8.3.18",
+   "2025-03-12T18:31:33Z"
+  ],
+  [
+   "php",
+   "8.4.9",
+   "2025-07-23T20:08:10Z"
+  ]
+ ],
+ "hub_check": {
+  "versions_pushed_once": 305,
+  "median_h_commit_to_hub": 0.02,
+  "max_h": 9930.6,
+  "min_h": 0.01,
+  "flips_to_late_on_hub_time": [
+   [
+    "python",
+    "3.13.16"
+   ]
+  ],
+  "far": [
+   [
+    "python",
+    "3.11.18",
+    4.4
+   ],
+   [
+    "openjdk",
+    "8.0.512",
+    118.4
+   ],
+   [
+    "openjdk",
+    "25.0",
+    9930.6
+   ]
+  ]
+ },
+ "ci": {
+  "pass": 189,
+  "fail": 2,
+  "expired": 244,
+  "": 19
+ }
+}

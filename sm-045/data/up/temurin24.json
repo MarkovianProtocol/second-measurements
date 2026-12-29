@@ -1,0 +1,2086 @@
+[
+{
+"tag_name": "jdk-24.0.2+12",
+"published_at": "2025-07-17T18:45:38Z",
+"prerelease": false,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24.0.2_12.tar.gz",
+"created_at": "2025-07-25T17:22:15Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24.0.2_12.tar.gz.json",
+"created_at": "2025-07-25T17:21:41Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24.0.2_12.tar.gz.sha256.txt",
+"created_at": "2025-07-25T17:21:42Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24.0.2_12.tar.gz.sig",
+"created_at": "2025-07-25T17:21:42Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24.0.2_12.tar.gz",
+"created_at": "2025-07-17T18:50:18Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24.0.2_12.tar.gz.json",
+"created_at": "2025-07-17T18:50:26Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24.0.2_12.tar.gz.sha256.txt",
+"created_at": "2025-07-17T18:50:26Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24.0.2_12.tar.gz.sig",
+"created_at": "2025-07-17T18:49:54Z"
+}
+]
+},
+{
+"tag_name": "jdk-24.0.1+9.1",
+"published_at": "2025-04-28T14:02:18Z",
+"prerelease": false,
+"assets": []
+},
+{
+"tag_name": "jdk-24.0.1+9",
+"published_at": "2025-04-16T14:16:33Z",
+"prerelease": false,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24.0.1_9.tar.gz",
+"created_at": "2025-04-16T23:38:10Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24.0.1_9.tar.gz.json",
+"created_at": "2025-04-16T23:38:03Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24.0.1_9.tar.gz.sha256.txt",
+"created_at": "2025-04-16T23:38:16Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24.0.1_9.tar.gz.sig",
+"created_at": "2025-04-16T23:37:57Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24.0.1_9.tar.gz",
+"created_at": "2025-04-16T23:19:32Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24.0.1_9.tar.gz.json",
+"created_at": "2025-04-16T23:20:02Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24.0.1_9.tar.gz.sha256.txt",
+"created_at": "2025-04-16T23:19:27Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24.0.1_9.tar.gz.sig",
+"created_at": "2025-04-16T23:20:04Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+36",
+"published_at": "2025-03-20T09:06:52Z",
+"prerelease": false,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_36.tar.gz",
+"created_at": "2025-03-20T09:07:29Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_36.tar.gz.json",
+"created_at": "2025-03-20T09:07:22Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_36.tar.gz.sha256.txt",
+"created_at": "2025-03-20T09:07:25Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_36.tar.gz.sig",
+"created_at": "2025-03-20T09:07:25Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_36.tar.gz",
+"created_at": "2025-03-20T13:32:21Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_36.tar.gz.json",
+"created_at": "2025-03-20T13:32:28Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_36.tar.gz.sha256.txt",
+"created_at": "2025-03-20T13:32:47Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_36.tar.gz.sig",
+"created_at": "2025-03-20T13:32:46Z"
+}
+]
+},
+{
+"tag_name": "jdk24u-2025-08-18-07-08-beta",
+"published_at": "2025-08-18T07:25:52Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-08-18-07-08.tar.gz",
+"created_at": "2025-08-18T07:31:10Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-08-18-07-08.tar.gz.json",
+"created_at": "2025-08-18T07:25:54Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-08-18-07-08.tar.gz.sha256.txt",
+"created_at": "2025-08-18T07:27:20Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-08-18-07-08.tar.gz.sig",
+"created_at": "2025-08-18T07:26:55Z"
+}
+]
+},
+{
+"tag_name": "jdk24u-2025-08-11-03-41-beta",
+"published_at": "2025-08-11T04:01:53Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-08-11-03-41.tar.gz",
+"created_at": "2025-08-11T04:08:12Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-08-11-03-41.tar.gz.json",
+"created_at": "2025-08-11T04:07:36Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-08-11-03-41.tar.gz.sha256.txt",
+"created_at": "2025-08-11T04:05:34Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-08-11-03-41.tar.gz.sig",
+"created_at": "2025-08-11T04:12:00Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-08-11-03-41.tar.gz",
+"created_at": "2025-08-11T04:03:31Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-08-11-03-41.tar.gz.json",
+"created_at": "2025-08-11T04:07:50Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-08-11-03-41.tar.gz.sha256.txt",
+"created_at": "2025-08-11T04:02:59Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-08-11-03-41.tar.gz.sig",
+"created_at": "2025-08-11T04:07:31Z"
+}
+]
+},
+{
+"tag_name": "jdk24u-2025-08-05-03-41-beta",
+"published_at": "2025-08-05T04:05:14Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-08-05-03-41.tar.gz",
+"created_at": "2025-08-05T04:09:27Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-08-05-03-41.tar.gz.json",
+"created_at": "2025-08-05T04:13:39Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-08-05-03-41.tar.gz.sha256.txt",
+"created_at": "2025-08-05T04:08:35Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-08-05-03-41.tar.gz.sig",
+"created_at": "2025-08-05T04:19:11Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-08-05-03-41.tar.gz",
+"created_at": "2025-08-05T04:14:06Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-08-05-03-41.tar.gz.json",
+"created_at": "2025-08-05T04:08:07Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-08-05-03-41.tar.gz.sha256.txt",
+"created_at": "2025-08-05T04:12:45Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-08-05-03-41.tar.gz.sig",
+"created_at": "2025-08-05T04:12:18Z"
+}
+]
+},
+{
+"tag_name": "jdk24u-2025-07-29-20-54-beta",
+"published_at": "2025-07-29T21:20:00Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-07-29-20-54.tar.gz",
+"created_at": "2025-07-29T21:27:15Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-07-29-20-54.tar.gz.json",
+"created_at": "2025-07-29T21:26:16Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-07-29-20-54.tar.gz.sha256.txt",
+"created_at": "2025-07-29T21:21:29Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-07-29-20-54.tar.gz.sig",
+"created_at": "2025-07-29T21:24:41Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-07-29-20-54.tar.gz",
+"created_at": "2025-07-29T21:30:20Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-07-29-20-54.tar.gz.json",
+"created_at": "2025-07-29T21:31:05Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-07-29-20-54.tar.gz.sha256.txt",
+"created_at": "2025-07-29T21:30:27Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-07-29-20-54.tar.gz.sig",
+"created_at": "2025-07-29T21:33:02Z"
+}
+]
+},
+{
+"tag_name": "jdk24u-2025-07-15-02-17-beta",
+"published_at": "2025-07-15T02:42:06Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-07-15-02-17.tar.gz",
+"created_at": "2025-07-15T02:49:42Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-07-15-02-17.tar.gz.json",
+"created_at": "2025-07-15T02:45:04Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-07-15-02-17.tar.gz.sha256.txt",
+"created_at": "2025-07-15T02:42:26Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-07-15-02-17.tar.gz.sig",
+"created_at": "2025-07-15T02:43:28Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-07-15-02-17.tar.gz",
+"created_at": "2025-07-15T02:45:37Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-07-15-02-17.tar.gz.json",
+"created_at": "2025-07-15T02:53:09Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-07-15-02-17.tar.gz.sha256.txt",
+"created_at": "2025-07-15T02:53:41Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-07-15-02-17.tar.gz.sig",
+"created_at": "2025-07-15T02:46:03Z"
+}
+]
+},
+{
+"tag_name": "jdk24u-2025-07-06-09-14-beta",
+"published_at": "2025-07-06T09:36:48Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-07-06-09-14.tar.gz",
+"created_at": "2025-07-06T09:43:27Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-07-06-09-14.tar.gz.json",
+"created_at": "2025-07-06T09:37:27Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-07-06-09-14.tar.gz.sha256.txt",
+"created_at": "2025-07-06T09:41:50Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-07-06-09-14.tar.gz.sig",
+"created_at": "2025-07-06T09:44:53Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-07-06-09-14.tar.gz",
+"created_at": "2025-07-06T09:43:15Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-07-06-09-14.tar.gz.json",
+"created_at": "2025-07-06T09:45:32Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-07-06-09-14.tar.gz.sha256.txt",
+"created_at": "2025-07-06T09:45:54Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-07-06-09-14.tar.gz.sig",
+"created_at": "2025-07-06T09:37:11Z"
+}
+]
+},
+{
+"tag_name": "jdk24u-2025-06-23-14-55-beta",
+"published_at": "2025-06-23T15:14:24Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-23-14-55.tar.gz",
+"created_at": "2025-06-23T15:25:02Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-23-14-55.tar.gz.json",
+"created_at": "2025-06-23T15:18:15Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-23-14-55.tar.gz.sha256.txt",
+"created_at": "2025-06-23T15:25:44Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-23-14-55.tar.gz.sig",
+"created_at": "2025-06-23T15:14:28Z"
+}
+]
+},
+{
+"tag_name": "jdk24u-2025-06-18-01-09-beta",
+"published_at": "2025-06-18T01:33:56Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-18-01-09.tar.gz",
+"created_at": "2025-06-18T01:34:35Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-18-01-09.tar.gz.json",
+"created_at": "2025-06-18T01:46:19Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-18-01-09.tar.gz.sha256.txt",
+"created_at": "2025-06-18T01:34:26Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-18-01-09.tar.gz.sig",
+"created_at": "2025-06-18T01:44:12Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-06-18-01-09.tar.gz",
+"created_at": "2025-06-18T01:35:48Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-06-18-01-09.tar.gz.json",
+"created_at": "2025-06-18T01:45:41Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-06-18-01-09.tar.gz.sha256.txt",
+"created_at": "2025-06-18T01:35:56Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-06-18-01-09.tar.gz.sig",
+"created_at": "2025-06-18T01:34:27Z"
+}
+]
+},
+{
+"tag_name": "jdk24u-2025-06-09-08-20-beta",
+"published_at": "2025-06-09T09:04:21Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-09-08-20.tar.gz",
+"created_at": "2025-06-09T09:13:47Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-09-08-20.tar.gz.json",
+"created_at": "2025-06-09T09:08:37Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-09-08-20.tar.gz.sha256.txt",
+"created_at": "2025-06-09T09:07:20Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-09-08-20.tar.gz.sig",
+"created_at": "2025-06-09T09:15:30Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-06-09-08-20.tar.gz",
+"created_at": "2025-06-09T09:12:51Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-06-09-08-20.tar.gz.json",
+"created_at": "2025-06-09T09:06:05Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-06-09-08-20.tar.gz.sha256.txt",
+"created_at": "2025-06-09T09:05:15Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-06-09-08-20.tar.gz.sig",
+"created_at": "2025-06-09T09:06:52Z"
+}
+]
+},
+{
+"tag_name": "jdk24u-2025-06-05-21-35-beta",
+"published_at": "2025-06-05T21:58:20Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-05-21-35.tar.gz",
+"created_at": "2025-06-05T21:58:39Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-05-21-35.tar.gz.json",
+"created_at": "2025-06-05T21:58:21Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-05-21-35.tar.gz.sha256.txt",
+"created_at": "2025-06-05T22:01:09Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-05-21-35.tar.gz.sig",
+"created_at": "2025-06-05T22:04:07Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-06-05-21-35.tar.gz",
+"created_at": "2025-06-05T22:00:31Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-06-05-21-35.tar.gz.json",
+"created_at": "2025-06-05T22:03:11Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-06-05-21-35.tar.gz.sha256.txt",
+"created_at": "2025-06-05T22:01:07Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-06-05-21-35.tar.gz.sig",
+"created_at": "2025-06-05T22:07:19Z"
+}
+]
+},
+{
+"tag_name": "jdk24u-2025-06-02-16-38-beta",
+"published_at": "2025-06-02T16:56:09Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-02-16-38.tar.gz",
+"created_at": "2025-06-02T17:04:16Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-02-16-38.tar.gz.json",
+"created_at": "2025-06-02T17:01:07Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-02-16-38.tar.gz.sha256.txt",
+"created_at": "2025-06-02T17:03:10Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-06-02-16-38.tar.gz.sig",
+"created_at": "2025-06-02T16:59:44Z"
+}
+]
+},
+{
+"tag_name": "jdk24u-2025-05-30-13-09-beta",
+"published_at": "2025-05-30T14:11:03Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-30-13-09.tar.gz",
+"created_at": "2025-05-30T14:11:10Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-30-13-09.tar.gz.json",
+"created_at": "2025-05-30T14:12:27Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-30-13-09.tar.gz.sha256.txt",
+"created_at": "2025-05-30T14:14:14Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-30-13-09.tar.gz.sig",
+"created_at": "2025-05-30T14:12:39Z"
+}
+]
+},
+{
+"tag_name": "jdk24u-2025-05-27-08-47-beta",
+"published_at": "2025-05-27T09:08:52Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-27-08-47.tar.gz",
+"created_at": "2025-05-27T09:09:50Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-27-08-47.tar.gz.json",
+"created_at": "2025-05-27T09:16:33Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-27-08-47.tar.gz.sha256.txt",
+"created_at": "2025-05-27T09:09:16Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-27-08-47.tar.gz.sig",
+"created_at": "2025-05-27T09:11:57Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-05-27-08-47.tar.gz",
+"created_at": "2025-05-27T09:18:07Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-05-27-08-47.tar.gz.json",
+"created_at": "2025-05-27T09:11:51Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-05-27-08-47.tar.gz.sha256.txt",
+"created_at": "2025-05-27T09:10:34Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-05-27-08-47.tar.gz.sig",
+"created_at": "2025-05-27T09:10:25Z"
+}
+]
+},
+{
+"tag_name": "jdk24u-2025-05-19-22-17-beta",
+"published_at": "2025-05-19T22:42:43Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-19-22-17.tar.gz",
+"created_at": "2025-05-19T22:52:32Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-19-22-17.tar.gz.json",
+"created_at": "2025-05-19T22:42:43Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-19-22-17.tar.gz.sha256.txt",
+"created_at": "2025-05-19T22:49:30Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-19-22-17.tar.gz.sig",
+"created_at": "2025-05-19T22:55:07Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-05-19-22-17.tar.gz",
+"created_at": "2025-05-19T22:49:42Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-05-19-22-17.tar.gz.json",
+"created_at": "2025-05-19T22:44:20Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-05-19-22-17.tar.gz.sha256.txt",
+"created_at": "2025-05-19T22:43:13Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-05-19-22-17.tar.gz.sig",
+"created_at": "2025-05-19T22:55:08Z"
+}
+]
+},
+{
+"tag_name": "jdk24u-2025-05-10-22-50-beta",
+"published_at": "2025-05-10T23:11:12Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-10-22-50.tar.gz",
+"created_at": "2025-05-10T23:19:55Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-10-22-50.tar.gz.json",
+"created_at": "2025-05-10T23:11:17Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-10-22-50.tar.gz.sha256.txt",
+"created_at": "2025-05-10T23:13:58Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_2025-05-10-22-50.tar.gz.sig",
+"created_at": "2025-05-10T23:14:01Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-05-10-22-50.tar.gz",
+"created_at": "2025-05-10T23:14:25Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-05-10-22-50.tar.gz.json",
+"created_at": "2025-05-10T23:19:11Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-05-10-22-50.tar.gz.sha256.txt",
+"created_at": "2025-05-10T23:11:56Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_2025-05-10-22-50.tar.gz.sig",
+"created_at": "2025-05-10T23:18:30Z"
+}
+]
+},
+{
+"tag_name": "jdk-24.0.2+12-ea-beta",
+"published_at": "2025-10-11T23:02:00Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24.0.2_12-ea.tar.gz",
+"created_at": "2025-10-11T23:16:03Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24.0.2_12-ea.tar.gz.json",
+"created_at": "2025-10-11T23:09:44Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24.0.2_12-ea.tar.gz.sha256.txt",
+"created_at": "2025-10-11T23:03:24Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24.0.2_12-ea.tar.gz.sig",
+"created_at": "2025-10-11T23:06:42Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24.0.2_12-ea.tar.gz",
+"created_at": "2025-10-11T23:18:23Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24.0.2_12-ea.tar.gz.json",
+"created_at": "2025-10-11T23:09:42Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24.0.2_12-ea.tar.gz.sha256.txt",
+"created_at": "2025-10-11T23:02:01Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24.0.2_12-ea.tar.gz.sig",
+"created_at": "2025-10-11T23:11:39Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+9-ea-beta",
+"published_at": "2024-08-02T19:37:56Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_9-ea.tar.gz",
+"created_at": "2024-08-04T15:10:23Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_9-ea.tar.gz.json",
+"created_at": "2024-08-04T15:05:19Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_9-ea.tar.gz.sha256.txt",
+"created_at": "2024-08-04T15:05:57Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_9-ea.tar.gz.sig",
+"created_at": "2024-08-04T15:02:36Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_9-ea.tar.gz",
+"created_at": "2024-08-04T15:08:53Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_9-ea.tar.gz.json",
+"created_at": "2024-08-04T15:03:00Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_9-ea.tar.gz.sha256.txt",
+"created_at": "2024-08-04T15:09:04Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_9-ea.tar.gz.sig",
+"created_at": "2024-08-04T15:08:01Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+8-ea-beta",
+"published_at": "2024-07-27T00:56:50Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_8-ea.tar.gz",
+"created_at": "2024-07-28T13:53:33Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_8-ea.tar.gz.json",
+"created_at": "2024-07-28T13:55:52Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_8-ea.tar.gz.sha256.txt",
+"created_at": "2024-07-28T13:50:30Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_8-ea.tar.gz.sig",
+"created_at": "2024-07-28T13:59:51Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_8-ea.tar.gz",
+"created_at": "2024-07-28T13:59:43Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_8-ea.tar.gz.json",
+"created_at": "2024-07-28T13:55:50Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_8-ea.tar.gz.sha256.txt",
+"created_at": "2024-07-28T13:49:29Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_8-ea.tar.gz.sig",
+"created_at": "2024-07-28T13:51:39Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+7-ea-beta",
+"published_at": "2024-07-18T23:32:21Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_7-ea.tar.gz",
+"created_at": "2024-07-19T00:14:07Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_7-ea.tar.gz.json",
+"created_at": "2024-07-19T00:00:14Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_7-ea.tar.gz.sha256.txt",
+"created_at": "2024-07-19T00:10:11Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_7-ea.tar.gz.sig",
+"created_at": "2024-07-19T00:13:45Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_7-ea.tar.gz",
+"created_at": "2024-07-19T00:11:47Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_7-ea.tar.gz.json",
+"created_at": "2024-07-19T00:12:46Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_7-ea.tar.gz.sha256.txt",
+"created_at": "2024-07-19T00:07:03Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_7-ea.tar.gz.sig",
+"created_at": "2024-07-19T00:00:11Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+6-ea-beta",
+"published_at": "2024-07-11T21:20:43Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_6-ea.tar.gz",
+"created_at": "2024-07-11T23:44:06Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_6-ea.tar.gz.json",
+"created_at": "2024-07-11T23:47:40Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_6-ea.tar.gz.sha256.txt",
+"created_at": "2024-07-11T23:50:32Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_6-ea.tar.gz.sig",
+"created_at": "2024-07-11T23:46:26Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_6-ea.tar.gz",
+"created_at": "2024-07-11T23:51:57Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_6-ea.tar.gz.json",
+"created_at": "2024-07-11T23:52:07Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_6-ea.tar.gz.sha256.txt",
+"created_at": "2024-07-11T23:51:01Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_6-ea.tar.gz.sig",
+"created_at": "2024-07-11T23:50:36Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+5-ea-beta",
+"published_at": "2024-07-05T21:26:21Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_5-ea.tar.gz",
+"created_at": "2024-07-05T22:48:15Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_5-ea.tar.gz.json",
+"created_at": "2024-07-05T22:53:47Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_5-ea.tar.gz.sha256.txt",
+"created_at": "2024-07-05T22:44:38Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_5-ea.tar.gz.sig",
+"created_at": "2024-07-05T22:44:36Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_5-ea.tar.gz",
+"created_at": "2024-07-05T22:47:19Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_5-ea.tar.gz.json",
+"created_at": "2024-07-05T22:43:38Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_5-ea.tar.gz.sha256.txt",
+"created_at": "2024-07-05T22:48:25Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_5-ea.tar.gz.sig",
+"created_at": "2024-07-05T22:45:08Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+4-ea-beta",
+"published_at": "2024-07-01T09:41:08Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_4-ea.tar.gz",
+"created_at": "2024-07-01T09:42:39Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_4-ea.tar.gz.json",
+"created_at": "2024-07-01T09:44:12Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_4-ea.tar.gz.sha256.txt",
+"created_at": "2024-07-01T09:48:46Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_4-ea.tar.gz.sig",
+"created_at": "2024-07-01T09:48:45Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_4-ea.tar.gz",
+"created_at": "2024-07-01T09:47:05Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_4-ea.tar.gz.json",
+"created_at": "2024-07-01T09:44:08Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_4-ea.tar.gz.sha256.txt",
+"created_at": "2024-07-01T09:51:27Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_4-ea.tar.gz.sig",
+"created_at": "2024-07-01T09:51:36Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+36-ea-beta",
+"published_at": "2025-02-11T19:07:25Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_36-ea.tar.gz",
+"created_at": "2025-02-11T19:15:30Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_36-ea.tar.gz.json",
+"created_at": "2025-02-11T19:14:51Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_36-ea.tar.gz.sha256.txt",
+"created_at": "2025-02-11T19:19:20Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_36-ea.tar.gz.sig",
+"created_at": "2025-02-11T19:26:12Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_36-ea.tar.gz",
+"created_at": "2025-02-11T19:17:26Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_36-ea.tar.gz.json",
+"created_at": "2025-02-11T19:26:12Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_36-ea.tar.gz.sha256.txt",
+"created_at": "2025-02-11T19:25:47Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_36-ea.tar.gz.sig",
+"created_at": "2025-02-11T19:14:55Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+35-ea-beta",
+"published_at": "2025-02-08T05:37:12Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_35-ea.tar.gz",
+"created_at": "2025-02-08T05:51:37Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_35-ea.tar.gz.json",
+"created_at": "2025-02-08T05:52:18Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_35-ea.tar.gz.sha256.txt",
+"created_at": "2025-02-08T05:49:59Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_35-ea.tar.gz.sig",
+"created_at": "2025-02-08T05:53:03Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_35-ea.tar.gz",
+"created_at": "2025-02-08T05:44:41Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_35-ea.tar.gz.json",
+"created_at": "2025-02-08T05:45:04Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_35-ea.tar.gz.sha256.txt",
+"created_at": "2025-02-08T05:48:08Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_35-ea.tar.gz.sig",
+"created_at": "2025-02-08T05:39:24Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+34-ea-beta",
+"published_at": "2025-02-03T11:15:15Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_34-ea.tar.gz",
+"created_at": "2025-02-03T11:17:30Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_34-ea.tar.gz.json",
+"created_at": "2025-02-03T11:17:02Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_34-ea.tar.gz.sha256.txt",
+"created_at": "2025-02-03T11:25:49Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_34-ea.tar.gz.sig",
+"created_at": "2025-02-03T11:16:19Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_34-ea.tar.gz",
+"created_at": "2025-02-03T11:18:34Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_34-ea.tar.gz.json",
+"created_at": "2025-02-03T11:17:36Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_34-ea.tar.gz.sha256.txt",
+"created_at": "2025-02-03T11:19:48Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_34-ea.tar.gz.sig",
+"created_at": "2025-02-03T11:19:49Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+33-ea-beta",
+"published_at": "2025-01-24T06:04:56Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_33-ea.tar.gz",
+"created_at": "2025-01-24T06:06:55Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_33-ea.tar.gz.json",
+"created_at": "2025-01-24T06:24:10Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_33-ea.tar.gz.sha256.txt",
+"created_at": "2025-01-24T06:08:44Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_33-ea.tar.gz.sig",
+"created_at": "2025-01-24T06:11:46Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_33-ea.tar.gz",
+"created_at": "2025-01-24T06:05:49Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_33-ea.tar.gz.json",
+"created_at": "2025-01-24T06:09:24Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_33-ea.tar.gz.sha256.txt",
+"created_at": "2025-01-24T06:09:59Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_33-ea.tar.gz.sig",
+"created_at": "2025-01-24T06:12:41Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+32-ea-beta",
+"published_at": "2025-01-18T02:25:33Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_32-ea.tar.gz",
+"created_at": "2025-01-18T02:44:46Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_32-ea.tar.gz.json",
+"created_at": "2025-01-18T02:47:56Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_32-ea.tar.gz.sha256.txt",
+"created_at": "2025-01-18T02:46:16Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_32-ea.tar.gz.sig",
+"created_at": "2025-01-18T02:49:38Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_32-ea.tar.gz",
+"created_at": "2025-01-18T02:35:08Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_32-ea.tar.gz.json",
+"created_at": "2025-01-18T02:49:33Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_32-ea.tar.gz.sha256.txt",
+"created_at": "2025-01-18T02:47:39Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_32-ea.tar.gz.sig",
+"created_at": "2025-01-18T02:35:42Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+31-ea-beta",
+"published_at": "2025-01-12T05:25:07Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_31-ea.tar.gz",
+"created_at": "2025-01-12T05:30:05Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_31-ea.tar.gz.json",
+"created_at": "2025-01-12T05:36:46Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_31-ea.tar.gz.sha256.txt",
+"created_at": "2025-01-12T05:26:44Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_31-ea.tar.gz.sig",
+"created_at": "2025-01-12T05:33:23Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_31-ea.tar.gz",
+"created_at": "2025-01-15T08:38:25Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_31-ea.tar.gz.json",
+"created_at": "2025-01-15T08:39:50Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_31-ea.tar.gz.sha256.txt",
+"created_at": "2025-01-15T08:44:06Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_31-ea.tar.gz.sig",
+"created_at": "2025-01-15T08:42:21Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+30-ea-beta",
+"published_at": "2025-01-06T09:50:35Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_30-ea.tar.gz",
+"created_at": "2025-01-06T09:50:58Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_30-ea.tar.gz.json",
+"created_at": "2025-01-06T10:00:26Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_30-ea.tar.gz.sha256.txt",
+"created_at": "2025-01-06T10:02:18Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_30-ea.tar.gz.sig",
+"created_at": "2025-01-06T09:55:05Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_30-ea.tar.gz",
+"created_at": "2025-01-06T09:59:05Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_30-ea.tar.gz.json",
+"created_at": "2025-01-06T09:50:50Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_30-ea.tar.gz.sha256.txt",
+"created_at": "2025-01-06T09:59:38Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_30-ea.tar.gz.sig",
+"created_at": "2025-01-06T09:54:31Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+3-ea-beta",
+"published_at": "2024-06-22T16:36:41Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_3-ea.tar.gz",
+"created_at": "2024-06-22T16:43:22Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_3-ea.tar.gz.json",
+"created_at": "2024-06-22T16:38:17Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_3-ea.tar.gz.sha256.txt",
+"created_at": "2024-06-22T16:42:33Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_3-ea.tar.gz.sig",
+"created_at": "2024-06-22T16:42:32Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_3-ea.tar.gz",
+"created_at": "2024-06-22T16:41:18Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_3-ea.tar.gz.json",
+"created_at": "2024-06-22T16:45:36Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_3-ea.tar.gz.sha256.txt",
+"created_at": "2024-06-22T16:38:12Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_3-ea.tar.gz.sig",
+"created_at": "2024-06-22T16:40:25Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+29-ea-beta",
+"published_at": "2024-12-23T11:39:02Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_29-ea.tar.gz",
+"created_at": "2024-12-23T11:48:35Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_29-ea.tar.gz.json",
+"created_at": "2024-12-23T11:47:09Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_29-ea.tar.gz.sha256.txt",
+"created_at": "2024-12-23T11:50:40Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_29-ea.tar.gz.sig",
+"created_at": "2024-12-23T11:46:52Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_29-ea.tar.gz",
+"created_at": "2024-12-23T11:43:22Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_29-ea.tar.gz.json",
+"created_at": "2024-12-23T11:43:00Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_29-ea.tar.gz.sha256.txt",
+"created_at": "2024-12-23T11:48:42Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_29-ea.tar.gz.sig",
+"created_at": "2024-12-23T11:41:32Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+28-ea-beta",
+"published_at": "2024-12-16T07:21:07Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_28-ea.tar.gz",
+"created_at": "2024-12-18T22:11:48Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_28-ea.tar.gz.json",
+"created_at": "2024-12-18T22:11:56Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_28-ea.tar.gz.sha256.txt",
+"created_at": "2024-12-18T22:11:56Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_28-ea.tar.gz.sig",
+"created_at": "2024-12-18T22:11:55Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_28-ea.tar.gz",
+"created_at": "2024-12-16T07:28:04Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_28-ea.tar.gz.json",
+"created_at": "2024-12-16T07:26:46Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_28-ea.tar.gz.sha256.txt",
+"created_at": "2024-12-16T07:25:43Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_28-ea.tar.gz.sig",
+"created_at": "2024-12-16T07:24:23Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+27-ea-beta",
+"published_at": "2024-12-13T13:48:30Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_27-ea.tar.gz",
+"created_at": "2024-12-13T14:06:47Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_27-ea.tar.gz.json",
+"created_at": "2024-12-13T13:53:04Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_27-ea.tar.gz.sha256.txt",
+"created_at": "2024-12-13T13:55:18Z"
+},
+{
+"name": "OpenJDK24U-jdk_aarch64_linux_hotspot_24_27-ea.tar.gz.sig",
+"created_at": "2024-12-13T14:05:45Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_27-ea.tar.gz",
+"created_at": "2024-12-13T14:03:33Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_27-ea.tar.gz.json",
+"created_at": "2024-12-13T14:05:16Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_27-ea.tar.gz.sha256.txt",
+"created_at": "2024-12-13T14:04:46Z"
+},
+{
+"name": "OpenJDK24U-jdk_x64_linux_hotspot_24_27-ea.tar.gz.sig",
+"created_at": "2024-12-13T13:52:00Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+26-ea-beta",
+"published_at": "2024-11-30T17:39:12Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_26-ea.tar.gz",
+"created_at": "2024-11-30T17:46:45Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_26-ea.tar.gz.json",
+"created_at": "2024-11-30T17:55:33Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_26-ea.tar.gz.sha256.txt",
+"created_at": "2024-11-30T17:42:31Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_26-ea.tar.gz.sig",
+"created_at": "2024-11-30T17:49:19Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_26-ea.tar.gz",
+"created_at": "2024-11-30T17:48:07Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_26-ea.tar.gz.json",
+"created_at": "2024-11-30T17:53:28Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_26-ea.tar.gz.sha256.txt",
+"created_at": "2024-11-30T17:47:47Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_26-ea.tar.gz.sig",
+"created_at": "2024-11-30T17:50:36Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+25-ea-beta",
+"published_at": "2024-11-25T11:47:06Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_25-ea.tar.gz",
+"created_at": "2024-11-26T23:09:06Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_25-ea.tar.gz.json",
+"created_at": "2024-11-26T23:04:25Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_25-ea.tar.gz.sha256.txt",
+"created_at": "2024-11-26T23:00:19Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_25-ea.tar.gz.sig",
+"created_at": "2024-11-26T23:02:18Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_25-ea.tar.gz",
+"created_at": "2024-11-26T22:58:35Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_25-ea.tar.gz.json",
+"created_at": "2024-11-26T22:58:06Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_25-ea.tar.gz.sha256.txt",
+"created_at": "2024-11-26T23:04:53Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_25-ea.tar.gz.sig",
+"created_at": "2024-11-26T23:06:24Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+24-ea-beta",
+"published_at": "2024-11-18T15:02:15Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_24-ea.tar.gz",
+"created_at": "2024-11-18T15:13:27Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_24-ea.tar.gz.json",
+"created_at": "2024-11-18T15:12:56Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_24-ea.tar.gz.sha256.txt",
+"created_at": "2024-11-18T15:14:16Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_24-ea.tar.gz.sig",
+"created_at": "2024-11-18T15:11:32Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_24-ea.tar.gz",
+"created_at": "2024-11-18T15:14:09Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_24-ea.tar.gz.json",
+"created_at": "2024-11-18T15:03:04Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_24-ea.tar.gz.sha256.txt",
+"created_at": "2024-11-18T15:06:50Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_24-ea.tar.gz.sig",
+"created_at": "2024-11-18T15:06:17Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+23-ea-beta",
+"published_at": "2024-11-09T12:43:21Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_23-ea.tar.gz",
+"created_at": "2024-11-09T12:44:13Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_23-ea.tar.gz.json",
+"created_at": "2024-11-09T12:47:50Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_23-ea.tar.gz.sha256.txt",
+"created_at": "2024-11-09T12:50:59Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_23-ea.tar.gz.sig",
+"created_at": "2024-11-09T12:51:22Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_23-ea.tar.gz",
+"created_at": "2024-11-09T12:51:52Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_23-ea.tar.gz.json",
+"created_at": "2024-11-09T12:52:53Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_23-ea.tar.gz.sha256.txt",
+"created_at": "2024-11-09T12:53:57Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_23-ea.tar.gz.sig",
+"created_at": "2024-11-09T12:51:01Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+22-ea-beta",
+"published_at": "2024-11-02T12:18:44Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_22-ea.tar.gz",
+"created_at": "2024-11-02T12:29:24Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_22-ea.tar.gz.json",
+"created_at": "2024-11-02T12:23:50Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_22-ea.tar.gz.sha256.txt",
+"created_at": "2024-11-02T12:19:31Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_22-ea.tar.gz.sig",
+"created_at": "2024-11-02T12:28:29Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_22-ea.tar.gz",
+"created_at": "2024-11-02T12:31:06Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_22-ea.tar.gz.json",
+"created_at": "2024-11-02T12:18:59Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_22-ea.tar.gz.sha256.txt",
+"created_at": "2024-11-02T12:23:39Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_22-ea.tar.gz.sig",
+"created_at": "2024-11-02T12:35:24Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+21-ea-beta",
+"published_at": "2024-10-26T16:52:37Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_21-ea.tar.gz",
+"created_at": "2024-10-26T17:06:02Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_21-ea.tar.gz.json",
+"created_at": "2024-10-26T16:58:22Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_21-ea.tar.gz.sha256.txt",
+"created_at": "2024-10-26T17:02:09Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_21-ea.tar.gz.sig",
+"created_at": "2024-10-26T16:55:15Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_21-ea.tar.gz",
+"created_at": "2024-10-26T17:02:21Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_21-ea.tar.gz.json",
+"created_at": "2024-10-26T16:57:36Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_21-ea.tar.gz.sha256.txt",
+"created_at": "2024-10-26T17:03:11Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_21-ea.tar.gz.sig",
+"created_at": "2024-10-26T17:05:45Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+20-ea-beta",
+"published_at": "2024-10-17T22:01:58Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_20-ea.tar.gz",
+"created_at": "2024-10-17T22:07:25Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_20-ea.tar.gz.json",
+"created_at": "2024-10-17T22:19:28Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_20-ea.tar.gz.sha256.txt",
+"created_at": "2024-10-17T22:18:40Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_20-ea.tar.gz.sig",
+"created_at": "2024-10-17T22:08:06Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_20-ea.tar.gz",
+"created_at": "2024-10-17T22:16:32Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_20-ea.tar.gz.json",
+"created_at": "2024-10-17T22:13:05Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_20-ea.tar.gz.sha256.txt",
+"created_at": "2024-10-17T22:13:40Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_20-ea.tar.gz.sig",
+"created_at": "2024-10-17T22:14:38Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+19-ea-beta",
+"published_at": "2024-10-10T23:11:39Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_19-ea.tar.gz",
+"created_at": "2024-10-10T23:16:02Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_19-ea.tar.gz.json",
+"created_at": "2024-10-10T23:29:29Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_19-ea.tar.gz.sha256.txt",
+"created_at": "2024-10-10T23:16:50Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_19-ea.tar.gz.sig",
+"created_at": "2024-10-10T23:26:54Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_19-ea.tar.gz",
+"created_at": "2024-10-10T23:24:02Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_19-ea.tar.gz.json",
+"created_at": "2024-10-10T23:18:10Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_19-ea.tar.gz.sha256.txt",
+"created_at": "2024-10-10T23:16:16Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_19-ea.tar.gz.sig",
+"created_at": "2024-10-10T23:28:20Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+18-ea-beta",
+"published_at": "2024-10-05T07:10:56Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_18-ea.tar.gz",
+"created_at": "2024-10-05T07:14:25Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_18-ea.tar.gz.json",
+"created_at": "2024-10-05T07:17:01Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_18-ea.tar.gz.sha256.txt",
+"created_at": "2024-10-05T07:21:26Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_18-ea.tar.gz.sig",
+"created_at": "2024-10-05T07:23:42Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_18-ea.tar.gz",
+"created_at": "2024-10-05T07:22:23Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_18-ea.tar.gz.json",
+"created_at": "2024-10-05T07:19:45Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_18-ea.tar.gz.sha256.txt",
+"created_at": "2024-10-05T07:16:38Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_18-ea.tar.gz.sig",
+"created_at": "2024-10-05T07:11:05Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+17-ea-beta",
+"published_at": "2024-09-27T18:35:06Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_17-ea.tar.gz",
+"created_at": "2024-09-30T09:22:04Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_17-ea.tar.gz.json",
+"created_at": "2024-09-30T09:29:17Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_17-ea.tar.gz.sha256.txt",
+"created_at": "2024-09-30T09:25:30Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_17-ea.tar.gz.sig",
+"created_at": "2024-09-30T09:17:54Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_17-ea.tar.gz",
+"created_at": "2024-09-30T09:26:48Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_17-ea.tar.gz.json",
+"created_at": "2024-09-30T09:29:15Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_17-ea.tar.gz.sha256.txt",
+"created_at": "2024-09-30T09:27:34Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_17-ea.tar.gz.sig",
+"created_at": "2024-09-30T09:20:03Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+16-ea-beta",
+"published_at": "2024-09-19T21:29:01Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_16-ea.tar.gz",
+"created_at": "2024-09-20T16:26:31Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_16-ea.tar.gz.json",
+"created_at": "2024-09-20T16:22:05Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_16-ea.tar.gz.sha256.txt",
+"created_at": "2024-09-20T16:32:00Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_16-ea.tar.gz.sig",
+"created_at": "2024-09-20T16:23:07Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_16-ea.tar.gz",
+"created_at": "2024-09-20T16:30:42Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_16-ea.tar.gz.json",
+"created_at": "2024-09-20T16:27:21Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_16-ea.tar.gz.sha256.txt",
+"created_at": "2024-09-20T16:27:21Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_16-ea.tar.gz.sig",
+"created_at": "2024-09-20T16:23:29Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+15-ea-beta",
+"published_at": "2024-09-12T21:23:33Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_15-ea.tar.gz",
+"created_at": "2024-09-13T05:21:03Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_15-ea.tar.gz.json",
+"created_at": "2024-09-13T05:23:40Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_15-ea.tar.gz.sha256.txt",
+"created_at": "2024-09-13T05:32:11Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_15-ea.tar.gz.sig",
+"created_at": "2024-09-13T05:32:36Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_15-ea.tar.gz",
+"created_at": "2024-09-13T05:31:06Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_15-ea.tar.gz.json",
+"created_at": "2024-09-13T05:20:40Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_15-ea.tar.gz.sha256.txt",
+"created_at": "2024-09-13T05:21:42Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_15-ea.tar.gz.sig",
+"created_at": "2024-09-13T05:32:34Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+14-ea-beta",
+"published_at": "2024-09-06T08:44:26Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_14-ea.tar.gz",
+"created_at": "2024-09-09T09:49:11Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_14-ea.tar.gz.json",
+"created_at": "2024-09-09T09:53:13Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_14-ea.tar.gz.sha256.txt",
+"created_at": "2024-09-09T09:45:58Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_14-ea.tar.gz.sig",
+"created_at": "2024-09-09T09:55:56Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_14-ea.tar.gz",
+"created_at": "2024-09-09T09:51:36Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_14-ea.tar.gz.json",
+"created_at": "2024-09-09T10:00:30Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_14-ea.tar.gz.sha256.txt",
+"created_at": "2024-09-09T09:45:59Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_14-ea.tar.gz.sig",
+"created_at": "2024-09-09T09:53:38Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+13-ea-beta",
+"published_at": "2024-08-30T08:48:58Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_13-ea.tar.gz",
+"created_at": "2024-08-30T22:45:00Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_13-ea.tar.gz.json",
+"created_at": "2024-08-30T22:39:14Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_13-ea.tar.gz.sha256.txt",
+"created_at": "2024-08-30T22:44:20Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_13-ea.tar.gz.sig",
+"created_at": "2024-08-30T22:46:45Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_13-ea.tar.gz",
+"created_at": "2024-08-30T22:37:48Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_13-ea.tar.gz.json",
+"created_at": "2024-08-30T22:43:12Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_13-ea.tar.gz.sha256.txt",
+"created_at": "2024-08-30T22:37:59Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_13-ea.tar.gz.sig",
+"created_at": "2024-08-30T22:38:36Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+12-ea-beta",
+"published_at": "2024-08-23T21:45:52Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_12-ea.tar.gz",
+"created_at": "2024-08-24T04:33:43Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_12-ea.tar.gz.json",
+"created_at": "2024-08-24T04:39:57Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_12-ea.tar.gz.sha256.txt",
+"created_at": "2024-08-24T04:36:46Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_12-ea.tar.gz.sig",
+"created_at": "2024-08-24T04:37:57Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_12-ea.tar.gz",
+"created_at": "2024-08-24T04:26:08Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_12-ea.tar.gz.json",
+"created_at": "2024-08-24T04:39:37Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_12-ea.tar.gz.sha256.txt",
+"created_at": "2024-08-24T04:43:21Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_12-ea.tar.gz.sig",
+"created_at": "2024-08-24T04:42:11Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+11-ea-beta",
+"published_at": "2024-08-16T07:23:39Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_11-ea.tar.gz",
+"created_at": "2024-08-17T08:49:39Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_11-ea.tar.gz.json",
+"created_at": "2024-08-17T09:02:16Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_11-ea.tar.gz.sha256.txt",
+"created_at": "2024-08-17T08:53:54Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_11-ea.tar.gz.sig",
+"created_at": "2024-08-17T08:53:52Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_11-ea.tar.gz",
+"created_at": "2024-08-17T08:56:58Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_11-ea.tar.gz.json",
+"created_at": "2024-08-17T09:02:55Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_11-ea.tar.gz.sha256.txt",
+"created_at": "2024-08-17T08:53:54Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_11-ea.tar.gz.sig",
+"created_at": "2024-08-17T08:48:59Z"
+}
+]
+},
+{
+"tag_name": "jdk-24+10-ea-beta",
+"published_at": "2024-08-09T11:39:29Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_10-ea.tar.gz",
+"created_at": "2024-08-11T11:53:50Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_10-ea.tar.gz.json",
+"created_at": "2024-08-11T11:58:26Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_10-ea.tar.gz.sha256.txt",
+"created_at": "2024-08-11T12:02:36Z"
+},
+{
+"name": "OpenJDK-jdk_aarch64_linux_hotspot_24_10-ea.tar.gz.sig",
+"created_at": "2024-08-11T11:55:28Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_10-ea.tar.gz",
+"created_at": "2024-08-13T20:57:52Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_10-ea.tar.gz.json",
+"created_at": "2024-08-13T20:59:42Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_10-ea.tar.gz.sha256.txt",
+"created_at": "2024-08-13T20:57:59Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_24_10-ea.tar.gz.sig",
+"created_at": "2024-08-13T20:59:42Z"
+}
+]
+},
+{
+"tag_name": "jdk-2024-11-21-16-12-beta",
+"published_at": "2024-11-21T16:15:42Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_2024-11-21-16-12.tar.gz",
+"created_at": "2024-11-21T16:17:04Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_2024-11-21-16-12.tar.gz.json",
+"created_at": "2024-11-21T16:16:27Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_2024-11-21-16-12.tar.gz.sha256.txt",
+"created_at": "2024-11-21T16:17:35Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_2024-11-21-16-12.tar.gz.sig",
+"created_at": "2024-11-21T16:16:06Z"
+}
+]
+},
+{
+"tag_name": "jdk-2024-11-21-14-56-beta",
+"published_at": "2024-11-21T15:01:00Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_2024-11-21-14-56.tar.gz",
+"created_at": "2024-11-21T15:02:18Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_2024-11-21-14-56.tar.gz.json",
+"created_at": "2024-11-21T15:03:20Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_2024-11-21-14-56.tar.gz.sha256.txt",
+"created_at": "2024-11-21T15:01:03Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_2024-11-21-14-56.tar.gz.sig",
+"created_at": "2024-11-21T15:02:01Z"
+}
+]
+},
+{
+"tag_name": "jdk-2024-11-21-13-54-beta",
+"published_at": "2024-11-21T13:59:46Z",
+"prerelease": true,
+"assets": [
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_2024-11-21-13-54.tar.gz",
+"created_at": "2024-11-21T14:01:42Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_2024-11-21-13-54.tar.gz.json",
+"created_at": "2024-11-21T14:00:30Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_2024-11-21-13-54.tar.gz.sha256.txt",
+"created_at": "2024-11-21T13:59:47Z"
+},
+{
+"name": "OpenJDK-jdk_x64_linux_hotspot_2024-11-21-13-54.tar.gz.sig",
+"created_at": "2024-11-21T14:02:46Z"
+}
+]
+},
+{
+"tag_name": "jdk-2024-11-21-12-31-beta",
+"published_at": "2024-11-21T12:34:21Z",
+"prerelease": true,
+"assets": []
+}
+]

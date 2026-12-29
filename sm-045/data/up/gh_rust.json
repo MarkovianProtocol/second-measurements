@@ -1,0 +1,962 @@
+[
+{
+"tag_name": "1.101.0",
+"published_at": "2026-12-24T14:03:34Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.100.1",
+"published_at": "2026-11-27T19:31:41Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.100.0",
+"published_at": "2026-11-12T18:19:42Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.99.1",
+"published_at": "2026-10-16T04:47:44Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.99.0",
+"published_at": "2026-10-01T12:41:12Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.98.1",
+"published_at": "2026-09-03T13:14:07Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.98.0",
+"published_at": "2026-08-20T18:05:33Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.97.1",
+"published_at": "2026-07-16T12:29:15Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.97.0",
+"published_at": "2026-07-09T12:25:16Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.96.1",
+"published_at": "2026-07-05T23:50:27Z",
+"prerelease": false,
+"body": "CVE-2025-15661 CVE-2026-55199 CVE-2026-55200"
+},
+{
+"tag_name": "1.96.0",
+"published_at": "2026-05-28T17:50:42Z",
+"prerelease": false,
+"body": "CVE-2026-5222 CVE-2026-5223"
+},
+{
+"tag_name": "1.95.0",
+"published_at": "2026-04-16T18:19:31Z",
+"prerelease": false,
+"body": "CVE-2026-40200 CVE-2026-6042"
+},
+{
+"tag_name": "1.94.1",
+"published_at": "2026-03-26T13:03:20Z",
+"prerelease": false,
+"body": "CVE-2026-33055 CVE-2026-33056"
+},
+{
+"tag_name": "1.94.0",
+"published_at": "2026-03-05T18:44:15Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.93.1",
+"published_at": "2026-02-12T20:26:57Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.93.0",
+"published_at": "2026-01-22T13:51:49Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.92.0",
+"published_at": "2025-12-11T14:58:25Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.91.1",
+"published_at": "2025-11-10T19:02:09Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.91.0",
+"published_at": "2025-10-30T18:29:40Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.90.0",
+"published_at": "2025-09-18T20:02:56Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.89.0",
+"published_at": "2025-08-07T10:55:11Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.88.0",
+"published_at": "2025-06-26T18:10:22Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.87.0",
+"published_at": "2025-05-15T17:28:21Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.86.0",
+"published_at": "2025-04-03T09:42:40Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.85.1",
+"published_at": "2025-03-23T03:09:05Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.85.0",
+"published_at": "2025-02-20T17:09:32Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.84.1",
+"published_at": "2025-01-31T01:59:23Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.84.0",
+"published_at": "2025-01-09T15:41:56Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.83.0",
+"published_at": "2024-11-28T14:02:00Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.82.0",
+"published_at": "2024-10-17T16:44:34Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.81.0",
+"published_at": "2024-09-05T16:06:36Z",
+"prerelease": false,
+"body": "CVE-2024-43402"
+},
+{
+"tag_name": "1.80.1",
+"published_at": "2024-09-05T01:30:56Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.80.0",
+"published_at": "2024-07-25T20:26:54Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.79.0",
+"published_at": "2024-06-13T14:04:46Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.78.0",
+"published_at": "2024-05-02T12:39:15Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.77.2",
+"published_at": "2024-04-09T22:00:34Z",
+"prerelease": false,
+"body": "CVE-2024-24576"
+},
+{
+"tag_name": "1.77.1",
+"published_at": "2024-03-29T18:03:48Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.77.0",
+"published_at": "2024-03-21T12:57:12Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.76.0",
+"published_at": "2024-02-08T14:07:09Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.75.0",
+"published_at": "2023-12-28T16:21:59Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.74.1",
+"published_at": "2023-12-18T20:43:18Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.74.0",
+"published_at": "2023-11-16T13:49:39Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.73.0",
+"published_at": "2023-10-06T01:49:09Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.72.1",
+"published_at": "2023-09-20T09:55:55Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.72.0",
+"published_at": "2023-08-24T13:46:54Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.71.1",
+"published_at": "2023-09-20T18:06:49Z",
+"prerelease": false,
+"body": "CVE-2023-38497"
+},
+{
+"tag_name": "1.71.0",
+"published_at": "2023-07-13T14:04:19Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.70.0",
+"published_at": "2023-06-01T18:52:53Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.69.0",
+"published_at": "2023-04-20T14:39:46Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.68.2",
+"published_at": "2023-03-28T12:56:09Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.68.1",
+"published_at": "2023-03-27T16:14:40Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.68.0",
+"published_at": "2023-03-09T14:46:46Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.67.1",
+"published_at": "2023-02-10T09:25:10Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.67.0",
+"published_at": "2023-01-26T15:13:55Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.66.1",
+"published_at": "2023-01-11T01:41:44Z",
+"prerelease": false,
+"body": "CVE-2022-46176"
+},
+{
+"tag_name": "1.66.1",
+"published_at": "2023-01-11T01:41:44Z",
+"prerelease": false,
+"body": "CVE-2022-46176"
+},
+{
+"tag_name": "1.66.0",
+"published_at": "2022-12-15T16:11:13Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.65.0",
+"published_at": "2022-11-03T14:08:46Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.64.0",
+"published_at": "2022-09-22T13:31:04Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.63.0",
+"published_at": "2022-08-11T20:49:19Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.62.1",
+"published_at": "2022-07-19T13:40:54Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.62.0",
+"published_at": "2022-06-30T16:33:43Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.61.0",
+"published_at": "2022-05-19T14:19:08Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.60.0",
+"published_at": "2022-04-07T14:02:44Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.59.0",
+"published_at": "2022-02-24T17:00:22Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.58.1",
+"published_at": "2022-01-20T21:54:06Z",
+"prerelease": false,
+"body": "CVE-2022-21658"
+},
+{
+"tag_name": "1.58.0",
+"published_at": "2022-01-13T17:15:38Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.57.0",
+"published_at": "2021-12-02T14:56:17Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.56.1",
+"published_at": "2021-11-01T14:00:12Z",
+"prerelease": false,
+"body": "CVE-2021-42574"
+},
+{
+"tag_name": "1.56.0",
+"published_at": "2021-10-21T14:58:58Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.55.0",
+"published_at": "2021-09-09T14:19:14Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.54.0",
+"published_at": "2021-07-29T14:17:22Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.53.0",
+"published_at": "2021-06-17T14:43:07Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.52.1",
+"published_at": "2021-05-18T20:50:01Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.52.0",
+"published_at": "2021-05-06T15:45:01Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.51.0",
+"published_at": "2021-03-25T13:47:34Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.50.0",
+"published_at": "2021-02-11T14:34:19Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.49.0",
+"published_at": "2020-12-31T14:25:33Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.48.0",
+"published_at": "2020-11-19T14:39:08Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.47.0",
+"published_at": "2020-10-08T12:42:53Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.46.0",
+"published_at": "2020-09-10T05:52:58Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.45.2",
+"published_at": "2020-09-10T05:53:12Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.45.1",
+"published_at": "2020-09-10T05:53:44Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.45.0",
+"published_at": "2020-09-10T08:08:43Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.44.1",
+"published_at": "2020-09-10T05:53:09Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.44.0",
+"published_at": "2020-09-10T08:08:41Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.43.1",
+"published_at": "2020-09-10T08:07:55Z",
+"prerelease": false,
+"body": "CVE-2020-1967"
+},
+{
+"tag_name": "1.43.0",
+"published_at": "2020-09-10T08:08:24Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.42.0",
+"published_at": "2020-09-10T05:53:47Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.41.1",
+"published_at": "2020-09-10T08:08:14Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.41.0",
+"published_at": "2020-09-10T08:08:44Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.40.0",
+"published_at": "2020-09-10T05:53:14Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.39.0",
+"published_at": "2020-09-10T08:08:37Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.38.0",
+"published_at": "2020-09-10T08:07:54Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.37.0",
+"published_at": "2020-09-10T08:08:10Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.36.0",
+"published_at": "2020-09-10T05:53:19Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.35.0",
+"published_at": "2020-09-10T05:53:30Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.34.2",
+"published_at": "2020-09-10T05:53:21Z",
+"prerelease": false,
+"body": "CVE-2019-12083"
+},
+{
+"tag_name": "1.34.1",
+"published_at": "2020-09-10T08:07:58Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.34.0",
+"published_at": "2020-09-10T05:53:41Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.33.0",
+"published_at": "2020-09-10T08:08:23Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.32.0",
+"published_at": "2020-09-10T08:08:40Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.31.1",
+"published_at": "2020-09-10T08:08:30Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.31.0",
+"published_at": "2020-09-10T05:53:42Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.30.1",
+"published_at": "2020-09-10T05:53:16Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.30.0",
+"published_at": "2020-09-10T05:53:28Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.29.2",
+"published_at": "2020-09-10T08:08:17Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.29.1",
+"published_at": "2020-09-10T08:08:09Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.29.0",
+"published_at": "2020-09-10T05:53:11Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.28.0",
+"published_at": "2020-09-10T08:08:19Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.27.2",
+"published_at": "2020-09-10T08:08:13Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.27.1",
+"published_at": "2020-09-10T05:53:39Z",
+"prerelease": false,
+"body": "CVE-2018-1000622"
+},
+{
+"tag_name": "1.27.0",
+"published_at": "2020-09-10T05:53:00Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.26.2",
+"published_at": "2020-09-10T05:53:02Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.26.1",
+"published_at": "2020-09-10T05:53:38Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.26.0",
+"published_at": "2020-09-10T08:07:57Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.25.0",
+"published_at": "2020-09-10T05:53:37Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.24.1",
+"published_at": "2020-09-10T08:08:27Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.24.0",
+"published_at": "2020-09-10T08:08:25Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.23.0",
+"published_at": "2020-09-10T05:53:22Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.22.1",
+"published_at": "2020-09-10T05:53:54Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.22.0",
+"published_at": "2020-09-10T05:53:35Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.21.0",
+"published_at": "2020-09-10T08:08:35Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.20.0",
+"published_at": "2020-09-10T05:53:06Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.19.0",
+"published_at": "2020-09-10T05:53:51Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.18.0",
+"published_at": "2020-09-10T08:08:03Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.17.0",
+"published_at": "2020-09-10T05:53:15Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.16.0",
+"published_at": "2020-09-10T05:52:59Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.15.1",
+"published_at": "2020-09-10T05:53:05Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.15.0",
+"published_at": "2020-09-10T05:53:53Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.14.0",
+"published_at": "2020-09-10T08:07:50Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.13.0",
+"published_at": "2020-09-10T08:08:00Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.1",
+"published_at": "2020-09-10T08:08:01Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.0",
+"published_at": "2020-09-10T05:53:31Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.0",
+"published_at": "2020-09-10T05:53:18Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.10.0",
+"published_at": "2020-09-10T08:08:11Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.9.0",
+"published_at": "2020-09-10T08:08:07Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.8.0",
+"published_at": "2020-09-10T08:08:05Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.7.0",
+"published_at": "2020-09-10T08:07:52Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.6.0",
+"published_at": "2020-09-10T08:08:31Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.5.0",
+"published_at": "2020-09-10T08:08:21Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.4.0",
+"published_at": "2020-09-10T05:53:48Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.3.0",
+"published_at": "2020-09-10T08:08:38Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.2.0",
+"published_at": "2020-09-10T05:53:27Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.1.0",
+"published_at": "2020-09-10T08:07:51Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.0.0",
+"published_at": "2020-09-10T08:07:48Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.0.0-alpha.2",
+"published_at": "2020-09-10T08:08:04Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.0.0-alpha",
+"published_at": "2020-09-10T05:53:24Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "0.12.0",
+"published_at": "2020-09-10T05:53:03Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "0.11.0",
+"published_at": "2020-09-10T05:53:45Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "0.10",
+"published_at": "2020-09-10T05:53:32Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "0.9",
+"published_at": "2020-09-10T05:53:34Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "0.8",
+"published_at": "2020-09-10T08:08:28Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "0.7",
+"published_at": "2020-09-10T05:53:25Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "0.6",
+"published_at": "2020-09-10T08:08:16Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "0.5",
+"published_at": "2020-09-10T05:53:08Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "0.4",
+"published_at": "2020-09-10T08:08:34Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "0.3",
+"published_at": "2020-09-10T08:08:20Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "0.2",
+"published_at": "2020-09-10T05:53:50Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "0.1",
+"published_at": "2020-09-10T08:08:33Z",
+"prerelease": false,
+"body": ""
+}
+]

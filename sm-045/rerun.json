@@ -1,0 +1,176 @@
+{
+ "paper": "sm-045",
+ "title": "CircleCI convenience images and the 48-hour aim",
+ "page": "https://markovianprotocol.com/measurements/sm-045.html",
+ "archive": {
+  "doi": "10.5281/zenodo.25758122",
+  "zenodo_record": 25758123,
+  "name": "sm-045-data.zip",
+  "root": "sm-045",
+  "sha256": "bf259dcea4c9e88327c049bd398180078f497b3024e93ad68da681bcd2699549",
+  "parts": [
+   {
+    "name": "sm-045-data.zip.part00",
+    "url": "https://zenodo.org/api/records/25758123/files/sm-045-data.zip.part00/content",
+    "size": 527668,
+    "sha256": "bf259dcea4c9e88327c049bd398180078f497b3024e93ad68da681bcd2699549"
+   }
+  ]
+ },
+ "requires": {
+  "tools": [],
+  "python_packages": []
+ },
+ "run": [
+  [
+   "{python}",
+   "count.py"
+  ],
+  [
+   "{python}",
+   "tables.py"
+  ]
+ ],
+ "summary": "tables.json",
+ "outputs_to_clear": [
+  "rows.csv",
+  "summary.json",
+  "tables.json"
+ ],
+ "derived_inputs": [],
+ "code": [
+  "count.py",
+  "tables.py"
+ ],
+ "headline": [
+  {
+   "label": "releases counted",
+   "path": [
+    "headline",
+    "releases"
+   ],
+   "published": 430
+  },
+  {
+   "label": "image within 48 hours",
+   "path": [
+    "headline",
+    "on_time"
+   ],
+   "published": 327
+  },
+  {
+   "label": "later",
+   "path": [
+    "headline",
+    "late"
+   ],
+   "published": 89
+  },
+  {
+   "label": "never",
+   "path": [
+    "headline",
+    "never"
+   ],
+   "published": 14
+  },
+  {
+   "label": "missed",
+   "path": [
+    "headline",
+    "missed"
+   ],
+   "published": 103
+  },
+  {
+   "label": "missed, %",
+   "path": [
+    "headline",
+    "pct"
+   ],
+   "published": 24.0
+  },
+  {
+   "label": "openjdk missed (of 42)",
+   "path": [
+    "by_language",
+    "openjdk",
+    "missed"
+   ],
+   "published": 32
+  },
+  {
+   "label": "missed since July 2026, %",
+   "path": [
+    "by_half_year",
+    "2026H2",
+    "all",
+    "pct"
+   ],
+   "published": 12.9
+  },
+  {
+   "label": "same, without openjdk, %",
+   "path": [
+    "by_half_year",
+    "2026H2",
+    "without_openjdk",
+    "pct"
+   ],
+   "published": 5.6
+  },
+  {
+   "label": "with lines not yet carried, missed (of 452)",
+   "path": [
+    "with_lines_not_yet_carried",
+    "missed"
+   ],
+   "published": 117
+  },
+  {
+   "label": "release events with a miss (of 214)",
+   "path": [
+    "release_events",
+    "with_a_miss"
+   ],
+   "published": 50
+  },
+  {
+   "label": "CircleCI-favourable count, missed",
+   "path": [
+    "favourable",
+    "missed"
+   ],
+   "published": 63
+  },
+  {
+   "label": "CircleCI-favourable count, releases",
+   "path": [
+    "favourable",
+    "releases"
+   ],
+   "published": 369
+  },
+  {
+   "label": "same, without openjdk, missed",
+   "path": [
+    "favourable_without_openjdk",
+    "missed"
+   ],
+   "published": 39
+  },
+  {
+   "label": "versions where the second count agrees (of 446)",
+   "path": [
+    "second_count",
+    "agree"
+   ],
+   "published": 441
+  }
+ ],
+ "fresh": {
+  "supported": false,
+  "missing": "fetch.py is in the folder, but the published inputs are cut down from its downloads by make_public.py and a fresh run of the pair has not been tested."
+ }
+}

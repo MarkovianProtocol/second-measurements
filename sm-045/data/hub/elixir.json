@@ -1,0 +1,2005 @@
+{
+"read_at": "2026-12-29T13:00:31Z",
+"tags": [
+{
+"name": "1.20.5-erlang-29.2.0-node",
+"tag_last_pushed": "2026-12-18T21:51:47.641549Z",
+"digest": "sha256:1dbfc1826911c44fe7d5967b249ac25a71cd6410fc4064ebeef1f0a6e24462a4"
+},
+{
+"name": "1.20.5-erlang-29.2.0-browsers",
+"tag_last_pushed": "2026-12-18T21:51:45.91865Z",
+"digest": "sha256:7de1ded0d690f0f6f41b1a7afd6ae2c9a53649c913dfdf5f6dc576197ed792ab"
+},
+{
+"name": "1.20.5-erlang-29.2.0",
+"tag_last_pushed": "2026-12-18T21:51:44.163617Z",
+"digest": "sha256:99ef390c75c6a77c677c92253e307b05ddaa2fd5ec18edef5c3c4aa43e09de6f"
+},
+{
+"name": "1.20.5-erlang-28.5.0-node",
+"tag_last_pushed": "2026-12-18T21:51:42.448147Z",
+"digest": "sha256:f33522ab2f797932a3749ce0dccedc355c8bde569a350e89ac865d72fb32ae32"
+},
+{
+"name": "1.20.5-erlang-28.5.0-browsers",
+"tag_last_pushed": "2026-12-18T21:51:40.49512Z",
+"digest": "sha256:0fe6482064318596e12d92627fefb34a3fbfa21949ed9f95ec6420025e0277b8"
+},
+{
+"name": "1.20.5-erlang-28.5.0",
+"tag_last_pushed": "2026-12-18T21:51:38.595132Z",
+"digest": "sha256:01ba594aad79140fcbf99fd157e79e403004af4568fa1088040e992b5b894b38"
+},
+{
+"name": "1.20.5-erlang-27.3.4-node",
+"tag_last_pushed": "2026-12-18T21:51:36.848151Z",
+"digest": "sha256:b9bb1efece4e0ad103c92af065fb1866295c56db9ec33d8b703f0d232d13c178"
+},
+{
+"name": "1.20.5-erlang-27.3.4-browsers",
+"tag_last_pushed": "2026-12-18T21:51:34.882342Z",
+"digest": "sha256:f5af8ca927bb6f18b24189e8d1d23dc91c44b082f5723b55044295d8e26561ec"
+},
+{
+"name": "1.20.5-erlang-27.3.4",
+"tag_last_pushed": "2026-12-18T21:51:33.092204Z",
+"digest": "sha256:a10ac0aef860b2ce6646e1df29d3aa8870d7decfecfce9bea4aaba3bcc821053"
+},
+{
+"name": "1.20-erlang-29.2.0-node",
+"tag_last_pushed": "2026-12-18T21:51:31.343238Z",
+"digest": "sha256:1dbfc1826911c44fe7d5967b249ac25a71cd6410fc4064ebeef1f0a6e24462a4"
+},
+{
+"name": "1.20-erlang-29.2.0-browsers",
+"tag_last_pushed": "2026-12-18T21:51:29.512413Z",
+"digest": "sha256:7de1ded0d690f0f6f41b1a7afd6ae2c9a53649c913dfdf5f6dc576197ed792ab"
+},
+{
+"name": "1.20-erlang-29.2.0",
+"tag_last_pushed": "2026-12-18T21:51:27.41027Z",
+"digest": "sha256:99ef390c75c6a77c677c92253e307b05ddaa2fd5ec18edef5c3c4aa43e09de6f"
+},
+{
+"name": "1.20-erlang-28.5.0-node",
+"tag_last_pushed": "2026-12-18T21:51:25.5425Z",
+"digest": "sha256:f33522ab2f797932a3749ce0dccedc355c8bde569a350e89ac865d72fb32ae32"
+},
+{
+"name": "1.20-erlang-28.5.0-browsers",
+"tag_last_pushed": "2026-12-18T21:51:23.667632Z",
+"digest": "sha256:0fe6482064318596e12d92627fefb34a3fbfa21949ed9f95ec6420025e0277b8"
+},
+{
+"name": "1.20-erlang-28.5.0",
+"tag_last_pushed": "2026-12-18T21:51:21.407706Z",
+"digest": "sha256:01ba594aad79140fcbf99fd157e79e403004af4568fa1088040e992b5b894b38"
+},
+{
+"name": "1.20-erlang-27.3.4-node",
+"tag_last_pushed": "2026-12-18T21:51:19.527277Z",
+"digest": "sha256:b9bb1efece4e0ad103c92af065fb1866295c56db9ec33d8b703f0d232d13c178"
+},
+{
+"name": "1.20-erlang-27.3.4-browsers",
+"tag_last_pushed": "2026-12-18T21:51:17.68802Z",
+"digest": "sha256:f5af8ca927bb6f18b24189e8d1d23dc91c44b082f5723b55044295d8e26561ec"
+},
+{
+"name": "1.20-erlang-27.3.4",
+"tag_last_pushed": "2026-12-18T21:51:15.323894Z",
+"digest": "sha256:a10ac0aef860b2ce6646e1df29d3aa8870d7decfecfce9bea4aaba3bcc821053"
+},
+{
+"name": "1.19.7-erlang-28.5.0-node",
+"tag_last_pushed": "2026-12-18T21:51:13.415954Z",
+"digest": "sha256:649f91e0405d582cf86db5d01111af69b32513b29fd6421d30383ca7376208fe"
+},
+{
+"name": "1.19.7-erlang-28.5.0-browsers",
+"tag_last_pushed": "2026-12-18T21:51:11.562528Z",
+"digest": "sha256:928c1beddd871cdced53565f62374b864017e62b2fb1d89b317ead5037b90def"
+},
+{
+"name": "1.19.7-erlang-28.5.0",
+"tag_last_pushed": "2026-12-18T21:51:09.685179Z",
+"digest": "sha256:7c2f513cab3f60ce44f4c0403e14f0cea31b268ee142f21bc407490b9bd706c2"
+},
+{
+"name": "1.19.7-erlang-27.3.4-node",
+"tag_last_pushed": "2026-12-18T21:51:07.953737Z",
+"digest": "sha256:2d92ae652f25271314a658b1b23a3f308dee7ab42a4b224ae31ace20c196e711"
+},
+{
+"name": "1.19.7-erlang-27.3.4-browsers",
+"tag_last_pushed": "2026-12-18T21:51:06.088746Z",
+"digest": "sha256:2e37d667e095c652538bf4dd1a93dc44515e7701db0046a9fdd6e4deea3701cd"
+},
+{
+"name": "1.19.7-erlang-27.3.4",
+"tag_last_pushed": "2026-12-18T21:51:04.214969Z",
+"digest": "sha256:8c4e6088164190850076a74f7f3404695d3eef4c160ca2e5963c69d0f0681957"
+},
+{
+"name": "1.19-erlang-28.5.0-node",
+"tag_last_pushed": "2026-12-18T21:51:02.41872Z",
+"digest": "sha256:649f91e0405d582cf86db5d01111af69b32513b29fd6421d30383ca7376208fe"
+},
+{
+"name": "1.19-erlang-28.5.0-browsers",
+"tag_last_pushed": "2026-12-18T21:51:00.483671Z",
+"digest": "sha256:928c1beddd871cdced53565f62374b864017e62b2fb1d89b317ead5037b90def"
+},
+{
+"name": "1.19-erlang-28.5.0",
+"tag_last_pushed": "2026-12-18T21:50:58.271417Z",
+"digest": "sha256:7c2f513cab3f60ce44f4c0403e14f0cea31b268ee142f21bc407490b9bd706c2"
+},
+{
+"name": "1.19-erlang-27.3.4-node",
+"tag_last_pushed": "2026-12-18T21:50:56.432756Z",
+"digest": "sha256:2d92ae652f25271314a658b1b23a3f308dee7ab42a4b224ae31ace20c196e711"
+},
+{
+"name": "1.19-erlang-27.3.4-browsers",
+"tag_last_pushed": "2026-12-18T21:50:54.566301Z",
+"digest": "sha256:2e37d667e095c652538bf4dd1a93dc44515e7701db0046a9fdd6e4deea3701cd"
+},
+{
+"name": "1.19-erlang-27.3.4",
+"tag_last_pushed": "2026-12-18T21:50:52.371775Z",
+"digest": "sha256:8c4e6088164190850076a74f7f3404695d3eef4c160ca2e5963c69d0f0681957"
+},
+{
+"name": "1.18.6-erlang-28.5.0-node",
+"tag_last_pushed": "2026-12-18T21:50:50.538593Z",
+"digest": "sha256:5035acb2d480421444bed72333a47a055bee8c3ec3d298d5b782a6635cabdc3d"
+},
+{
+"name": "1.18.6-erlang-28.5.0-browsers",
+"tag_last_pushed": "2026-12-18T21:50:48.685798Z",
+"digest": "sha256:63d42ed2847107aa917a74621f25e4ca24831c075d772fa06147b30ead2902de"
+},
+{
+"name": "1.18.6-erlang-28.5.0",
+"tag_last_pushed": "2026-12-18T21:50:46.873795Z",
+"digest": "sha256:e5377cab772efdd263e780deef9db0f5794068cebb4b43e92cae3f0ca3a196ef"
+},
+{
+"name": "1.18.6-erlang-27.3.4-node",
+"tag_last_pushed": "2026-12-18T21:50:45.128246Z",
+"digest": "sha256:da353a6828eb6cb9eb76bfb1e7508e49878f38a7acf525772348b8f0a11a678f"
+},
+{
+"name": "1.18.6-erlang-27.3.4-browsers",
+"tag_last_pushed": "2026-12-18T21:50:43.294406Z",
+"digest": "sha256:62679ee9c1cdc445e552ce8b8fe826fae3b3432849b73d28fe1b5459d5750891"
+},
+{
+"name": "1.18.6-erlang-27.3.4",
+"tag_last_pushed": "2026-12-18T21:50:41.433129Z",
+"digest": "sha256:59db2114d1d452199b01983506be0a0ff2c8ca7502adf59480ec65ec894e4f5c"
+},
+{
+"name": "1.18-erlang-28.5.0-node",
+"tag_last_pushed": "2026-12-18T21:50:39.680093Z",
+"digest": "sha256:5035acb2d480421444bed72333a47a055bee8c3ec3d298d5b782a6635cabdc3d"
+},
+{
+"name": "1.18-erlang-28.5.0-browsers",
+"tag_last_pushed": "2026-12-18T21:50:37.76285Z",
+"digest": "sha256:63d42ed2847107aa917a74621f25e4ca24831c075d772fa06147b30ead2902de"
+},
+{
+"name": "1.18-erlang-28.5.0",
+"tag_last_pushed": "2026-12-18T21:50:35.494205Z",
+"digest": "sha256:e5377cab772efdd263e780deef9db0f5794068cebb4b43e92cae3f0ca3a196ef"
+},
+{
+"name": "1.18-erlang-27.3.4-node",
+"tag_last_pushed": "2026-12-18T21:50:33.554163Z",
+"digest": "sha256:da353a6828eb6cb9eb76bfb1e7508e49878f38a7acf525772348b8f0a11a678f"
+},
+{
+"name": "1.18-erlang-27.3.4-browsers",
+"tag_last_pushed": "2026-12-18T21:50:31.20382Z",
+"digest": "sha256:62679ee9c1cdc445e552ce8b8fe826fae3b3432849b73d28fe1b5459d5750891"
+},
+{
+"name": "1.18-erlang-27.3.4",
+"tag_last_pushed": "2026-12-18T21:50:28.929519Z",
+"digest": "sha256:59db2114d1d452199b01983506be0a0ff2c8ca7502adf59480ec65ec894e4f5c"
+},
+{
+"name": "1.20.5-erlang-29.1.3-node",
+"tag_last_pushed": "2026-11-25T19:26:39.647335Z",
+"digest": "sha256:7eb9b2fd5a1c85872961712849f1746eb525e6b6d3bab2cd75b0b23aafa90199"
+},
+{
+"name": "1.20.5-erlang-29.1.3-browsers",
+"tag_last_pushed": "2026-11-25T19:26:37.894668Z",
+"digest": "sha256:d72af58603a556021f2c6d93456fcb3ae51c2311c7ccb9589b7d174d2f395915"
+},
+{
+"name": "1.20.5-erlang-29.1.3",
+"tag_last_pushed": "2026-11-25T19:26:36.15949Z",
+"digest": "sha256:b8b2153cd55d569be9f97efd82948f5bf02a909bae717f6420e323011e16f084"
+},
+{
+"name": "1.20-erlang-29.1.3-node",
+"tag_last_pushed": "2026-11-25T19:26:23.506759Z",
+"digest": "sha256:7eb9b2fd5a1c85872961712849f1746eb525e6b6d3bab2cd75b0b23aafa90199"
+},
+{
+"name": "1.20-erlang-29.1.3-browsers",
+"tag_last_pushed": "2026-11-25T19:26:21.718849Z",
+"digest": "sha256:d72af58603a556021f2c6d93456fcb3ae51c2311c7ccb9589b7d174d2f395915"
+},
+{
+"name": "1.20-erlang-29.1.3",
+"tag_last_pushed": "2026-11-25T19:26:19.639618Z",
+"digest": "sha256:b8b2153cd55d569be9f97efd82948f5bf02a909bae717f6420e323011e16f084"
+},
+{
+"name": "1.20.5-erlang-29.1.2-node",
+"tag_last_pushed": "2026-10-31T02:39:10.849614Z",
+"digest": "sha256:ace422df996043e59dc92e81c6dce978c7e028a85fb8856fc65e8ec8a0a2c1c8"
+},
+{
+"name": "1.20.5-erlang-29.1.2-browsers",
+"tag_last_pushed": "2026-10-31T02:39:09.07473Z",
+"digest": "sha256:b5d6e370fefedcdfef0bf83caef73410c5170eccc8c6512170dcce025e743287"
+},
+{
+"name": "1.20.5-erlang-29.1.2",
+"tag_last_pushed": "2026-10-31T02:39:07.299584Z",
+"digest": "sha256:8c3c4ed0b51469c68aa06f3d02d1176cbd1360c695f444d5ff95c6f6eb9bf921"
+},
+{
+"name": "1.20-erlang-29.1.2-node",
+"tag_last_pushed": "2026-10-31T02:38:54.970974Z",
+"digest": "sha256:ace422df996043e59dc92e81c6dce978c7e028a85fb8856fc65e8ec8a0a2c1c8"
+},
+{
+"name": "1.20-erlang-29.1.2-browsers",
+"tag_last_pushed": "2026-10-31T02:38:53.19987Z",
+"digest": "sha256:b5d6e370fefedcdfef0bf83caef73410c5170eccc8c6512170dcce025e743287"
+},
+{
+"name": "1.20-erlang-29.1.2",
+"tag_last_pushed": "2026-10-31T02:38:50.922678Z",
+"digest": "sha256:8c3c4ed0b51469c68aa06f3d02d1176cbd1360c695f444d5ff95c6f6eb9bf921"
+},
+{
+"name": "1.20.4-erlang-29.0.5-node",
+"tag_last_pushed": "2026-10-22T17:17:53.490443Z",
+"digest": "sha256:70c87e12961c898e86d0308a6e283177bb85d00a6e336c0f08860a0d06dd8948"
+},
+{
+"name": "1.20.4-erlang-29.0.5-browsers",
+"tag_last_pushed": "2026-10-22T17:17:51.690461Z",
+"digest": "sha256:b6c6c87df685325a58ef1d89bf205d5b75d6b57fc28a476c0e7931d47e0f310e"
+},
+{
+"name": "1.20.4-erlang-29.0.5",
+"tag_last_pushed": "2026-10-22T17:17:49.856551Z",
+"digest": "sha256:dde3c235288f1b0e63cdcfa39c4eac3a255343be19dcd8a530f784d3fccb1121"
+},
+{
+"name": "1.20.4-erlang-28.5.0-node",
+"tag_last_pushed": "2026-10-22T17:17:48.091321Z",
+"digest": "sha256:e7a4041fd8fd3ab638703a2997bc09b708212ef8a7cbe519ebb681d744c9d14e"
+},
+{
+"name": "1.20.4-erlang-28.5.0-browsers",
+"tag_last_pushed": "2026-10-22T17:17:46.033644Z",
+"digest": "sha256:85134e5c2f4c87dac65db3b1517b1dd58b915adcb61650e47ef21d4c8fbbc471"
+},
+{
+"name": "1.20.4-erlang-28.5.0",
+"tag_last_pushed": "2026-10-22T17:17:44.164203Z",
+"digest": "sha256:fbe0cd4acef4277416044ddd67f7b97ca2ff5206f050867bf05b99e2e25dbbcf"
+},
+{
+"name": "1.20.4-erlang-27.3.4-node",
+"tag_last_pushed": "2026-10-22T17:17:42.313396Z",
+"digest": "sha256:20f779c92f375037efb654788d745855f48402f562eece73fbd9dd86574f4c9a"
+},
+{
+"name": "1.20.4-erlang-27.3.4-browsers",
+"tag_last_pushed": "2026-10-22T17:17:40.473762Z",
+"digest": "sha256:3e72d33922209120e0a0a184d2f1fadbb1d700a9665146bb5f4d2adda0598e45"
+},
+{
+"name": "1.20.4-erlang-27.3.4",
+"tag_last_pushed": "2026-10-22T17:17:38.633974Z",
+"digest": "sha256:97ef67be6160ab8345c4a12ea30a660fa971f659c5bc62b8992a1442a68969b0"
+},
+{
+"name": "1.20-erlang-29.0.5-node",
+"tag_last_pushed": "2026-10-22T17:17:36.859453Z",
+"digest": "sha256:70c87e12961c898e86d0308a6e283177bb85d00a6e336c0f08860a0d06dd8948"
+},
+{
+"name": "1.20-erlang-29.0.5-browsers",
+"tag_last_pushed": "2026-10-22T17:17:34.935161Z",
+"digest": "sha256:b6c6c87df685325a58ef1d89bf205d5b75d6b57fc28a476c0e7931d47e0f310e"
+},
+{
+"name": "1.20-erlang-29.0.5",
+"tag_last_pushed": "2026-10-22T17:17:32.700657Z",
+"digest": "sha256:dde3c235288f1b0e63cdcfa39c4eac3a255343be19dcd8a530f784d3fccb1121"
+},
+{
+"name": "1.19.6-erlang-29.0.5-node",
+"tag_last_pushed": "2026-10-22T17:17:17.8868Z",
+"digest": "sha256:b7ae6bd1baf29f79da9782300dd71494c77dfc259a75c1ec337507e7c56b84f4"
+},
+{
+"name": "1.19.6-erlang-29.0.5-browsers",
+"tag_last_pushed": "2026-10-22T17:17:16.058119Z",
+"digest": "sha256:128b4f933814688f9d7d50c5b0eecfe5213bedb2c2f981fac56f495685537da0"
+},
+{
+"name": "1.19.6-erlang-29.0.5",
+"tag_last_pushed": "2026-10-22T17:17:14.154216Z",
+"digest": "sha256:8bb6572c5a5043ab0140e1d047ab4ae04eb3885496d5655dba08eb2c31ed9f48"
+},
+{
+"name": "1.19.6-erlang-28.5.0-node",
+"tag_last_pushed": "2026-10-22T17:17:12.361942Z",
+"digest": "sha256:fe6aefd563120419159319abef0e96496401114064a8badf0594263210218872"
+},
+{
+"name": "1.19.6-erlang-28.5.0-browsers",
+"tag_last_pushed": "2026-10-22T17:17:10.515212Z",
+"digest": "sha256:851be0197300bf6ad7cbb5da5b00595072efc6ff600d4b896578e685628d550e"
+},
+{
+"name": "1.19.6-erlang-28.5.0",
+"tag_last_pushed": "2026-10-22T17:17:08.68273Z",
+"digest": "sha256:c3672eaa65b56fee8d95b36ab5b123455dcb5d0719b0a86806d5d874196e272e"
+},
+{
+"name": "1.19.6-erlang-27.3.4-node",
+"tag_last_pushed": "2026-10-22T17:17:06.917452Z",
+"digest": "sha256:b3c0a8d7a0927f28f9604b87888e111fb3589cc9ad2b64465ada02c80f9b48ba"
+},
+{
+"name": "1.19.6-erlang-27.3.4-browsers",
+"tag_last_pushed": "2026-10-22T17:17:04.277294Z",
+"digest": "sha256:e945707273e68ec516221514b8b860d776552821af01339a3f96b3f3fbeede10"
+},
+{
+"name": "1.19.6-erlang-27.3.4",
+"tag_last_pushed": "2026-10-22T17:17:02.340443Z",
+"digest": "sha256:0b95c418733c2ef94c72f2a2454ec86a81c68a46896426bd9729d8e7f32c05e6"
+},
+{
+"name": "1.19-erlang-29.0.5-node",
+"tag_last_pushed": "2026-10-22T17:17:00.44727Z",
+"digest": "sha256:b7ae6bd1baf29f79da9782300dd71494c77dfc259a75c1ec337507e7c56b84f4"
+},
+{
+"name": "1.19-erlang-29.0.5-browsers",
+"tag_last_pushed": "2026-10-22T17:16:58.32691Z",
+"digest": "sha256:128b4f933814688f9d7d50c5b0eecfe5213bedb2c2f981fac56f495685537da0"
+},
+{
+"name": "1.19-erlang-29.0.5",
+"tag_last_pushed": "2026-10-22T17:16:56.115076Z",
+"digest": "sha256:8bb6572c5a5043ab0140e1d047ab4ae04eb3885496d5655dba08eb2c31ed9f48"
+},
+{
+"name": "1.18.5-erlang-29.0.5-node",
+"tag_last_pushed": "2026-10-22T17:16:41.708387Z",
+"digest": "sha256:b46dc70ff2e249749c4e5287f6480f26e6ca790e1886f6e0228cbcbd99391f94"
+},
+{
+"name": "1.18.5-erlang-29.0.5-browsers",
+"tag_last_pushed": "2026-10-22T17:16:39.876782Z",
+"digest": "sha256:e68b0d0806e5a89b4c68002fc01f2e43b44c3c6c90f2953b37f8eca2b54ddce2"
+},
+{
+"name": "1.18.5-erlang-29.0.5",
+"tag_last_pushed": "2026-10-22T17:16:37.967316Z",
+"digest": "sha256:9a3eea42ccf01ccf067c248c0e0cb8eb7685017de26ad5ed954365b8759aa72b"
+},
+{
+"name": "1.18.5-erlang-28.5.0-node",
+"tag_last_pushed": "2026-10-22T17:16:36.106739Z",
+"digest": "sha256:859995b71df1f33611ff157e49621573820d3acc3b3e4ab29484db29dba8246c"
+},
+{
+"name": "1.18.5-erlang-28.5.0-browsers",
+"tag_last_pushed": "2026-10-22T17:16:34.253781Z",
+"digest": "sha256:f527ba1d43cf531b67b5a27b3b0d0e5a38e32ffb7f23e7a2649c0eb4887f4c93"
+},
+{
+"name": "1.18.5-erlang-28.5.0",
+"tag_last_pushed": "2026-10-22T17:16:32.417626Z",
+"digest": "sha256:3342ed619f98e7bcb3248d187cc22789a5fffc9333397e60204bd39a7c87b654"
+},
+{
+"name": "1.18.5-erlang-27.3.4-node",
+"tag_last_pushed": "2026-10-22T17:16:30.521126Z",
+"digest": "sha256:055dc692fed62fe377e2db40e63459acd87599e3717b0b387c7f46e81003c29f"
+},
+{
+"name": "1.18.5-erlang-27.3.4-browsers",
+"tag_last_pushed": "2026-10-22T17:16:28.646375Z",
+"digest": "sha256:b5e344a66fe9ef0bc2c68aac2463b4dc8313cb0c323b8454e16854756c02bcf2"
+},
+{
+"name": "1.18.5-erlang-27.3.4",
+"tag_last_pushed": "2026-10-22T17:16:26.786168Z",
+"digest": "sha256:124a641c96572b22e227f5ab62302efd07a2d08484fc80ad1f60a34e597998ad"
+},
+{
+"name": "1.18-erlang-29.0.5-node",
+"tag_last_pushed": "2026-10-22T17:16:25.024038Z",
+"digest": "sha256:b46dc70ff2e249749c4e5287f6480f26e6ca790e1886f6e0228cbcbd99391f94"
+},
+{
+"name": "1.18-erlang-29.0.5-browsers",
+"tag_last_pushed": "2026-10-22T17:16:23.137446Z",
+"digest": "sha256:e68b0d0806e5a89b4c68002fc01f2e43b44c3c6c90f2953b37f8eca2b54ddce2"
+},
+{
+"name": "1.18-erlang-29.0.5",
+"tag_last_pushed": "2026-10-22T17:16:20.961929Z",
+"digest": "sha256:9a3eea42ccf01ccf067c248c0e0cb8eb7685017de26ad5ed954365b8759aa72b"
+},
+{
+"name": "1.20.3-erlang-29.0.5-node",
+"tag_last_pushed": "2026-08-06T14:55:09.612204Z",
+"digest": "sha256:c7f56afa04ebd63aa5d0bcd86816645521eac163405a0e41cda32344ddaaf5ea"
+},
+{
+"name": "1.20.3-erlang-29.0.5-browsers",
+"tag_last_pushed": "2026-08-06T14:55:07.889576Z",
+"digest": "sha256:472cb6892d19a85e6f07dd216b32eaf78f3d5e6e37f2b6e29cce56276bbb6dc4"
+},
+{
+"name": "1.20.3-erlang-29.0.5",
+"tag_last_pushed": "2026-08-06T14:55:06.085212Z",
+"digest": "sha256:9189cdde34f900b20f0e39002a8b5135abbdaa2dc7f508340e8c09225032d98b"
+},
+{
+"name": "1.20.3-erlang-28.5.0-node",
+"tag_last_pushed": "2026-08-06T14:55:04.336682Z",
+"digest": "sha256:932b9b0a1aa88361bacdbdd5077968866dabff5ccb88af48a57f8756f9374f69"
+},
+{
+"name": "1.20.3-erlang-28.5.0-browsers",
+"tag_last_pushed": "2026-08-06T14:55:02.626756Z",
+"digest": "sha256:93702984999ed243f03634f72e82975b5aedb3843d2cec395069dd789cfbf1d5"
+},
+{
+"name": "1.20.3-erlang-28.5.0",
+"tag_last_pushed": "2026-08-06T14:55:00.883553Z",
+"digest": "sha256:06344263d196d8ce19ac6b17087c61e4ebca25d2215b9e6750e563320955524b"
+},
+{
+"name": "1.20.3-erlang-27.3.4-node",
+"tag_last_pushed": "2026-08-06T14:54:59.163474Z",
+"digest": "sha256:5de8006305bd4045cba4aa0a5941b774abcead67e2208c63d97ec3c7af2bb9a6"
+},
+{
+"name": "1.20.3-erlang-27.3.4-browsers",
+"tag_last_pushed": "2026-08-06T14:54:57.460665Z",
+"digest": "sha256:761b11d8f534cdebe1c7a0e11f97954d83fb4934ca0863811229f1d8219995fe"
+},
+{
+"name": "1.20.3-erlang-27.3.4",
+"tag_last_pushed": "2026-08-06T14:54:55.752822Z",
+"digest": "sha256:4a7b5818331451b7b047736ca86fd14feedd0e8b01f7b747983baf3e6f2bb900"
+},
+{
+"name": "1.20.2-erlang-29.0.5-node",
+"tag_last_pushed": "2026-08-06T14:41:21.202747Z",
+"digest": "sha256:beee3208dd1b9ecc53f011bc3f81b93c13f52f7767f3f7f53377daae24e08407"
+},
+{
+"name": "1.20.2-erlang-29.0.5-browsers",
+"tag_last_pushed": "2026-08-06T14:41:19.445075Z",
+"digest": "sha256:9ae083664abe1cf6826c6aa28a910e9cc0f98ec247c6b1cf6d9aa641aff4db65"
+},
+{
+"name": "1.20.2-erlang-29.0.5",
+"tag_last_pushed": "2026-08-06T14:41:17.714243Z",
+"digest": "sha256:59d300d0091914b56668fe37aeef420cd3e70ccfe0d96389aa0ac6c6975cff0a"
+},
+{
+"name": "1.20.2-erlang-28.5.0-node",
+"tag_last_pushed": "2026-08-06T14:41:16.012437Z",
+"digest": "sha256:a5f5d4406c0ff109bbb9e6be053a42533881c0abbfc02529069905d869594b59"
+},
+{
+"name": "1.20.2-erlang-28.5.0-browsers",
+"tag_last_pushed": "2026-08-06T14:41:14.324234Z",
+"digest": "sha256:19930507123f098ef78d57bc725a46ba8037b28176ab9b521231c3444bc8ce96"
+},
+{
+"name": "1.20.2-erlang-28.5.0",
+"tag_last_pushed": "2026-08-06T14:41:12.542055Z",
+"digest": "sha256:dfafbcb47c2529876f21f80192ae6dcc44ce20f80ba30d2823be9b514cf50ea5"
+},
+{
+"name": "1.20.2-erlang-27.3.4-node",
+"tag_last_pushed": "2026-08-06T14:41:10.875799Z",
+"digest": "sha256:dc85c3e4549b33a3d3e7fe8a72eefb0f173334f1128f37a18c396d49be800b13"
+},
+{
+"name": "1.20.2-erlang-27.3.4-browsers",
+"tag_last_pushed": "2026-08-06T14:41:09.177377Z",
+"digest": "sha256:009df86c279b1cb890cfbe127e7fdd0980406f3db0a676c640ed46d5465c8d8e"
+},
+{
+"name": "1.20.2-erlang-27.3.4",
+"tag_last_pushed": "2026-08-06T14:41:07.486241Z",
+"digest": "sha256:7a1c60cc420d96e83e642ab860466425919d918b8a574e8981ed769eee4109ec"
+},
+{
+"name": "1.20.1-erlang-29.0.5-node",
+"tag_last_pushed": "2026-08-06T14:24:06.10823Z",
+"digest": "sha256:d0772673a802f577c3d67fa2af19b0d217f6515b5a228bcb7ddbb46f36c5e840"
+},
+{
+"name": "1.20.1-erlang-29.0.5-browsers",
+"tag_last_pushed": "2026-08-06T14:24:04.393748Z",
+"digest": "sha256:46badad4177badf8ed14b1c27c4222b1b6ec76fd4003f2bf0eaf168f2e134f46"
+},
+{
+"name": "1.20.1-erlang-29.0.5",
+"tag_last_pushed": "2026-08-06T14:24:02.645979Z",
+"digest": "sha256:68cd31d6990e2ded1ce0c449ed106d2c5095c4378fdde4312343355003354f0f"
+},
+{
+"name": "1.20.1-erlang-28.5.0-node",
+"tag_last_pushed": "2026-08-06T14:24:01.00491Z",
+"digest": "sha256:16855f9217d5a97b2918de0884431eab05d75533b6ba27835f7c277935d3c41f"
+},
+{
+"name": "1.20.1-erlang-28.5.0-browsers",
+"tag_last_pushed": "2026-08-06T14:23:59.281801Z",
+"digest": "sha256:2704bbf3e78bd2ddb225beeb385e610dbc0cb80debfa2965c6f35976ff526046"
+},
+{
+"name": "1.20.1-erlang-28.5.0",
+"tag_last_pushed": "2026-08-06T14:23:57.519639Z",
+"digest": "sha256:23f7915e5cc44c1144e1641e455d7a0bed5a6f886f503b9b31a152708e3ee3f8"
+},
+{
+"name": "1.20.1-erlang-27.3.4-node",
+"tag_last_pushed": "2026-08-06T14:23:55.850338Z",
+"digest": "sha256:90f7c8094c83cbe4a5bfefd1e11aa6c6004510b4a22323fef0d1cc7410ee505a"
+},
+{
+"name": "1.20.1-erlang-27.3.4-browsers",
+"tag_last_pushed": "2026-08-06T14:23:54.1917Z",
+"digest": "sha256:19af48d5c5fb73ff2920a6ee1a9d2b9ed7b61fe9993d4bda2e1e18691b574f22"
+},
+{
+"name": "1.20.1-erlang-27.3.4",
+"tag_last_pushed": "2026-08-06T14:23:52.41239Z",
+"digest": "sha256:c3a5ad1f0274f0fe5605268b677c01bb6903e01cf3a9fd91fd94afdca6c7b9fe"
+},
+{
+"name": "1.20.0-erlang-29.0.5-node",
+"tag_last_pushed": "2026-08-06T14:06:53.125111Z",
+"digest": "sha256:927d1da058de84a3cc1d65754b6698dfabac2f8d57fe84463fbf5dfef23a44b0"
+},
+{
+"name": "1.20.0-erlang-29.0.5-browsers",
+"tag_last_pushed": "2026-08-06T14:06:51.307279Z",
+"digest": "sha256:47765b21ae290028370b11f3c7a41bd7ee61b45a8f3bd1bd573c2c3123eb68c8"
+},
+{
+"name": "1.20.0-erlang-29.0.5",
+"tag_last_pushed": "2026-08-06T14:06:49.5764Z",
+"digest": "sha256:e481f30c6a638d6d289a6d83816c6d53f873d941f55d02b9c6a91d27235d2858"
+},
+{
+"name": "1.20.0-erlang-28.5.0-node",
+"tag_last_pushed": "2026-08-06T14:06:47.934691Z",
+"digest": "sha256:24a5a3cd2fb24f4ad20d1c2d66ec59e3764765b3e982202af03c5ea5581d328c"
+},
+{
+"name": "1.20.0-erlang-28.5.0-browsers",
+"tag_last_pushed": "2026-08-06T14:06:46.19702Z",
+"digest": "sha256:8f791b30afc1869440f195fa9c43b9754f7513afb105ad10702e8a67b600f9f7"
+},
+{
+"name": "1.20.0-erlang-28.5.0",
+"tag_last_pushed": "2026-08-06T14:06:44.446876Z",
+"digest": "sha256:fea5cc8179be6baef48e0bda017cb0ceebedf1e66b118bfbd3c2d5d00e1d669e"
+},
+{
+"name": "1.20.0-erlang-27.3.4-node",
+"tag_last_pushed": "2026-08-06T14:06:42.753895Z",
+"digest": "sha256:f76a3bb5948f7855c1cd70e2cce8fe4d22b34df5941f7bc18e3e9841b4923ec4"
+},
+{
+"name": "1.20.0-erlang-27.3.4-browsers",
+"tag_last_pushed": "2026-08-06T14:06:40.910407Z",
+"digest": "sha256:01b1bc57ff71bc334c3bf168be213fddf5b7c0421d8c5de4fb9bf83deb8780c1"
+},
+{
+"name": "1.20.0-erlang-27.3.4",
+"tag_last_pushed": "2026-08-06T14:06:39.211702Z",
+"digest": "sha256:bcbcf5fb8a81355199d43bd58fdea1ae6a70bee546477a5cb158519985c0e8f1"
+},
+{
+"name": "1.19.5-erlang-28.5.0-node",
+"tag_last_pushed": "2026-08-06T14:06:19.68616Z",
+"digest": "sha256:5386f10c458ea9f495d53cf6dc4de79706f93ec1d1a90c19c6d67c67d4925128"
+},
+{
+"name": "1.19.5-erlang-28.5.0-browsers",
+"tag_last_pushed": "2026-08-06T14:06:17.866007Z",
+"digest": "sha256:1038c518d62f4d757b0a235e39ba62a90f91921b85c9f6510f6590f4fb328216"
+},
+{
+"name": "1.19.5-erlang-28.5.0",
+"tag_last_pushed": "2026-08-06T14:06:16.107275Z",
+"digest": "sha256:44405efd7627cfb2407033b9f54c379ac4a265998ea52b28aaf13ada41e49236"
+},
+{
+"name": "1.19.5-erlang-27.3.4-node",
+"tag_last_pushed": "2026-08-06T14:06:14.474565Z",
+"digest": "sha256:fb9233ea0f8365a442bc617c1b8210b9b25a9e927bdc5ede489421c4db692634"
+},
+{
+"name": "1.19.5-erlang-27.3.4-browsers",
+"tag_last_pushed": "2026-08-06T14:06:12.635369Z",
+"digest": "sha256:50de8990b2190412381a4c15d6c0fe1e5e975b5b2b84e2e94456e0d4c89aef32"
+},
+{
+"name": "1.19.5-erlang-27.3.4",
+"tag_last_pushed": "2026-08-06T14:06:10.952116Z",
+"digest": "sha256:875c236fb43275e450337510790144f1913e97d12ea32dc75d8e17f0b46ec51e"
+},
+{
+"name": "1.19.5-erlang-27.2.2-node",
+"tag_last_pushed": "2026-01-09T17:52:52.185958Z",
+"digest": "sha256:2d28d7fa681797a001d83ae069bce0937f54316f80420d7334a1eae2ad816699"
+},
+{
+"name": "1.19.5-erlang-27.2.2-browsers",
+"tag_last_pushed": "2026-01-09T17:52:50.345278Z",
+"digest": "sha256:ba778caeb6297bcdda2ddb875317c6fd74abbb473a614a58b2cd9a7e16680483"
+},
+{
+"name": "1.19.5-erlang-27.2.2",
+"tag_last_pushed": "2026-01-09T17:52:48.280099Z",
+"digest": "sha256:049138d551c6f258c46c03811c3e7f1098f91356166838d12bfb30b4c406bb1e"
+},
+{
+"name": "1.19.5-erlang-26.2.3-node",
+"tag_last_pushed": "2026-01-09T17:52:46.49724Z",
+"digest": "sha256:ba55d6b760fd8f3a530bb33e2bd75aaf7533905a81ea354326e7bdaf78ed0f6b"
+},
+{
+"name": "1.19.5-erlang-26.2.3-browsers",
+"tag_last_pushed": "2026-01-09T17:52:44.760771Z",
+"digest": "sha256:efe8fef2962b3e356e0edd539c24340861527fc4447a73d450f0467af1f3469e"
+},
+{
+"name": "1.19.5-erlang-26.2.3",
+"tag_last_pushed": "2026-01-09T17:52:42.88955Z",
+"digest": "sha256:3869c9547d7e7499b3e3bb9a7a3e0f5006d8741ccc89184e2719b93d2b73fb40"
+},
+{
+"name": "1.19-erlang-27.2.2-node",
+"tag_last_pushed": "2026-01-09T17:52:41.078515Z",
+"digest": "sha256:2d28d7fa681797a001d83ae069bce0937f54316f80420d7334a1eae2ad816699"
+},
+{
+"name": "1.19-erlang-27.2.2-browsers",
+"tag_last_pushed": "2026-01-09T17:52:39.190006Z",
+"digest": "sha256:ba778caeb6297bcdda2ddb875317c6fd74abbb473a614a58b2cd9a7e16680483"
+},
+{
+"name": "1.19-erlang-27.2.2",
+"tag_last_pushed": "2026-01-09T17:52:36.803963Z",
+"digest": "sha256:049138d551c6f258c46c03811c3e7f1098f91356166838d12bfb30b4c406bb1e"
+},
+{
+"name": "1.19-erlang-26.2.3-node",
+"tag_last_pushed": "2026-01-09T17:52:34.871771Z",
+"digest": "sha256:ba55d6b760fd8f3a530bb33e2bd75aaf7533905a81ea354326e7bdaf78ed0f6b"
+},
+{
+"name": "1.19-erlang-26.2.3-browsers",
+"tag_last_pushed": "2026-01-09T17:52:32.461002Z",
+"digest": "sha256:efe8fef2962b3e356e0edd539c24340861527fc4447a73d450f0467af1f3469e"
+},
+{
+"name": "1.19-erlang-26.2.3",
+"tag_last_pushed": "2026-01-09T17:52:30.021947Z",
+"digest": "sha256:3869c9547d7e7499b3e3bb9a7a3e0f5006d8741ccc89184e2719b93d2b73fb40"
+},
+{
+"name": "1.19.4-erlang-27.2.2-node",
+"tag_last_pushed": "2025-12-01T01:20:22.135682Z",
+"digest": "sha256:9f91b9daa0e2ab1e54aeaf220afa45b8509f099614d45b27d9406b6827d1bbf6"
+},
+{
+"name": "1.19.4-erlang-27.2.2-browsers",
+"tag_last_pushed": "2025-12-01T01:20:20.396329Z",
+"digest": "sha256:80a88277bc43113e1908b51879c0687691d0339d47e5f430a753f9765600f59a"
+},
+{
+"name": "1.19.4-erlang-27.2.2",
+"tag_last_pushed": "2025-12-01T01:20:18.449039Z",
+"digest": "sha256:4234d9d6c93b9de96318835b767f8dcc9580efd61ae5fa24e2684b608f510eda"
+},
+{
+"name": "1.19.4-erlang-26.2.3-node",
+"tag_last_pushed": "2025-12-01T01:20:16.695459Z",
+"digest": "sha256:b3c3511877a5fc9e0f57081873539a65dd12e37371bd3f6ee4e1a5d891f0313a"
+},
+{
+"name": "1.19.4-erlang-26.2.3-browsers",
+"tag_last_pushed": "2025-12-01T01:20:14.999714Z",
+"digest": "sha256:daa53c71968c13b39c692ea0e2111403cdee7f395cb3ae864111915320bfb091"
+},
+{
+"name": "1.19.4-erlang-26.2.3",
+"tag_last_pushed": "2025-12-01T01:20:13.162852Z",
+"digest": "sha256:f75177aa761d535cff655ba752218f9b4c366c09dadf17058fd88a9d71c76064"
+},
+{
+"name": "1.19.3-erlang-27.2.2-node",
+"tag_last_pushed": "2025-11-14T17:40:52.268951Z",
+"digest": "sha256:db2a14802c371d3ab56ab4a4c1c248c97aaeff48242829cbdfceff3124aa7237"
+},
+{
+"name": "1.19.3-erlang-27.2.2-browsers",
+"tag_last_pushed": "2025-11-14T17:40:50.41185Z",
+"digest": "sha256:fcbf28c3f5a59411133313d5d44d01032e7b6d70bb6dfc841921fb2557c4edc1"
+},
+{
+"name": "1.19.3-erlang-27.2.2",
+"tag_last_pushed": "2025-11-14T17:40:48.40178Z",
+"digest": "sha256:c994cc2708314efc917059e9e2adb70d1040356c7ae1981c87219f85774fa5b8"
+},
+{
+"name": "1.19.3-erlang-26.2.3-node",
+"tag_last_pushed": "2025-11-14T17:40:46.687253Z",
+"digest": "sha256:a96a0fb39b320f18aba4cc70f8b740f9c6dfc5430d2e4a27dfe18b9498de0e4b"
+},
+{
+"name": "1.19.3-erlang-26.2.3-browsers",
+"tag_last_pushed": "2025-11-14T17:40:44.947604Z",
+"digest": "sha256:110076fba0736940a84bcad966f3019422c2a2914ee46702dee4e92dc2e235c1"
+},
+{
+"name": "1.19.3-erlang-26.2.3",
+"tag_last_pushed": "2025-11-14T17:40:43.001967Z",
+"digest": "sha256:694f73fa60e7716f461d72f14cd27b0b80c05a2317fca0a3ab88657f95b7896e"
+},
+{
+"name": "1.19.2-erlang-27.2.2-node",
+"tag_last_pushed": "2025-11-14T17:28:12.952694Z",
+"digest": "sha256:e36b3d954a9bebc9add10a5d8067838f4e4f71e10540b5842116afb604349e3b"
+},
+{
+"name": "1.19.2-erlang-27.2.2-browsers",
+"tag_last_pushed": "2025-11-14T17:28:11.162066Z",
+"digest": "sha256:0b1a1c2ae9eb4989f2ff08d59c7f1bd307dec36ebc792f5795b8a715be4b19e6"
+},
+{
+"name": "1.19.2-erlang-27.2.2",
+"tag_last_pushed": "2025-11-14T17:28:09.163701Z",
+"digest": "sha256:6049af60b6929e0225bc1480addc3268fe60f1c50f9e21ae34bc2252252ad6b9"
+},
+{
+"name": "1.19.2-erlang-26.2.3-node",
+"tag_last_pushed": "2025-11-14T17:28:07.236452Z",
+"digest": "sha256:83a6e3b1a83e3f294d33b931bbbdc9213eb413db0c3eeccc511207cbde17c5c0"
+},
+{
+"name": "1.19.2-erlang-26.2.3-browsers",
+"tag_last_pushed": "2025-11-14T17:28:05.488483Z",
+"digest": "sha256:63a80a9d43e64749c8f37bd95680c6c80cfd93c228054524e77f79ce878ab9c2"
+},
+{
+"name": "1.19.2-erlang-26.2.3",
+"tag_last_pushed": "2025-11-14T17:28:03.59999Z",
+"digest": "sha256:638d094cb1bb353908243dba19c342a60f972aa5c992a0b44da51be96ed26f21"
+},
+{
+"name": "1.19.1-erlang-27.2.2-node",
+"tag_last_pushed": "2025-10-22T20:37:10.945679Z",
+"digest": "sha256:dfdae08b8dd7e6d6f63a3ffd933c1d4bb554f05e3afa6484b397995b9f8faffa"
+},
+{
+"name": "1.19.1-erlang-27.2.2-browsers",
+"tag_last_pushed": "2025-10-22T20:37:09.257347Z",
+"digest": "sha256:f7a9fe83ea309e04bc7c180e2839b639045121bc741616d626a5af9865b98b31"
+},
+{
+"name": "1.19.1-erlang-27.2.2",
+"tag_last_pushed": "2025-10-22T20:37:07.347352Z",
+"digest": "sha256:3c6ed43f4ca4a3cfd5630d3879e2f7db8ede6c62de22a0584c9d40716b96db10"
+},
+{
+"name": "1.19.1-erlang-26.2.3-node",
+"tag_last_pushed": "2025-10-22T20:37:05.645659Z",
+"digest": "sha256:c91e6bd42153a78b03325d7f68e6cbd9fab28ca80ef010b2e6d5919ba529ea15"
+},
+{
+"name": "1.19.1-erlang-26.2.3-browsers",
+"tag_last_pushed": "2025-10-22T20:37:03.774586Z",
+"digest": "sha256:a394653111ffb1dad37869489707b576383c85ea8c5043a09cd34f9e085204a4"
+},
+{
+"name": "1.19.1-erlang-26.2.3",
+"tag_last_pushed": "2025-10-22T20:37:01.785145Z",
+"digest": "sha256:1d3b6ba3458da8956c30bb856f81fb94bb83d5307293e5d9d391eb2ce2346411"
+},
+{
+"name": "1.19.0-erlang-27.2.2-node",
+"tag_last_pushed": "2025-10-22T20:21:50.930842Z",
+"digest": "sha256:9fb038e4767733c65dfe39aa32d3f199453018ea4ed443bcb32b8176b5aced3a"
+},
+{
+"name": "1.19.0-erlang-27.2.2-browsers",
+"tag_last_pushed": "2025-10-22T20:21:49.116011Z",
+"digest": "sha256:5ffea1a6e8c29b74bdb8d1a13cf52683637c40ddb69dc71e58967df437058993"
+},
+{
+"name": "1.19.0-erlang-27.2.2",
+"tag_last_pushed": "2025-10-22T20:21:47.211346Z",
+"digest": "sha256:06075ae82019f2ea65e05ba76e5777b3fc41672f4e2768f57664380b234d9e94"
+},
+{
+"name": "1.19.0-erlang-26.2.3-node",
+"tag_last_pushed": "2025-10-22T20:21:45.472764Z",
+"digest": "sha256:34d402b15ea524b8d04149d02e904b98510501bb898a28800c41eaf4303865cd"
+},
+{
+"name": "1.19.0-erlang-26.2.3-browsers",
+"tag_last_pushed": "2025-10-22T20:21:43.729551Z",
+"digest": "sha256:8e3b4379a8c2c0686754fd313ebf59c71266f785f5d225705690ac397bd8c31a"
+},
+{
+"name": "1.19.0-erlang-26.2.3",
+"tag_last_pushed": "2025-10-22T20:21:41.867117Z",
+"digest": "sha256:712e815ba7696005785fb6504d817699eb5ad4a75dc12ca828254c97a6f77025"
+},
+{
+"name": "1.18.4-erlang-27.2.2-node",
+"tag_last_pushed": "2025-05-22T14:00:34.474184Z",
+"digest": "sha256:c166305b6a82bfa0ae06acf65b6785d1dd5b23031b11a229ecb1fda71122bc04"
+},
+{
+"name": "1.18.4-erlang-27.2.2-browsers",
+"tag_last_pushed": "2025-05-22T14:00:32.85092Z",
+"digest": "sha256:c35572a51808041fe6a991200e1cb09b5bc468eabc94ee9bcdbd88c17092e07d"
+},
+{
+"name": "1.18.4-erlang-27.2.2",
+"tag_last_pushed": "2025-05-22T14:00:31.749639Z",
+"digest": "sha256:a7c5b1736fe4703515a09f32687ed5ab9d83e11b6cf95130629f10e28611342d"
+},
+{
+"name": "1.18.4-erlang-26.2.1-node",
+"tag_last_pushed": "2025-05-22T14:00:30.828312Z",
+"digest": "sha256:5aeafe1c9172361ec32afd36256371d7a86d2a79ddc13ca795b1f581ab37d887"
+},
+{
+"name": "1.18.4-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-05-22T14:00:28.672219Z",
+"digest": "sha256:2bcee6122ff3eb5f27b83127b141991d8e8789de0cb9a47043efdff9b0b0f713"
+},
+{
+"name": "1.18.4-erlang-26.2.1",
+"tag_last_pushed": "2025-05-22T14:00:27.416143Z",
+"digest": "sha256:e764ddb15abddb4fd37c2cf2ea6638e1ac078a57147a9ebcfa9fd91a667e159d"
+},
+{
+"name": "1.18.4-erlang-25.3.2-node",
+"tag_last_pushed": "2025-05-22T14:00:26.547889Z",
+"digest": "sha256:33bcb8e0e469c89f2cb1ba90e033db52929aaf0ed565b03f932bfad90fb0a70f"
+},
+{
+"name": "1.18.4-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-05-22T14:00:25.527593Z",
+"digest": "sha256:4ed53ab45b2773c226c3baacdebe6f6c6c939b0b90a7f58cb2e5a4805141966b"
+},
+{
+"name": "1.18.4-erlang-25.3.2",
+"tag_last_pushed": "2025-05-22T14:00:24.417268Z",
+"digest": "sha256:f08d02bc36160aeb7b727bb7c1a9978e08d11594bc01d3a2299b268288aabb44"
+},
+{
+"name": "1.18-erlang-27.2.2-node",
+"tag_last_pushed": "2025-05-22T14:00:23.304844Z",
+"digest": "sha256:c166305b6a82bfa0ae06acf65b6785d1dd5b23031b11a229ecb1fda71122bc04"
+},
+{
+"name": "1.18-erlang-27.2.2-browsers",
+"tag_last_pushed": "2025-05-22T14:00:22.174563Z",
+"digest": "sha256:c35572a51808041fe6a991200e1cb09b5bc468eabc94ee9bcdbd88c17092e07d"
+},
+{
+"name": "1.18-erlang-27.2.2",
+"tag_last_pushed": "2025-05-22T14:00:20.348864Z",
+"digest": "sha256:a7c5b1736fe4703515a09f32687ed5ab9d83e11b6cf95130629f10e28611342d"
+},
+{
+"name": "1.18-erlang-26.2.1-node",
+"tag_last_pushed": "2025-05-22T14:00:19.174848Z",
+"digest": "sha256:5aeafe1c9172361ec32afd36256371d7a86d2a79ddc13ca795b1f581ab37d887"
+},
+{
+"name": "1.18-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-05-22T14:00:17.998708Z",
+"digest": "sha256:2bcee6122ff3eb5f27b83127b141991d8e8789de0cb9a47043efdff9b0b0f713"
+},
+{
+"name": "1.18-erlang-26.2.1",
+"tag_last_pushed": "2025-05-22T14:00:13.852866Z",
+"digest": "sha256:e764ddb15abddb4fd37c2cf2ea6638e1ac078a57147a9ebcfa9fd91a667e159d"
+},
+{
+"name": "1.18-erlang-25.3.2-node",
+"tag_last_pushed": "2025-05-22T14:00:12.291072Z",
+"digest": "sha256:33bcb8e0e469c89f2cb1ba90e033db52929aaf0ed565b03f932bfad90fb0a70f"
+},
+{
+"name": "1.18-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-05-22T14:00:10.93881Z",
+"digest": "sha256:4ed53ab45b2773c226c3baacdebe6f6c6c939b0b90a7f58cb2e5a4805141966b"
+},
+{
+"name": "1.18-erlang-25.3.2",
+"tag_last_pushed": "2025-05-22T14:00:08.485854Z",
+"digest": "sha256:f08d02bc36160aeb7b727bb7c1a9978e08d11594bc01d3a2299b268288aabb44"
+},
+{
+"name": "1.18.3-erlang-27.2.2-node",
+"tag_last_pushed": "2025-04-22T21:44:44.200504Z",
+"digest": "sha256:01086e47897a0d42d0cf0c27aa4e38c6dee1e4fb3fa418274af757e6efdc0510"
+},
+{
+"name": "1.18.3-erlang-27.2.2-browsers",
+"tag_last_pushed": "2025-04-22T21:44:43.452013Z",
+"digest": "sha256:5117200c0f995bbfb8f7ce3eb5186620b6be9ab98ae07d2b01c882f75c23cf87"
+},
+{
+"name": "1.18.3-erlang-27.2.2",
+"tag_last_pushed": "2025-04-22T21:44:42.402544Z",
+"digest": "sha256:970fe83d639f49d69c3244b5976d4922d4b5ba24638db5300b52e813b64d95b5"
+},
+{
+"name": "1.18.3-erlang-26.2.1-node",
+"tag_last_pushed": "2025-04-22T21:44:41.711268Z",
+"digest": "sha256:33380b0b6bcfe966c27bc4ce4cc172191eb1906ea9b9b7feec5ac4942313e3c1"
+},
+{
+"name": "1.18.3-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-04-22T21:44:40.862048Z",
+"digest": "sha256:1b65953b16162ae81ef5b772621a6b6ccca10dffa1f1ac78ae3b5d609faffa95"
+},
+{
+"name": "1.18.3-erlang-26.2.1",
+"tag_last_pushed": "2025-04-22T21:44:39.898819Z",
+"digest": "sha256:38516bb9fb1278ee530ede641f691a57aa403e44a8172854d3bd8c0a0ca71da6"
+},
+{
+"name": "1.18.3-erlang-25.3.2-node",
+"tag_last_pushed": "2025-04-22T21:44:39.186418Z",
+"digest": "sha256:998cb75ca05170ce14255d23db87d24d3ef61e331cebdbd64d544083a99e6956"
+},
+{
+"name": "1.18.3-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-04-22T21:44:38.438558Z",
+"digest": "sha256:4e57aaa6180a87f4ffea434c92ee7e8abd864f91f6a7eaa9815f1cfcddce5188"
+},
+{
+"name": "1.18.3-erlang-25.3.2",
+"tag_last_pushed": "2025-04-22T21:44:37.462246Z",
+"digest": "sha256:66fa63dabf5a1df60eac8dc32ff1c4ee35befc17235105e6e8fa8b202cc30633"
+},
+{
+"name": "1.18.2-erlang-27.2.2-node",
+"tag_last_pushed": "2025-04-22T21:27:46.28546Z",
+"digest": "sha256:0666e5ab1e69a42baf7e4a31c4c3d09dfd286f4ba588668265333223bd3f62d0"
+},
+{
+"name": "1.18.2-erlang-27.2.2-browsers",
+"tag_last_pushed": "2025-04-22T21:27:45.530469Z",
+"digest": "sha256:3e1a38ae835664882862eb3c22a83bd3785a9bacecb49ec21ef1b36a6cf9bff6"
+},
+{
+"name": "1.18.2-erlang-27.2.2",
+"tag_last_pushed": "2025-04-22T21:27:44.640234Z",
+"digest": "sha256:06e1dc9b793b95f6f9a97138ead0848089866d4b4dbc06a32677738daf2137a0"
+},
+{
+"name": "1.17.3-erlang-27.2.2-node",
+"tag_last_pushed": "2025-04-22T21:27:40.72287Z",
+"digest": "sha256:40b2ca5559f3b6435a6fa43ee64164d5612194d6525ce6b8bc64c5ad8cff17fb"
+},
+{
+"name": "1.17.3-erlang-27.2.2-browsers",
+"tag_last_pushed": "2025-04-22T21:27:39.96009Z",
+"digest": "sha256:1f2286be311088cafb1420ee3bbd1eb5f1c413573a721e151601f372a3cc4884"
+},
+{
+"name": "1.17.3-erlang-27.2.2",
+"tag_last_pushed": "2025-04-22T21:27:39.047042Z",
+"digest": "sha256:6cc8fc43679fc24b8e6a853dc46e80708acf4d7fe3a1544f7f5030290d8cc0a4"
+},
+{
+"name": "1.17-erlang-27.2.2-node",
+"tag_last_pushed": "2025-04-22T21:27:38.288551Z",
+"digest": "sha256:40b2ca5559f3b6435a6fa43ee64164d5612194d6525ce6b8bc64c5ad8cff17fb"
+},
+{
+"name": "1.17-erlang-27.2.2-browsers",
+"tag_last_pushed": "2025-04-22T21:27:37.315576Z",
+"digest": "sha256:1f2286be311088cafb1420ee3bbd1eb5f1c413573a721e151601f372a3cc4884"
+},
+{
+"name": "1.17-erlang-27.2.2",
+"tag_last_pushed": "2025-04-22T21:27:36.027493Z",
+"digest": "sha256:6cc8fc43679fc24b8e6a853dc46e80708acf4d7fe3a1544f7f5030290d8cc0a4"
+},
+{
+"name": "1.18.1-erlang-27.2.2-node",
+"tag_last_pushed": "2025-04-22T21:18:58.300057Z",
+"digest": "sha256:a0ba16a5d1bb95aa0b639793a6025ffa550549d0506177caa55e15174b95704f"
+},
+{
+"name": "1.18.1-erlang-27.2.2-browsers",
+"tag_last_pushed": "2025-04-22T21:18:57.530457Z",
+"digest": "sha256:b93ada75fcae520df41f4a71dbd143f67f87939a925c12f28dc7b11dde1824cb"
+},
+{
+"name": "1.18.1-erlang-27.2.2",
+"tag_last_pushed": "2025-04-22T21:18:56.608187Z",
+"digest": "sha256:dccd48d0ca5fb11bc9e34f3817d3571b7fb138dff04c530d8b16909fe2e58735"
+},
+{
+"name": "1.17.2-erlang-27.2.2-node",
+"tag_last_pushed": "2025-04-22T21:18:52.849606Z",
+"digest": "sha256:6f452a7db4042ed514fbcac38ff2748797d06344847fa11d93c923de45dd1d9c"
+},
+{
+"name": "1.17.2-erlang-27.2.2-browsers",
+"tag_last_pushed": "2025-04-22T21:18:52.038327Z",
+"digest": "sha256:950d754d3c487f0328ce940a473e9bd5c4b6f4c2fd255994e6072899c61d16bf"
+},
+{
+"name": "1.17.2-erlang-27.2.2",
+"tag_last_pushed": "2025-04-22T21:18:50.967597Z",
+"digest": "sha256:38bb302301c4c43365fb63b55575f930a6c04031e57895460b8ac2733d3f4024"
+},
+{
+"name": "1.18.0-erlang-27.2.2-node",
+"tag_last_pushed": "2025-04-22T21:01:52.052798Z",
+"digest": "sha256:6d15f2b52e212f3952e5722a69350899fd40cbf99d62441a0fc388dccf5e7e69"
+},
+{
+"name": "1.18.0-erlang-27.2.2-browsers",
+"tag_last_pushed": "2025-04-22T21:01:51.343759Z",
+"digest": "sha256:481da267af298ccbdac33b275085f614946585ee6e1b8d6d380726fbed3995c1"
+},
+{
+"name": "1.18.0-erlang-27.2.2",
+"tag_last_pushed": "2025-04-22T21:01:50.438555Z",
+"digest": "sha256:b00b959afa2db69ade2312e1c2ba08984ffb2eefe9d3552e0b6d56c21c9863c2"
+},
+{
+"name": "1.17.1-erlang-27.2.2-node",
+"tag_last_pushed": "2025-04-22T21:01:46.809653Z",
+"digest": "sha256:c35bb54cbb8280354efbdac74418650f84677cd035cf990aa221c116c0f9d80c"
+},
+{
+"name": "1.17.1-erlang-27.2.2-browsers",
+"tag_last_pushed": "2025-04-22T21:01:45.941446Z",
+"digest": "sha256:cd00a5dec6b9c382b9bd84eaf841fa7054df8ad960b1e371e8ec85b687dedfcd"
+},
+{
+"name": "1.17.1-erlang-27.2.2",
+"tag_last_pushed": "2025-04-22T21:01:44.807052Z",
+"digest": "sha256:17df88efd5376ec86e994d55559a091c589157238118b9034ac72801868e63d0"
+},
+{
+"name": "1.18.2-erlang-26.2.1-node",
+"tag_last_pushed": "2025-01-28T19:02:06.813935Z",
+"digest": "sha256:2f232ca5674ca57e00e7a5ca5bd26e0f51cb89b0b47c7edde04453e2a2bc1a10"
+},
+{
+"name": "1.18.2-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-01-28T19:02:04.134196Z",
+"digest": "sha256:2db4bf68443fc767d692137b4a61800c238fc33753f4d00332d71b7fafdb6f3f"
+},
+{
+"name": "1.18.2-erlang-26.2.1",
+"tag_last_pushed": "2025-01-28T19:01:57.710338Z",
+"digest": "sha256:598a44c6a94db4ba2fa6a017ec8244edbaf8cbf963e03f19ac091c6b8e32aa15"
+},
+{
+"name": "1.18.2-erlang-25.3.2-node",
+"tag_last_pushed": "2025-01-28T19:01:53.76247Z",
+"digest": "sha256:f001378f10dfc827b20f02fd3e759e3398300ac4361af96e94ac54a0eeb5b376"
+},
+{
+"name": "1.18.2-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-01-28T19:01:49.571163Z",
+"digest": "sha256:83d3fd5d0c783831b31ece6a610d0c1cb3af01fff2eec460af3c1622325b5ca9"
+},
+{
+"name": "1.18.2-erlang-25.3.2",
+"tag_last_pushed": "2025-01-28T19:01:44.114008Z",
+"digest": "sha256:433a7a9e684c90c45b08b99fca3879d0b4b6fc86ea0fca9b801c344bde8f04a4"
+},
+{
+"name": "1.17.3-erlang-26.2.1-node",
+"tag_last_pushed": "2025-01-28T19:01:19.282363Z",
+"digest": "sha256:40640230aedd2566d20111d21dbe61e1e6aafafea2a95269f7d9899fd9edf7ca"
+},
+{
+"name": "1.17.3-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-01-28T19:01:15.864853Z",
+"digest": "sha256:3e7be229614c14ac878fe87fbe901fabb71ba004c60e6267b10eb2c2ee049fc8"
+},
+{
+"name": "1.17.3-erlang-26.2.1",
+"tag_last_pushed": "2025-01-28T19:01:13.316529Z",
+"digest": "sha256:de8db6094f7be1d7038543774d22919a5ecc7bd107d85b49e76b1760c926521e"
+},
+{
+"name": "1.17.3-erlang-25.3.2-node",
+"tag_last_pushed": "2025-01-28T19:01:10.094815Z",
+"digest": "sha256:a94cc52f5ea5c386f7bcd9bc83530a553a993ad8b551ae9488e8f6ec272684bc"
+},
+{
+"name": "1.17.3-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-01-28T19:01:07.238679Z",
+"digest": "sha256:04c3d9134ced0275f94bf25593ccf555ad97d5d3111e545dd1e4537c2dcefdce"
+},
+{
+"name": "1.17.3-erlang-25.3.2",
+"tag_last_pushed": "2025-01-28T19:01:03.04565Z",
+"digest": "sha256:bca2cf972ec7b779e71f18087461e7a5cd09fb8a33a5946410a60fedd15b3a68"
+},
+{
+"name": "1.17-erlang-26.2.1-node",
+"tag_last_pushed": "2025-01-28T19:01:00.04979Z",
+"digest": "sha256:40640230aedd2566d20111d21dbe61e1e6aafafea2a95269f7d9899fd9edf7ca"
+},
+{
+"name": "1.17-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-01-28T19:00:57.217181Z",
+"digest": "sha256:3e7be229614c14ac878fe87fbe901fabb71ba004c60e6267b10eb2c2ee049fc8"
+},
+{
+"name": "1.17-erlang-26.2.1",
+"tag_last_pushed": "2025-01-28T19:00:53.596174Z",
+"digest": "sha256:de8db6094f7be1d7038543774d22919a5ecc7bd107d85b49e76b1760c926521e"
+},
+{
+"name": "1.17-erlang-25.3.2-node",
+"tag_last_pushed": "2025-01-28T19:00:50.91439Z",
+"digest": "sha256:a94cc52f5ea5c386f7bcd9bc83530a553a993ad8b551ae9488e8f6ec272684bc"
+},
+{
+"name": "1.17-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-01-28T19:00:46.749813Z",
+"digest": "sha256:04c3d9134ced0275f94bf25593ccf555ad97d5d3111e545dd1e4537c2dcefdce"
+},
+{
+"name": "1.17-erlang-25.3.2",
+"tag_last_pushed": "2025-01-28T19:00:44.785856Z",
+"digest": "sha256:bca2cf972ec7b779e71f18087461e7a5cd09fb8a33a5946410a60fedd15b3a68"
+},
+{
+"name": "1.18.1-erlang-26.2.1-node",
+"tag_last_pushed": "2025-01-28T18:41:44.972092Z",
+"digest": "sha256:c72eff05b52fb8f2c9e09969aaf770f2a7ed362a3fdc445a29d97ffc2cc592e3"
+},
+{
+"name": "1.18.1-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-01-28T18:41:44.138874Z",
+"digest": "sha256:429a98edc953654e606b83b231718caf1a9b450ee1752f5bcb9ff35bc1fdc0ec"
+},
+{
+"name": "1.18.1-erlang-26.2.1",
+"tag_last_pushed": "2025-01-28T18:41:42.865106Z",
+"digest": "sha256:48ebde3297737685a4f190147c4a41900b24e345f04f0b5aee53c5b5a0505d05"
+},
+{
+"name": "1.18.1-erlang-25.3.2-node",
+"tag_last_pushed": "2025-01-28T18:41:40.957184Z",
+"digest": "sha256:015e98a56a375d0d59d0c2a7a3c6a3887f1c49c9b441c9dfcb005245b086cbf6"
+},
+{
+"name": "1.18.1-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-01-28T18:41:38.875658Z",
+"digest": "sha256:8c1da3b68c893ccc2082959e025d01c61939041e8aed6e63c53a8d725b0f73fc"
+},
+{
+"name": "1.18.1-erlang-25.3.2",
+"tag_last_pushed": "2025-01-28T18:41:37.12717Z",
+"digest": "sha256:5fb6bef3d2473c3b548209169e7a570489fbc92970211fcf348b2bac250b7909"
+},
+{
+"name": "1.17.2-erlang-26.2.1-node",
+"tag_last_pushed": "2025-01-28T18:41:17.524749Z",
+"digest": "sha256:8372cfc6fd47ec0e305bc2f482897a756e4dfc2c7b677115059ac930aadc9f15"
+},
+{
+"name": "1.17.2-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-01-28T18:41:16.724174Z",
+"digest": "sha256:476933de19c8a250b98689a9604a9f7d5f013ae1e46185ba2b0154c3df3cf360"
+},
+{
+"name": "1.17.2-erlang-26.2.1",
+"tag_last_pushed": "2025-01-28T18:41:15.709984Z",
+"digest": "sha256:b724fd1de7c2ea472d8489286f826e53a5b4e613f3356da458b982822e01cdd5"
+},
+{
+"name": "1.17.2-erlang-25.3.2-node",
+"tag_last_pushed": "2025-01-28T18:41:14.865902Z",
+"digest": "sha256:e1ddef627a52f863afe99cbe2a6a3057ad1765bfad9b0f62cdfa77911a5e742a"
+},
+{
+"name": "1.17.2-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-01-28T18:41:14.009017Z",
+"digest": "sha256:86bf168b654ba58da6f2137883d0eb8866713845974ada75a10ccba9d48dd720"
+},
+{
+"name": "1.17.2-erlang-25.3.2",
+"tag_last_pushed": "2025-01-28T18:41:12.966751Z",
+"digest": "sha256:de50f04302ef0b83640cbf7250e56a4f796dcab8e4d80525ab093c89978ca0ae"
+},
+{
+"name": "1.18.0-erlang-26.2.1-node",
+"tag_last_pushed": "2025-01-24T20:39:30.461121Z",
+"digest": "sha256:31422413b9ba99e86fc43574aad1a46307472012d189b2601e9fb091b6518935"
+},
+{
+"name": "1.18.0-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-01-24T20:39:29.716512Z",
+"digest": "sha256:abcae2a519ffeceddbf61b2097ad8d055be7549485323ea95c5efcc91d7e7730"
+},
+{
+"name": "1.18.0-erlang-26.2.1",
+"tag_last_pushed": "2025-01-24T20:39:28.765796Z",
+"digest": "sha256:e7473dae7db52b43fdab7d57709a694b7a73988cd3e2feee8826dcdbb5a4b8e3"
+},
+{
+"name": "1.18.0-erlang-25.3.2-node",
+"tag_last_pushed": "2025-01-24T20:39:28.029837Z",
+"digest": "sha256:1d1b71707437e2c113e4237b2a98b3a688a87ddbb151139e443a58ce9ae6c702"
+},
+{
+"name": "1.18.0-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-01-24T20:39:27.188857Z",
+"digest": "sha256:cfbe9398cc17f1f873719fdc8761eb939e67b0b782da1cf36595e8e6c8fe47c6"
+},
+{
+"name": "1.18.0-erlang-25.3.2",
+"tag_last_pushed": "2025-01-24T20:39:26.310788Z",
+"digest": "sha256:6ed22cdec7adf269bad2b4ffcb378df65041546bf636ba0647218e6ab0ea5bd4"
+},
+{
+"name": "1.17.1-erlang-26.2.1-node",
+"tag_last_pushed": "2025-01-24T20:39:08.583729Z",
+"digest": "sha256:5ce6872b71877aaa9dc99e932144ac8c9575ff3e645c521d5d38dc3d83a20ed6"
+},
+{
+"name": "1.17.1-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-01-24T20:39:07.680058Z",
+"digest": "sha256:e98e984dfa38795a9eedf72430289e18b9a39eef195289cd584bc14108c7453b"
+},
+{
+"name": "1.17.1-erlang-26.2.1",
+"tag_last_pushed": "2025-01-24T20:39:06.704424Z",
+"digest": "sha256:4ae0f3ecfe444b3490087e52db09fc04bf69eece2636c5fa828ae0bac0b764f5"
+},
+{
+"name": "1.17.1-erlang-25.3.2-node",
+"tag_last_pushed": "2025-01-24T20:39:05.891498Z",
+"digest": "sha256:9533db6134e12ccee77db2bcf942080d8e5f6144101f6d795b2b0bcd5fffb979"
+},
+{
+"name": "1.17.1-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-01-24T20:39:04.906419Z",
+"digest": "sha256:decf662b2b606b9aad5267713a0c303143de79ba5e421b3f864925085d694444"
+},
+{
+"name": "1.17.1-erlang-25.3.2",
+"tag_last_pushed": "2025-01-24T20:39:03.732728Z",
+"digest": "sha256:c48d1d9ad73ea195893ff42bca68e34c5be683275e960f81fb9d0fde5ccf9e85"
+},
+{
+"name": "1.17.0-erlang-26.2.1-node",
+"tag_last_pushed": "2025-01-24T19:55:23.912877Z",
+"digest": "sha256:845a524a173a74e85196ac61db5f1a96dde6b46b9f0d192f5e4855f3343fe6b8"
+},
+{
+"name": "1.17.0-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-01-24T19:55:23.073277Z",
+"digest": "sha256:d4e5496d0464e33b7868168d3a3aa8952af246c7609351d90138d7304c089e33"
+},
+{
+"name": "1.17.0-erlang-26.2.1",
+"tag_last_pushed": "2025-01-24T19:55:22.049493Z",
+"digest": "sha256:f4a95b2d6120e7fb7148dcf683d024d7eeec4fa8128ca0198701bab234481c36"
+},
+{
+"name": "1.17.0-erlang-25.3.2-node",
+"tag_last_pushed": "2025-01-24T19:55:21.26714Z",
+"digest": "sha256:b400adf11156540eae429a56559450ddf0695735466a6041fd343d433812b83a"
+},
+{
+"name": "1.17.0-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-01-24T19:55:20.4718Z",
+"digest": "sha256:7b8f2059416864002f64dad332441757a8617a4e9f3cfa39b03c3d10e80eb6bb"
+},
+{
+"name": "1.17.0-erlang-25.3.2",
+"tag_last_pushed": "2025-01-24T19:55:19.491629Z",
+"digest": "sha256:49da6578cb4a0d0d7e5ce0b60fe2b81b638a103eeaa3d6ddb0d7062a383e05f4"
+},
+{
+"name": "1.16.3-erlang-26.2.1-node",
+"tag_last_pushed": "2025-01-24T19:55:12.508298Z",
+"digest": "sha256:de085bd65a6c28e505b6d6f983ea4d03a984b5be2d2a11e1b2587d37b750de75"
+},
+{
+"name": "1.16.3-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-01-24T19:55:11.663452Z",
+"digest": "sha256:08e6d27339f6898f12822a77e5d3941398af2ad1f02f1532aa74fcc2c3a72e43"
+},
+{
+"name": "1.16.3-erlang-26.2.1",
+"tag_last_pushed": "2025-01-24T19:55:10.713895Z",
+"digest": "sha256:27a8e606129441189ff4bd4aaa0f9fe9a55c51eeafc483b90cd8866769a6b481"
+},
+{
+"name": "1.16.3-erlang-25.3.2-node",
+"tag_last_pushed": "2025-01-24T19:55:09.919548Z",
+"digest": "sha256:b476ad2ae176737003f9af70751af8226bfa564888012d99846b36212b0fd8c5"
+},
+{
+"name": "1.16.3-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-01-24T19:55:09.052868Z",
+"digest": "sha256:f4feb3e85b1c62988dba33b33a57deb185e5551fa82ae07584e74382cb6cca05"
+},
+{
+"name": "1.16.3-erlang-25.3.2",
+"tag_last_pushed": "2025-01-24T19:55:08.038629Z",
+"digest": "sha256:d634ba74fa35489b4bef3912b81a907ea357908f758f24f838a2e40be2da8c91"
+},
+{
+"name": "1.16-erlang-26.2.1-node",
+"tag_last_pushed": "2025-01-24T19:55:07.302619Z",
+"digest": "sha256:de085bd65a6c28e505b6d6f983ea4d03a984b5be2d2a11e1b2587d37b750de75"
+},
+{
+"name": "1.16-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-01-24T19:55:06.337917Z",
+"digest": "sha256:08e6d27339f6898f12822a77e5d3941398af2ad1f02f1532aa74fcc2c3a72e43"
+},
+{
+"name": "1.16-erlang-26.2.1",
+"tag_last_pushed": "2025-01-24T19:54:59.910037Z",
+"digest": "sha256:27a8e606129441189ff4bd4aaa0f9fe9a55c51eeafc483b90cd8866769a6b481"
+},
+{
+"name": "1.16-erlang-25.3.2-node",
+"tag_last_pushed": "2025-01-24T19:54:58.23776Z",
+"digest": "sha256:b476ad2ae176737003f9af70751af8226bfa564888012d99846b36212b0fd8c5"
+},
+{
+"name": "1.16-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-01-24T19:54:53.266452Z",
+"digest": "sha256:f4feb3e85b1c62988dba33b33a57deb185e5551fa82ae07584e74382cb6cca05"
+},
+{
+"name": "1.16-erlang-25.3.2",
+"tag_last_pushed": "2025-01-24T19:54:48.798824Z",
+"digest": "sha256:d634ba74fa35489b4bef3912b81a907ea357908f758f24f838a2e40be2da8c91"
+},
+{
+"name": "1.16.2-erlang-26.2.1-node",
+"tag_last_pushed": "2025-01-24T18:56:26.653584Z",
+"digest": "sha256:eecb1535dbe68f4fd55d5a26c13db08cdbd090783f06eb5e9943761734a91402"
+},
+{
+"name": "1.16.2-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-01-24T18:56:25.824063Z",
+"digest": "sha256:c812a3af7d06fb16c83003c835627b77e57b7ec986b8b64b4222f7ea0096193f"
+},
+{
+"name": "1.16.2-erlang-26.2.1",
+"tag_last_pushed": "2025-01-24T18:56:24.708648Z",
+"digest": "sha256:17f4db9f6df1bef8f05f973de878ee62d9a3f23537385b1d424c82b20d3e26ca"
+},
+{
+"name": "1.16.2-erlang-25.3.2-node",
+"tag_last_pushed": "2025-01-24T18:56:23.880278Z",
+"digest": "sha256:ea6ce3d548a76098c4d0d94d019a090c6822e436b6cd5c7357a211a8685af598"
+},
+{
+"name": "1.16.2-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-01-24T18:56:23.02203Z",
+"digest": "sha256:e2eab394c8494215454bd558ff8d775efeb92598212f28f1c3a8204ad19d8d53"
+},
+{
+"name": "1.16.2-erlang-25.3.2",
+"tag_last_pushed": "2025-01-24T18:56:21.937596Z",
+"digest": "sha256:70e4d92d06dddb8d3e479da4527ecf444c8f42e3838a21ff881791ca32b804bb"
+},
+{
+"name": "1.15.8-erlang-26.2.1-node",
+"tag_last_pushed": "2025-01-24T18:56:14.891086Z",
+"digest": "sha256:4ca8338547813bb9efd45c4893522b4122f44443c654b21f0e33aeca140f0cf9"
+},
+{
+"name": "1.15.8-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-01-24T18:56:13.910461Z",
+"digest": "sha256:7b0c5120eb51a25b438f2063cc5a50164fd4b45cf684fc137d6c42659a09bada"
+},
+{
+"name": "1.15.8-erlang-26.2.1",
+"tag_last_pushed": "2025-01-24T18:56:12.985319Z",
+"digest": "sha256:f4e4ae14284c4c8c1b66707e3f23b7ab0f041217a428fc6495736bcd8f19d318"
+},
+{
+"name": "1.15.8-erlang-25.3.2-node",
+"tag_last_pushed": "2025-01-24T18:56:12.12608Z",
+"digest": "sha256:c510221fbd5758d80dffa8eac0a373c26ceb14ea826796fcaebc6dd874926a92"
+},
+{
+"name": "1.15.8-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-01-24T18:56:11.271051Z",
+"digest": "sha256:9f4c146a3835f30827aff5ff37780511de0585b2472507bcbe1c02d7bd1ab3a2"
+},
+{
+"name": "1.15.8-erlang-25.3.2",
+"tag_last_pushed": "2025-01-24T18:56:10.200514Z",
+"digest": "sha256:1d925c8cbfd02a8740ea707623e730883df82a864b12d871665a652ed8681bf4"
+},
+{
+"name": "1.15-erlang-26.2.1-node",
+"tag_last_pushed": "2025-01-24T18:56:09.384279Z",
+"digest": "sha256:4ca8338547813bb9efd45c4893522b4122f44443c654b21f0e33aeca140f0cf9"
+},
+{
+"name": "1.15-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-01-24T18:56:07.825488Z",
+"digest": "sha256:7b0c5120eb51a25b438f2063cc5a50164fd4b45cf684fc137d6c42659a09bada"
+},
+{
+"name": "1.15-erlang-26.2.1",
+"tag_last_pushed": "2025-01-24T18:56:06.421415Z",
+"digest": "sha256:f4e4ae14284c4c8c1b66707e3f23b7ab0f041217a428fc6495736bcd8f19d318"
+},
+{
+"name": "1.15-erlang-25.3.2-node",
+"tag_last_pushed": "2025-01-24T18:56:05.511975Z",
+"digest": "sha256:c510221fbd5758d80dffa8eac0a373c26ceb14ea826796fcaebc6dd874926a92"
+},
+{
+"name": "1.15-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-01-24T18:56:04.572393Z",
+"digest": "sha256:9f4c146a3835f30827aff5ff37780511de0585b2472507bcbe1c02d7bd1ab3a2"
+},
+{
+"name": "1.15-erlang-25.3.2",
+"tag_last_pushed": "2025-01-24T18:56:03.226312Z",
+"digest": "sha256:1d925c8cbfd02a8740ea707623e730883df82a864b12d871665a652ed8681bf4"
+},
+{
+"name": "1.16.1-erlang-26.2.1-node",
+"tag_last_pushed": "2025-01-24T17:05:20.603373Z",
+"digest": "sha256:31dbda5ce7327c2e64e5a49b360675ebecee563aa36e20c3eecf05e58b9f8f24"
+},
+{
+"name": "1.16.1-erlang-26.2.1-browsers",
+"tag_last_pushed": "2025-01-24T17:05:19.721511Z",
+"digest": "sha256:8c4ce53ddb2e1731b49a6e472d0baabda8984ed6897d7427418d44da4631158a"
+},
+{
+"name": "1.16.1-erlang-26.2.1",
+"tag_last_pushed": "2025-01-24T17:05:18.322597Z",
+"digest": "sha256:8ec1ca1d52716570400f4c9fc95fb369498cf2adae3509c2fef2a4ce3730275b"
+},
+{
+"name": "1.16.1-erlang-25.3.2-node",
+"tag_last_pushed": "2025-01-24T17:05:17.448878Z",
+"digest": "sha256:0cf06e2a6c1c81779af307103b64fd493781ffac613f9e023580f2815a3cc152"
+},
+{
+"name": "1.16.1-erlang-25.3.2-browsers",
+"tag_last_pushed": "2025-01-24T17:05:16.437967Z",
+"digest": "sha256:ee9035a72ff4bb0c175579dbe13c77fee351c44a13f2d20ccea8f9519c427007"
+},
+{
+"name": "1.16.1-erlang-25.3.2",
+"tag_last_pushed": "2025-01-24T17:05:14.790221Z",
+"digest": "sha256:da375470c710b32278e8537fa057948a1d3064c796baf06277a1625e7d1f696b"
+},
+{
+"name": "1.16.0-erlang-26.2.1-node",
+"tag_last_pushed": "2024-07-09T17:22:08.450813Z",
+"digest": "sha256:631458430bc62069905fffedafb87bd7496b27ea270bb15a1f645aa58e2d8369"
+},
+{
+"name": "1.16.0-erlang-26.2.1-browsers",
+"tag_last_pushed": "2024-07-09T17:22:06.605031Z",
+"digest": "sha256:396d9c5a287e6d50bbe3dd131c203dfe57b9f0d64de1d9e9505e4c965d8f6a35"
+},
+{
+"name": "1.16.0-erlang-26.2.1",
+"tag_last_pushed": "2024-07-09T17:22:04.301853Z",
+"digest": "sha256:30eb4ee178c8836abbd3ab39a0c979bf254d7d32a01df03258002d83f4c78fa8"
+},
+{
+"name": "1.16.0-erlang-25.3.2-node",
+"tag_last_pushed": "2024-07-09T17:22:02.699131Z",
+"digest": "sha256:49c28d7b7ca24539ee611f58a9f183fe874ce3e03bb98f299aebc4841f6ece10"
+},
+{
+"name": "1.16.0-erlang-25.3.2-browsers",
+"tag_last_pushed": "2024-07-09T17:22:00.901892Z",
+"digest": "sha256:5ce64d21ba09e2b450d3feb424b54fce9f5af024b36096b05b9b07cf9b17cb51"
+},
+{
+"name": "1.16.0-erlang-25.3.2",
+"tag_last_pushed": "2024-07-09T17:21:58.550327Z",
+"digest": "sha256:12b1d4b3b84aa7f6c71641d62b9d105b39e3abacb0f40577bc2bfc78f2c1d3a6"
+},
+{
+"name": "1.16.3-erlang-24.3.4-node",
+"tag_last_pushed": "2024-06-06T19:07:51.270327Z",
+"digest": "sha256:a48c136ccb48f05da9593c7a476212dac64425c2af00b81ab44ad77c042d09c5"
+},
+{
+"name": "1.16.3-erlang-24.3.4-browsers",
+"tag_last_pushed": "2024-06-06T19:07:49.415933Z",
+"digest": "sha256:31494a64656c7f16c8fe911f301a40bf79a3ee488233cc64b260445c650b0e79"
+},
+{
+"name": "1.16.3-erlang-24.3.4",
+"tag_last_pushed": "2024-06-06T19:07:47.081267Z",
+"digest": "sha256:961858fe84a85451a81484308fd20ba3c2f0cc0691d16b67f145273aeb1d91b0"
+},
+{
+"name": "1.16-erlang-24.3.4-node",
+"tag_last_pushed": "2024-06-06T19:07:31.015596Z",
+"digest": "sha256:a48c136ccb48f05da9593c7a476212dac64425c2af00b81ab44ad77c042d09c5"
+},
+{
+"name": "1.16-erlang-24.3.4-browsers",
+"tag_last_pushed": "2024-06-06T19:07:29.113877Z",
+"digest": "sha256:31494a64656c7f16c8fe911f301a40bf79a3ee488233cc64b260445c650b0e79"
+},
+{
+"name": "1.16-erlang-24.3.4",
+"tag_last_pushed": "2024-06-06T19:07:25.848346Z",
+"digest": "sha256:961858fe84a85451a81484308fd20ba3c2f0cc0691d16b67f145273aeb1d91b0"
+},
+{
+"name": "1.16.2-erlang-24.3.4-node",
+"tag_last_pushed": "2024-06-05T16:59:10.472421Z",
+"digest": "sha256:f6aa62781301b559ab9c001513c6ff590ed6a96409532b64c5e8183ad90ea378"
+},
+{
+"name": "1.16.2-erlang-24.3.4-browsers",
+"tag_last_pushed": "2024-06-05T16:59:08.627852Z",
+"digest": "sha256:94f6a2d937f7b8ce939369c93fb44f404a23747e3fbb7d5ab924964f13014632"
+},
+{
+"name": "1.16.2-erlang-24.3.4",
+"tag_last_pushed": "2024-06-05T16:59:06.24494Z",
+"digest": "sha256:1021faff413619698e50489e26d0f9e9c95892c549041102b799391278b0b6e7"
+},
+{
+"name": "1.16.1-erlang-24.3.4-node",
+"tag_last_pushed": "2024-06-05T16:58:52.80285Z",
+"digest": "sha256:f6aa62781301b559ab9c001513c6ff590ed6a96409532b64c5e8183ad90ea378"
+},
+{
+"name": "1.16.1-erlang-24.3.4-browsers",
+"tag_last_pushed": "2024-06-05T16:58:50.98543Z",
+"digest": "sha256:94f6a2d937f7b8ce939369c93fb44f404a23747e3fbb7d5ab924964f13014632"
+},
+{
+"name": "1.16.1-erlang-24.3.4",
+"tag_last_pushed": "2024-06-05T16:58:48.650478Z",
+"digest": "sha256:1021faff413619698e50489e26d0f9e9c95892c549041102b799391278b0b6e7"
+},
+{
+"name": "1.15.8-erlang-24.3.4-node",
+"tag_last_pushed": "2024-06-05T16:58:13.781836Z",
+"digest": "sha256:b3d255bb970bf3fde61e7da94b0b5365b51ba10b650303306c22db24e90f1aff"
+},
+{
+"name": "1.15.8-erlang-24.3.4-browsers",
+"tag_last_pushed": "2024-06-05T16:58:11.944184Z",
+"digest": "sha256:02c1642c57d6b4597247545c791e29859d56190870abafde01372695982ef01f"
+},
+{
+"name": "1.15.8-erlang-24.3.4",
+"tag_last_pushed": "2024-06-05T16:58:09.614511Z",
+"digest": "sha256:736e17acd94533ec44831144421fea1cb49a49eaec53f1aa3e672cd766a05b20"
+},
+{
+"name": "1.15.7-erlang-26.2.1-node",
+"tag_last_pushed": "2024-06-05T16:58:07.992278Z",
+"digest": "sha256:9bcdc579340292a095ab1f17eab1614f68b36032a1bc6b3123c25eed79db0965"
+},
+{
+"name": "1.15.7-erlang-26.2.1-browsers",
+"tag_last_pushed": "2024-06-05T16:58:06.110126Z",
+"digest": "sha256:561a5c54d25621b83482216df39d6ff8263c2418bf76fb54300d2dbedcf9abd9"
+},
+{
+"name": "1.15.7-erlang-26.2.1",
+"tag_last_pushed": "2024-06-05T16:58:03.286084Z",
+"digest": "sha256:743c730f447c69065b02915df09e73a418972e48894243ec45e3fdb756d72046"
+},
+{
+"name": "1.15.7-erlang-25.3.2-node",
+"tag_last_pushed": "2024-06-05T16:58:01.647799Z",
+"digest": "sha256:6cd7a2f5daf64c5f321b2a09ca4ad899e647970e605f61b8a91b8fa9f4f961a4"
+},
+{
+"name": "1.15.7-erlang-25.3.2-browsers",
+"tag_last_pushed": "2024-06-05T16:57:58.905092Z",
+"digest": "sha256:0b1a6670861842d851b82eff4fd1d3ef22b78b4b5e0dcc39fc8fd36318592c67"
+},
+{
+"name": "1.15.7-erlang-25.3.2",
+"tag_last_pushed": "2024-06-05T16:57:56.536493Z",
+"digest": "sha256:0883acd0b18f5ce4d789f71b73be7be81b827e5eef4a39e9eb2f6112ed676452"
+},
+{
+"name": "1.15.7-erlang-24.3.4-node",
+"tag_last_pushed": "2024-06-05T16:57:54.927441Z",
+"digest": "sha256:b3d255bb970bf3fde61e7da94b0b5365b51ba10b650303306c22db24e90f1aff"
+},
+{
+"name": "1.15.7-erlang-24.3.4-browsers",
+"tag_last_pushed": "2024-06-05T16:57:53.058127Z",
+"digest": "sha256:02c1642c57d6b4597247545c791e29859d56190870abafde01372695982ef01f"
+},
+{
+"name": "1.15.7-erlang-24.3.4",
+"tag_last_pushed": "2024-06-05T16:57:50.651401Z",
+"digest": "sha256:736e17acd94533ec44831144421fea1cb49a49eaec53f1aa3e672cd766a05b20"
+},
+{
+"name": "1.15-erlang-24.3.4-node",
+"tag_last_pushed": "2024-06-05T16:57:34.187689Z",
+"digest": "sha256:b3d255bb970bf3fde61e7da94b0b5365b51ba10b650303306c22db24e90f1aff"
+},
+{
+"name": "1.15-erlang-24.3.4-browsers",
+"tag_last_pushed": "2024-06-05T16:57:32.230972Z",
+"digest": "sha256:02c1642c57d6b4597247545c791e29859d56190870abafde01372695982ef01f"
+},
+{
+"name": "1.15-erlang-24.3.4",
+"tag_last_pushed": "2024-06-05T16:57:28.583742Z",
+"digest": "sha256:736e17acd94533ec44831144421fea1cb49a49eaec53f1aa3e672cd766a05b20"
+},
+{
+"name": "1.16.0-browsers",
+"tag_last_pushed": "2024-01-02T20:00:52.44982Z",
+"digest": "sha256:af21640bfb264f67c06a2269e4ec2b78fd278f93337c248a6daa8b23feb8b2a9"
+},
+{
+"name": "1.16-browsers",
+"tag_last_pushed": "2024-01-02T20:00:52.018666Z",
+"digest": "sha256:af21640bfb264f67c06a2269e4ec2b78fd278f93337c248a6daa8b23feb8b2a9"
+},
+{
+"name": "1.16.0-node",
+"tag_last_pushed": "2024-01-02T20:00:24.044457Z",
+"digest": "sha256:d8b83e23a9b254fd98bb1781efb40a1e9d9f56cbdaff97928d6f6f4c3fd35b3a"
+},
+{
+"name": "1.16-node",
+"tag_last_pushed": "2024-01-02T20:00:22.961565Z",
+"digest": "sha256:d8b83e23a9b254fd98bb1781efb40a1e9d9f56cbdaff97928d6f6f4c3fd35b3a"
+},
+{
+"name": "1.16.0",
+"tag_last_pushed": "2024-01-02T20:00:13.453432Z",
+"digest": "sha256:0a85c72615d2f4f30d5cf33bae07fc20c9524f8730eba0118efbc5de85bb5e53"
+},
+{
+"name": "1.16",
+"tag_last_pushed": "2024-01-02T20:00:13.308278Z",
+"digest": "sha256:0a85c72615d2f4f30d5cf33bae07fc20c9524f8730eba0118efbc5de85bb5e53"
+},
+{
+"name": "1.16.0-erlang-24.3.4-browsers",
+"tag_last_pushed": "2024-01-02T19:58:47.725908Z",
+"digest": "sha256:33ca4dda0530b6fc433598337d873919295acc37e7f09cbf9e5bbfa5ea733ad1"
+},
+{
+"name": "1.16.0-erlang-24.3.4-node",
+"tag_last_pushed": "2024-01-02T19:58:20.778571Z",
+"digest": "sha256:0fe8fb6d2ed5833bf787acede6a99cb50178a5102349f8beeba3af89f5592fd1"
+},
+{
+"name": "1.16.0-erlang-24.3.4",
+"tag_last_pushed": "2024-01-02T19:58:12.043907Z",
+"digest": "sha256:7496c73b4449d1fcf10281133ddfed6f043fa7a1db7e33c8192cbc6d3ec26123"
+},
+{
+"name": "1.15.7-erlang-26.0.2-browsers",
+"tag_last_pushed": "2023-10-19T16:42:34.447461Z",
+"digest": "sha256:8365ec72d65f716c37c8ec35c2968d67f0c7056d1598fa4d85e027b29dadb0a8"
+},
+{
+"name": "1.15-erlang-26.0.2-browsers",
+"tag_last_pushed": "2023-10-19T16:42:33.872497Z",
+"digest": "sha256:8365ec72d65f716c37c8ec35c2968d67f0c7056d1598fa4d85e027b29dadb0a8"
+},
+{
+"name": "1.15.7-erlang-26.0.2-node",
+"tag_last_pushed": "2023-10-19T16:42:07.683181Z",
+"digest": "sha256:7d745cf04fc95bfbfd1c6f7ecec0306983bdc15612e33726c766cbd8942e4350"
+},
+{
+"name": "1.15-erlang-26.0.2-node",
+"tag_last_pushed": "2023-10-19T16:42:07.167268Z",
+"digest": "sha256:7d745cf04fc95bfbfd1c6f7ecec0306983bdc15612e33726c766cbd8942e4350"
+},
+{
+"name": "1.15.7-erlang-26.0.2",
+"tag_last_pushed": "2023-10-19T16:41:58.59361Z",
+"digest": "sha256:9e50ec23bc1a0554f23880c9405ecc4a7ca8c373fe5937e0b2178b571b76a18d"
+},
+{
+"name": "1.15-erlang-26.0.2",
+"tag_last_pushed": "2023-10-19T16:41:58.123576Z",
+"digest": "sha256:9e50ec23bc1a0554f23880c9405ecc4a7ca8c373fe5937e0b2178b571b76a18d"
+},
+{
+"name": "1.15.6-erlang-26.0.2-browsers",
+"tag_last_pushed": "2023-10-13T17:35:56.619446Z",
+"digest": "sha256:004b28e4aa303a7b3b684c4e465f4546610dc4bffd29c7ad12aacaf90aa957cf"
+},
+{
+"name": "1.15.6-erlang-26.0.2-node",
+"tag_last_pushed": "2023-10-13T17:35:24.356081Z",
+"digest": "sha256:d9b1dbc54ae2edf5a6aee5bb1ea48de22e3b1c9d5246a6c2e45f36396d2dbd10"
+},
+{
+"name": "1.15.6-erlang-26.0.2",
+"tag_last_pushed": "2023-10-13T17:35:14.97875Z",
+"digest": "sha256:e4055ca46746dee32ded6d07b9a408f2ddd0fd9a7b3bc13274be2067883ef1a0"
+},
+{
+"name": "1.15.6-erlang-25.3.2-browsers",
+"tag_last_pushed": "2023-10-13T17:34:54.785587Z",
+"digest": "sha256:92128040bc433d9af85e8944de8453a9e6ccfa3528b4f1d3e3c0a384a9933206"
+},
+{
+"name": "1.15.6-erlang-25.3.2-node",
+"tag_last_pushed": "2023-10-13T17:34:27.768083Z",
+"digest": "sha256:5a9e560fd0468e54aa76c70b2709696b0514ce230ebf76696db487ae4eeb695d"
+},
+{
+"name": "1.15.6-erlang-25.3.2",
+"tag_last_pushed": "2023-10-13T17:34:19.14839Z",
+"digest": "sha256:cfa518102caca57a0560eb2bbb34d068facc13f3a2a9d8eb4dbb2ec5412af7b7"
+},
+{
+"name": "1.15.6-erlang-24.3.4-browsers",
+"tag_last_pushed": "2023-10-13T17:33:57.513435Z",
+"digest": "sha256:f19bcae3714d8ae0cd1f37db17c2d473126a8385aff1c446dbe8a8be50ca3910"
+},
+{
+"name": "1.15.6-erlang-24.3.4-node",
+"tag_last_pushed": "2023-10-13T17:33:30.399872Z",
+"digest": "sha256:fcac948dd33b8d130bad5fdf3cbe4b83aa59099fa9e35c3a6ad0357cad669af1"
+},
+{
+"name": "1.15.6-erlang-24.3.4",
+"tag_last_pushed": "2023-10-13T17:33:20.289548Z",
+"digest": "sha256:85e5e65d5381ca6e6f8de5a6e1fad5e684e5629907ab2983f2e0c8235145e330"
+},
+{
+"name": "1.15.5-erlang-26.0.2-browsers",
+"tag_last_pushed": "2023-10-11T11:33:56.976808Z",
+"digest": "sha256:f823585401cd9fe93fd280e656b975419548f2b0816380fe80382e59a3005f70"
+},
+{
+"name": "1.15.5-erlang-26.0.2-node",
+"tag_last_pushed": "2023-10-11T11:33:27.227947Z",
+"digest": "sha256:4bfa1dee0c626e0a6e34e211c51671aaf25973a0493266cf7b92f0d34a8d6a31"
+},
+{
+"name": "1.15.5-erlang-26.0.2",
+"tag_last_pushed": "2023-10-11T11:33:16.761401Z",
+"digest": "sha256:36e37137321d780bc99c226c8222605c27da5f5f84dcb8e1aad313f402dc92ff"
+},
+{
+"name": "1.15.5-erlang-25.3.2-browsers",
+"tag_last_pushed": "2023-10-11T11:32:55.594578Z",
+"digest": "sha256:4e48db2f5af93e14b91457eb90f0df79afa670e718db818adef3dcf6ec32d037"
+},
+{
+"name": "1.15.5-erlang-25.3.2-node",
+"tag_last_pushed": "2023-10-11T11:32:25.789013Z",
+"digest": "sha256:e6a5551b8d0f81a7db5e306b186530c6345b6201d07fc8250caba69648dc5a9e"
+},
+{
+"name": "1.15.5-erlang-25.3.2",
+"tag_last_pushed": "2023-10-11T11:32:15.412004Z",
+"digest": "sha256:2f57cfbe8f701378dac20b1db05a3b9ebbece13dd41a0c6d0a9a94f6f9199956"
+},
+{
+"name": "1.15.5-erlang-24.3.4-browsers",
+"tag_last_pushed": "2023-10-11T11:31:54.503551Z",
+"digest": "sha256:3c51617642f952903c60b972ca365293f46227561f9eee636b24f8db67a42869"
+},
+{
+"name": "1.15.5-erlang-24.3.4-node",
+"tag_last_pushed": "2023-10-11T11:31:25.04985Z",
+"digest": "sha256:0272b2d3680973b986a0bb296b5e4baff16267b3c7e187c6291735d7545a1c87"
+},
+{
+"name": "1.15.5-erlang-24.3.4",
+"tag_last_pushed": "2023-10-11T11:31:14.949951Z",
+"digest": "sha256:b5107406f28ad608609ffe076de7168a1c2df67d043c85f0ce4d34f99a782aaf"
+},
+{
+"name": "1.15.4-browsers",
+"tag_last_pushed": "2023-08-28T11:29:58.592745Z",
+"digest": "sha256:738fc9ba4f97c6d32d2d2b9506ceae8ef06d29020198331740849c727a7e7cbb"
+},
+{
+"name": "1.15-browsers",
+"tag_last_pushed": "2023-08-28T11:29:58.101732Z",
+"digest": "sha256:738fc9ba4f97c6d32d2d2b9506ceae8ef06d29020198331740849c727a7e7cbb"
+},
+{
+"name": "1.15.4-erlang-25.3-browsers",
+"tag_last_pushed": "2023-08-28T11:29:57.635991Z",
+"digest": "sha256:738fc9ba4f97c6d32d2d2b9506ceae8ef06d29020198331740849c727a7e7cbb"
+},
+{
+"name": "1.15-erlang-25.3-browsers",
+"tag_last_pushed": "2023-08-28T11:29:57.173638Z",
+"digest": "sha256:738fc9ba4f97c6d32d2d2b9506ceae8ef06d29020198331740849c727a7e7cbb"
+},
+{
+"name": "1.15.4-node",
+"tag_last_pushed": "2023-08-28T11:29:29.905836Z",
+"digest": "sha256:0112b9c4190ef7bc06ba6737515337250a5c700036957fea31e87684b22c1649"
+},
+{
+"name": "1.15-node",
+"tag_last_pushed": "2023-08-28T11:29:29.541889Z",
+"digest": "sha256:0112b9c4190ef7bc06ba6737515337250a5c700036957fea31e87684b22c1649"
+},
+{
+"name": "1.15.4-erlang-25.3-node",
+"tag_last_pushed": "2023-08-28T11:29:29.065178Z",
+"digest": "sha256:0112b9c4190ef7bc06ba6737515337250a5c700036957fea31e87684b22c1649"
+},
+{
+"name": "1.15-erlang-25.3-node",
+"tag_last_pushed": "2023-08-28T11:29:28.701497Z",
+"digest": "sha256:0112b9c4190ef7bc06ba6737515337250a5c700036957fea31e87684b22c1649"
+},
+{
+"name": "1.15.4",
+"tag_last_pushed": "2023-08-28T11:29:20.429933Z",
+"digest": "sha256:09eacb3decdc348ab2744bad6defcf3aeb180ab5b01e1515f38896109c2df3dc"
+},
+{
+"name": "1.15",
+"tag_last_pushed": "2023-08-28T11:29:20.10123Z",
+"digest": "sha256:09eacb3decdc348ab2744bad6defcf3aeb180ab5b01e1515f38896109c2df3dc"
+},
+{
+"name": "1.15.4-erlang-25.3",
+"tag_last_pushed": "2023-08-28T11:29:19.692014Z",
+"digest": "sha256:09eacb3decdc348ab2744bad6defcf3aeb180ab5b01e1515f38896109c2df3dc"
+},
+{
+"name": "1.15-erlang-25.3",
+"tag_last_pushed": "2023-08-28T11:29:19.233421Z",
+"digest": "sha256:09eacb3decdc348ab2744bad6defcf3aeb180ab5b01e1515f38896109c2df3dc"
+},
+{
+"name": "1.15.4-erlang-24.3.3-browsers",
+"tag_last_pushed": "2023-08-28T11:29:03.022557Z",
+"digest": "sha256:bb3cd344b8c3192ca7251368be1b383f961c8eb832bdabd85226c0faeb233e2c"
+},
+{
+"name": "1.15-erlang-24.3.3-browsers",
+"tag_last_pushed": "2023-08-28T11:29:02.326136Z",
+"digest": "sha256:bb3cd344b8c3192ca7251368be1b383f961c8eb832bdabd85226c0faeb233e2c"
+},
+{
+"name": "1.15.4-erlang-24.3.3-node",
+"tag_last_pushed": "2023-08-28T11:28:35.044413Z",
+"digest": "sha256:7b777f1b304f33ac6b8631113530863d227febafccc5d38a1576264cc6e32084"
+},
+{
+"name": "1.15-erlang-24.3.3-node",
+"tag_last_pushed": "2023-08-28T11:28:34.658944Z",
+"digest": "sha256:7b777f1b304f33ac6b8631113530863d227febafccc5d38a1576264cc6e32084"
+},
+{
+"name": "1.15.4-erlang-24.3.3",
+"tag_last_pushed": "2023-08-28T11:28:26.371569Z",
+"digest": "sha256:95cc75e8a8869587c3a65eed4c2e434d211192aa69979b39f8e617acd7e2e225"
+},
+{
+"name": "1.15-erlang-24.3.3",
+"tag_last_pushed": "2023-08-28T11:28:25.80199Z",
+"digest": "sha256:95cc75e8a8869587c3a65eed4c2e434d211192aa69979b39f8e617acd7e2e225"
+},
+{
+"name": "1.14.5-browsers",
+"tag_last_pushed": "2023-05-25T16:21:28.243977Z",
+"digest": "sha256:ab497489ebb1e8fa68e63384c9d8ad3acd3864dc075acaa5930edb1128a3b9a5"
+},
+{
+"name": "1.14-browsers",
+"tag_last_pushed": "2023-05-25T16:21:27.722211Z",
+"digest": "sha256:ab497489ebb1e8fa68e63384c9d8ad3acd3864dc075acaa5930edb1128a3b9a5"
+},
+{
+"name": "1.14.5-erlang-25.3-browsers",
+"tag_last_pushed": "2023-05-25T16:21:27.349908Z",
+"digest": "sha256:ab497489ebb1e8fa68e63384c9d8ad3acd3864dc075acaa5930edb1128a3b9a5"
+},
+{
+"name": "1.14-erlang-25.3-browsers",
+"tag_last_pushed": "2023-05-25T16:21:26.815272Z",
+"digest": "sha256:ab497489ebb1e8fa68e63384c9d8ad3acd3864dc075acaa5930edb1128a3b9a5"
+},
+{
+"name": "1.14.5-node",
+"tag_last_pushed": "2023-05-25T16:21:00.942007Z",
+"digest": "sha256:689bd706bf23a0520c66f8ad0a10deec3ccdcfdec0b11e0209df62e3cbd5aadb"
+},
+{
+"name": "1.14-node",
+"tag_last_pushed": "2023-05-25T16:21:00.329316Z",
+"digest": "sha256:689bd706bf23a0520c66f8ad0a10deec3ccdcfdec0b11e0209df62e3cbd5aadb"
+},
+{
+"name": "1.14.5-erlang-25.3-node",
+"tag_last_pushed": "2023-05-25T16:20:59.965022Z",
+"digest": "sha256:689bd706bf23a0520c66f8ad0a10deec3ccdcfdec0b11e0209df62e3cbd5aadb"
+},
+{
+"name": "1.14-erlang-25.3-node",
+"tag_last_pushed": "2023-05-25T16:20:59.444017Z",
+"digest": "sha256:689bd706bf23a0520c66f8ad0a10deec3ccdcfdec0b11e0209df62e3cbd5aadb"
+},
+{
+"name": "1.14.5",
+"tag_last_pushed": "2023-05-25T16:20:50.654353Z",
+"digest": "sha256:f3f945126ab535c68422cd0921b5cc44aa4e8072921ca617a26a83587d1914cf"
+},
+{
+"name": "1.14",
+"tag_last_pushed": "2023-05-25T16:20:50.169695Z",
+"digest": "sha256:f3f945126ab535c68422cd0921b5cc44aa4e8072921ca617a26a83587d1914cf"
+}
+]
+}

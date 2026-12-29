@@ -1,0 +1,416 @@
+[
+{
+"tag_name": "1.12.8.1691",
+"published_at": "2026-12-22T22:19:45Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.8.1686",
+"published_at": "2026-12-03T18:26:50Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.7.1681",
+"published_at": "2026-11-19T02:40:02Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.6.1678",
+"published_at": "2026-11-19T02:36:25Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.12.6.1673",
+"published_at": "2026-09-02T20:34:43Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.5.1664",
+"published_at": "2026-07-27T17:44:16Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.5.1661",
+"published_at": "2026-07-24T20:19:01Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.12.5.1654",
+"published_at": "2026-05-28T19:05:19Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.5.1650",
+"published_at": "2026-05-28T18:10:52Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.12.5.1645",
+"published_at": "2026-05-14T20:46:06Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.5.1638",
+"published_at": "2026-05-12T19:59:28Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.4.1635",
+"published_at": "2026-05-12T19:32:21Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.12.4.1629",
+"published_at": "2026-04-06T17:37:32Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.12.4.1624",
+"published_at": "2026-04-06T17:01:10Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.12.4.1618",
+"published_at": "2026-03-09T16:30:04Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.4.1612",
+"published_at": "2026-03-03T18:37:14Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.4.1607",
+"published_at": "2026-02-27T21:56:29Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.4.1602",
+"published_at": "2026-01-27T15:26:54Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.4.1597",
+"published_at": "2026-01-26T22:39:41Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.4.1582",
+"published_at": "2025-12-10T19:40:30Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.3.1577",
+"published_at": "2025-09-25T18:27:29Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.2.1571",
+"published_at": "2025-09-22T21:28:19Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.2.1565",
+"published_at": "2025-08-26T16:57:37Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.1.1561",
+"published_at": "2025-08-14T21:25:50Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.1.1558",
+"published_at": "2025-08-14T21:13:43Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.12.1.1550",
+"published_at": "2025-06-03T18:26:37Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.1.1543",
+"published_at": "2025-06-03T14:55:21Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.1.1538",
+"published_at": "2025-06-02T15:24:52Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.0.1530",
+"published_at": "2025-03-06T02:05:54Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.0.1527",
+"published_at": "2025-03-05T23:58:56Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.12.0.1523",
+"published_at": "2025-03-05T21:52:43Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.12.0.1517",
+"published_at": "2025-02-07T22:32:58Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.0.1514",
+"published_at": "2025-02-07T20:09:38Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.12.0.1510",
+"published_at": "2025-02-06T23:48:13Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.12.0.1506",
+"published_at": "2025-02-06T22:04:19Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.12.0.1501",
+"published_at": "2025-01-28T00:39:02Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.0.1495",
+"published_at": "2025-01-01T00:02:18Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.0.1488",
+"published_at": "2024-11-21T21:56:00Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.12.0.1479",
+"published_at": "2024-09-05T21:17:47Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.4.1474",
+"published_at": "2024-08-05T21:46:30Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.3.1470",
+"published_at": "2024-08-05T21:22:14Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.11.3.1463",
+"published_at": "2024-05-01T18:10:51Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.3.1456",
+"published_at": "2024-04-24T21:11:05Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.3.1452",
+"published_at": "2024-04-24T20:30:50Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.11.2.1446",
+"published_at": "2024-03-08T23:21:57Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.2.1441",
+"published_at": "2024-03-08T16:41:21Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1435",
+"published_at": "2023-12-29T22:27:52Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1429",
+"published_at": "2023-12-04T22:22:22Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1420",
+"published_at": "2023-12-04T16:44:55Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1413",
+"published_at": "2023-08-26T19:19:28Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1409",
+"published_at": "2023-08-25T19:10:03Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1405",
+"published_at": "2023-08-22T22:58:34Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1386",
+"published_at": "2023-08-14T06:18:37Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1379",
+"published_at": "2023-08-14T05:38:37Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1369",
+"published_at": "2023-08-14T04:49:31Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1365",
+"published_at": "2023-08-14T04:12:27Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1403",
+"published_at": "2023-08-14T15:12:13Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1399",
+"published_at": "2023-08-14T14:49:44Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1360",
+"published_at": "2023-08-14T03:41:17Z",
+"prerelease": true,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1347",
+"published_at": "2023-08-26T19:11:55Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1273",
+"published_at": "2023-08-26T19:09:07Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1262",
+"published_at": "2023-08-22T22:21:54Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1200",
+"published_at": "2023-08-25T19:08:36Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1165",
+"published_at": "2023-08-26T19:11:03Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1149",
+"published_at": "2023-08-26T19:12:31Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.11.1.1113",
+"published_at": "2023-08-26T19:10:15Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.10.3.855",
+"published_at": "2023-08-26T19:13:11Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.10.0.414",
+"published_at": "2023-08-26T19:14:41Z",
+"prerelease": false,
+"body": ""
+},
+{
+"tag_name": "1.10.0.411",
+"published_at": "2023-08-26T19:13:54Z",
+"prerelease": false,
+"body": ""
+}
+]
