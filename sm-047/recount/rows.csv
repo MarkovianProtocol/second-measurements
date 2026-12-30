@@ -1,0 +1,447 @@
+id,impact,started,resolved,rca_published,hours,outcome,title,resolved_shown,hours_from_shown,rca_last_edited,rca_words,policy_era,within_2_business_days
+6tp2fbgnftdh,major,2026-12-16T19:13:42Z,2026-12-17T02:15:29Z,2026-12-18T13:31:33Z,35.27,within_48h,API trace interruption and permanent data loss,2026-12-17T02:15:29Z,35.27,2026-12-18T14:49:44Z,573,True,True
+plwqjzc7gdny,major,2026-12-16T20:08:33Z,2026-12-16T20:31:43Z,,,never,Cosmos unavailable due to certificate expiration,2026-12-16T20:31:43Z,,,0,True,False
+df6zbs9zk39v,none,2026-12-14T19:54:11Z,2026-12-15T02:14:21Z,2026-12-22T00:44:30Z,166.50,late,Delayed on-call pages in Prod2 (AI SRE),2026-12-15T02:14:21Z,166.50,2026-12-22T00:44:30Z,490,True,False
+c39yv5tz5854,major,2026-12-14T23:34:22Z,2026-12-15T00:24:15Z,2026-12-15T22:21:59Z,21.96,within_48h,Feature Flag classic flag are not being evaluated,2026-12-15T00:24:15Z,21.96,2026-12-15T22:21:59Z,660,True,True
+tdv8q1ndlvvv,minor,2026-12-10T14:22:56Z,2026-12-11T13:40:58Z,2026-12-15T00:44:22Z,83.06,late,Slowness in Pipelines with STO Scan Steps on Prod3,2026-12-11T00:08:58Z,96.59,2026-12-15T00:44:22Z,173,True,True
+d1yqg7zjb8qg,minor,2026-12-07T22:42:12Z,2026-12-07T23:40:31Z,,,never,Intermittent failures in loading project listing pages.,2026-12-07T23:40:31Z,,,0,True,False
+5lyw19gsxg7q,none,2026-12-04T16:47:12Z,2026-12-04T16:47:12Z,2026-12-07T22:55:36Z,78.14,late,Login failures in Traceable US1 environment,2026-12-04T10:30:00Z,84.43,2026-12-07T22:55:36Z,442,True,True
+y40xnkvqzdsw,minor,2026-12-03T22:40:15Z,2026-12-04T02:51:20Z,2026-12-17T08:19:15Z,317.47,late,Degradation in UI Execution Graph – Prod4,2026-12-04T02:51:20Z,317.47,2026-12-22T18:43:41Z,322,True,False
+qjkpjvldl2h7,minor,2026-11-30T18:29:22Z,2026-11-30T20:05:11Z,2026-12-14T03:50:42Z,319.76,late,Minor Degradation in UI Execution Graph – Prod3,2026-11-30T20:05:11Z,319.76,2026-12-15T08:40:42Z,183,True,False
+g34r0n2gjdsd,minor,2026-11-27T08:40:23Z,2026-11-27T13:11:24Z,2026-12-09T18:03:36Z,292.87,late,Degraded Performance in UI Execution Graph in Prod3,2026-11-27T13:11:24Z,292.87,2026-12-09T18:03:36Z,190,True,False
+t3j7zc15fr05,minor,2026-11-19T21:41:06Z,2026-11-20T06:48:14Z,2026-11-23T19:22:10Z,84.57,late,Customers unable to log into Prod 2,2026-11-20T06:48:14Z,84.57,2026-11-23T19:22:10Z,259,True,True
+k5nnlk8ynq11,minor,2026-11-13T17:56:09Z,2026-11-13T18:42:18Z,2026-11-18T07:50:03Z,109.13,late,Pipeline slowness on prod3,2026-11-13T18:42:18Z,109.13,2026-11-18T07:50:03Z,530,True,True
+h0mqzxn24wwj,minor,2026-11-12T00:41:05Z,2026-11-12T06:07:00Z,2026-11-20T06:54:45Z,192.80,late,Delegate version 26.11.90407/26.10.90316 missing client tools,2026-11-12T06:07:00Z,192.80,2026-11-20T06:54:45Z,315,True,False
+14wd7nkgxlh4,none,2026-11-06T00:59:06Z,2026-11-06T07:13:30Z,2026-11-16T19:26:27Z,252.22,late,apidocs.harness.io not responding to HTTPS requests,2026-11-06T07:13:30Z,252.22,2026-11-16T19:26:27Z,1,True,False
+96kl099bnr4f,none,2026-11-03T11:09:16Z,2026-11-04T02:33:11Z,2026-11-16T19:26:07Z,304.88,late,developer.harness.io not responding to HTTPS requests,2026-11-04T02:33:11Z,304.88,2026-11-16T19:26:07Z,1,True,False
+7kbnml9dyfd0,none,2026-10-28T17:10:38Z,2026-10-28T19:22:38Z,2026-11-10T23:02:53Z,315.67,late,Intermittent CI Pipeline using VM Runner slowness and errors,2026-10-28T17:10:38Z,317.87,2026-11-10T23:02:53Z,622,True,False
+jmfpjjljc0n3,minor,2026-10-27T19:52:30Z,2026-10-27T22:24:17Z,2026-11-10T22:55:40Z,336.52,late,We are currently seeing delegate selection issue for VM infra executions,2026-10-27T22:24:17Z,336.52,2026-11-10T22:55:40Z,622,True,False
+9xpkprn54m6z,minor,2026-10-19T07:46:51Z,2026-10-19T08:21:25Z,2026-10-23T18:24:10Z,106.05,late,Degraded performance on prod4,2026-10-19T08:21:25Z,106.05,2026-10-23T18:24:10Z,327,True,False
+xdt6vk6q7k5k,minor,2026-10-15T08:04:14Z,2026-10-15T08:15:44Z,2026-11-10T22:26:41Z,638.18,late,Degraded performance in UI execution graph in prod3,2026-10-15T08:15:44Z,638.18,2026-11-10T22:26:41Z,589,True,False
+20bc41tsx8rz,minor,2026-10-13T01:06:13Z,2026-10-13T04:29:35Z,2026-10-23T03:16:42Z,238.79,late,Prod1: Intermittent issue with IACM stages in some pipelines,2026-10-13T04:29:35Z,238.79,2026-10-23T03:16:42Z,2,True,False
+th34d9m8qyc5,minor,2026-10-12T19:31:46Z,2026-10-12T19:31:46Z,2026-10-23T03:07:16Z,247.59,late,Harness CI Cloud build issues when accessing Maven Central,2026-10-12T16:31:46Z,250.59,2026-10-23T03:07:16Z,14,True,False
+2tcbk9tx6635,major,2026-10-06T21:46:59Z,2026-10-06T22:44:50Z,2026-10-23T03:05:26Z,388.34,late,Prod1: IACM Stages are failing and pipelines are  intermittently failing to start.,2026-10-06T22:44:50Z,388.34,2026-10-23T03:05:26Z,500,True,False
+2366tsdd6fwj,minor,2026-10-16T10:41:35Z,2026-10-16T10:41:36Z,2026-11-10T22:19:16Z,611.63,late,Intermittent failures in Policy step evaluations on Prod 7,2026-10-06T20:00:00Z,842.32,2026-11-10T22:19:16Z,251,True,False
+k22j0ptxcq10,minor,2026-10-06T11:58:34Z,2026-10-06T16:21:00Z,2026-10-09T19:16:28Z,74.92,late,Single Customer: IaCM pipeline executions failing intermittently in Prod 1,2026-10-06T16:21:00Z,74.92,2026-10-09T19:16:28Z,307,True,False
+lrt7f345h0vj,none,2026-10-06T12:54:35Z,2026-10-06T15:35:29Z,2026-10-10T01:57:18Z,82.36,late,Prod2 Pipelines with verify step failing intermittently,2026-10-06T15:35:29Z,82.36,2026-10-10T01:57:18Z,297,True,False
+x4lb8nxlx8gp,minor,2026-10-05T22:01:20Z,2026-10-06T00:39:05Z,2026-10-09T16:17:30Z,87.64,late,Hosted MCP Logins W/ SSO Failing,2026-10-06T00:39:05Z,87.64,2026-10-09T16:38:09Z,592,True,False
+3gx4x5qgz28c,none,2026-09-29T20:50:45Z,2026-10-02T00:33:43Z,2026-10-07T18:35:48Z,138.03,late,SSO login failures for the published Harness Okta application,2026-10-02T00:33:43Z,138.03,2026-10-07T18:35:48Z,586,True,False
+56bz1nnzmrbx,minor,2026-09-29T18:45:42Z,2026-09-29T22:01:33Z,2026-10-02T22:44:11Z,72.71,late,CI Linux Cloud VM Networking issues - intermittent,2026-09-29T22:01:33Z,72.71,2026-10-02T22:44:11Z,172,True,False
+w85lbwhgqf2n,minor,2026-09-29T14:41:24Z,2026-09-29T18:49:30Z,2026-10-02T05:38:02Z,58.81,late,Prod2: CV is failing with errors for all customers,2026-09-29T18:49:30Z,58.81,2026-10-02T21:51:05Z,271,True,True
+qmcsckk4lc75,minor,2026-09-28T11:30:00Z,2026-09-29T13:12:13Z,2026-10-01T17:28:04Z,52.26,late,File Store Expression Degraded : Returning Null,2026-09-28T11:30:00Z,77.97,2026-10-01T17:28:04Z,285,True,True
+1jrlfkr6kdmq,none,2026-09-23T20:17:15Z,2026-09-25T17:10:54Z,2026-10-13T04:51:04Z,419.67,late,Palo Alto Networks Firewall Blocking Harness Connections,2026-09-25T17:10:54Z,419.67,2026-10-13T04:51:04Z,1,True,False
+s9f9d3j41gj5,minor,2026-09-22T16:40:50Z,2026-09-22T18:38:33Z,2026-10-02T22:07:34Z,243.48,late,Investigating CI Pipeline Delays,2026-09-22T18:38:33Z,243.48,2026-10-02T22:07:34Z,374,True,False
+nxmkrc165q7l,minor,2026-09-22T14:00:50Z,2026-09-22T14:20:17Z,2026-10-02T22:10:10Z,247.83,late,Dashboard export and download APIs are currently facing issue.,2026-09-22T14:20:17Z,247.83,2026-10-02T22:10:10Z,6,True,False
+1cbry85ktngg,minor,2026-09-21T16:39:58Z,2026-09-21T18:33:55Z,2026-09-29T22:39:40Z,196.10,late,Dashboard aggregator experiencing timeouts across prod2 since 15:04 UTC (Sept 21),2026-09-21T18:33:55Z,196.10,2026-09-29T22:39:40Z,281,True,False
+3791vgh37tvf,minor,2026-09-17T17:03:54Z,2026-09-21T09:17:22Z,2026-09-29T22:37:10Z,205.33,late,Dashboard export and download APIs are currently facing issue.,2026-09-21T09:17:22Z,205.33,2026-09-29T22:37:10Z,327,True,False
+hyspxxpswkn1,minor,2026-09-18T14:30:15Z,2026-09-19T04:57:50Z,2026-10-02T22:09:13Z,329.19,late,Prod1: Single Customer Issue : OPA evaluations are failing for a specific workspace,2026-09-19T04:57:50Z,329.19,2026-10-02T22:09:13Z,6,True,False
+d1fg6bjhs8sh,minor,2026-09-17T14:00:16Z,2026-09-18T21:30:04Z,2026-09-22T19:32:59Z,94.05,late,DBDevOps Builds Failing intermittently,2026-09-18T21:30:04Z,94.05,2026-09-22T19:32:59Z,624,True,True
+nlk2lz7xk7nj,minor,2026-09-16T12:53:30Z,2026-09-17T03:28:27Z,2026-09-21T22:59:53Z,115.52,late,IACM Module Registry timeouts,2026-09-16T16:45:27Z,126.24,2026-09-22T21:03:43Z,313,True,False
+vnjt1dx2wvjc,critical,2026-09-15T17:22:37Z,2026-09-15T17:43:21Z,2026-09-29T00:11:09Z,318.46,late,API Login failures,2026-09-15T17:43:21Z,318.46,2026-09-29T00:11:27Z,333,True,False
+pg5mqygvqpxb,minor,2026-09-15T12:05:00Z,2026-09-15T14:58:13Z,2026-09-22T21:04:20Z,174.10,late,IACM Module Registry performance degradation,2026-09-15T14:58:13Z,174.10,2026-09-22T21:04:48Z,301,True,False
+krb186nq1nwq,critical,2026-09-14T19:00:28Z,2026-09-15T03:28:11Z,2026-09-21T22:58:06Z,163.50,late,MTLS Outage with Delegates,2026-09-15T03:28:11Z,163.50,2026-09-21T22:58:06Z,369,True,False
+jsbrf6kx58tw,minor,2026-09-08T21:52:48Z,2026-09-09T04:30:49Z,2026-09-09T23:23:46Z,18.88,within_48h,Slowness in Prod1 and Prod2 environment,2026-09-09T04:30:49Z,18.88,2026-09-09T23:23:46Z,176,True,True
+t7lqrzsp8drk,none,2026-09-05T09:40:02Z,2026-09-05T09:40:48Z,2026-09-09T18:22:04Z,104.69,late,Prod2 was intermittently unavailable,2026-09-05T09:40:48Z,104.69,2026-09-09T18:22:04Z,264,True,True
+tnmtppgtd2kz,minor,2026-09-03T10:00:57Z,2026-09-03T11:40:52Z,2026-09-10T07:26:17Z,163.76,late,Pipelines are stuck in Prod1,2026-09-03T11:40:52Z,163.76,2026-09-10T07:26:17Z,375,True,False
+v8744g3mvmcv,minor,2026-08-28T07:04:09Z,2026-08-28T07:35:45Z,2026-09-02T22:16:13Z,134.67,late,Entities in Harness are not loading on in Prod3,2026-08-28T07:35:45Z,134.67,2026-09-02T22:16:13Z,405,True,False
+w5hw4zgqd3v0,minor,2026-08-26T08:38:48Z,2026-08-26T09:10:35Z,2026-09-21T18:08:10Z,632.96,late,Pipelines are failing for harness IACM customers,2026-08-26T09:10:35Z,632.96,2026-09-21T18:08:10Z,377,True,False
+b9qpv9ffc75j,major,2026-08-24T00:57:07Z,2026-08-24T01:12:48Z,2026-08-27T23:37:23Z,94.41,late,Feature Management & Experimentation (FME) user interface unavailable,2026-08-24T01:12:48Z,94.41,2026-08-27T23:37:23Z,180,True,False
+fy36fxq22bw6,major,2026-08-20T17:17:02Z,2026-08-20T19:23:42Z,2026-08-26T16:20:43Z,140.95,late,All modules are running slow in Prod1/2/3/4 due to cloud provider incident,2026-08-20T19:23:42Z,140.95,2026-08-26T16:20:43Z,302,True,False
+rhthgm7d5dkz,minor,2026-08-20T14:32:40Z,2026-08-20T15:02:26Z,2026-08-23T21:46:49Z,78.74,late,FME API write operations started returning 499 errors,2026-08-20T15:02:26Z,78.74,2026-08-23T21:46:49Z,310,True,True
+17bslwl25dhx,major,2026-08-19T13:22:48Z,2026-08-19T16:07:13Z,2026-08-27T23:35:38Z,199.47,late,Data ingestion is delayed on Traceable US production,2026-08-19T16:07:13Z,199.47,2026-08-27T23:35:38Z,390,True,False
+fwb4bw2b8k89,minor,2026-08-06T13:50:18Z,2026-08-06T18:21:32Z,2026-08-17T18:42:16Z,264.35,late,Monitoring - Pipelines Stuck - Prod2,2026-08-06T18:21:32Z,264.35,2026-08-17T18:42:16Z,689,True,False
+gftvdqf3l1r6,major,2026-08-06T14:30:56Z,2026-08-06T16:01:54Z,2026-08-11T22:40:15Z,126.64,late,SEI 2.0 dashboards are not loading,2026-08-06T16:01:54Z,126.64,2026-08-14T04:17:19Z,286,True,False
+8lt0shhjbfnk,minor,2026-08-04T12:07:20Z,2026-08-04T15:28:40Z,2026-08-06T17:07:11Z,49.64,late,Editing 'Variable Sets' in the IaCM module is experiencing issue,2026-08-04T15:28:40Z,49.64,2026-08-06T17:07:11Z,508,True,True
+vvlnqlz3l1kf,minor,2026-07-31T13:48:52Z,2026-08-01T23:49:44Z,2026-08-13T00:54:23Z,265.08,late,Harness Artifact Registry upload is failing from pipeline - EU1 region,2026-08-01T23:49:44Z,265.08,2026-08-13T00:54:23Z,380,True,False
+lwk4tkcbn7v2,none,2026-07-31T20:22:52Z,2026-08-01T09:11:14Z,2026-08-21T04:23:37Z,475.21,late,UI dashboards are lagging behind (CI),2026-08-01T09:11:14Z,475.21,2026-08-21T04:23:37Z,300,True,False
+6x15cj3h1pkr,minor,2026-07-30T05:59:09Z,2026-07-31T03:22:54Z,2026-08-07T20:24:14Z,185.02,late,Intermittent External Network Connectivity Issues Affecting Build VMs,2026-07-31T03:22:54Z,185.02,2026-10-03T00:11:58Z,210,True,False
+dwb2r7637mp5,major,2026-07-27T06:42:31Z,2026-07-27T13:33:56Z,2026-08-07T18:16:09Z,268.70,late,The Prod3 & Prod1 environment is experiencing intermittent outages. We are currently investigating the issue.,2026-07-27T13:33:56Z,268.70,2026-08-07T18:16:09Z,773,True,False
+v8lfzxz8cjvr,minor,2026-07-22T14:55:15Z,2026-07-22T23:16:51Z,2026-08-10T18:24:01Z,451.12,late,AIDI Dashboards – Degraded Performance,2026-07-22T23:16:51Z,451.12,2026-08-10T18:24:01Z,394,True,False
+fr8b6rchzwb0,minor,2026-07-17T17:16:32Z,2026-07-17T21:56:27Z,2026-08-04T02:53:05Z,412.94,late,Degraded CI performance,2026-07-17T21:56:27Z,412.94,2026-08-04T02:53:30Z,361,True,False
+pv1ntnb805xw,minor,2026-07-17T10:30:52Z,2026-07-17T14:16:41Z,2026-07-22T17:26:09Z,123.16,late,CI git clone calls are failing for specific arm builds,2026-07-17T14:16:41Z,123.16,2026-07-22T17:26:09Z,376,True,False
+2m37x9nv7prs,minor,2026-07-16T06:40:19Z,2026-07-16T07:01:23Z,2026-07-22T17:13:19Z,154.20,late,"Code services are degraded, git clone is failing",2026-07-16T07:01:23Z,154.20,2026-07-22T17:13:19Z,376,True,False
+9zhcdqmy9vvs,minor,2026-07-14T11:25:41Z,2026-07-14T11:57:39Z,2026-07-23T22:32:36Z,226.58,late,Certain users are unable to see feature flags in prod1 and prod2,2026-07-14T11:57:39Z,226.58,2026-07-23T22:32:36Z,470,True,False
+vr4mz0yzq5ht,minor,2026-07-09T20:21:53Z,2026-07-09T21:46:38Z,2026-07-21T05:21:21Z,271.58,late,Few customers experiencing intermittent errors during pipeline execution.,2026-07-09T21:46:38Z,271.58,2026-07-21T05:21:21Z,222,True,False
+bbdfqcxr5kkk,minor,2026-07-08T07:49:30Z,2026-07-08T18:56:41Z,2026-07-14T00:14:31Z,125.30,late,Prod3: Slowness in Harness Platform,2026-07-08T18:56:41Z,125.30,2026-07-14T00:14:31Z,451,True,False
+7qzchn8418r6,minor,2026-07-07T10:22:06Z,2026-07-07T12:36:37Z,2026-07-14T00:13:32Z,155.62,late,Prod3: Slowness in loading pipeline components,2026-07-07T12:36:37Z,155.62,2026-07-14T00:14:14Z,451,True,False
+51nvd88ny5b1,minor,2026-07-02T15:48:25Z,2026-07-03T16:11:22Z,2026-07-09T19:34:44Z,147.39,late,FME - Some customers are experiencing delays in scheduled exports of impressions,2026-07-03T16:11:22Z,147.39,2026-07-09T19:34:44Z,175,True,False
+zhhtvqwknsg4,major,2026-06-29T14:56:24Z,2026-06-29T15:41:18Z,2026-07-02T00:25:57Z,56.74,late,Few pipelines in prod4 are running with degraded performance,2026-06-29T15:41:18Z,56.74,2026-07-02T00:25:57Z,379,True,True
+801lpfrvlvdk,minor,2026-06-26T07:20:39Z,2026-06-26T07:31:56Z,2026-06-30T17:13:51Z,105.70,late,Login to Traceable Clusters Impacted,2026-06-26T07:31:56Z,105.70,2026-06-30T17:13:51Z,278,True,True
+w99jfdh9k16v,major,2026-06-24T12:03:14Z,2026-06-24T14:37:42Z,2026-07-02T00:41:27Z,178.06,late,Harness Login Failure in EU1 environment,2026-06-24T14:37:42Z,178.06,2026-07-02T00:41:27Z,273,True,False
+h6pp9q8sv2m0,minor,2026-06-17T16:44:49Z,2026-06-17T17:50:54Z,2026-06-24T00:52:45Z,151.03,late,IDP Workflows and Backend failures,2026-06-17T17:50:54Z,151.03,2026-06-24T00:53:26Z,236,True,False
+mq6ptvcp9wbm,minor,2026-06-17T13:42:40Z,2026-06-17T17:13:14Z,2026-06-23T23:56:08Z,150.71,late,Cloud builds are failing with 429 Too Many Requests error while downloading artifacts from central sonatype registry.,2026-06-17T17:13:14Z,150.71,2026-06-23T23:56:08Z,545,True,False
+67kt4q0w2crk,minor,2026-06-08T17:32:27Z,2026-06-08T19:50:59Z,2026-06-24T00:42:33Z,364.86,late,Certain customers may see odd web artifacts on Code UI. Logging out and Logging in resolves this issue.,2026-06-08T19:50:59Z,364.86,2026-06-24T00:42:33Z,504,True,False
+8yl2ksthhlgl,minor,2026-06-05T22:56:19Z,2026-06-06T00:30:38Z,2026-06-19T10:52:26Z,322.36,late,Intermittent 503s on IDP services,2026-06-06T00:30:38Z,322.36,2026-06-19T10:52:26Z,277,True,False
+fcy4ngn5qyl4,minor,2026-06-04T14:33:42Z,2026-06-04T16:38:04Z,2026-07-01T23:32:51Z,654.91,late,FME SDKs - SDKs falling back to polling,2026-06-04T16:38:04Z,654.91,2026-07-01T23:32:51Z,227,True,False
+kxw67x3k97rl,minor,2026-06-01T10:01:49Z,2026-06-01T13:47:22Z,2026-06-24T22:41:42Z,560.91,late,Hosted CI Builds Failing Intermittently,2026-06-01T13:47:22Z,560.91,2026-06-24T22:41:42Z,9,True,False
+wvnqm2pt9j71,major,2026-05-27T12:35:32Z,2026-05-28T01:48:45Z,2026-06-04T15:32:09Z,181.72,late,Hosted CI Builds Failing Intermittently,2026-05-28T01:48:45Z,181.72,2026-06-04T15:32:09Z,241,True,False
+cz41vr1n0ljk,minor,2026-05-27T14:20:18Z,2026-05-27T23:20:35Z,2026-06-24T03:08:06Z,651.79,late,Pipeline logging streams experiencing degraded delivery to console.,2026-05-27T23:20:35Z,651.79,2026-06-24T03:08:06Z,407,True,False
+56vgynv2tb2h,minor,2026-05-15T04:54:59Z,2026-05-21T16:34:51Z,2026-05-27T23:55:45Z,151.35,late,IACM Pipeline Struck In Prod4,2026-05-21T16:34:51Z,151.35,2026-05-27T23:55:45Z,3,True,False
+nwj6052s1wdw,minor,2026-05-21T13:55:48Z,2026-05-21T16:34:39Z,2026-06-01T08:38:19Z,256.06,late,Prod3 pipeline execution UI slowness,2026-05-21T16:34:39Z,256.06,2026-06-01T08:38:19Z,390,True,False
+d63psq4rshzq,minor,2026-05-20T10:48:29Z,2026-05-20T12:38:18Z,2026-06-01T08:36:57Z,283.98,late,Prod3 Pipeline UI Updates on execution graph slowness,2026-05-20T12:38:18Z,283.98,2026-06-01T08:36:57Z,390,True,False
+2rtzv97j78zg,minor,2026-05-15T20:35:15Z,2026-05-17T05:37:09Z,2026-05-28T00:41:26Z,259.07,late,Custom Dashboards are failing intermittently in prod3,2026-05-17T05:37:09Z,259.07,2026-05-28T00:41:26Z,163,True,False
+jz74ws9b5d9q,minor,2026-05-14T13:00:24Z,2026-05-14T15:02:36Z,2026-05-22T16:35:25Z,193.55,late,IACM Pipeline Struck In Prod4,2026-05-14T15:02:36Z,193.55,2026-05-22T16:35:25Z,458,True,False
+pxl6nhjdnlwj,minor,2026-05-14T13:36:21Z,2026-05-14T14:10:52Z,2026-05-27T23:50:51Z,321.67,late,Pipeline Updates in Prod4 is taking time.,2026-05-14T14:10:52Z,321.67,2026-05-27T23:50:51Z,425,True,False
+y9812jnkq0rg,minor,2026-05-14T10:57:39Z,2026-05-14T11:13:10Z,2026-05-22T20:37:21Z,201.40,late,Traceable APAC Cluster Slowness,2026-05-14T11:13:10Z,201.40,2026-05-22T20:37:21Z,212,True,False
+743r4kg80xj7,minor,2026-05-12T21:38:03Z,2026-05-12T23:10:39Z,2026-05-20T02:04:00Z,170.89,late,Hosted CI customers using secure connect are facing connectivity issues,2026-05-12T23:10:39Z,170.89,2026-05-20T02:04:00Z,395,True,False
+mtz2fklr17zp,major,2026-05-12T17:33:31Z,2026-05-12T17:55:04Z,2026-05-13T00:03:58Z,6.15,within_48h,Platform access issues in Prod1/Prod2/Prod3,2026-05-12T17:55:04Z,6.15,2026-05-13T00:03:58Z,185,True,True
+6km5xhb74rqn,minor,2026-05-12T09:50:29Z,2026-05-12T16:03:54Z,2026-05-20T01:42:01Z,177.64,late,Secret resolution failures in CI executions - PROD2,2026-05-12T14:35:54Z,179.10,2026-05-20T01:42:01Z,321,True,False
+mz8709jq2dqv,minor,2026-05-11T22:42:28Z,2026-05-11T23:15:48Z,2026-05-13T01:55:44Z,26.67,within_48h,Vercel Integration for FME is having delays to synchronize changes,2026-05-11T23:15:48Z,26.67,2026-05-13T01:55:44Z,256,True,True
+lzyf2l092dnb,none,2026-05-11T06:48:03Z,2026-05-11T07:16:45Z,2026-06-23T23:51:05Z,1048.57,late,Delegate Upgrades are failing for some customers,2026-05-11T07:16:45Z,1048.57,2026-06-23T23:51:05Z,1,True,False
+8mqsn6myh96l,minor,2026-05-08T17:05:39Z,2026-05-08T18:53:07Z,2026-05-18T17:27:13Z,238.57,late,FME SDK are experiencing elevated error rates and delays in response.,2026-05-08T18:53:07Z,238.57,2026-05-18T17:27:13Z,335,True,False
+2535xlnfjt4n,minor,2026-05-19T00:33:43Z,2026-05-19T00:33:43Z,2026-05-19T00:35:08Z,0.02,within_48h,Pipeline and secret resolution failures,2026-05-08T18:10:00Z,246.42,2026-05-19T00:35:08Z,270,True,True
+03m40s71z26n,critical,2026-05-07T08:00:28Z,2026-05-07T12:54:51Z,2026-05-20T00:47:42Z,299.88,late,Deployment Degradation - Slowness in Prod3,2026-05-07T12:54:51Z,299.88,2026-05-20T00:47:42Z,8,True,False
+v4nxhkv1mvdg,minor,2026-05-07T07:54:42Z,2026-05-07T11:23:53Z,2026-05-20T00:46:55Z,301.38,late,"Deployment Degradation – Failures in Prod1,2,3",2026-05-07T11:23:53Z,301.38,2026-05-20T00:46:55Z,225,True,False
+w6srk5hkwfg4,minor,2026-05-05T17:14:58Z,2026-05-05T17:51:49Z,2026-05-20T00:36:08Z,342.74,late,infracost integration degraded in iacm pipelines,2026-05-05T17:51:49Z,342.74,2026-05-20T00:36:08Z,238,True,False
+36z34zj7vg8g,minor,2026-05-05T07:57:24Z,2026-05-05T08:17:19Z,2026-05-20T00:03:30Z,351.77,late,K8s Customer Billing Data will be outdated,2026-05-05T08:17:19Z,351.77,2026-05-20T00:03:30Z,314,True,False
+yx38bdw9gryq,minor,2026-05-01T16:28:47Z,2026-05-01T20:10:46Z,2026-05-11T21:09:01Z,240.97,late,Prod3 experiences slowness in pipelines,2026-05-01T20:10:46Z,240.97,2026-05-11T21:09:01Z,180,True,False
+x0yrvcxzqj12,minor,2026-05-01T15:02:27Z,2026-05-01T20:10:33Z,2026-05-11T21:08:23Z,240.96,late,"Intermittent slowness during pipeline executions (Prod1, Prod2)",2026-05-01T20:10:33Z,240.96,2026-05-11T21:08:23Z,180,True,False
+5s77b51fpx5s,minor,2026-04-30T16:25:42Z,2026-04-30T19:08:48Z,2026-05-11T20:51:23Z,265.71,late,Platform is experiencing degraded performance for some organizations.,2026-04-30T17:50:48Z,267.01,2026-05-11T20:51:23Z,230,True,False
+999j9fmx1gd5,minor,2026-04-30T15:57:07Z,2026-04-30T16:14:27Z,2026-05-08T17:22:27Z,193.13,late,FME UI errors on creating/updating Flags for subset of customers who have Jira integration.,2026-04-30T16:14:27Z,193.13,2026-05-08T17:22:27Z,324,True,False
+jnwk2rylmz8m,none,2026-04-28T21:48:50Z,2026-04-28T21:48:50Z,2026-05-08T19:20:50Z,237.53,late,Rule Base Segment supported SDKs timeout (FME Only),2026-04-28T18:27:00Z,240.90,2026-05-08T19:20:50Z,396,True,False
+q8vt26b0rxmn,minor,2026-05-02T00:01:28Z,2026-05-02T00:01:28Z,2026-05-06T04:02:51Z,100.02,late,Scheduled change request delayed for a subset of flags,2026-04-28T17:21:00Z,178.70,2026-05-06T04:02:51Z,302,True,True
+4dvdj496y422,none,2026-04-27T22:27:11Z,2026-04-27T22:27:11Z,2026-04-29T19:58:42Z,45.53,within_48h,Intermittent slowness while running pipelines,2026-04-27T20:00:00Z,47.98,2026-04-29T19:58:42Z,267,True,True
+bsp454fy2v0p,minor,2026-04-24T16:06:07Z,2026-04-24T20:01:05Z,2026-04-30T19:24:02Z,143.38,late,Degraded Performance — Feature Flags in PROD2,2026-04-24T18:59:05Z,144.42,2026-04-30T19:24:02Z,127,True,False
+yt3w7qwywljh,none,2026-05-08T17:08:44Z,2026-05-08T17:08:44Z,2026-05-08T17:10:13Z,0.02,within_48h,FME - Treatments Returning Default Values,2026-04-22T21:35:00Z,379.59,2026-05-08T17:10:13Z,266,True,True
+5dmkszpp3xq6,major,2026-04-19T14:09:18Z,2026-04-19T15:24:54Z,2026-04-30T19:06:44Z,267.70,late,IACM infrastructure pipelines using terraform are currently experiencing an outage,2026-04-19T15:24:54Z,267.70,2026-04-30T19:06:44Z,287,True,False
+mgdj0vq2pjrz,minor,2026-04-16T07:15:59Z,2026-04-16T12:02:35Z,2026-04-23T15:35:00Z,171.54,late,We are noticing CI hosted build failures,2026-04-16T12:02:35Z,171.54,2026-04-23T16:55:53Z,189,True,False
+jdldmbrldlk6,minor,2026-04-15T23:55:37Z,2026-04-16T18:05:55Z,2026-04-30T17:37:52Z,335.53,late,Feature Flags unable to update,2026-04-16T04:15:55Z,349.37,2026-04-30T17:37:52Z,240,True,False
+0yhnr5y63cl1,minor,2026-04-13T16:47:43Z,2026-04-13T17:31:19Z,2026-04-20T15:57:03Z,166.43,late,FME metrics impact calculations are not updating,2026-04-13T17:31:19Z,166.43,2026-04-20T15:57:03Z,111,True,False
+s9v4c6k238b1,minor,2026-04-09T05:30:22Z,2026-04-09T10:48:58Z,2026-04-21T13:20:50Z,290.53,late,Legacy Run Test step is failing intermittently for all customers in Prod2,2026-04-09T10:48:58Z,290.53,2026-04-21T13:20:50Z,166,True,False
+fn2npxq2ws9x,major,2026-04-09T01:05:17Z,2026-04-09T02:42:12Z,2026-04-16T21:25:02Z,186.71,late,Prod1 and Prod2 is facing login issues,2026-04-09T02:42:12Z,186.71,2026-04-16T21:25:02Z,228,True,False
+2xqkbbjy2rhn,minor,2026-04-08T13:09:07Z,2026-04-08T19:44:24Z,2026-06-24T00:43:20Z,1828.98,late,Experiencing issues impacting pipeline executions in Prod1,2026-04-08T15:00:24Z,1833.72,2026-06-24T00:43:20Z,1,True,False
+n6d492mppgl7,critical,2026-04-07T10:54:11Z,2026-04-07T11:08:02Z,2026-04-21T13:00:57Z,337.88,late,The IDP app is currently facing accessibility issues,2026-04-07T11:08:02Z,337.88,2026-04-21T13:00:57Z,163,True,False
+50xzg8kw6wyn,minor,2026-04-03T16:53:19Z,2026-04-04T13:59:14Z,2026-06-24T00:42:50Z,1930.73,late,Degraded Performance — Pipeline Insights Dashboards,2026-04-04T13:59:14Z,1930.73,2026-06-24T00:42:50Z,1,True,False
+29plj5q1zql3,minor,2026-04-02T15:13:11Z,2026-04-02T17:53:59Z,2026-04-17T15:30:58Z,357.62,late,CI degradation with CI steps using AWS connector with inherited authentication,2026-04-02T17:53:59Z,357.62,2026-04-17T15:30:58Z,184,True,False
+qn1ly7kxdsyq,minor,2026-04-01T06:44:56Z,2026-04-02T08:40:55Z,2026-04-14T03:30:50Z,282.83,late,Autostopping service degraded in AWS (Middle East South 1),2026-04-02T08:40:55Z,282.83,2026-04-14T03:30:50Z,63,True,False
+nyf6r90mwyw9,minor,2026-03-25T10:00:35Z,2026-03-25T15:53:53Z,2026-03-26T19:55:18Z,28.02,within_48h,Intermittent STO step failure with 500 error,2026-03-25T12:30:53Z,31.41,2026-03-26T19:55:18Z,236,True,True
+d0dlkhbbt85y,minor,2026-03-24T18:14:42Z,2026-03-24T20:37:46Z,2026-03-31T03:32:39Z,150.91,late,Feature Flag SDK authentication operations are running slow in Prod2,2026-03-24T20:37:46Z,150.91,2026-03-31T03:32:39Z,212,True,False
+bl8j82dcxhkx,minor,2026-03-19T16:14:27Z,2026-03-19T16:59:34Z,2026-04-02T00:46:52Z,319.79,late,Degraded Performance for SCIM users during login.,2026-03-19T16:59:34Z,319.79,2026-04-02T00:46:52Z,212,True,False
+zwhmzr8s7h5l,minor,2026-03-17T17:05:39Z,2026-03-17T23:38:48Z,2026-03-18T22:59:56Z,23.35,within_48h,FME SDK is experiencing elevated error rates for Impressions and events,2026-03-17T19:33:48Z,27.44,2026-03-18T22:59:56Z,193,True,True
+bxvcg5tbxpmt,minor,2026-03-17T18:04:29Z,2026-03-17T18:39:07Z,2026-03-24T19:18:12Z,168.65,late,Test Intelligence service is impacted in Prod1 / Prod3,2026-03-17T18:39:07Z,168.65,2026-03-24T19:18:12Z,167,True,False
+r02c4k9qjq0y,minor,2026-03-13T16:12:33Z,2026-03-13T17:34:36Z,2026-03-17T23:54:25Z,102.33,late,Degraded performance in CI Steps in Prod 2 and Prod 3,2026-03-13T17:34:36Z,102.33,2026-03-24T04:23:07Z,337,True,True
+vncjlb0tc2zk,none,2026-03-12T16:20:56Z,2026-03-12T19:16:49Z,2026-03-17T23:43:57Z,124.45,late,"Prod 2 - Customers may see some executions from March 11 in a ""running"" but hung state",2026-03-12T19:16:49Z,124.45,2026-03-17T23:43:57Z,270,True,False
+9htysqbtmdtz,minor,2026-03-09T10:47:25Z,2026-03-12T07:13:48Z,2026-04-14T03:31:38Z,788.30,late,GCP Billing Delay - Google Cloud billing export delays since March 8 may cause incomplete cost data for GCP resources. Resolution by GCP is expected soon,2026-03-12T07:13:48Z,788.30,2026-04-14T03:31:38Z,14,True,False
+4y4dl47v2qhc,major,2026-03-11T16:20:55Z,2026-03-11T18:45:42Z,2026-03-17T23:43:33Z,148.96,late,Pipelines and dashboards are impacted in Prod2,2026-03-11T18:45:42Z,148.96,2026-03-18T16:55:57Z,280,True,False
+94r0mps7rf81,critical,2026-03-06T00:31:41Z,2026-03-06T02:10:13Z,2026-03-10T01:12:57Z,95.05,late,Prod4 is experiencing login issues,2026-03-06T02:10:13Z,95.05,2026-03-10T01:12:57Z,498,True,True
+v2dn65r18m1z,minor,2026-03-05T21:21:57Z,2026-03-05T23:42:52Z,2026-03-09T20:34:49Z,92.87,late,Code Module is not accessible on prod1/2/3,2026-03-05T22:05:52Z,94.48,2026-03-19T16:25:51Z,175,True,True
+5tnydyw5964k,minor,2026-03-03T10:32:50Z,2026-03-03T16:40:53Z,2026-03-04T19:22:48Z,26.70,within_48h,[Prod-8] Degraded access to the login page,2026-03-03T16:40:53Z,26.70,2026-03-04T19:24:19Z,280,True,True
+1j8j1j6p4q9t,minor,2026-02-27T22:46:00Z,2026-02-27T23:12:53Z,2026-03-04T17:23:09Z,114.17,late,Login issues  and propagation delays on FME,2026-02-27T22:46:00Z,114.62,2026-03-06T04:16:23Z,161,True,False
+7qf11v4z11b0,minor,2026-02-27T14:44:14Z,2026-02-27T16:07:28Z,2026-03-04T19:50:24Z,123.72,late,Slowness in Pipeline Execution graph UI,2026-02-27T16:07:28Z,123.72,2026-03-04T19:50:24Z,369,True,False
+msvnx651ftvj,minor,2026-02-27T00:17:02Z,2026-02-27T00:17:02Z,2026-03-04T19:57:56Z,139.68,late,Feature flags that were updated during 09:14:39 PM UTC and 11:39:44 PM UTC  were experiencing delays to propagation.,2026-02-26T21:14:00Z,142.73,2026-03-04T19:57:56Z,261,True,False
+jcmcsm7r2ccb,major,2026-02-26T17:56:26Z,2026-02-26T18:29:34Z,2026-03-02T16:30:27Z,94.01,late,Prod1/Prod2 pipelines and logins are degraded. Some delegates are disconnected,2026-02-26T18:29:34Z,94.01,2026-03-04T19:06:20Z,190,True,True
+tpkmqb34rj30,major,2026-02-24T16:37:44Z,2026-02-24T17:11:41Z,2026-03-04T01:11:06Z,175.99,late,Hosted CI mac builds are impacted,2026-02-24T17:11:41Z,175.99,2026-03-04T01:11:06Z,267,True,False
+q68jxh29309s,minor,2026-02-23T11:03:30Z,2026-02-23T14:11:38Z,2026-03-02T18:17:02Z,172.09,late,Degraded performance in SEI insights,2026-02-23T14:11:38Z,172.09,2026-03-02T18:17:02Z,257,True,False
+k186f6s42p57,none,2026-02-23T08:37:09Z,2026-02-23T08:52:11Z,2026-03-02T17:50:24Z,176.97,late,Hosted CI Builds Failing,2026-02-23T08:52:11Z,176.97,2026-03-02T17:50:24Z,433,True,False
+zlwfqwrwkn4t,minor,2026-02-19T17:36:15Z,2026-02-19T18:20:21Z,2026-03-02T17:35:09Z,263.25,late,Hosted CI build vm environment is seeing higher network latency,2026-02-19T18:20:21Z,263.25,2026-03-02T17:35:09Z,321,True,False
+b688y7q8chtm,major,2026-02-18T15:30:00Z,2026-02-20T19:17:16Z,2026-02-20T19:28:41Z,0.19,within_48h,Git API rate limit errors,2026-02-18T15:30:00Z,51.98,2026-02-20T19:50:44Z,368,True,True
+lrv0spwtjh26,minor,2026-02-17T17:27:58Z,2026-02-17T22:59:59Z,2026-03-02T21:00:53Z,310.02,late,Pipeline are running slow in Prod3,2026-02-17T22:59:59Z,310.02,2026-03-02T21:00:53Z,210,True,False
+3v0755g76b4n,minor,2026-02-16T19:37:45Z,2026-02-16T20:09:05Z,2026-03-02T17:25:25Z,333.27,late,Some customers in Prod1 are experiencing issues with secret evaluations.,2026-02-16T20:09:05Z,333.27,2026-03-02T17:25:25Z,313,True,False
+4thp9vw2h8tv,major,2026-02-13T06:51:45Z,2026-02-13T16:06:16Z,2026-02-20T19:06:05Z,171.00,late,SEI - Team Settings and Efficiency Insights Inaccessible,2026-02-13T10:21:16Z,176.75,2026-02-20T19:06:05Z,316,True,False
+s2fn8tx1bc60,minor,2026-02-12T12:56:24Z,2026-02-12T14:29:51Z,2026-02-18T18:28:28Z,147.98,late,Dashboard Data Not Displaying as Expected in Prod 3,2026-02-12T14:29:51Z,147.98,2026-02-18T18:28:28Z,185,True,False
+4hs1p48rk67m,none,2026-02-09T17:34:57Z,2026-02-09T17:49:12Z,2026-02-18T19:28:43Z,217.66,late,Github is experiencing degraded performance. This could affect your pipelines.,2026-02-09T17:49:12Z,217.66,2026-02-18T19:28:43Z,1,True,False
+ln23b7gxg6hj,critical,2026-02-04T17:38:37Z,2026-02-04T23:21:39Z,2026-02-10T16:32:33Z,137.18,late,Software engineering insights dashboards are unavailable,2026-02-04T23:21:39Z,137.18,2026-02-10T16:32:33Z,160,True,False
+m956z0lv0dw8,minor,2026-02-04T12:53:09Z,2026-02-04T13:28:43Z,2026-02-16T18:06:14Z,292.63,late,Issue Affecting Feature Flag Updates - PROD2,2026-02-04T13:28:43Z,292.63,2026-02-16T18:06:14Z,345,True,False
+w8hlp66mn6px,minor,2026-02-03T11:24:50Z,2026-02-03T14:26:46Z,2026-02-16T18:31:26Z,316.08,late,PROD4 – Overview Dashboards Experiencing Issues,2026-02-03T14:26:46Z,316.08,2026-02-16T18:31:26Z,212,True,False
+tp1wpffcdml7,none,2026-01-28T06:11:30Z,2026-01-28T06:12:16Z,2026-02-11T18:08:48Z,347.94,late,Policy evaluation(OPA) failure in Prod2,2026-01-28T06:12:16Z,347.94,2026-02-11T18:08:48Z,331,True,False
+ldw57fyr1c89,minor,2026-01-26T13:10:19Z,2026-01-27T01:25:07Z,2026-01-29T21:53:28Z,68.47,late,Pipeline executions failing for only users whose names contain non-ASCII characters,2026-01-26T23:16:07Z,70.62,2026-01-29T21:53:28Z,317,True,False
+89my8zhbp4fm,minor,2026-01-26T21:20:50Z,2026-01-26T22:13:30Z,2026-02-11T07:01:33Z,368.80,late,The Pipeline Executions list page experienced intermittent 500 errors,2026-01-26T22:13:30Z,368.80,2026-02-11T07:01:33Z,289,True,False
+4hmjphs9mty1,major,2026-01-22T10:14:35Z,2026-01-22T10:53:29Z,2026-01-29T21:48:45Z,178.92,late,Unable to update Feature Flags,2026-01-22T10:53:29Z,178.92,2026-01-30T06:06:58Z,345,True,False
+c75gh52pty5y,minor,2026-01-15T22:25:34Z,2026-01-21T00:58:45Z,2026-01-21T03:28:00Z,2.49,within_48h,GCP Billing Delay: Google Cloud is experiencing billing export delays,2026-01-21T00:58:45Z,2.49,2026-01-21T03:28:00Z,91,True,True
+4lm5gvn5xs06,minor,2026-01-20T11:00:54Z,2026-01-20T14:24:46Z,2026-01-28T19:34:31Z,197.16,late,Logs not visible in CI Executions post completion,2026-01-20T14:24:46Z,197.16,2026-01-28T19:34:31Z,312,True,False
+fc4bm412sg3j,none,2026-01-09T18:15:44Z,2026-01-10T00:25:52Z,2026-01-28T19:25:30Z,450.99,late,Intermittent error while loading pipeline execution history page,2026-01-09T18:30:52Z,456.91,2026-01-28T19:25:30Z,243,True,False
+5650h9byz6l5,none,2026-01-08T19:03:08Z,2026-01-09T00:26:44Z,2026-01-16T05:38:05Z,173.19,late,Intermittent error while loading template service page,2026-01-09T00:26:44Z,173.19,2026-01-16T05:38:05Z,144,True,False
+v4717n8p0f5f,minor,2026-01-08T16:40:56Z,2026-01-09T03:57:50Z,2026-01-12T19:10:07Z,87.20,late,Split FME outbound impression integrations are delayed.,2026-01-08T16:47:50Z,98.37,2026-01-12T19:10:07Z,319,True,True
+gnz3n5gzc44c,minor,2026-01-07T17:09:56Z,2026-01-07T22:35:51Z,2026-01-08T05:35:38Z,7.00,within_48h,FME tile is not being displayed,2026-01-07T22:35:51Z,7.00,2026-01-08T05:35:38Z,207,True,True
+c1ld9dp4y510,minor,2025-12-29T15:22:39Z,2025-12-29T18:52:35Z,2026-01-08T05:40:44Z,226.80,late,Prod2: Multiple Pipeline executions are getting stuck,2025-12-29T18:52:35Z,226.80,2026-01-08T05:40:44Z,229,True,False
+34h44ccds5gp,minor,2025-12-22T10:38:32Z,2025-12-22T13:02:00Z,2026-01-05T17:59:00Z,340.95,late,CD Pipeline execution slowness in Prod3 cluster,2025-12-22T13:02:00Z,340.95,2026-01-05T17:59:00Z,156,True,False
+25cf7yrvvkws,major,2025-12-15T22:31:01Z,2025-12-16T15:25:58Z,2025-12-29T17:56:23Z,314.51,late,Intermittent login flow errors on FME,2025-12-16T15:25:58Z,314.51,2025-12-29T18:12:27Z,295,True,False
+8l2nf4mgmw81,major,2025-12-12T04:13:43Z,2025-12-12T04:38:57Z,2025-12-22T19:05:56Z,254.45,late,Dashboard functionality is partially unavailable,2025-12-12T04:38:57Z,254.45,2025-12-22T19:05:56Z,404,True,False
+090fqs9jyq03,minor,2025-12-05T08:56:25Z,2025-12-05T16:33:20Z,2025-12-09T19:06:33Z,98.55,late,CI Expressions(nested expressions) are impacted.,2025-12-05T16:33:20Z,98.55,2025-12-09T19:12:49Z,210,True,True
+dkntktn4t386,minor,2025-12-03T04:01:04Z,2025-12-03T20:14:31Z,2025-12-10T06:44:16Z,154.50,late,Webhooks are degraded in prod1,2025-12-03T20:14:31Z,154.50,2025-12-10T06:44:48Z,301,True,False
+68w5mcr7t2rt,minor,2025-12-03T16:48:28Z,2025-12-03T19:38:22Z,2025-12-04T22:08:28Z,26.50,within_48h,Hosted CI pipelines for few accounts in Prod1/Prod2 are queued,2025-12-03T19:38:22Z,26.50,2025-12-04T22:08:28Z,299,True,True
+fffnlbd8k2mv,major,2025-12-02T17:24:03Z,2025-12-02T18:37:46Z,2025-12-03T18:51:38Z,24.23,within_48h,Availability for a subset of customers on Prod1/Prod2,2025-12-02T18:37:46Z,24.23,2025-12-03T18:51:38Z,182,True,True
+qf70nj896sjt,minor,2025-12-02T10:26:01Z,2025-12-02T10:58:35Z,2025-12-10T06:45:09Z,187.78,late,Webhooks are degraded in prod1,2025-12-02T10:58:35Z,187.78,2025-12-10T06:45:09Z,301,True,False
+v8pmr7wz4v16,minor,2025-12-02T07:55:49Z,2025-12-02T09:13:05Z,2025-12-10T06:46:51Z,189.56,late,Traceable - Delay in protection events in APAC region,2025-12-02T09:13:05Z,189.56,2025-12-10T06:46:51Z,264,True,False
+jtdfn2wyrkhz,minor,2025-12-02T05:21:25Z,2025-12-02T06:41:37Z,2025-12-10T06:49:24Z,192.13,late,Pipelines executions are degraded,2025-12-02T06:41:37Z,192.13,2025-12-10T06:49:24Z,301,True,False
+q8936qs5vb2m,minor,2025-11-28T10:36:18Z,2025-11-28T11:22:13Z,2025-12-04T19:28:34Z,152.11,late,CD Pipeline slowness report in Prod-2 and Prod-3 cluster,2025-11-28T11:22:13Z,152.11,2025-12-04T19:28:34Z,289,True,False
+28jktxwncc3l,minor,2025-11-28T10:36:26Z,2025-12-01T06:53:26Z,2025-12-04T19:28:50Z,84.59,late,CD Pipeline slowness report in Prod3,2025-11-28T10:36:26Z,152.87,2025-12-04T19:28:50Z,289,True,False
+2686ykqv2wnr,minor,2025-11-26T19:12:55Z,2025-11-26T21:31:13Z,2025-12-04T19:27:56Z,189.95,late,Pipeline Execution Slowdowns — A Subset of Customers May Notice Delayed Starts,2025-11-26T21:31:13Z,189.95,2025-12-04T19:27:56Z,289,True,False
+smc3xf407ssk,minor,2025-11-25T01:15:51Z,2025-11-25T01:28:15Z,2025-12-03T18:29:07Z,209.01,late,HostedCI is facing intermittent build failures in few environments,2025-11-25T01:28:15Z,209.01,2025-12-03T18:29:07Z,127,True,False
+jvgglcl36tnr,critical,2025-11-24T03:15:08Z,2025-11-24T08:00:42Z,2025-12-01T05:48:13Z,165.79,late,Security Testing Orchestration Outage – EU Region.,2025-11-24T08:00:42Z,165.79,2025-12-01T05:48:13Z,228,True,False
+kcklfvhypxhq,minor,2025-11-19T21:34:28Z,2025-11-19T22:01:00Z,2025-11-26T01:44:00Z,147.72,late,A subset of CI jobs may fail during the initial clone step in K8 environment,2025-11-19T22:01:00Z,147.72,2025-12-12T15:30:34Z,342,True,False
+2kz3bhyqq8kj,minor,2025-11-15T05:06:38Z,2025-11-19T05:51:44Z,2025-11-19T05:52:08Z,0.01,within_48h,[Notification] Docker Engine v29 — Compatibility Notice for Harness,2025-11-19T05:51:44Z,0.01,2025-11-20T16:05:53Z,1,True,True
+1s3ysy1t054n,minor,2025-11-18T21:07:59Z,2025-11-18T22:00:30Z,2025-11-25T07:09:33Z,153.15,late,[Notification] Harness Pipeline executions may be failing due to an ongoing GitHub outage,2025-11-18T22:00:30Z,153.15,2025-11-25T07:09:33Z,1,True,False
+fhsjtv1fc182,minor,2025-11-11T18:19:38Z,2025-11-11T21:00:57Z,2025-12-01T06:25:23Z,465.41,late,Customers may experience intermittent “stuck” pipelines in Prod 2,2025-11-11T21:00:57Z,465.41,2025-12-01T06:25:23Z,350,True,False
+7wcdpxtw2vy8,minor,2025-11-10T22:07:34Z,2025-11-11T15:56:55Z,2025-12-01T06:13:20Z,470.27,late,Template service is experiencing issues when marking templates as stable.,2025-11-11T15:56:55Z,470.27,2025-12-01T06:13:20Z,231,True,False
+nzyvt1lz4rjk,major,2025-11-10T23:49:37Z,2025-11-11T04:56:40Z,2025-11-19T05:56:51Z,193.00,late,Harness CI Cloud builds for Linux-Arm64 are impacted,2025-11-11T04:56:40Z,193.00,2025-11-19T05:56:51Z,235,True,False
+4r3g4rbqthvm,minor,2025-11-04T07:53:09Z,2025-11-04T11:09:00Z,2025-11-14T17:05:12Z,245.94,late,Degraded functionality in account level templates,2025-11-04T11:09:00Z,245.94,2025-11-14T17:05:12Z,242,True,False
+zt6w50v9l6ky,minor,2025-11-10T17:16:30Z,2025-11-10T17:16:30Z,2025-11-10T17:18:48Z,0.04,within_48h,Harness cloud IDP pipeline failures,2025-11-03T11:00:00Z,174.31,2025-11-11T03:23:43Z,190,True,True
+3tx4gfz0nxql,minor,2025-10-31T23:20:00Z,2025-11-06T17:53:37Z,2025-11-06T17:54:02Z,0.01,within_48h,Customers in prod1 are not able to file zendesk tickets.,2025-10-31T23:20:00Z,138.57,2025-11-06T17:54:02Z,180,True,True
+xj4w0shlxp4b,major,2025-10-30T18:57:52Z,2025-10-30T19:02:40Z,2025-11-03T18:58:17Z,95.93,late,Write operations (git push) not working for Harness Code  in Prod 1,2025-10-30T19:02:40Z,95.93,2025-11-03T18:58:17Z,156,True,True
+2jkj4ryrktd8,minor,2025-11-10T17:32:35Z,2025-11-10T17:32:35Z,2025-11-10T17:37:07Z,0.08,within_48h,Some failures on  http://config.ff.harness.io/client/auth end point.,2025-10-29T00:30:00Z,305.12,2025-11-10T17:37:51Z,207,True,True
+rzxf4fsnhmvj,major,2025-10-15T07:37:26Z,2025-10-15T08:44:47Z,2025-10-27T16:41:05Z,295.94,late,Test Reports are impacted in Prod2,2025-10-15T08:44:47Z,295.94,2025-10-27T16:41:05Z,291,True,False
+k026m8r49pzr,minor,2025-10-04T08:30:49Z,2025-10-04T08:42:51Z,2025-10-08T17:20:03Z,104.62,late,Prod-2 pipeline execution list page failing intermittently,2025-10-04T08:42:51Z,104.62,2025-10-08T17:20:03Z,215,True,False
+9w5czhzjlknf,minor,2025-09-29T19:19:46Z,2025-09-29T23:54:57Z,2025-10-08T21:51:14Z,213.94,late,Pipeline Executions on PROD1 are running slow,2025-09-29T23:54:57Z,213.94,2025-10-08T21:51:14Z,139,True,False
+tylq17l100lp,major,2025-09-28T02:45:03Z,2025-09-28T06:00:50Z,2025-10-08T18:52:24Z,252.86,late,Degraded Performance Observed for Prod3.,2025-09-28T06:00:50Z,252.86,2025-10-08T18:52:24Z,117,True,False
+kpp6bqkkhq39,major,2025-09-25T13:30:55Z,2025-09-25T14:02:47Z,2025-10-27T10:07:43Z,764.08,late,All Template updates are failing for Prod1,2025-09-25T14:02:47Z,764.08,2025-10-27T10:07:43Z,139,True,False
+xq49gl7xjy7k,minor,2025-09-25T00:18:14Z,2025-09-25T01:39:07Z,2025-10-08T21:19:08Z,331.67,late,Public Docker Hub Outage Impacting Customer Pipelines,2025-09-25T01:39:07Z,331.67,2025-10-08T22:00:33Z,102,True,False
+y0ggcqglf0cc,none,2025-09-16T11:30:00Z,2025-09-18T20:32:02Z,2025-09-18T20:53:40Z,0.36,within_48h,Few customers experienced delays in warmup and cooldown operations for AutoStopping rules,2025-09-16T11:30:00Z,57.39,2025-09-18T20:53:40Z,177,True,True
+1r44b3trw29k,critical,2025-09-15T16:49:36Z,2025-09-15T17:28:35Z,2025-09-18T22:33:45Z,77.09,late,Hosted Mac offering is not functional,2025-09-15T17:28:35Z,77.09,2025-09-18T22:33:45Z,121,True,False
+twwgg9x9pgl9,minor,2025-09-15T10:29:50Z,2025-09-15T11:06:53Z,2025-09-23T16:33:03Z,197.44,late,Issue with In-Progress Pipelines,2025-09-15T11:06:53Z,197.44,2025-09-23T16:33:03Z,191,True,False
+r6t0zjwf100v,none,2025-09-10T16:46:31Z,2025-09-10T21:37:01Z,2025-09-15T00:29:11Z,98.87,late,Pipeline executions are observing degraded performance,2025-09-10T21:37:01Z,98.87,2025-10-07T17:10:55Z,180,True,False
+64y2pv5h8zwk,major,2025-09-08T13:59:02Z,2025-09-09T03:29:44Z,2025-09-16T16:34:10Z,181.07,late,Degradation in SEI 2.0,2025-09-09T03:29:44Z,181.07,2025-09-16T16:34:10Z,124,True,False
+gdmzzjr2qvr6,major,2025-09-03T15:47:51Z,2025-09-04T09:52:44Z,2025-09-09T05:10:44Z,115.30,late,We are experiencing Login failure in Prod1 and Prod2 clusters,2025-09-04T09:52:44Z,115.30,2025-09-09T05:10:44Z,104,True,True
+ygqpbd5yd1xv,minor,2025-08-29T03:47:00Z,2025-08-29T13:32:34Z,2025-09-11T04:21:43Z,302.82,late,Data delay in Custom Dashboards,2025-08-29T13:32:34Z,302.82,2025-09-11T04:21:43Z,105,True,False
+h22s06h6915q,minor,2025-08-27T18:24:08Z,2025-08-28T07:31:13Z,2025-09-11T18:45:24Z,347.24,late,CCM Perspective builder: 'Like' filter is not functional,2025-08-28T07:31:13Z,347.24,2025-09-11T18:45:24Z,92,True,False
+k1v4xr1dc4jx,minor,2025-08-28T03:29:30Z,2025-08-28T03:32:10Z,2025-09-09T05:42:46Z,290.18,late,Few Pipelines are running slow and some failures,2025-08-28T03:32:10Z,290.18,2025-09-09T05:42:46Z,76,True,False
+r6kn1txbvt66,minor,2025-08-26T12:30:00Z,2025-08-28T00:31:00Z,2025-08-28T00:33:34Z,0.04,within_48h,Delegates failing to establish mTLS connectivity due to SSL errors.,2025-08-26T12:30:00Z,36.06,2025-09-05T06:19:05Z,230,True,True
+wkmhpcfcc81n,minor,2025-08-15T17:50:29Z,2025-08-16T21:33:31Z,2025-09-23T01:09:09Z,891.59,late,"CCM: When adding labels to cluster table dashboards, certain fields are removed limiting cost visibility to the cluster costs.",2025-08-16T21:33:31Z,891.59,2025-09-23T01:09:09Z,114,True,False
+4blk95mdj608,major,2025-08-15T20:54:43Z,2025-08-15T21:33:51Z,2025-09-09T05:28:56Z,583.92,late,Code Repository and Artifact registry are impacted in Prod2/Prod3,2025-08-15T21:33:51Z,583.92,2025-09-09T05:28:56Z,92,True,False
+c7tn41nx6rwz,critical,2025-08-07T18:16:25Z,2025-08-07T19:07:15Z,2025-08-09T06:05:00Z,34.96,within_48h,"Feature Flag service down on Prod1, 2 and 3.",2025-08-07T19:07:15Z,34.96,2025-08-11T03:12:52Z,300,True,True
+bfps51xq1kx1,minor,2025-08-05T18:15:33Z,2025-08-05T19:03:08Z,2025-09-16T17:30:10Z,1006.45,late,CCM Prod2 : Degraded Performance - Cluster Utilization and Cluster cost dashboards are not loading,2025-08-05T19:03:08Z,1006.45,2025-09-16T17:30:10Z,135,True,False
+xlg3dwy829k0,minor,2025-07-29T19:33:17Z,2025-07-29T20:09:50Z,2025-08-01T17:31:59Z,69.37,late,Prod2: Feature flag functionality is currently degraded,2025-07-29T20:09:50Z,69.37,2025-08-01T20:26:54Z,290,True,False
+4dj028z0cfrc,minor,2025-07-24T09:36:12Z,2025-07-24T11:01:28Z,2025-07-31T00:25:32Z,157.40,late,Some accounts facing degraded functionalities : PROD1,2025-07-24T11:01:28Z,157.40,2025-07-31T00:25:32Z,280,True,False
+ctsrxy4ss9dr,minor,2025-07-07T17:37:34Z,2025-07-07T18:12:29Z,2025-08-01T20:25:01Z,602.21,late,Prod2: Feature flag is currently degraded,2025-07-07T18:12:29Z,602.21,2025-08-01T20:25:01Z,230,True,False
+jnd4z24vg2gg,minor,2025-07-03T19:37:58Z,2025-07-03T19:56:49Z,2025-07-22T11:47:55Z,447.85,late,Mac Hosted CI builds observing failures,2025-07-03T19:56:49Z,447.85,2025-07-22T11:47:55Z,192,True,False
+tcm9phc0cyvn,minor,2025-06-24T18:13:51Z,2025-06-24T21:45:12Z,2025-07-31T16:58:42Z,883.22,late,[ PROD 2 ] - Pipelines Running Slowly,2025-06-24T21:25:12Z,883.56,2025-07-31T16:58:42Z,145,True,False
+8b08f285dj5s,major,2025-06-24T16:09:40Z,2025-06-24T18:00:21Z,2025-06-27T04:37:39Z,58.62,late,[Prod1/Prod2/Prod3] SEI Service Degraded for Jenkins Users,2025-06-24T18:00:21Z,58.62,2025-06-27T04:37:39Z,261,True,True
+5x85fmtbr2cs,major,2025-06-12T18:56:50Z,2025-06-13T02:54:52Z,2025-07-11T19:25:56Z,688.52,late,All clusters experiencing feature loss or degradation of functionality due to our sub-provider functionality being degraded,2025-06-13T02:54:52Z,688.52,2025-07-17T22:50:41Z,242,True,False
+m16mhlj2zlxn,minor,2025-06-09T03:07:11Z,2025-06-09T17:22:38Z,2025-06-24T18:55:38Z,361.55,late,CI builds for MacOS are experiencing an outage,2025-06-09T17:22:38Z,361.55,2025-06-24T18:55:38Z,376,True,False
+qrq5rg38qylt,minor,2025-06-06T16:30:01Z,2025-06-06T19:54:38Z,2025-07-25T05:47:56Z,1161.89,late,CI/STO Stage Failures,2025-06-06T17:38:38Z,1164.16,2025-07-25T05:47:56Z,179,True,False
+c6rfz4bqckf7,minor,2025-06-05T14:41:55Z,2025-06-05T15:53:47Z,2025-06-17T18:27:06Z,290.56,late,Prod1: Unified Dashboards may be experiencing delays,2025-06-05T15:53:47Z,290.56,2025-06-17T18:27:06Z,164,True,False
+y2gcjf6qph7x,critical,2025-05-30T08:23:01Z,2025-05-30T11:43:00Z,2025-06-26T04:50:10Z,641.12,late,Helm deployments failing with older delegates. (< 25.05.858XX),2025-05-30T10:00:00Z,642.84,2025-06-26T04:50:10Z,133,True,False
+7b855rhrfhxn,major,2025-05-20T15:15:08Z,2025-05-20T15:52:27Z,2025-06-05T03:40:54Z,371.81,late,EU1: Codebase Expression Fails to Resolve in Pipelines Across Multiple Projects (Partial outage),2025-05-20T15:52:27Z,371.81,2025-06-05T03:40:54Z,169,True,False
+rgn5j909s58k,none,2025-05-10T16:44:04Z,2025-05-10T19:22:01Z,2025-05-16T17:29:59Z,142.13,late,Prod2 - Resource Constraint Issues,2025-05-10T19:22:01Z,142.13,2025-05-16T17:29:59Z,248,True,False
+bf2g74775zlq,minor,2025-05-08T12:27:05Z,2025-05-08T15:23:34Z,2025-05-22T15:09:53Z,335.77,late,Unified pipeline dashboard is experiencing delay in Prod3,2025-05-08T15:23:34Z,335.77,2025-05-22T15:09:53Z,252,True,False
+j6v7vtm5fz3p,none,2025-04-29T17:00:24Z,2025-04-29T19:04:36Z,2025-05-13T07:07:33Z,324.05,late,Gitops agent using mtls is failing to connect to the gitops service,2025-04-29T19:00:36Z,324.12,2025-05-13T16:24:04Z,207,True,False
+nlzmwslgvlxr,major,2025-04-16T10:42:00Z,2025-04-16T11:37:47Z,2025-04-17T20:45:43Z,33.13,within_48h,Prod-3 was intermittently unavailable,2025-04-16T11:12:47Z,33.55,2025-04-23T19:01:37Z,153,True,True
+76637jbjkt4q,minor,2025-04-08T18:37:23Z,2025-04-08T19:38:37Z,2025-04-23T20:12:54Z,360.57,late,PROD1: Unified Custom Dashboards are not loading properly,2025-04-08T19:38:37Z,360.57,2025-04-23T20:12:54Z,137,True,False
+7pzmm4yz2cr2,critical,2025-04-08T09:24:31Z,2025-04-08T10:26:14Z,2025-04-19T01:25:35Z,254.99,late,PROD2: Login is failing,2025-04-08T10:26:14Z,254.99,2025-04-19T01:25:35Z,203,True,False
+v5tkbnymw9kd,critical,2025-04-07T05:46:48Z,2025-04-07T06:56:55Z,2025-04-19T01:20:27Z,282.39,late,PROD1: Unable to login,2025-04-07T06:56:55Z,282.39,2025-04-19T01:20:27Z,190,True,False
+6ng4wnxnq48l,minor,2025-04-04T17:08:29Z,2025-04-04T17:43:28Z,2025-04-24T04:13:01Z,466.49,late,PROD1: Stale Data Observed for Unified Custom Dashboards,2025-04-04T17:43:28Z,466.49,2025-04-24T04:13:01Z,122,True,False
+yy60p5cfd5d8,none,2025-04-01T07:05:32Z,2025-04-01T07:41:49Z,2025-04-23T17:35:59Z,537.90,late,PROD3: UI not loading,2025-04-01T07:41:49Z,537.90,2025-04-23T17:40:53Z,155,True,False
+99qty3xhj8nx,minor,2025-03-31T18:54:09Z,2025-03-31T20:41:41Z,2025-04-03T21:34:16Z,72.88,late,Login failures in prod4,2025-03-31T19:09:41Z,74.41,2025-04-03T21:34:16Z,205,True,False
+j7svg6jhl6fz,minor,2025-03-26T03:28:24Z,2025-03-26T04:26:08Z,2025-04-01T10:38:13Z,150.20,late,Stale Data Observed for Custom Dashboards in Prod1,2025-03-26T04:26:08Z,150.20,2025-04-01T10:43:39Z,245,True,False
+kcn1mf7dylty,critical,2025-03-26T00:17:25Z,2025-03-26T01:29:57Z,2025-03-31T22:20:38Z,140.84,late,"Custom dashboards are not loading - Prod1,2,3,4 and Eu1 due to Looker managed service outage",2025-03-26T01:29:57Z,140.84,2025-03-31T22:24:04Z,148,True,False
+f2z0h2s5gfrq,minor,2025-03-19T19:43:57Z,2025-03-19T21:55:28Z,2025-03-24T17:09:28Z,115.23,late,Pipeline failures due to secret decryption in Prod2,2025-03-19T21:55:28Z,115.23,2025-03-24T17:09:28Z,133,True,False
+362z4lnz23p9,major,2025-03-18T15:56:23Z,2025-03-18T18:27:53Z,2025-03-24T16:58:23Z,142.51,late,CIE Pipeline Execution Failures in Prod1,2025-03-18T17:30:53Z,143.46,2025-03-24T16:58:23Z,180,True,False
+tz0wdxyfbnpl,major,2025-03-08T00:53:10Z,2025-03-08T01:53:26Z,2025-03-11T07:15:03Z,77.36,late,Intermittent connections errors on Prod4,2025-03-08T01:00:26Z,78.24,2025-03-11T07:15:03Z,214,True,True
+g1j1pvhys9jr,minor,2025-03-06T13:32:46Z,2025-03-06T14:47:29Z,2025-03-11T20:55:33Z,126.13,late,PROD1: STO pipeline execution failing,2025-03-06T14:47:29Z,126.13,2025-03-11T20:55:33Z,10,True,False
+gcmjzvkrrmzy,minor,2025-03-06T08:50:53Z,2025-03-06T11:05:57Z,2025-03-11T20:51:38Z,129.76,late,Prod2: CI/STO Pipeline Execution failing for Customers,2025-03-06T11:05:57Z,129.76,2025-03-11T20:53:55Z,323,True,False
+dfldj7qx55lp,minor,2025-03-05T20:49:13Z,2025-03-06T04:25:04Z,2025-03-11T19:48:23Z,135.39,late,Some CI pipelines are experiencing stage aborts in Prod2,2025-03-06T04:25:04Z,135.39,2025-03-11T19:48:23Z,10,True,False
+0pkbyrv2z5jr,minor,2025-03-05T03:18:59Z,2025-03-05T06:06:30Z,2025-03-11T07:28:59Z,145.37,late,Intermittent UI Failures on Prod4,2025-03-05T03:25:30Z,148.06,2025-03-11T07:28:59Z,42,True,False
+wh0xbx7h2x6l,minor,2025-03-04T23:50:03Z,2025-03-05T03:23:08Z,2025-03-11T19:44:43Z,160.36,late,CI stages are getting queued in Prod2,2025-03-05T03:23:08Z,160.36,2025-03-11T20:47:24Z,468,True,False
+rt94m590qk51,major,2025-03-04T08:35:15Z,2025-03-04T11:59:34Z,2025-03-11T20:12:44Z,176.22,late,"Prod3: Unable to Create Environments,Service Overrides and Infrastructure",2025-03-04T11:59:34Z,176.22,2025-03-12T00:26:18Z,176,True,False
+k8sq563ld6tx,critical,2025-03-04T07:24:59Z,2025-03-04T11:59:25Z,2025-03-12T00:03:10Z,180.06,late,Login issues on our Prod3 environment,2025-03-04T11:59:25Z,180.06,2025-03-12T00:03:10Z,231,True,False
+x3qrtl8mnrdn,major,2025-03-03T18:48:19Z,2025-03-03T19:07:08Z,2025-03-06T11:52:57Z,64.76,late,Some Feature Flag customers are experiencing intermittent issues with evaluating target groups on Prod2,2025-03-03T19:07:08Z,64.76,2025-03-06T11:52:57Z,394,True,False
+w7m7fgcmdhh0,critical,2025-03-02T15:42:54Z,2025-03-02T16:57:59Z,2025-03-06T05:56:09Z,84.97,late,Seeing intermittent login issues on our Prod4 environment,2025-03-02T16:57:59Z,84.97,2025-03-06T06:01:28Z,275,True,False
+wh5d0rjj4dkw,none,2025-02-25T19:09:09Z,2025-02-25T19:50:16Z,2025-04-23T20:48:09Z,1368.96,late,GCE VM Reboots in us-west1-a Zone,2025-02-25T19:50:16Z,1368.96,2025-04-23T20:48:09Z,158,True,False
+nymqm377s82l,minor,2025-02-06T09:00:58Z,2025-02-07T04:17:55Z,2025-02-07T04:20:18Z,0.04,within_48h,CI Plugin Image Retrieval Failure from the Docker Hub,2025-02-06T09:29:55Z,18.84,2025-02-07T04:20:18Z,269,True,True
+jq3f09pzp8jw,minor,2025-02-06T06:29:21Z,2025-02-06T07:53:05Z,2025-02-17T05:11:30Z,261.31,late,Users in Prod-2 cluster facing unexpected pipeline failures,2025-02-06T07:53:05Z,261.31,2025-02-17T05:12:18Z,247,True,False
+63z5sjbd264n,minor,2025-02-05T10:30:09Z,2025-02-05T17:48:19Z,2025-04-23T18:45:37Z,1848.95,late,Harness overview dashboard is not loading on Prod-Eu1,2025-02-05T17:08:19Z,1849.62,2025-04-23T18:45:37Z,117,True,False
+fxpzrj4qlxvr,minor,2025-02-04T11:23:43Z,2025-02-04T13:07:38Z,2025-02-10T23:58:54Z,154.85,late,Harness performance degraded in Prod3.,2025-02-04T13:07:38Z,154.85,2025-02-12T20:37:45Z,417,True,False
+nqqh2khjyxry,major,2025-01-30T14:58:28Z,2025-01-30T22:44:28Z,2025-04-23T21:11:50Z,1990.46,late,Custom Dashboards are not loading in Prod2,2025-01-30T16:04:28Z,1997.12,2025-04-23T21:11:50Z,162,True,False
+zv5rrh9zflc3,minor,2025-01-24T17:57:34Z,2025-01-25T02:07:02Z,2025-04-23T19:02:25Z,2128.92,late,Custom Dashboards [Unified View Explores] are experiencing delays in updating in Prod2,2025-01-25T02:07:02Z,2128.92,2025-04-23T19:02:25Z,168,True,False
+ygyvjt1b9mg2,major,2025-01-24T00:40:47Z,2025-01-24T01:46:01Z,2025-03-06T19:53:18Z,1002.12,late,CI/CD Pipeline failure on Prod4,2025-01-24T01:32:01Z,1002.35,2025-03-06T19:53:18Z,315,True,False
+262zjz827qyc,major,2025-01-21T10:45:24Z,2025-01-22T00:11:15Z,2025-01-27T22:16:43Z,142.09,late,PROD2: Delegates got disconnected from Harness,2025-01-21T11:21:15Z,154.92,2025-01-28T16:00:17Z,184,True,False
+k9yyk5hc85ck,minor,2024-12-20T17:15:32Z,2024-12-20T19:48:48Z,2025-01-03T01:52:22Z,318.06,late,Pipelines custom webhook executions are delayed,2024-12-20T19:48:48Z,318.06,2025-01-28T16:00:13Z,272,True,False
+5sh171r47ty2,critical,2024-12-10T06:58:35Z,2024-12-10T06:59:09Z,2024-12-10T20:47:16Z,13.80,within_48h,CI Harness Cloud builds were non-operational for Prod3.,2024-12-10T06:59:09Z,13.80,2025-01-03T19:29:08Z,186,True,True
+d5g5tnstyy6z,minor,2024-11-18T12:48:04Z,2024-11-18T13:05:03Z,2025-01-13T10:03:55Z,1340.98,late,Queue-Service is impacted for Prod3 customers,2024-11-18T13:05:03Z,1340.98,2025-01-28T16:02:13Z,195,True,False
+mbgjts5b0m4d,minor,2024-11-13T15:30:06Z,2024-11-13T15:30:06Z,2024-11-13T18:10:05Z,2.67,within_48h,Feature Flags metrics service down on Prod1,2024-11-13T15:30:06Z,2.67,2025-01-28T16:03:47Z,198,True,True
+70ng71pn1v24,critical,2024-11-05T14:19:32Z,2024-11-05T14:20:35Z,2024-11-11T05:08:02Z,134.79,late,Harness Platform was briefly Unavailable,2024-11-05T14:20:35Z,134.79,2024-11-11T05:08:02Z,161,True,False
+rm0cb3w22lxc,minor,2024-11-05T07:06:07Z,2024-11-05T07:19:10Z,2025-01-10T04:25:55Z,1581.11,late,Chaos Engineering users in Prod2 cluster may be experiencing issues,2024-11-05T07:19:10Z,1581.11,2025-01-10T04:25:55Z,197,True,False
+pfwc0bsmwp9q,minor,2024-10-28T09:32:32Z,2024-10-28T11:30:02Z,2025-01-13T10:33:25Z,1847.06,late,Pipeline executions are briefly not visible on the platform.,2024-10-28T11:30:02Z,1847.06,2025-01-13T10:33:25Z,238,True,False
+m330yxnq66yk,minor,2024-10-16T17:09:53Z,2024-10-16T18:03:15Z,2025-01-27T21:13:31Z,2475.17,late,Some customers on Prod1 may be experiencing degraded performance,2024-10-16T18:03:15Z,2475.17,2025-01-27T21:13:31Z,257,True,False
+hzcqc29nz84x,minor,2024-10-14T15:08:47Z,2024-10-14T17:25:19Z,2024-10-31T04:30:10Z,395.08,late,Pipeline Steps Timing out for a subset of customers in Prod2,2024-10-14T17:25:19Z,395.08,2024-10-31T04:30:10Z,184,True,False
+bs6qp18g8l21,major,2024-09-04T06:33:19Z,2024-09-04T06:47:32Z,2024-09-17T10:42:07Z,315.91,late,Harness cloud builds failing at initialise step for MAC users,2024-09-04T06:47:32Z,315.91,2024-09-17T10:42:07Z,245,True,False
+j1tc4qrbwlp9,major,2024-09-03T19:45:01Z,2024-09-11T22:57:56Z,2024-09-11T23:00:33Z,0.04,within_48h,Login issues on Prod4,2024-09-03T21:00:56Z,193.99,2024-09-11T23:10:42Z,245,True,True
+trzfbwbbz3xg,critical,2024-08-21T16:06:31Z,2024-08-21T18:47:14Z,2024-09-04T17:33:48Z,334.78,late,Customers unable to access Harness on Prod4 Cluster,2024-08-21T16:14:14Z,337.33,2024-09-04T17:39:53Z,218,True,False
+hymy0pkyyply,none,2024-08-16T17:15:07Z,2024-08-16T19:14:06Z,,,never,CCM - Azure datasync delay,2024-08-16T19:14:06Z,,,0,True,False
+hp986ycm3g80,minor,2024-07-20T16:40:16Z,2024-07-20T18:43:12Z,2024-09-04T23:13:14Z,1108.50,late,Pipeline Services are having degraded performance,2024-07-20T18:43:12Z,1108.50,2024-09-04T23:13:47Z,126,False,False
+lnzrgz3r9m6g,minor,2024-07-19T16:11:32Z,2024-07-19T20:52:50Z,,,never,Users were unable to review details of security issues and STO pipeline steps were delayed,2024-07-19T16:26:50Z,,,0,False,False
+2hsz5vn8yx5l,none,2024-07-08T12:28:50Z,2024-07-08T12:28:50Z,2024-07-12T05:26:17Z,88.96,late,Pipeline failure with error message,2024-07-08T12:28:50Z,88.96,2024-07-12T05:26:17Z,161,False,False
+rzhq7x6p5z2r,none,2024-07-01T10:43:54Z,2024-07-01T10:43:54Z,2024-09-05T10:03:48Z,1583.33,late,Gitops service was impacted in Prod-3,2024-07-01T10:43:54Z,1583.33,2024-09-05T10:03:48Z,191,False,False
+cby168cv3lxx,minor,2024-06-25T16:15:59Z,2024-06-25T17:16:59Z,2024-06-27T14:24:02Z,45.12,within_48h,Feature Flag target segments are failing in Prod-1/2 for customers with no target groups,2024-06-25T16:15:59Z,46.13,2024-06-27T14:24:02Z,702,False,True
+x6jm0k1k01w3,minor,2024-06-03T23:30:32Z,2024-06-04T00:32:06Z,2024-06-05T18:46:57Z,42.25,within_48h,Pipelines Execution encountered issues,2024-06-04T00:32:06Z,42.25,2024-06-05T18:46:57Z,167,False,True
+0hfcp1z136h8,critical,2024-05-29T04:06:34Z,2024-05-29T07:21:17Z,2024-05-29T18:21:33Z,11.00,within_48h,Pipeline executions are failing in Prod-1/2,2024-05-29T07:21:17Z,11.00,2024-05-29T19:38:21Z,316,False,True
+qbnsb6k4kbcb,minor,2024-05-29T00:15:09Z,2024-05-29T06:06:16Z,2024-06-04T23:36:09Z,161.50,late,Intermittent pipeline timeouts,2024-05-29T06:06:16Z,161.50,2024-06-04T23:36:09Z,345,False,False
+vdvj9st1sn52,major,2024-05-03T06:19:53Z,2024-05-03T07:22:52Z,2024-05-06T07:03:30Z,71.68,late,CG Secret manager is broken in Prod-2,2024-05-03T07:22:52Z,71.68,2024-05-06T07:03:30Z,179,False,True
+fxlbd1dv6d82,major,2024-04-25T14:03:15Z,2024-04-25T15:00:17Z,2024-04-26T23:45:09Z,32.75,within_48h,Security Testing Orchestration (STO) and IACM module impacted,2024-04-25T15:00:17Z,32.75,2024-04-27T00:28:35Z,205,False,True
+nlfh60cgjxpt,minor,2024-04-04T14:38:39Z,2024-04-19T10:03:12Z,2024-04-19T10:07:06Z,0.06,within_48h,Azure connectors failing for some customers,2024-04-08T20:00:12Z,254.12,2024-04-19T17:10:29Z,122,False,True
+pf4ych8vvg43,major,2024-03-26T16:00:31Z,2024-03-26T18:07:48Z,2024-03-28T01:10:52Z,31.05,within_48h,CI/CD/STO pipelines are experiencing slowness or some executions are stuck,2024-03-26T18:07:48Z,31.05,2024-03-28T04:16:44Z,243,False,True
+2vd1t6qwzlmm,minor,2024-03-20T14:01:10Z,2024-03-20T14:31:55Z,2024-03-22T17:07:34Z,50.59,late,Harness Overview dashboard is not loading,2024-03-20T14:31:55Z,50.59,2024-03-22T17:07:34Z,189,False,True
+ftjrp0nqf9qc,minor,2024-03-14T16:07:42Z,2024-03-14T18:03:39Z,2024-03-15T19:42:14Z,25.64,within_48h,Overview Page is slow to load and failing in certain instances,2024-03-14T18:03:39Z,25.64,2024-03-15T19:42:14Z,259,False,True
+wm4htphthyp2,minor,2024-03-01T18:40:29Z,2024-03-01T20:31:21Z,2024-03-07T04:18:21Z,127.78,late,Degradation in active pipelines observed and actively being debugged,2024-03-01T20:31:21Z,127.78,2024-03-07T04:18:21Z,349,False,False
+7ttkfy68v99g,minor,2024-02-27T10:17:28Z,2024-02-27T10:18:21Z,2024-02-28T14:41:42Z,28.39,within_48h,CI pipeline are getting failed with latest release,2024-02-27T10:18:21Z,28.39,2024-02-28T14:41:42Z,153,False,True
+c857mlspq2f2,major,2024-02-22T03:03:47Z,2024-02-22T06:44:46Z,2024-02-26T14:55:27Z,104.18,late,Hosted CI Builds on MacOS are failing to initialize in all environments,2024-02-22T06:44:46Z,104.18,2024-02-26T14:55:27Z,228,False,False
+sd82v3lmcqqd,minor,2024-02-12T03:20:43Z,2024-02-12T18:59:25Z,2024-02-12T19:01:54Z,0.04,within_48h,Hosted CI Builds on MacOS are failing to initialize in all environments,2024-02-12T03:35:25Z,15.44,2024-02-12T19:01:54Z,79,False,True
+5gc9lwwxlf7k,minor,2024-02-05T18:35:16Z,2024-02-05T19:00:22Z,2024-02-07T17:06:56Z,46.11,within_48h,Feature Flag metrics service degraded,2024-02-05T18:45:22Z,46.36,2024-02-07T17:06:56Z,308,False,True
+85j738kngcg4,major,2024-01-30T00:44:47Z,2024-01-30T00:56:28Z,2024-01-31T21:00:21Z,44.06,within_48h,The UI is not loading in Prod-3 after the deployment.,2024-01-30T00:56:28Z,44.06,2024-01-31T21:00:21Z,211,False,True
+wvp5h3dqh998,critical,2024-01-29T06:26:52Z,2024-01-29T07:23:22Z,2024-02-01T08:45:04Z,73.36,late,CCM: Autostopping rules not working,2024-01-29T07:23:22Z,73.36,2024-02-01T16:43:50Z,358,False,False
+b47y3lh8cwfb,none,2024-01-18T17:14:27Z,2024-01-18T18:03:46Z,2024-01-23T18:43:59Z,120.67,late,Customer Overview Page is slow to load and failing in certain instances,2024-01-18T18:03:46Z,120.67,2024-01-23T18:48:50Z,230,False,False
+1sqh0pchkz8l,major,2024-01-08T07:23:34Z,2024-01-08T18:33:52Z,2024-01-10T14:27:33Z,43.89,within_48h,Users from Prod2 cluster faced internal error after logging in,2024-01-08T07:28:52Z,54.98,2024-01-10T14:29:55Z,196,False,True
+tfd6q3s81423,minor,2024-01-04T18:20:58Z,2024-01-04T19:00:35Z,2024-01-09T22:36:03Z,123.59,late,CCM Asset Governance slow performance,2024-01-04T18:49:35Z,123.77,2024-01-09T22:36:03Z,218,False,False
+vp9y07c7p5ml,major,2023-12-22T12:30:47Z,2023-12-22T13:41:47Z,2023-12-26T06:44:57Z,89.05,late,Users from Prod 1 and Prod 2 clusters were unable to access Harness Platform,2023-12-22T12:36:47Z,90.14,2023-12-26T13:00:17Z,200,False,True
+kzlp6w83ttzc,major,2023-12-21T22:37:54Z,2023-12-21T22:37:54Z,2023-12-26T06:15:54Z,103.63,late,Pipeline initialization failures observed while resolving environment variable expressions.,2023-12-21T22:37:54Z,103.63,2023-12-26T06:15:54Z,298,False,True
+kmqnwv6hl992,minor,2023-12-18T18:22:39Z,2023-12-18T19:43:36Z,,,never,Pipelines that reference the Docker in Docker (DIND) image are currently failing. We are currently investigating the issue.,2023-12-18T19:43:36Z,,,0,False,False
+t8j9w1x0q78v,major,2023-12-11T16:42:32Z,2023-12-11T17:04:38Z,2023-12-13T19:02:36Z,49.97,late,CD and CI pipelines that reference secrets are experiencing failures.,2023-12-11T17:04:38Z,49.97,2023-12-13T19:02:36Z,330,False,True
+w2w7btby70xs,major,2023-12-07T22:34:54Z,2023-12-08T03:18:28Z,2023-12-09T00:21:57Z,21.06,within_48h,Pipelines that reference the secrets are experiencing failures in the Prod-2 cluster.   Impact - Every pipeline step that refers to a secret will cause the pipeline execution to fail,2023-12-08T03:18:28Z,21.06,2023-12-11T06:39:19Z,639,False,True
+l2mffl984qdz,major,2023-12-07T20:08:08Z,2023-12-07T22:41:23Z,2023-12-12T17:59:23Z,115.30,late,Intermittent failures for hosted CI build,2023-12-07T22:41:23Z,115.30,2023-12-12T17:59:23Z,240,False,False
+6yql7g5kg7v1,minor,2023-11-27T10:02:18Z,2023-11-27T10:08:37Z,2023-11-28T12:31:18Z,26.38,within_48h,Harness Overview page showing 400 Error,2023-11-27T10:08:37Z,26.38,2023-11-28T12:38:50Z,218,False,True
+20073rb23j5p,minor,2023-11-13T14:09:29Z,2023-11-13T16:19:13Z,2023-11-15T20:57:50Z,52.64,late,CCM Connector Validation failing for some accounts,2023-11-13T16:19:13Z,52.64,2023-11-16T05:14:43Z,231,False,True
+6gcl3ky0prns,minor,2023-11-07T13:38:14Z,2023-11-07T15:26:14Z,2023-11-08T16:57:41Z,25.52,within_48h,Dependency workload not coming up for Autostopping,2023-11-07T15:26:14Z,25.52,2023-11-09T07:40:03Z,333,False,True
+zxhwfhql8625,minor,2023-11-03T18:52:37Z,2023-11-03T19:33:36Z,2023-11-06T09:17:19Z,61.73,late,"Pipelines with a specific scenario using ""step groups"" are impacted",2023-11-03T19:33:36Z,61.73,2023-11-06T09:17:19Z,252,False,True
+21fq51jyfx7b,major,2023-11-02T09:56:34Z,2023-11-02T16:14:01Z,2023-11-03T15:44:30Z,23.51,within_48h,Pipelines with Hosted Mac Infrastructure are impacted,2023-11-02T11:20:01Z,28.41,2023-11-03T16:56:54Z,255,False,True
+rsr16l8vqg7x,major,2023-11-01T14:37:28Z,2023-11-01T20:34:36Z,2023-11-01T20:44:18Z,0.16,within_48h,Pipeline Failure - TI Service Call Graph Upload Issue,2023-11-01T20:34:36Z,0.16,2023-11-02T17:13:24Z,235,False,True
+kxhsbn60d2xc,none,2023-10-24T22:30:25Z,2023-10-25T20:53:44Z,2023-10-25T21:00:20Z,0.11,within_48h,CI pipelines where clone codebase was disabled started to fail with error “no codebase configured“,2023-10-24T22:50:44Z,22.16,2023-10-26T18:34:19Z,159,False,True
+w047bt2yqjm5,minor,2023-10-18T13:52:14Z,2023-10-18T19:17:16Z,2023-10-26T17:17:44Z,190.01,late,Users of Harness First Gen CD are facing performance degradation with Automated Artifact collection in Prod1 cluster,2023-10-18T19:17:16Z,190.01,2023-10-26T17:17:44Z,188,False,False
+q1s8vchg7j41,minor,2023-10-17T22:47:44Z,2023-10-18T01:23:08Z,2023-10-26T17:21:57Z,207.98,late,Artifact collection is working with degraded performance,2023-10-18T01:23:08Z,207.98,2023-10-26T17:39:42Z,15,False,False
+rt7lkmjk1xyq,minor,2023-10-16T16:48:35Z,2023-10-16T16:50:47Z,2023-10-17T17:55:26Z,25.08,within_48h,Hosted Mac builds on Prod 2 are failing,2023-10-16T16:50:47Z,25.08,2023-10-18T13:45:55Z,194,False,True
+bwpdhdyyyjfw,minor,2023-10-16T14:02:11Z,2023-10-16T14:41:03Z,2023-10-17T02:10:03Z,11.48,within_48h,Failed to retrieve license information seen for some customers.,2023-10-16T14:41:03Z,11.48,2023-10-17T02:10:03Z,270,False,True
+8tln6ns1sf4r,minor,2023-10-16T09:15:03Z,2023-10-19T12:57:39Z,2023-10-19T13:05:31Z,0.13,within_48h,CI pipelines executions which upload test reports are impacted,2023-10-16T10:30:39Z,74.58,2023-10-19T13:07:07Z,376,False,True
+9cqkxy62wttw,minor,2023-10-12T19:11:52Z,2023-10-12T19:15:12Z,2023-10-24T17:25:54Z,286.18,late,Pipeline Execution Impacted by Rate Limit,2023-10-12T19:15:12Z,286.18,2023-10-24T17:25:54Z,15,False,False
+jbvd0pd0qd2m,minor,2023-10-11T15:08:00Z,2023-10-11T17:27:23Z,2023-10-12T00:19:33Z,6.87,within_48h,Pipeline Execution Impacted by Rate Limit,2023-10-11T17:27:23Z,6.87,2023-10-12T01:25:36Z,218,False,True
+p24h63dhy18d,minor,2023-10-04T19:20:15Z,2023-10-04T22:18:58Z,2023-10-06T23:27:53Z,49.15,late,Issue with sending Git Status for PR,2023-10-04T22:18:58Z,49.15,2023-10-06T23:43:22Z,445,False,True
+4m5j64sv7xrl,minor,2023-10-02T17:06:28Z,2023-10-03T00:16:46Z,2023-10-06T10:26:47Z,82.17,late,Few users are observing slowness while executing Harness CI and CD Pipelines,2023-10-03T00:16:46Z,82.17,2023-10-06T14:39:23Z,650,False,False
+c828ckjrbfcj,major,2023-10-02T12:10:29Z,2023-10-03T06:56:45Z,2023-10-03T07:27:30Z,0.51,within_48h,Users from Americas region are not able to login to Harness SEI,2023-10-02T13:15:45Z,18.20,2023-10-03T08:03:48Z,300,False,True
+by6p3thrk6vb,critical,2023-09-28T21:39:15Z,2023-09-29T00:36:34Z,2023-10-24T20:02:47Z,619.44,late,CCM Perspectives and Dashboards are not working,2023-09-29T00:36:34Z,619.44,2023-10-24T20:02:47Z,247,False,False
+h284s0qr7fsq,none,2023-09-28T21:16:34Z,2023-09-29T00:24:33Z,2023-10-25T03:28:25Z,627.06,late,Docker Hub Registry timing out,2023-09-29T00:24:33Z,627.06,2023-10-25T03:28:25Z,8,False,False
+ddm6gnvqx8pf,major,2023-09-28T14:48:45Z,2023-10-04T10:59:47Z,2023-10-05T03:27:27Z,16.46,within_48h,Users using the Harness CI Test Intelligence or Test Report management observing pipeline failures,2023-09-28T15:40:47Z,155.78,2023-10-05T03:27:27Z,406,False,True
+tkdy8ndbkysn,none,2023-09-22T21:31:32Z,2023-09-22T23:12:42Z,,,never,app.propelo.ai is currently down in the U.S. region,2023-09-22T23:12:42Z,,,0,False,False
+27tdm2b2yvy0,none,2023-09-22T18:02:57Z,2023-09-22T20:47:59Z,2023-10-25T03:29:14Z,774.69,late,Possible GCP Networking Issues,2023-09-22T20:47:59Z,774.69,2023-10-25T03:29:14Z,8,False,False
+j6qd0qmfnchy,critical,2023-09-21T14:53:35Z,2023-09-21T14:59:37Z,2023-09-21T21:26:59Z,6.46,within_48h,Feature Flag services is not responding,2023-09-21T14:59:37Z,6.46,2023-09-21T21:26:59Z,1052,False,True
+crkr8rnwsy33,major,2023-09-18T09:18:39Z,2023-09-18T11:19:54Z,2023-10-24T08:46:26Z,861.44,late,Users are not able to create new environments or target groups in the Feature Flag Module,2023-09-18T11:19:54Z,861.44,2023-10-24T08:46:26Z,315,False,False
+s6kz8c1443xk,critical,2023-09-15T18:11:51Z,2023-09-15T23:12:33Z,2023-09-19T08:40:42Z,81.47,late,Feature Flag module’s page is getting 503,2023-09-15T18:25:33Z,86.25,2023-09-19T09:09:00Z,1016,False,True
+yc73cf5fcc55,none,2023-09-11T15:04:17Z,2023-09-11T16:30:18Z,2023-10-24T20:02:39Z,1035.54,late,Increased loadtime for Perspectives,2023-09-11T16:30:18Z,1035.54,2023-10-24T20:02:39Z,276,False,False
+1szc734mkcr9,critical,2023-09-06T18:06:38Z,2023-09-18T23:11:56Z,2023-09-19T08:57:09Z,9.75,within_48h,5xx error on STO module API,2023-09-06T18:34:56Z,302.37,2023-09-19T08:57:09Z,175,False,True
+x5r65q8vynt4,major,2023-08-18T20:58:46Z,2023-08-20T07:50:52Z,2023-08-20T08:37:15Z,0.77,within_48h,Harness Cloud CI users observing Pipeline failures,2023-08-19T01:00:52Z,31.61,2023-08-20T08:43:22Z,340,False,True
+yzqzdvmywl6f,none,2023-08-17T10:24:47Z,2023-08-17T12:01:12Z,2023-10-27T17:45:17Z,1709.73,late,Delay is observed while loading the Dashboards in Prod2 cluster,2023-08-17T12:01:12Z,1709.73,2023-10-27T17:45:17Z,181,False,False
+cdcrt18qlyc5,minor,2023-08-16T12:04:45Z,2023-08-18T05:11:26Z,2023-08-20T07:41:42Z,50.50,late,Harness SEI Service Unavailable,2023-08-16T16:15:26Z,87.44,2023-08-20T07:43:18Z,179,False,True
+lw9wmzwqq7rm,minor,2023-07-14T19:32:52Z,2023-07-15T01:01:38Z,2023-07-17T17:12:28Z,64.18,late,Custom Dashboards are not loading in Prod3 cluster,2023-07-14T20:43:38Z,68.48,2023-07-17T17:23:19Z,233,False,True
+c6yy85cpgf9v,major,2023-07-12T01:15:45Z,2023-07-12T04:05:24Z,2023-07-13T00:11:31Z,20.10,within_48h,Prod2: Users are unable to access Harness UI,2023-07-12T01:45:24Z,22.44,2023-07-13T00:16:48Z,272,False,True
+57jmr0fy6gbk,minor,2023-06-28T19:10:41Z,2023-06-29T04:25:40Z,2023-07-06T11:01:48Z,174.60,late,Partial Incident - AutoStopping rule and warm up jobs not working in Prod2,2023-06-29T04:25:40Z,174.60,2023-07-14T05:34:29Z,279,False,False
+lts7sj4cb70n,minor,2023-06-08T07:39:48Z,2023-06-08T08:53:13Z,2023-06-08T18:06:39Z,9.22,within_48h,Unable to execute pipelines due to YAML validation errors,2023-06-08T08:53:13Z,9.22,2023-06-08T18:06:39Z,426,False,True
+khmlqzdnz55j,minor,2023-06-07T14:44:34Z,2023-06-07T18:21:17Z,2023-06-08T17:13:28Z,22.87,within_48h,Templates and Pipelines referring to templates are failing to load,2023-06-07T17:45:17Z,23.47,2023-06-08T17:36:08Z,565,False,True
+d0hbbdz17xm6,minor,2023-06-02T09:38:02Z,2023-08-01T10:20:57Z,2023-08-01T14:40:06Z,4.32,within_48h,Few users facing issue while loading or creating Chaos Experiments,2023-06-05T11:10:57Z,1371.49,2023-08-01T14:41:39Z,210,False,True
+tr1rlfng4k3t,minor,2023-05-16T19:32:05Z,2023-05-19T03:20:35Z,2023-05-19T03:51:51Z,0.52,within_48h,Prod 2: NG Dashboards are not loading as expected,2023-05-16T20:15:35Z,55.60,2023-05-19T04:12:22Z,134,False,True
+r4m9z16v8znh,major,2023-05-08T23:36:39Z,2023-05-09T06:11:36Z,2023-05-10T18:04:15Z,35.88,within_48h,Error loading app.harnes.io - inaccessible,2023-05-08T23:47:36Z,42.28,2023-05-10T18:04:15Z,197,False,True
+lsbrszs5w9z4,major,2023-05-08T07:58:02Z,2023-05-08T09:52:19Z,2023-05-08T19:31:42Z,9.66,within_48h,Prod1: Users are unable to access Harness NextGen UI,2023-05-08T09:52:19Z,9.66,2023-05-08T19:31:42Z,115,False,True
+gmrl97q4vnxl,minor,2023-05-02T10:46:18Z,2023-05-02T13:09:07Z,2023-05-03T00:37:28Z,11.47,within_48h,Prod 1: Slowness being observed in Harness NG,2023-05-02T13:09:07Z,11.47,2023-05-03T00:37:28Z,279,False,True
+54dw8tk1dz4n,major,2023-04-20T20:38:00Z,2023-04-20T22:00:50Z,2023-04-28T03:02:29Z,173.03,late,Harness STO returning error 403 forbidden on some pages,2023-04-20T21:44:50Z,173.29,2023-04-28T03:02:29Z,160,False,False
+z82nhln5wgw7,minor,2023-04-20T00:25:00Z,2023-04-20T02:53:11Z,2023-04-21T19:59:50Z,41.11,within_48h,Users are unable to modify flags in our Feature Flags module,2023-04-20T01:35:11Z,42.41,2023-04-21T19:59:50Z,198,False,True
+0vgqd8r0c0t5,major,2023-03-29T06:54:19Z,2023-04-05T01:00:44Z,2023-10-12T13:21:38Z,4572.35,late,CI pipelines in prod one fail build during test Intelligence step,2023-03-29T07:08:44Z,4734.22,2023-10-12T13:21:38Z,134,False,False
+l9847zc8zx38,minor,2023-03-16T05:55:41Z,2023-03-16T07:16:16Z,2023-03-17T01:25:02Z,18.15,within_48h,Harness Service facing issues with pipelines in prod 2,2023-03-16T07:16:16Z,18.15,2023-03-17T01:25:02Z,312,False,True
+nkdrfmsw320x,major,2023-03-14T17:14:03Z,2023-03-14T17:29:08Z,2023-03-17T12:42:14Z,67.22,late,"CI Pipelines with Step Groups encountering issues to start with ""Error fetching plan creation response from service""",2023-03-14T17:29:08Z,67.22,2023-03-17T12:42:14Z,292,False,False
+slh126tynjkv,none,2023-03-01T01:32:38Z,2023-03-01T01:37:24Z,2023-10-06T07:24:21Z,5261.78,late,Software Engineering Insights FirstGen (fka Propelo) Emergency maintanence,2023-03-01T01:37:24Z,5261.78,2023-10-06T07:24:21Z,17,False,False
+nhxlhy9rg46s,minor,2023-02-08T02:23:02Z,2023-02-08T03:37:37Z,2023-02-09T00:15:33Z,20.63,within_48h,Issue with Harness login,2023-02-08T03:37:37Z,20.63,2023-02-09T01:59:06Z,241,False,True
+7lxkpxzmzpdm,minor,2023-01-19T11:10:50Z,2023-01-19T12:49:45Z,2023-01-23T08:07:27Z,91.30,late,Harness CI builds are failing intermittently,2023-01-19T12:49:45Z,91.30,2023-01-23T09:35:47Z,440,False,True
+1dtjdttnktrj,major,2023-01-18T06:40:56Z,2023-01-19T16:11:10Z,,,never,Harness Service is facing latency and intermittent API failures,2023-01-18T19:18:10Z,,,0,False,False
+6qg5sy3h8lcz,major,2023-01-05T07:43:30Z,2023-01-06T00:20:58Z,2023-01-10T19:50:20Z,115.49,late,Feature Flag SDK APIs failing intermittently with 502 error code,2023-01-06T00:20:58Z,115.49,2023-01-10T19:50:20Z,938,False,False
+wnv3094k9vly,minor,2022-12-22T11:54:11Z,2022-12-22T15:14:10Z,2022-12-23T04:49:50Z,13.59,within_48h,Prod 2: Slowness being observed in Harness Manager UI,2022-12-22T15:14:10Z,13.59,2022-12-23T05:34:23Z,533,False,True
+68w3c1h58lly,minor,2022-12-16T04:00:52Z,2022-12-16T07:56:51Z,2022-12-16T21:39:39Z,13.71,within_48h,Cluster Prod 3 CD FirstGen Deployments Have Issues,2022-12-16T07:56:51Z,13.71,2022-12-16T21:39:39Z,831,False,True
+2cyzzfg5crkd,minor,2022-12-08T00:57:05Z,2022-12-08T00:57:05Z,,,never,Minor impact - preflight check fails for combination of account level + project level connectors,2022-12-05T16:00:00Z,,,0,False,False
+2wrry2t8787t,critical,2022-11-30T16:38:35Z,2022-11-30T18:58:44Z,2022-12-05T22:26:33Z,123.46,late,Harness Service Unavailable,2022-11-30T18:58:44Z,123.46,2022-12-06T00:19:10Z,344,False,False
+bgr0dfn390bs,none,2022-11-01T21:32:29Z,2022-11-02T11:26:22Z,,,never,Exceptions not appearing on the OverOps dashboard,2022-11-02T11:26:22Z,,,0,False,False
+mprsmzrmfjgp,major,2022-10-31T18:12:55Z,2022-11-01T01:12:31Z,,,never,NextGen RBAC changes delayed in the prod-2 cluster,2022-11-01T01:12:31Z,,,0,False,False
+nb543k8997jb,none,2022-10-26T23:00:00Z,2022-10-27T04:23:57Z,,,never,Partial Incident [Prod-2] - Slowness in Harness NG Observed,2022-10-26T23:00:00Z,,,0,False,False
+9nf8dvpypwg2,minor,2022-09-23T15:22:33Z,2022-09-23T19:05:19Z,,,never,Partial Incident (prod-2) - Slowness and Harness APIs are returning 502,2022-09-23T19:05:19Z,,,0,False,False
+4487vy3wq6ky,major,2022-09-13T17:37:29Z,2022-09-13T21:40:10Z,,,never,Intermittent Pipeline failure,2022-09-13T21:40:10Z,,,0,False,False
+89d91wj2y068,none,2022-08-31T01:26:50Z,2022-08-31T02:40:48Z,,,never,Harness Unavailable,2022-08-31T02:40:48Z,,,0,False,False
+vrdbv2x236sl,minor,2022-08-18T08:18:11Z,2022-08-18T12:08:13Z,,,never,Partial Incident [Prod-1]- Custom Selectors Missing for Delegates,2022-08-18T12:08:13Z,,,0,False,False
+6yqjrgt492gg,minor,2022-08-10T10:15:49Z,2022-08-10T14:22:45Z,,,never,CIE Build Farm Pods not getting cleaned up in Prod-2,2022-08-10T14:22:45Z,,,0,False,False
+5t1gdwq028hq,minor,2022-08-08T17:15:47Z,2022-08-10T00:14:56Z,,,never,Partial Incident - Monitoring,2022-08-10T00:14:56Z,,,0,False,False
+dr5rsv4y8gm4,minor,2022-08-09T04:35:43Z,2022-08-09T05:59:50Z,,,never,Partial Incident - Delegates Connection Failing in Prod-2,2022-08-09T05:59:50Z,,,0,False,False
+d5y0xrdp0pr2,minor,2022-08-03T09:09:15Z,2022-08-03T09:54:35Z,,,never,Dashboards not loading due to Timescale DB Issue in Prod-1 Cluster,2022-08-03T09:54:35Z,,,0,False,False
+d5vrth93f4hx,major,2022-07-26T19:42:50Z,2022-07-26T23:24:05Z,,,never,AutoStopping Outage,2022-07-26T23:24:05Z,,,0,False,False
+dwqjc006vntn,major,2022-07-22T17:15:35Z,2022-07-22T19:08:34Z,,,never,CI / CD Dashboards (new data is not displaying),2022-07-22T19:08:34Z,,,0,False,False
+w501b49kdkjy,minor,2022-07-19T20:24:41Z,2022-07-19T21:08:13Z,,,never,Partial Incident - Investigating,2022-07-19T21:08:13Z,,,0,False,False
+fmdwxvf1k404,minor,2022-07-06T23:42:10Z,2022-07-06T23:46:10Z,,,never,Harness NextGen Pipeline Update Failing,2022-07-06T23:46:10Z,,,0,False,False
+wvn1nlfp2k5d,none,2022-06-30T19:49:44Z,2022-06-30T23:18:35Z,,,never,Partial Incident - Investigating,2022-06-30T23:18:35Z,,,0,False,False
+3fzvh9pl4knh,minor,2022-06-21T07:10:03Z,2022-06-21T07:50:20Z,,,never,Harness Impacted due to ongoing Cloudflare Incident,2022-06-21T07:50:20Z,,,0,False,False
+8x5m5nhdbsbm,minor,2022-06-09T00:21:15Z,2022-06-09T01:27:53Z,,,never,Partial Incident - Investigating,2022-06-09T01:27:53Z,,,0,False,False
+gcv4wxq3xhl7,minor,2022-05-20T05:08:09Z,2022-05-20T06:40:47Z,,,never,Dashboards not rendering as expected for Prod-1 Cluster,2022-05-20T06:40:47Z,,,0,False,False
+zr43zsj8gsgs,none,2022-05-11T21:15:43Z,2022-05-11T21:15:43Z,,,never,Security Testing Orchestration FirstGen (fka ZeroNorth) Unavailable,2022-05-10T16:00:00Z,,,0,False,False
+t0hxlb21bh9b,none,2022-05-04T17:16:38Z,2022-05-04T17:16:38Z,,,never,Harness Service Unavailable,2022-05-04T17:16:38Z,,,0,False,False
+hjsvhf29xbsj,minor,2022-04-07T18:15:44Z,2022-04-07T23:41:48Z,,,never,Looker Dashboard are having intermittent Issues,2022-04-07T23:41:48Z,,,0,False,False
+slx1hy4qtqf0,minor,2022-04-05T17:41:47Z,2022-04-06T00:07:41Z,,,never,Partial Incident - Investigating,2022-04-06T00:07:41Z,,,0,False,False
+6mjy65jt3pnh,minor,2022-03-24T14:37:08Z,2022-03-24T15:42:19Z,,,never,Not able to start CIE Pipelines in Prod-1 Cluster,2022-03-24T15:42:19Z,,,0,False,False
+w0yg5b2972g6,major,2022-03-09T20:00:28Z,2022-03-09T21:02:14Z,,,never,Harness Service Unavailable,2022-03-09T21:02:14Z,,,0,False,False
+fv16m0vhbsyx,minor,2022-02-25T12:08:50Z,2022-02-25T17:47:24Z,,,never,Harness NextGen CD pipelines are failing with Webhook based triggers,2022-02-25T17:47:24Z,,,0,False,False
+tfh20zcswdsv,minor,2022-02-24T11:50:07Z,2022-02-24T14:13:29Z,,,never,Partial Incident - GraphQL API not working as expected in Prod-1 Cluster,2022-02-24T14:13:29Z,,,0,False,False
+p3xnqpp9k16d,minor,2022-02-04T14:19:07Z,2022-02-04T15:58:52Z,,,never,Scheduled Harness jobs are not executing as expected in Prod2 cluster.,2022-02-04T15:58:52Z,,,0,False,False
+xl8fq09htcdc,major,2022-01-26T16:08:27Z,2022-01-26T17:34:57Z,,,never,Connectivity issues with delegates in cluster Prod2,2022-01-26T17:34:57Z,,,0,False,False
+1wk6ckdh4n5k,minor,2022-01-19T00:53:52Z,2022-01-19T19:15:10Z,,,never,Harness email notifications is delayed,2022-01-19T19:15:10Z,,,0,False,False
+sh4yfds52t1r,minor,2021-12-11T07:18:38Z,2021-12-12T23:07:13Z,,,never,Partial Incident - Harness Delegates,2021-12-12T23:07:13Z,,,0,False,False
+wmxh3xzgglm2,minor,2021-12-10T00:45:57Z,2021-12-10T17:48:51Z,,,never,Partial Incident - Monitoring,2021-12-10T17:48:51Z,,,0,False,False
+sym5d845j1hd,critical,2021-11-16T17:55:16Z,2021-11-16T18:23:44Z,,,never,Harness Service Unavailable,2021-11-16T18:23:44Z,,,0,False,False
+ltt84mhhxnx4,none,2021-10-05T17:18:44Z,2021-10-05T18:32:25Z,,,never,Delegate's Restarting,2021-10-05T18:32:25Z,,,0,False,False
+jqxlpvbvr6f3,minor,2021-09-20T19:30:19Z,2021-09-20T23:07:25Z,,,never,Some Harness delegates are restarting unexpectedly,2021-09-20T23:07:25Z,,,0,False,False
+5k9khb6rtdys,minor,2021-09-15T15:26:17Z,2021-09-15T18:55:30Z,,,never,SAML login not working as expected for few Harness users.,2021-09-15T18:55:30Z,,,0,False,False
+9cb4mlw2tv1c,minor,2021-09-02T10:56:06Z,2021-09-02T11:45:46Z,,,never,Few Harness users with IP whitelisting enabled are unable to login,2021-09-02T11:45:46Z,,,0,False,False
+hn8vmnpsnzgd,critical,2021-04-08T15:47:04Z,2021-04-08T19:03:14Z,,,never,Website is inaccessible,2021-04-08T19:03:14Z,,,0,False,False
+555y9ghjthx6,critical,2021-04-01T18:17:36Z,2021-04-01T19:33:09Z,,,never,Harness Web Site is Inaccessible,2021-04-01T19:33:09Z,,,0,False,False
+10z6rj2vzx84,critical,2021-03-30T19:39:46Z,2021-03-30T20:43:45Z,,,never,Harness Web Site is Inaccessible,2021-03-30T20:43:45Z,,,0,False,False
+qjk7wyzfn4zh,none,2021-03-11T20:14:42Z,2021-03-11T21:08:16Z,,,never,Harness to Vault connector failure,2021-03-11T21:08:16Z,,,0,False,False
+7nvjds3wj4yz,none,2021-03-04T15:51:55Z,2021-03-04T18:39:03Z,,,never,Harness Delegates Partial Unavailability.,2021-03-04T18:39:03Z,,,0,False,False
+fhztw5wzdn6f,minor,2021-03-02T19:54:53Z,2021-03-03T03:47:47Z,,,never,Application Slowness,2021-03-03T03:47:47Z,,,0,False,False
+9jlc76kybtlp,minor,2021-01-13T14:57:20Z,2021-01-13T18:20:27Z,,,never,Application Slowness,2021-01-13T18:20:27Z,,,0,False,False
+sphsb9zkjlqf,minor,2021-01-05T17:20:42Z,2021-01-05T20:39:55Z,,,never,Harness Delegate Slowness,2021-01-05T20:39:55Z,,,0,False,False
+s9sp3dsplxvr,minor,2020-11-18T15:53:10Z,2020-11-18T18:24:45Z,,,never,Application Slowness,2020-11-18T18:24:45Z,,,0,False,False
+cmq41v1lfyq7,major,2020-11-06T19:37:57Z,2020-11-06T20:52:21Z,,,never,Application Slowness/Unresponsive,2020-11-06T20:52:21Z,,,0,False,False
+lffk38vw0xjm,minor,2020-10-20T20:56:55Z,2020-10-20T22:46:01Z,,,never,Application Slowness,2020-10-20T22:46:01Z,,,0,False,False
+81zcf8fyhzqw,minor,2020-10-15T18:52:17Z,2020-10-15T19:15:52Z,,,never,Application Slowness,2020-10-15T19:15:52Z,,,0,False,False
+z6gsgsnjhx07,minor,2020-09-22T21:09:45Z,2020-09-22T22:13:20Z,,,never,Application Slowness,2020-09-22T22:13:20Z,,,0,False,False
+z0y9hckr244t,major,2020-08-21T15:22:32Z,2020-08-21T17:39:28Z,,,never,Partial Unavailability,2020-08-21T17:39:28Z,,,0,False,False
+lgp91qwp92qq,none,2020-07-29T03:16:57Z,2020-07-29T04:49:22Z,,,never,Partial Unavailability,2020-07-29T04:49:22Z,,,0,False,False
+pnwzl71lwny5,major,2020-05-14T14:00:16Z,2020-05-14T18:20:47Z,,,never,Few customers are reporting issues around Delegates Availability,2020-05-14T18:20:47Z,,,0,False,False
+sgllnqp6qjv6,none,2020-04-16T07:50:07Z,2020-04-16T10:16:27Z,,,never,Application Slowness,2020-04-16T10:16:27Z,,,0,False,False
+4100m561qlfl,major,2020-03-28T16:43:43Z,2020-03-28T16:55:59Z,,,never,Login to Harness may fail,2020-03-28T16:55:59Z,,,0,False,False
+qm7z1p2db7pk,none,2020-02-19T06:29:50Z,2020-02-19T19:34:35Z,,,never,Harness Manager facing slowness,2020-02-19T19:34:35Z,,,0,False,False
+pkpz1yn3mrn1,minor,2020-02-12T14:05:56Z,2020-02-12T14:37:41Z,,,never,Delegate may fail after upgrade,2020-02-12T14:37:41Z,,,0,False,False
+kv1w4hprf6n7,minor,2020-01-30T05:53:24Z,2020-01-30T10:00:51Z,,,never,Delegate may fail after upgrade,2020-01-30T10:00:51Z,,,0,False,False
+rj35rqymyw0v,minor,2020-01-24T21:35:23Z,2020-01-25T00:41:18Z,,,never,Application Slowness,2020-01-25T00:41:18Z,,,0,False,False
+lkdzyh6d3p9l,minor,2020-01-23T20:21:43Z,2020-01-23T21:15:38Z,,,never,Application Slowness,2020-01-23T21:15:38Z,,,0,False,False
+ntlbxb3sfdk7,minor,2020-01-16T06:18:47Z,2020-01-16T08:17:24Z,,,never,Application Slowness,2020-01-16T08:17:24Z,,,0,False,False
+3322zf3fqnsl,minor,2020-01-15T22:08:59Z,2020-01-16T00:19:39Z,,,never,Application Slowness,2020-01-16T00:19:39Z,,,0,False,False
+r4vn3sn74g43,none,2019-10-30T09:32:07Z,2019-10-30T11:27:44Z,,,never,Harness Manager login is not working,2019-10-30T11:27:44Z,,,0,False,False
+lyydsgjf4n5r,minor,2019-10-18T16:02:48Z,2019-10-18T18:02:41Z,,,never,Application Slowness,2019-10-18T18:02:41Z,,,0,False,False
+5vqtgdwrl0kv,minor,2019-10-18T08:56:57Z,2019-10-18T11:15:59Z,,,never,Application Slowness,2019-10-18T11:15:59Z,,,0,False,False
+zg72s1qbd24b,critical,2019-10-15T17:45:58Z,2019-10-15T22:15:15Z,,,never,Partial Unavailability - Workflow executions are stuck,2019-10-15T22:15:15Z,,,0,False,False
+zqj4pzr5dz2l,critical,2019-09-12T15:16:36Z,2019-09-12T16:02:46Z,,,never,workflow executions are stuck in queued state,2019-09-12T16:02:46Z,,,0,False,False
+69tmgw00s2wc,minor,2019-09-10T22:58:14Z,2019-09-10T23:36:08Z,,,never,some users are experiencing slowness,2019-09-10T23:36:08Z,,,0,False,False
+yv1l4kb1tv5d,critical,2019-09-10T16:27:00Z,2019-09-10T19:07:26Z,,,never,"some deployments are failing get, error with null pointer exception and KMS",2019-09-10T19:07:26Z,,,0,False,False
+g7rj31s90231,major,2019-09-08T16:42:51Z,2019-09-08T17:15:39Z,,,never,Problems logging into Harness application website,2019-09-08T17:15:39Z,,,0,False,False
+75hmdggy86rt,major,2019-09-06T18:11:09Z,2019-09-06T19:33:50Z,,,never,Login issue - Partial Unavailability,2019-09-06T19:33:50Z,,,0,False,False
+c07dcdfxq0ht,none,2019-08-15T18:15:15Z,2019-08-15T18:41:13Z,,,never,Partial Unavailability - Delegates Disconnecting,2019-08-15T18:41:13Z,,,0,False,False
+tj45mgfkh5dw,none,2019-08-13T06:01:37Z,2019-08-13T06:30:00Z,,,never,some users are not able to login to Harness application site,2019-08-13T06:30:00Z,,,0,False,False
+dvfwr7cw5ml1,none,2019-07-17T18:24:44Z,2019-07-17T18:36:51Z,,,never,Users are having issues logging in,2019-07-17T18:36:51Z,,,0,False,False
+mdzs6h7p6g6s,none,2019-05-30T00:12:45Z,2019-05-30T00:57:48Z,,,never,Performance issues,2019-05-30T00:57:48Z,,,0,False,False
+sj4ccwptds4g,none,2019-05-16T05:59:10Z,2019-05-16T08:02:19Z,,,never,Users are experiencing unresponsiveness in the Harness application website,2019-05-16T08:02:19Z,,,0,False,False
+z6hvsmxr7fj8,minor,2019-05-08T19:48:13Z,2019-05-08T20:05:16Z,,,never,General Slowness in UI,2019-05-08T20:05:16Z,,,0,False,False
+mbrky7bkcr24,none,2019-05-01T02:03:43Z,2019-05-01T02:54:12Z,,,never,SSO authentication to Harness is having problems,2019-05-01T02:54:12Z,,,0,False,False
+ztx1dlvtprr1,none,2019-03-29T13:22:26Z,2019-03-29T14:34:28Z,,,never,new deployment executions are stuck in queued state,2019-03-29T14:34:28Z,,,0,False,False
+drlcdb9v9w3y,major,2019-03-15T11:30:47Z,2019-03-15T12:53:51Z,,,never,Harness services are unavailable,2019-03-15T12:53:51Z,,,0,False,False
+9myr3322j20y,none,2019-03-04T05:33:18Z,2019-03-04T07:03:17Z,,,never,Some Deployments are not progressing beyond Pre-Deployment stage after being started,2019-03-04T07:03:17Z,,,0,False,False
+3v6h0b5h9mth,none,2019-02-14T15:44:14Z,2019-02-14T17:00:02Z,,,never,Random deployment errors are being seen,2019-02-14T17:00:02Z,,,0,False,False
+b1shvglkr79s,major,2019-02-14T13:00:06Z,2019-02-14T15:42:13Z,,,never,Random deployment errors are being seen,2019-02-14T13:00:06Z,,,0,False,False
+2wqw4zhw2b3n,minor,2019-02-13T18:07:00Z,2019-02-13T18:43:55Z,,,never,Random deployment errors are being seen,2019-02-13T18:43:55Z,,,0,False,False
+h2qrpv5w4b5f,none,2019-02-06T06:10:41Z,2019-02-06T06:50:51Z,,,never,Problems logging into Harness application website,2019-02-06T06:50:51Z,,,0,False,False
+rx0sv9v6th9y,major,2018-12-17T19:24:10Z,2018-12-17T19:51:38Z,,,never,Login page is unresponsive,2018-12-17T19:51:38Z,,,0,False,False
+dwb6bmfrkrv7,none,2018-12-04T04:14:18Z,2018-12-04T04:41:35Z,,,never,Difficulties Logging into Harness,2018-12-04T04:41:35Z,,,0,False,False
+9n2pznsldym2,none,2018-11-08T22:32:22Z,2018-11-08T23:46:45Z,,,never,Users cannot login to Harness application site,2018-11-08T23:46:45Z,,,0,False,False
+fcbdzw3zdffr,minor,2018-10-23T16:13:53Z,2018-10-23T20:53:12Z,,,never,Slowness in deployments,2018-10-23T20:53:12Z,,,0,False,False
+6wtkzmq0v9ds,major,2018-10-23T08:05:30Z,2018-10-23T08:33:36Z,,,never,Outage causing intermittent login and deployment failures,2018-10-23T08:33:36Z,,,0,False,False
+hsgr33xn9pps,minor,2018-10-18T20:52:04Z,2018-10-19T04:32:56Z,,,never,Some Workflow executions may become stuck,2018-10-19T04:32:56Z,,,0,False,False
+f1mhbrkcp7pv,major,2018-10-18T18:59:15Z,2018-10-18T19:05:55Z,,,never,Some Workflow executions can become stuck,2018-10-18T19:05:55Z,,,0,False,False
+qnczt6vx16qk,major,2018-10-17T22:29:15Z,2018-10-18T01:05:34Z,,,never,Some Workflow executions can become stuck,2018-10-18T01:05:34Z,,,0,False,False
+r77g24tg3yfm,minor,2018-09-28T01:18:53Z,2018-09-28T01:35:09Z,,,never,Slowness in loading app.harness.io and deployments,2018-09-28T01:35:09Z,,,0,False,False
+twcphnp1vrrq,minor,2018-08-08T08:00:14Z,2018-08-08T22:40:41Z,,,never,Issue executing workflows / Slowness of site,2018-08-08T08:30:41Z,,,0,False,False
+2mpt5ykbw6gm,none,2018-06-13T04:53:19Z,2018-06-13T05:05:55Z,,,never,Application is unresponsive,2018-06-13T05:05:55Z,,,0,False,False
+qx2kn8w8gz6z,minor,2018-05-01T17:28:35Z,2018-05-01T18:04:03Z,,,never,Issue executing workflows,2018-05-01T18:04:03Z,,,0,False,False
+zbt3v857stqw,major,2018-03-17T00:19:55Z,2018-03-17T00:29:48Z,,,never,Harness UI experiencing significant delays,2018-03-17T00:29:48Z,,,0,False,False
+dmtbt5twc9bs,minor,2018-03-13T04:22:00Z,2018-03-13T04:56:53Z,,,never,Some backend services are experiencing delays,2018-03-13T04:56:53Z,,,0,False,False
+bfrvy29r1q04,minor,2018-02-21T20:36:25Z,2018-02-21T21:04:36Z,,,never,Management Portal and APIs experiencing high response time,2018-02-21T21:04:36Z,,,0,False,False
+xt7tfcdlvbp5,minor,2018-02-21T19:27:29Z,2018-02-21T19:46:37Z,,,never,Management Portal and APIs experiencing high response time,2018-02-21T19:46:37Z,,,0,False,False
+vkkpnghftkr8,minor,2018-02-21T18:35:02Z,2018-02-21T18:50:28Z,,,never,Management Portal and APIs experiencing high response time,2018-02-21T18:50:28Z,,,0,False,False
+4qm8jv14mwsw,major,2018-02-13T04:05:00Z,2018-02-13T05:10:56Z,,,never,Delegates are offline,2018-02-13T04:50:00Z,,,0,False,False

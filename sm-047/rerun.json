@@ -1,0 +1,138 @@
+{
+ "paper": "sm-047",
+ "title": "Harness incident reports against the 48 hours its page gives",
+ "page": "https://markovianprotocol.com/measurements/sm-047.html",
+ "archive": {
+  "doi": "10.5281/zenodo.25806687",
+  "zenodo_record": 25806688,
+  "name": "sm-047-data.zip",
+  "root": "sm-047",
+  "sha256": "91f24b72078c6916778fd4e62aa815c4e5537c9f401ab0a0debd0e15d117a4e3",
+  "parts": [
+   {
+    "name": "sm-047-data.zip.part00",
+    "url": "https://zenodo.org/api/records/25806688/files/sm-047-data.zip.part00/content",
+    "size": 136589,
+    "sha256": "91f24b72078c6916778fd4e62aa815c4e5537c9f401ab0a0debd0e15d117a4e3"
+   }
+  ]
+ },
+ "requires": {
+  "tools": [],
+  "python_packages": []
+ },
+ "run": [
+  [
+   "{python}",
+   "count.py"
+  ]
+ ],
+ "summary": "summary.json",
+ "outputs_to_clear": [
+  "rows.csv",
+  "summary.json"
+ ],
+ "derived_inputs": [],
+ "code": [
+  "count.py",
+  "fetch.py"
+ ],
+ "headline": [
+  {
+   "label": "unplanned incidents",
+   "path": [
+    "all",
+    "incidents"
+   ],
+   "published": 259
+  },
+  {
+   "label": "RCA within 48 hours",
+   "path": [
+    "all",
+    "within_48h"
+   ],
+   "published": 28
+  },
+  {
+   "label": "same, %",
+   "path": [
+    "all",
+    "pct"
+   ],
+   "published": 10.8
+  },
+  {
+   "label": "no RCA",
+   "path": [
+    "all",
+    "never"
+   ],
+   "published": 3
+  },
+  {
+   "label": "median days",
+   "path": [
+    "all",
+    "median_days"
+   ],
+   "published": 7.7
+  },
+  {
+   "label": "longest, days",
+   "path": [
+    "all",
+    "longest_days"
+   ],
+   "published": 103.1
+  },
+  {
+   "label": "major and critical",
+   "path": [
+    "major_and_critical",
+    "incidents"
+   ],
+   "published": 63
+  },
+  {
+   "label": "of those within 48 hours",
+   "path": [
+    "major_and_critical",
+    "within_48h"
+   ],
+   "published": 9
+  },
+  {
+   "label": "with allowances, incidents",
+   "path": [
+    "with_allowances",
+    "all",
+    "incidents"
+   ],
+   "published": 212
+  },
+  {
+   "label": "with allowances, met",
+   "path": [
+    "with_allowances",
+    "all",
+    "met"
+   ],
+   "published": 48
+  }
+ ],
+ "fresh": {
+  "supported": true,
+  "expect": "about 2 minutes: 11 history pages and about 360 incident files from status.harness.io",
+  "note": "fetch.py reads the first 11 history pages; new incidents will move the numbers.",
+  "remove": [
+   "incidents.json"
+  ],
+  "steps": [
+   [
+    "{python}",
+    "fetch.py"
+   ]
+  ]
+ }
+}

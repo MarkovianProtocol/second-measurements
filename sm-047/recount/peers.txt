@@ -1,0 +1,24 @@
+www.githubstatus.com                 closed=50 with postmortem=0 oldest=2026-10-30
+status.circleci.com                  closed=50 with postmortem=16 oldest=2026-06-24
+status.gitlab.com ERR HTTP Error 404: Not Found
+www.cloudflarestatus.com             closed=49 with postmortem=0 oldest=2026-12-05
+status.datadoghq.com ERR HTTP Error 403: Forbidden
+status.launchdarkly.com              closed=50 with postmortem=0 oldest=2026-03-03
+status.vercel.com ERR Expecting value: line 1 column 1 (char 0)
+www.vercel-status.com                closed=50 with postmortem=0 oldest=2026-06-25
+www.netlifystatus.com                closed=50 with postmortem=0 oldest=2026-05-08
+status.hashicorp.com                 closed=25 with postmortem=0 oldest=2026-09-23
+status.snyk.io                       closed=50 with postmortem=0 oldest=2026-07-10
+status.jfrog.io                      closed=50 with postmortem=0 oldest=2024-03-27
+www.buildkitestatus.com              closed=50 with postmortem=5 oldest=2026-05-30
+bitbucket.status.atlassian.com       closed=50 with postmortem=17 oldest=2024-09-09
+jira-software.status.atlassian.com   closed=50 with postmortem=16 oldest=2026-02-03
+status.twilio.com                    closed=50 with postmortem=0 oldest=2026-12-14
+status.travis-ci.com ERR <urlopen error [Errno 8] nodename nor servname provided, or 
+status.octopus.com                   closed=50 with postmortem=5 oldest=2023-12-06
+www.dockerstatus.com                 closed=25 with postmortem=0 oldest=2026-08-24
+status.newrelic.com                  closed=50 with postmortem=0 oldest=2024-12-05
+status.pagerduty.com ERR HTTP Error 404: Not Found
+status.npmjs.org                     closed=50 with postmortem=0 oldest=2024-06-11
+status.split.io ERR Expecting value: line 1 column 1 (char 0)
+status.sonarqube.com                 closed=50 with postmortem=1 oldest=2025-10-20

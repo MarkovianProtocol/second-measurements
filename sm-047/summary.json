@@ -1,0 +1,292 @@
+{
+ "read_at": "2026-12-30T19:32:10Z",
+ "all": {
+  "incidents": 259,
+  "published": 256,
+  "never": 3,
+  "within_48h": 28,
+  "pct": 10.8,
+  "within_72h": 36,
+  "within_2_business_days": 51,
+  "within_7d": 111,
+  "over_30d": 18,
+  "median_days": 7.7,
+  "longest_days": 103.1
+ },
+ "major_and_critical": {
+  "incidents": 63,
+  "published": 62,
+  "never": 1,
+  "within_48h": 9,
+  "pct": 14.3,
+  "within_72h": 12,
+  "within_2_business_days": 16,
+  "within_7d": 30,
+  "over_30d": 3,
+  "median_days": 7.2,
+  "longest_days": 82.9
+ },
+ "by_impact": {
+  "critical": {
+   "incidents": 18,
+   "published": 18,
+   "never": 0,
+   "within_48h": 2,
+   "pct": 11.1,
+   "within_72h": 2,
+   "within_2_business_days": 3,
+   "within_7d": 10,
+   "over_30d": 0,
+   "median_days": 6.9,
+   "longest_days": 26.7
+  },
+  "major": {
+   "incidents": 45,
+   "published": 44,
+   "never": 1,
+   "within_48h": 7,
+   "pct": 15.6,
+   "within_72h": 10,
+   "within_2_business_days": 13,
+   "within_7d": 20,
+   "over_30d": 3,
+   "median_days": 7.3,
+   "longest_days": 82.9
+  },
+  "minor": {
+   "incidents": 169,
+   "published": 168,
+   "never": 1,
+   "within_48h": 16,
+   "pct": 9.5,
+   "within_72h": 21,
+   "within_2_business_days": 30,
+   "within_7d": 70,
+   "over_30d": 13,
+   "median_days": 8.1,
+   "longest_days": 103.1
+  },
+  "none": {
+   "incidents": 27,
+   "published": 26,
+   "never": 1,
+   "within_48h": 3,
+   "pct": 11.1,
+   "within_72h": 3,
+   "within_2_business_days": 5,
+   "within_7d": 11,
+   "over_30d": 2,
+   "median_days": 8.2,
+   "longest_days": 57.0
+  }
+ },
+ "displayed_resolved_time": 20,
+ "placeholders": 9,
+ "by_quarter": {
+  "2024Q3": {
+   "incidents": 4,
+   "published": 3,
+   "never": 1,
+   "within_48h": 1,
+   "pct": 25.0,
+   "within_72h": 1,
+   "within_2_business_days": 1,
+   "within_7d": 1,
+   "over_30d": 0,
+   "median_days": 13.2,
+   "longest_days": 14.0
+  },
+  "2024Q4": {
+   "incidents": 9,
+   "published": 9,
+   "never": 0,
+   "within_48h": 2,
+   "pct": 22.2,
+   "within_72h": 2,
+   "within_2_business_days": 2,
+   "within_7d": 3,
+   "over_30d": 4,
+   "median_days": 16.5,
+   "longest_days": 103.1
+  },
+  "2025Q1": {
+   "incidents": 24,
+   "published": 24,
+   "never": 0,
+   "within_48h": 1,
+   "pct": 4.2,
+   "within_72h": 2,
+   "within_2_business_days": 2,
+   "within_7d": 16,
+   "over_30d": 5,
+   "median_days": 6.0,
+   "longest_days": 88.7
+  },
+  "2025Q2": {
+   "incidents": 17,
+   "published": 17,
+   "never": 0,
+   "within_48h": 1,
+   "pct": 5.9,
+   "within_72h": 2,
+   "within_2_business_days": 2,
+   "within_7d": 3,
+   "over_30d": 2,
+   "median_days": 15.0,
+   "longest_days": 48.4
+  },
+  "2025Q3": {
+   "incidents": 22,
+   "published": 22,
+   "never": 0,
+   "within_48h": 3,
+   "pct": 13.6,
+   "within_72h": 4,
+   "within_2_business_days": 4,
+   "within_7d": 8,
+   "over_30d": 3,
+   "median_days": 9.7,
+   "longest_days": 41.9
+  },
+  "2025Q4": {
+   "incidents": 29,
+   "published": 29,
+   "never": 0,
+   "within_48h": 6,
+   "pct": 20.7,
+   "within_72h": 6,
+   "within_2_business_days": 8,
+   "within_7d": 15,
+   "over_30d": 0,
+   "median_days": 6.9,
+   "longest_days": 19.6
+  },
+  "2026Q1": {
+   "incidents": 39,
+   "published": 39,
+   "never": 0,
+   "within_48h": 6,
+   "pct": 15.4,
+   "within_72h": 7,
+   "within_2_business_days": 11,
+   "within_7d": 20,
+   "over_30d": 1,
+   "median_days": 6.3,
+   "longest_days": 32.8
+  },
+  "2026Q2": {
+   "incidents": 49,
+   "published": 49,
+   "never": 0,
+   "within_48h": 5,
+   "pct": 10.2,
+   "within_72h": 6,
+   "within_2_business_days": 8,
+   "within_7d": 13,
+   "over_30d": 3,
+   "median_days": 10.0,
+   "longest_days": 80.4
+  },
+  "2026Q3": {
+   "incidents": 39,
+   "published": 39,
+   "never": 0,
+   "within_48h": 1,
+   "pct": 2.6,
+   "within_72h": 4,
+   "within_2_business_days": 7,
+   "within_7d": 20,
+   "over_30d": 0,
+   "median_days": 6.8,
+   "longest_days": 26.4
+  },
+  "2026Q4": {
+   "incidents": 27,
+   "published": 25,
+   "never": 2,
+   "within_48h": 2,
+   "pct": 7.4,
+   "within_72h": 2,
+   "within_2_business_days": 6,
+   "within_7d": 12,
+   "over_30d": 0,
+   "median_days": 8.0,
+   "longest_days": 26.6
+  }
+ },
+ "never": [
+  [
+   "hymy0pkyyply",
+   "none",
+   "2024-08-16"
+  ],
+  [
+   "d1yqg7zjb8qg",
+   "minor",
+   "2026-12-07"
+  ],
+  [
+   "plwqjzc7gdny",
+   "major",
+   "2026-12-16"
+  ]
+ ],
+ "with_allowances": {
+  "all": {
+   "incidents": 212,
+   "met": 48,
+   "pct": 22.6
+  },
+  "major_and_critical": {
+   "incidents": 57,
+   "met": 18,
+   "pct": 31.6
+  }
+ },
+ "merged_within_6h": {
+  "events": 220,
+  "any_within_48h": 27,
+  "all_within_48h": 20
+ },
+ "by_year": {
+  "2024": {
+   "incidents": 13,
+   "published": 12,
+   "never": 1,
+   "within_48h": 3,
+   "pct": 23.1,
+   "within_72h": 3,
+   "within_2_business_days": 3,
+   "within_7d": 4,
+   "over_30d": 4,
+   "median_days": 13.6,
+   "longest_days": 103.1
+  },
+  "2025": {
+   "incidents": 92,
+   "published": 92,
+   "never": 0,
+   "within_48h": 11,
+   "pct": 12.0,
+   "within_72h": 14,
+   "within_2_business_days": 16,
+   "within_7d": 42,
+   "over_30d": 10,
+   "median_days": 7.9,
+   "longest_days": 88.7
+  },
+  "2026": {
+   "incidents": 154,
+   "published": 152,
+   "never": 2,
+   "within_48h": 14,
+   "pct": 9.1,
+   "within_72h": 19,
+   "within_2_business_days": 32,
+   "within_7d": 65,
+   "over_30d": 4,
+   "median_days": 7.4,
+   "longest_days": 80.4
+  }
+ }
+}

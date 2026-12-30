@@ -1,0 +1,239 @@
+first/last 2018-02-12 20:05:00-08:00 2026-12-16 12:08:33-08:00 policy era n 259
+unresolved []
+ignored flag Counter({(True, False, True): 256, (False, False, False): 108, (False, False, True): 79, (True, False, False): 3})
+body no pub []
+n resolved updates Counter({1: 446})
+statuses Counter({'investigating': 496, 'resolved': 446, 'monitoring': 422, 'identified': 320})
+backdated resolved (typed>shown by >1h) 41
+era <=48h on displayed resolved time 20 259
+negative waits []
+republish: last edit >1h after publish 32 edited before pub>1h 0
+late in 48h by last edit 23
+monitoring clock <=48 12
+
+NEVER
+True plwqjzc7gdny major 2026-12-16 12:31 Cosmos unavailable due to certificate expiration || last: This incident has been resolved.
+True d1yqg7zjb8qg minor 2026-12-07 15:40 Intermittent failures in loading project listing pages. || last: This incident has been resolved.
+True hymy0pkyyply none 2024-08-16 12:14 CCM - Azure datasync delay || last: We can confirm normal operation. Get Ship Done! We will continue to monitor and ensure stability.
+False lnzrgz3r9m6g minor 2024-07-19 13:52 Users were unable to review details of security issues and STO pipeline steps were delayed || last: We can confirm normal operation. Get Ship Done! We will continue to monitor and ensure stability.
+False kmqnwv6hl992 minor 2023-12-18 11:43 Pipelines that reference the Docker in Docker (DIND) image are currently failing. We are currently investigating the issue. || last: The problem was primarily with the image being used, and we have notified customers to use a stable version of DIND to prevent this issue https://github.com/docker-library/docker/commit/4c2674df4f40c965cdb8ccc77b8ce9dbc247a6c9
+False tkdy8ndbkysn none 2023-09-22 16:12 app.propelo.ai is currently down in the U.S. region || last: While the Google Cloud team continues to work on the mitigation on their end, we will close this incident as resolved since app.propelo.ai is functional in the U.S. region.
+False 1dtjdttnktrj major 2023-01-19 08:11 Harness Service is facing latency and intermittent API failures || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False 2cyzzfg5crkd minor 2022-12-07 16:57 Minor impact - preflight check fails for combination of account level + project level connectors || last: This is a report after the fact.  On Monday, December 12, Harness had a minor issue from 8 am PST until 6 pm PST. During this time, pipelines that contained a combination of account level + project level connectors would fail the preflight check. Man
+False bgr0dfn390bs none 2022-11-02 04:26 Exceptions not appearing on the OverOps dashboard || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False mprsmzrmfjgp major 2022-10-31 18:12 NextGen RBAC changes delayed in the prod-2 cluster || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False nb543k8997jb none 2022-10-26 21:23 Partial Incident [Prod-2] - Slowness in Harness NG Observed || last: The Harness service was experiencing performance issues. We were able to identify the root cause and restore normal operations. We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False 9nf8dvpypwg2 minor 2022-09-23 12:05 Partial Incident (prod-2) - Slowness and Harness APIs are returning 502 || last: This incident has been resolved.
+False 4487vy3wq6ky major 2022-09-13 14:40 Intermittent Pipeline failure || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False 89d91wj2y068 none 2022-08-30 19:40 Harness Unavailable || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False vrdbv2x236sl minor 2022-08-18 05:08 Partial Incident [Prod-1]- Custom Selectors Missing for Delegates || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False 6yqjrgt492gg minor 2022-08-10 07:22 CIE Build Farm Pods not getting cleaned up in Prod-2 || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False 5t1gdwq028hq minor 2022-08-09 17:14 Partial Incident - Monitoring || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False dr5rsv4y8gm4 minor 2022-08-08 22:59 Partial Incident - Delegates Connection Failing in Prod-2 || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False d5y0xrdp0pr2 minor 2022-08-03 02:54 Dashboards not loading due to Timescale DB Issue in Prod-1 Cluster || last: This incident has been resolved.
+False d5vrth93f4hx major 2022-07-26 16:24 AutoStopping Outage || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False dwqjc006vntn major 2022-07-22 12:08 CI / CD Dashboards (new data is not displaying) || last: This incident has been resolved.
+False w501b49kdkjy minor 2022-07-19 14:08 Partial Incident - Investigating || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False fmdwxvf1k404 minor 2022-07-06 16:46 Harness NextGen Pipeline Update Failing || last: This incident has been resolved.
+False wvn1nlfp2k5d none 2022-06-30 16:18 Partial Incident - Investigating || last: This incident has been considered resolved.
+False 3fzvh9pl4knh minor 2022-06-21 00:50 Harness Impacted due to ongoing Cloudflare Incident || last: We can confirm normal operation. Get Ship Done! We will continue to monitor and ensure stability.
+False 8x5m5nhdbsbm minor 2022-06-08 18:27 Partial Incident - Investigating || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False gcv4wxq3xhl7 minor 2022-05-19 23:40 Dashboards not rendering as expected for Prod-1 Cluster || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False zr43zsj8gsgs none 2022-05-11 14:15 Security Testing Orchestration FirstGen (fka ZeroNorth) Unavailable || last: Harness Security Testing Orchestration FirstGen (fka ZeroNorth) was unavailable from 9:06 am PST (16:06 PM UTC) until 9:12 am PST (16:12 PM UTC) on Tuesday, May 10th, 2022.  Some queries might run slow or were delayed until full recovery at 9:20 am P
+False t0hxlb21bh9b none 2022-05-04 10:16 Harness Service Unavailable || last: Harness services were unavailable from 2:53 pm PST (9:53 PM UTC) until 2:58 pm. (9:58 PM UTC) on Tuesday, May 3rd, 2022.
+False hjsvhf29xbsj minor 2022-04-07 16:41 Looker Dashboard are having intermittent Issues || last: Prod 3 - Continuous Delivery - Next Generation (CDNG) is unblocked.
+False slx1hy4qtqf0 minor 2022-04-05 17:07 Partial Incident - Investigating || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False 6mjy65jt3pnh minor 2022-03-24 08:42 Not able to start CIE Pipelines in Prod-1 Cluster || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False w0yg5b2972g6 major 2022-03-09 13:02 Harness Service Unavailable || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False fv16m0vhbsyx minor 2022-02-25 09:47 Harness NextGen CD pipelines are failing with Webhook based triggers || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False tfh20zcswdsv minor 2022-02-24 06:13 Partial Incident - GraphQL API not working as expected in Prod-1 Cluster || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False p3xnqpp9k16d minor 2022-02-04 07:58 Scheduled Harness jobs are not executing as expected in Prod2 cluster. || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False xl8fq09htcdc major 2022-01-26 09:34 Connectivity issues with delegates in cluster Prod2 || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False 1wk6ckdh4n5k minor 2022-01-19 11:15 Harness email notifications is delayed || last: All queued email notifications have been processed and sent. We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False sh4yfds52t1r minor 2021-12-12 15:07 Partial Incident - Harness Delegates || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False wmxh3xzgglm2 minor 2021-12-10 09:48 Partial Incident - Monitoring || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False sym5d845j1hd critical 2021-11-16 10:23 Harness Service Unavailable || last: We can confirm normal operation. Get Ship Done! For information on the google cloud service outage, visit: https://status.cloud.google.com/incidents/6PM5mNd43NbMqjCZ5REh
+False ltt84mhhxnx4 none 2021-10-05 11:32 Delegate's Restarting || last: The problematic delegates are misconfigured.  There is no issue with Harness or customer deployments from this.  Marking as resolved.
+False jqxlpvbvr6f3 minor 2021-09-20 16:07 Some Harness delegates are restarting unexpectedly || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False 5k9khb6rtdys minor 2021-09-15 11:55 SAML login not working as expected for few Harness users. || last: The issue with SAML login has been addressed. We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False 9cb4mlw2tv1c minor 2021-09-02 04:45 Few Harness users with IP whitelisting enabled are unable to login || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False hn8vmnpsnzgd critical 2021-04-08 12:03 Website is inaccessible || last: This incident has been resolved.
+False 555y9ghjthx6 critical 2021-04-01 12:33 Harness Web Site is Inaccessible || last: This incident has been resolved. Please contact Harness Support if you continue to see issues with logging into Harness.
+False 10z6rj2vzx84 critical 2021-03-30 13:43 Harness Web Site is Inaccessible || last: This incident has been resolved.
+False qjk7wyzfn4zh none 2021-03-11 13:08 Harness to Vault connector failure || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False 7nvjds3wj4yz none 2021-03-04 10:39 Harness Delegates Partial Unavailability. || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False fhztw5wzdn6f minor 2021-03-02 19:47 Application Slowness || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False 9jlc76kybtlp minor 2021-01-13 10:20 Application Slowness || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False sphsb9zkjlqf minor 2021-01-05 12:39 Harness Delegate Slowness || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False s9sp3dsplxvr minor 2020-11-18 10:24 Application Slowness || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False cmq41v1lfyq7 major 2020-11-06 12:52 Application Slowness/Unresponsive || last: This incident has been resolved.
+False lffk38vw0xjm minor 2020-10-20 15:46 Application Slowness || last: This incident has been resolved.
+False 81zcf8fyhzqw minor 2020-10-15 12:15 Application Slowness || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False z6gsgsnjhx07 minor 2020-09-22 15:13 Application Slowness || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False z0y9hckr244t major 2020-08-21 10:39 Partial Unavailability || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False lgp91qwp92qq none 2020-07-28 21:49 Partial Unavailability || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False pnwzl71lwny5 major 2020-05-14 11:20 Few customers are reporting issues around Delegates Availability || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False sgllnqp6qjv6 none 2020-04-16 03:16 Application Slowness || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False 4100m561qlfl major 2020-03-28 09:55 Login to Harness may fail || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False qm7z1p2db7pk none 2020-02-19 11:34 Harness Manager facing slowness || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False pkpz1yn3mrn1 minor 2020-02-12 06:37 Delegate may fail after upgrade || last: The issue is resolved and application performance is back to normal.   We will continue to monitor and ensure full stability.
+False kv1w4hprf6n7 minor 2020-01-30 02:00 Delegate may fail after upgrade || last: The issue is resolved and application performance is back to normal.   We will continue to monitor and ensure full stability.
+False rj35rqymyw0v minor 2020-01-24 16:41 Application Slowness || last: The issue is resolved and application performance is back to normal.   We will continue to monitor and ensure full stability.
+False lkdzyh6d3p9l minor 2020-01-23 13:15 Application Slowness || last: The issue is resolved and application performance is back to normal.   We will continue to monitor and ensure full stability.
+False ntlbxb3sfdk7 minor 2020-01-16 00:17 Application Slowness || last: We can confirm normal operation. Get Ship Done! We will continue to continue to monitor and ensure stability.
+False 3322zf3fqnsl minor 2020-01-15 16:19 Application Slowness || last: The application performance is back to normal.   We will continue to monitor and ensure full stability.
+False r4vn3sn74g43 none 2019-10-30 04:27 Harness Manager login is not working || last: Full availability to the Harness portal has been restored. You should now be able to access your account and deploy.   We will continue to continue to monitor and ensure stability.
+False lyydsgjf4n5r minor 2019-10-18 11:02 Application Slowness || last: Things continue to be stable/back to normal.  Marking to resolved
+False 5vqtgdwrl0kv minor 2019-10-18 04:15 Application Slowness || last: The issue is resolved and application performance is back to normal.   We will continue to monitor and ensure full stability.
+False zg72s1qbd24b critical 2019-10-15 15:15 Partial Unavailability - Workflow executions are stuck || last: Workflow executions seem to be stable and Artifact collecting is back to normal frequency and speed.
+False zqj4pzr5dz2l critical 2019-09-12 09:02 workflow executions are stuck in queued state || last: The issues have been resolved
+False 69tmgw00s2wc minor 2019-09-10 16:36 some users are experiencing slowness || last: The performance of the Harness application website is back to normal
+False yv1l4kb1tv5d critical 2019-09-10 12:07 some deployments are failing get, error with null pointer exception and KMS || last: The previous reported problem scenarios are confirmed working now.
+False g7rj31s90231 major 2019-09-08 10:15 Problems logging into Harness application website || last: The issue has been addressed.  We will continue to monitor
+False 75hmdggy86rt major 2019-09-06 12:33 Login issue - Partial Unavailability || last: The login function is now working as expected.
+False c07dcdfxq0ht none 2019-08-15 11:41 Partial Unavailability - Delegates Disconnecting || last: The issue with delegate updates has been resolved. You should begin to see your delegates come on-line as they update themselves.  The process is automatic but if you do not see your delegates reconnect in 10 minutes you can manually restart the dele
+False tj45mgfkh5dw none 2019-08-12 23:30 some users are not able to login to Harness application site || last: The issue has been resolved.  We will continue to monitor the situation to ensure its stability
+False dvfwr7cw5ml1 none 2019-07-17 11:36 Users are having issues logging in || last: This incident has been resolved.
+False mdzs6h7p6g6s none 2019-05-29 17:57 Performance issues || last: This incident has been resolved.
+False sj4ccwptds4g none 2019-05-16 01:02 Users are experiencing unresponsiveness in the Harness application website || last: The Harness application is back normal operations. We will continue to monitor
+False z6hvsmxr7fj8 minor 2019-05-08 13:05 General Slowness in UI || last: This incident has been resolved.
+False mbrky7bkcr24 none 2019-04-30 19:54 SSO authentication to Harness is having problems || last: The SSO login integration with Harness has returned to normal operations
+False ztx1dlvtprr1 none 2019-03-29 07:34 new deployment executions are stuck in queued state || last: The health of the system is stable now. We will continue to monitoring the application website’s consistency/stability
+False drlcdb9v9w3y major 2019-03-15 05:53 Harness services are unavailable || last: This incident has been resolved.
+False 9myr3322j20y none 2019-03-03 23:03 Some Deployments are not progressing beyond Pre-Deployment stage after being started || last: The issue has been resolved
+False 3v6h0b5h9mth none 2019-02-14 09:00 Random deployment errors are being seen || last: The health of the system is stable now.  We will continue to monitoring the application website’s consistency/stability
+False b1shvglkr79s major 2019-02-14 07:42 Random deployment errors are being seen || last: Users are experiencing random errors in the Harness application website after login and during use
+False 2wqw4zhw2b3n minor 2019-02-13 10:43 Random deployment errors are being seen || last: The issue has been resolved and the Harness application has returned back to normal operation.
+False h2qrpv5w4b5f none 2019-02-05 22:50 Problems logging into Harness application website || last: The issue has been resolved and Harness application website has returned back to normal operations
+False rx0sv9v6th9y major 2018-12-17 11:51 Login page is unresponsive || last: The log in issue has been resolved, all modules are operational now.
+False dwb6bmfrkrv7 none 2018-12-03 20:41 Difficulties Logging into Harness || last: The issue has been identified and addressed.  Harness is back functioning normally.  We are continuing to monitor the health of the system
+False 9n2pznsldym2 none 2018-11-08 15:46 Users cannot login to Harness application site || last: This incident has been resolved.
+False fcbdzw3zdffr minor 2018-10-23 13:53 Slowness in deployments || last: The Harness platform is back to normal operations.  We will continue to monitor the health of the system
+False 6wtkzmq0v9ds major 2018-10-23 01:33 Outage causing intermittent login and deployment failures || last: The Harness platform is back to normal operations
+False hsgr33xn9pps minor 2018-10-18 21:32 Some Workflow executions may become stuck || last: This incident has been resolved.
+False f1mhbrkcp7pv major 2018-10-18 12:05 Some Workflow executions can become stuck || last: The issue with our Mongo Atlas has been resolved.  All deployments should be back to normal now.
+False qnczt6vx16qk major 2018-10-17 18:05 Some Workflow executions can become stuck || last: The issue with our Mongo Atlas has been resolved.  All deployments should be back to normal now
+False r77g24tg3yfm minor 2018-09-27 18:35 Slowness in loading app.harness.io and deployments || last: The issue has been identified and addressed.  We are continuing to monitor the situation
+False twcphnp1vrrq minor 2018-08-08 15:40 Issue executing workflows / Slowness of site || last: This incident has been resolved.
+False 2mpt5ykbw6gm none 2018-06-12 22:05 Application is unresponsive || last: This incident has been resolved.
+False qx2kn8w8gz6z minor 2018-05-01 11:04 Issue executing workflows || last: This issue is now resolved. Many apologies for the inconvenience.
+False zbt3v857stqw major 2018-03-16 17:29 Harness UI experiencing significant delays || last: All operation back to normal
+False dmtbt5twc9bs minor 2018-03-12 21:56 Some backend services are experiencing delays || last: A few processes were taking more resources than usual. Our engineering team identified the problem and had it fixed.
+False bfrvy29r1q04 minor 2018-02-21 13:04 Management Portal and APIs experiencing high response time || last: This incident has been resolved.
+False xt7tfcdlvbp5 minor 2018-02-21 11:46 Management Portal and APIs experiencing high response time || last: The issues has been resolved, performance is back to normal.
+False vkkpnghftkr8 minor 2018-02-21 10:50 Management Portal and APIs experiencing high response time || last: All components back to normal operation.
+False 4qm8jv14mwsw major 2018-02-12 21:10 Delegates are offline || last: The delegates are now back online.
+
+LONGEST
+m330yxnq66yk minor 2024-10-16 10:09 2024-10-16 11:03 2025-01-27 13:13 103.1 d 257 Some customers on Prod1 may be experiencing degraded performance
+zv5rrh9zflc3 minor 2025-01-24 09:57 2025-01-24 18:07 2025-04-23 12:02 88.7 d 168 Custom Dashboards [Unified View Explores] are experiencing delays in updating in Prod2
+nqqh2khjyxry major 2025-01-30 06:58 2025-01-30 14:44 2025-04-23 14:11 82.9 d 162 Custom Dashboards are not loading in Prod2
+50xzg8kw6wyn minor 2026-04-03 09:53 2026-04-04 06:59 2026-06-23 17:42 80.4 d 1 Degraded Performance — Pipeline Insights Dashboards
+63z5sjbd264n minor 2025-02-05 02:30 2025-02-05 09:48 2025-04-23 11:45 77.0 d 117 Harness overview dashboard is not loading on Prod-Eu1
+pfwc0bsmwp9q minor 2024-10-28 02:32 2024-10-28 04:30 2025-01-13 02:33 77.0 d 238 Pipeline executions are briefly not visible on the platform.
+2xqkbbjy2rhn minor 2026-04-08 06:09 2026-04-08 12:44 2026-06-23 17:43 76.2 d 1 Experiencing issues impacting pipeline executions in Prod1
+rm0cb3w22lxc minor 2024-11-04 23:06 2024-11-04 23:19 2025-01-09 20:25 65.9 d 197 Chaos Engineering users in Prod2 cluster may be experiencing issues
+wh5d0rjj4dkw none 2025-02-25 11:09 2025-02-25 11:50 2025-04-23 13:48 57.0 d 158 GCE VM Reboots in us-west1-a Zone
+d5g5tnstyy6z minor 2024-11-18 04:48 2024-11-18 05:05 2025-01-13 02:03 55.9 d 195 Queue-Service is impacted for Prod3 customers
+qrq5rg38qylt minor 2025-06-06 09:30 2025-06-06 12:54 2025-07-24 22:47 48.4 d 179 CI/STO Stage Failures
+lzyf2l092dnb none 2026-05-10 23:48 2026-05-11 00:16 2026-06-23 16:51 43.7 d 1 Delegate Upgrades are failing for some customers
+bfps51xq1kx1 minor 2025-08-05 11:15 2025-08-05 12:03 2025-09-16 10:30 41.9 d 135 CCM Prod2 : Degraded Performance - Cluster Utilization and Cluster cost dashboards are not loading
+ygyvjt1b9mg2 major 2025-01-23 16:40 2025-01-23 17:46 2025-03-06 11:53 41.8 d 315 CI/CD Pipeline failure on Prod4
+wkmhpcfcc81n minor 2025-08-15 10:50 2025-08-16 14:33 2025-09-22 18:09 37.1 d 114 CCM: When adding labels to cluster table dashboards, certain fields are removed limiting cost visibility to the cluster costs.
+tcm9phc0cyvn minor 2025-06-24 11:13 2025-06-24 14:45 2025-07-31 09:58 36.8 d 145 [ PROD 2 ] - Pipelines Running Slowly
+9htysqbtmdtz minor 2026-03-09 03:47 2026-03-12 00:13 2026-04-13 20:31 32.8 d 14 GCP Billing Delay - Google Cloud billing export delays since March 8 may cause incomplete cost data for GCP resources. Resolution by GCP is expected soon
+kpp6bqkkhq39 major 2025-09-25 06:30 2025-09-25 07:02 2025-10-27 03:07 31.8 d 139 All Template updates are failing for Prod1
+5x85fmtbr2cs major 2025-06-12 11:56 2025-06-12 19:54 2025-07-11 12:25 28.7 d 242 All clusters experiencing feature loss or degradation of functionality due to our sub-provider functionality being degraded
+fcy4ngn5qyl4 minor 2026-06-04 07:33 2026-06-04 09:38 2026-07-01 16:32 27.3 d 227 FME SDKs - SDKs falling back to polling
+
+LONGEST major/critical
+nqqh2khjyxry major 2025-01-30 14:44 82.9 d 162 Custom Dashboards are not loading in Prod2
+ygyvjt1b9mg2 major 2025-01-23 17:46 41.8 d 315 CI/CD Pipeline failure on Prod4
+kpp6bqkkhq39 major 2025-09-25 07:02 31.8 d 139 All Template updates are failing for Prod1
+5x85fmtbr2cs major 2025-06-12 19:54 28.7 d 242 All clusters experiencing feature loss or degradation of functionality due to our sub-provider functionality being degraded
+y2gcjf6qph7x critical 2025-05-30 04:43 26.7 d 133 Helm deployments failing with older delegates. (< 25.05.858XX)
+4blk95mdj608 major 2025-08-15 14:33 24.3 d 92 Code Repository and Artifact registry are impacted in Prod2/Prod3
+2tcbk9tx6635 major 2026-10-06 15:44 16.2 d 500 Prod1: IACM Stages are failing and pipelines are  intermittently failing to start.
+7b855rhrfhxn major 2025-05-20 08:52 15.5 d 169 EU1: Codebase Expression Fails to Resolve in Pipelines Across Multiple Projects (Partial outage)
+n6d492mppgl7 critical 2026-04-07 04:08 14.1 d 163 The IDP app is currently facing accessibility issues
+trzfbwbbz3xg critical 2024-08-21 11:47 13.9 d 218 Customers unable to access Harness on Prod4 Cluster
+vnjt1dx2wvjc critical 2026-09-15 10:43 13.3 d 333 API Login failures
+bs6qp18g8l21 major 2024-09-03 23:47 13.2 d 245 Harness cloud builds failing at initialise step for MAC users
+25cf7yrvvkws major 2025-12-16 07:25 13.1 d 295 Intermittent login flow errors on FME
+03m40s71z26n critical 2026-05-07 05:54 12.5 d 8 Deployment Degradation - Slowness in Prod3
+rzxf4fsnhmvj major 2025-10-15 01:44 12.3 d 291 Test Reports are impacted in Prod2
+
+EARLIER POSTS mention root cause in non-postmortem update, late/never
+plwqjzc7gdny never identified 2026-12-16T12:08 Cosmos is unavailable to a limited number of enterprise tenants caused by an issue rotating expired certificates. We've identified the impacted tenants and are currently rotating certificates to restore service.
+tdv8q1ndlvvv late resolved 2026-12-11T05:40 Some customers on Prod3 may have seen STO/Security Scan steps in their pipelines run slowly, hang, or fail  This was caused by extra load on one of our backend systems. We’ve resolved it and everything is back to normal operations
+96kl099bnr4f late identified 2026-11-02T17:02 developer.harness.io is currently degraded or unavailable due to an issue with our external hosting provider. This is outside Harness infrastructure. We're monitoring the provider's status and will update when service is restored.
+qmcsckk4lc75 late resolved 2026-09-29T06:12 On 28th September 2026, we observed an issue with copying files from the Harness Filestore during the export step, where the files were being copied as null/empty files. As a result, all pipelines using Filestore APIs were blocked during the incident window.  The issue was caused due to a Feature Fl
+1jrlfkr6kdmq late investigating 2026-09-23T13:17 We are currently investigating connectivity issues affecting customers whose environments are protected by Palo Alto Networks firewalls. These firewalls are blocking connections to Harness APIs, which may result in:    - Failed pipeline executions   - Inability to deploy applications   - Intermitten
+fy36fxq22bw6 late investigating 2026-08-20T09:05 The slowness could cause either of below symptoms: - Pipelines not starting - Delays in execution - Pipelines being cancelled due to timeouts
+v8lfzxz8cjvr late investigating 2026-07-22T07:55 We are investigating an issue impacting AIDI dashboards. Users may experience increased load times or intermittent failures when accessing dashboards. Our team is actively working to identify the root cause and restore normal performance. We will provide updates as more information becomes available
+801lpfrvlvdk late investigating 2026-06-26T00:20 We are currently experiencing intermittent login issues with the Traceable cluster due to an issue with our login provider. We are actively working with the provider to resolve the issue. This incident does not impact data ingestion, and all ingestion pipelines continue to function normally. We will
+h6pp9q8sv2m0 late identified 2026-06-17T09:45 IDP Systems' communication was interrupted due to an update.  Harness is rolling back changes. Impacted environments - prod0, prod1, prod2
+y9812jnkq0rg late resolved 2026-05-14T04:13 We can confirm normal operation, Slowness issue is resolved. We will publish the RCA
+03m40s71z26n late identified 2026-05-07T04:20 We have identified the root cause as elevated queue depth and throughput saturation on the MongoDB layer, leading to processing latency. A fix is being implemented to optimize handling and restore database stability
+0yhnr5y63cl1 late resolved 2026-04-13T10:31 After monitoring post fixing the issue, all systems are back to normal and processing metrics impact calculations regularly.  We will provide an RCA soon.
+qn1ly7kxdsyq late monitoring 2026-04-01T01:20 Update: AutoStopping functionality for AWS has been restored for all regions except me-south-1. The issue was caused by elevated latency from AWS in the affected region, impacting operations such as warm-up, cool-down, schedule execution, and traffic detection. We have now isolated this region to pr
+qn1ly7kxdsyq late identified 2026-03-31T23:44 Status update : CCM AutoStopping functionality for the AWS cloud provider is currently impacted due to increased latency from AWS in the me-south-1 region. This is affecting multiple operations, including warm-up, cool-down, schedule execution, and traffic detection. In addition, CCM Asset Governanc
+9htysqbtmdtz late identified 2026-03-09T03:47 We are experiencing delays in GCP billing data due to an issue with the GCP Billing Export.
+4lm5gvn5xs06 late investigating 2026-01-20T03:00 We are currently investigating an issue affecting log visibility for a few CI steps after execution completion. Our team is actively working on identifying the root cause.
+25cf7yrvvkws late resolved 2025-12-16T07:25 we monitored the system for 16 hours and it remains stable with no errors observed. We will provide a detailed RCA once we receive the analysis from our vendor
+25cf7yrvvkws late monitoring 2025-12-15T14:31 we were facing an intermittent latency issue impacting some of our flows. The system is now stable, and we’re investigating the root cause with our cloud provider
+8l2nf4mgmw81 late resolved 2025-12-11T20:38 The issue has been resolved, and we will share the RCA soon.
+rzxf4fsnhmvj late resolved 2025-10-15T01:44 The incident has been resolved. We’ll share the RCA at the earliest.
+ctsrxy4ss9dr late resolved 2025-07-07T11:12 This incident has been resolved at this moment. RCA will be followed.
+m16mhlj2zlxn late resolved 2025-06-09T10:22 We have identified and resolved the incident. We will follow up with the detailed RCA.
+7pzmm4yz2cr2 late resolved 2025-04-08T03:26 The incident has been resolved. A detailed Root Cause Analysis (RCA) will be shared.
+v5tkbnymw9kd late resolved 2025-04-06T23:56 This incident currently stands resolved. We will publish an RCA.
+v5tkbnymw9kd late investigating 2025-04-06T22:46 The Harness service is currently unavailable. We are currently working to identify the root cause and restore the service as soon as possible.
+x3qrtl8mnrdn late resolved 2025-03-03T11:07 Issue has now been resolved, and will share the RCA shortly
+262zjz827qyc late resolved 2025-01-21T16:11 All delegate connectivity is resumed. Detailed RCA will follow soon.
+k9yyk5hc85ck late resolved 2024-12-20T11:48 This incident has been resolved. We regret the inconvenience and will be providing an RCA for review.
+d5g5tnstyy6z late resolved 2024-11-18T05:05 The issue has been resolved. We apologize for the inconvenience and will share the root cause analysis (RCA) shortly.
+pfwc0bsmwp9q late resolved 2024-10-28T04:30 The replication issue has been resolved. We will share the RCA at the earliest.
+pfwc0bsmwp9q late monitoring 2024-10-28T03:30 The replication is now under control, and the issue should be resolved. We will conduct a root cause analysis (RCA) and share our findings as soon as possible.
+m330yxnq66yk late resolved 2024-10-16T11:03 This incident has been resolved.   We will provide an RCA after findings are complete.
+hzcqc29nz84x late resolved 2024-10-14T10:25 The incident has been resolved. We will be sharing a RCA with improvements in monitoring and other steps.
+bs6qp18g8l21 late resolved 2024-09-03T23:47 We apologise for the inconvenience caused by this outage. We will make sure to provide the root cause analysis soon.
+bs6qp18g8l21 late monitoring 2024-09-03T23:39 The issue is resolved now. We will be sharing RCA for the problem as soon as possible.
+
+short bodies
+14wd7nkgxlh4 1 '.'
+96kl099bnr4f 1 '.'
+1jrlfkr6kdmq 1 '.'
+lzyf2l092dnb 1 '.'
+2xqkbbjy2rhn 1 '.'
+50xzg8kw6wyn 1 '.'
+1s3ysy1t054n 1 'NA'
+2kz3bhyqq8kj 1 'N/A'
+20bc41tsx8rz 2 '. \n\n.'
+nxmkrc165q7l 6 'Same as the previous root cause.'
+hyspxxpswkn1 6 'This was a customer specific issue.'
+kxw67x3k97rl 9 'Similar to the incident prior to this on 05/27'
+9htysqbtmdtz 14 'This was a GCP issue \\(more details once GCP publishes a post mortem report\\)'
+th34d9m8qyc5 14 'tldr: \\(There was a brief rate limiting by maven central\\) \n\nMore details to follow'
+4hs1p48rk67m 1 '[https://www.githubstatus.com/incidents/ffz2k716tlhx](https://www.githubstatus.com/incidents/ffz2k716tlhx)'
+56vgynv2tb2h 3 'same as [https://status.harness.io/incidents/pxl6nhjdnlwj](https://status.harness.io/incidents/pxl6nhjdnlwj)'
+dfldj7qx55lp 10 '[Same Postmortem as CI stages are getting queued in Prod2](https://status.harness.io/incidents/wh0xbx7h2x6l)'
+g1j1pvhys9jr 10 '[Postmortem is same as CI/STO Pipeline Execution failing for Customers](https://status.harness.io/incidents/gcmjzvkrrmzy)'
+03m40s71z26n 8 'Dupe of [Deployment Degradation – Failures in Prod1,2,3](https://manage.statuspage.io/pages/zmnt6tkys0q0/incidents/v4nxhkv1mvdg)'
+0pkbyrv2z5jr 42 'This incident is a recurrence of a previously reported issue on March 2nd. The root cause, contributing factors, and corrective actions have already been documented in the earlier RCA. For detailed analysis and remediation steps, please refer to the RCA here: '
+qn1ly7kxdsyq 63 'The issue was caused by elevated latency from AWS in the affected region, impacting operations such as warm-up, cool-down, schedule execution, and traffic detection. We have now isolated this region to prevent impact on other customers.  \nResources in me-south'
+k1v4xr1dc4jx 76 '**Summary**\n\nDue to capacity issues on our primary database, pipelines latency for couple of our customers got degraded and errored out.\n\n**Root Cause:**  \nOne of the databases was under provisioned for the high workload experienced \n\n**Mitigation:**  \nWe scal'
+c75gh52pty5y 91 'This was a issue with GCP cloud provider. Here is Google’s response:\n\n_We are writing to follow up on the technical issue reported on January 14, 2026, regarding delayed Billing data exports to BigQuery. We are pleased to confirm that this issue was resolved o'
+4blk95mdj608 92 '# Summary\n\nAt 08/15/2025 13:15PST, Due to a bug which affected the secrets logic , got deployment in Prod2 and Prod3  2 customers were impacted due to incorrect mapping of accountId.\n\n**Mitigation**\n\nWe released a hot fix to resolve the issue by updating Githu'
+h22s06h6915q 92 '## **Summary**\n\n\xa0\n\nBetween Aug 27th at 10:41 PM IST and Aug 28th at 11:30 AM IST customers were unable to use the **Like Operator in CCM perspective builder.** \n\n## **Root Cause**\n\nThe team inadvertently introduced a bug while implementing an performance optim'
+
+3rd party
+29plj5q1zql3 late minor CI degradation with CI steps using AWS connector with inherited authentication
+qn1ly7kxdsyq late minor Autostopping service degraded in AWS (Middle East South 1)
+9htysqbtmdtz late minor GCP Billing Delay - Google Cloud billing export delays since March 8 may cause incomplete cost data for GCP resources. Resolution by GCP is expected soon
+4hs1p48rk67m late none Github is experiencing degraded performance. This could affect your pipelines.
+c75gh52pty5y within_48h minor GCP Billing Delay: Google Cloud is experiencing billing export delays
+1s3ysy1t054n late minor [Notification] Harness Pipeline executions may be failing due to an ongoing GitHub outage
+xq49gl7xjy7k late minor Public Docker Hub Outage Impacting Customer Pipelines
+nymqm377s82l within_48h minor CI Plugin Image Retrieval Failure from the Docker Hub
+hymy0pkyyply never none CCM - Azure datasync delay

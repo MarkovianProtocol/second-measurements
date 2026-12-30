@@ -1,0 +1,33 @@
+import importlib.util,collections as C,statistics as S
+s=importlib.util.spec_from_file_location('a','scripts/03_analyse.py');a=importlib.util.module_from_spec(s);s.loader.exec_module(a)
+E=[q for q in a.rows if q['era']]; ids={q['id'] for q in E}
+OUT='''5lyw19gsxg7q 96kl099bnr4f th34d9m8qyc5 1jrlfkr6kdmq fy36fxq22bw6 51nvd88ny5b1 801lpfrvlvdk mq6ptvcp9wbm mgdj0vq2pjrz qn1ly7kxdsyq 9htysqbtmdtz 4hs1p48rk67m c75gh52pty5y 25cf7yrvvkws smc3xf407ssk 1s3ysy1t054n nzyvt1lz4rjk xq49gl7xjy7k 5x85fmtbr2cs kcn1mf7dylty wh5d0rjj4dkw nymqm377s82l hymy0pkyyply 743r4kg80xj7 5dmkszpp3xq6 56bz1nnzmrbx 2kz3bhyqq8kj hyspxxpswkn1'''.split()
+EXPL='''tdv8q1ndlvvv qmcsckk4lc75 q8vt26b0rxmn jnwk2rylmz8m 03m40s71z26n qn1ly7kxdsyq 1jrlfkr6kdmq 96kl099bnr4f 9htysqbtmdtz plwqjzc7gdny 3gx4x5qgz28c h6pp9q8sv2m0 jmfpjjljc0n3 4lm5gvn5xs06 kcn1mf7dylty 801lpfrvlvdk kcklfvhypxhq'''.split()
+PLACE='14wd7nkgxlh4 96kl099bnr4f 1jrlfkr6kdmq lzyf2l092dnb 2xqkbbjy2rhn 50xzg8kw6wyn 1s3ysy1t054n 2kz3bhyqq8kj 20bc41tsx8rz'.split()
+POINT='nxmkrc165q7l hyspxxpswkn1 kxw67x3k97rl 4hs1p48rk67m 56vgynv2tb2h dfldj7qx55lp g1j1pvhys9jr 03m40s71z26n 0pkbyrv2z5jr 9htysqbtmdtz th34d9m8qyc5'.split()
+for L in (OUT,EXPL,PLACE,POINT): assert len(set(L))==len(L) and set(L)<=ids,set(L)-ids
+ok=lambda q:q['pub'] is not None and q['h']<=48
+def show(n,R,f): k=sum(map(f,R)); print(f'{n:70} {k}/{len(R)} = {k/len(R):.1%}')
+sev=lambda q:q['impact'] in('major','critical')
+show('main',E,ok)
+show('displayed resolved time',E,lambda q:q['h_shown'] is not None and q['h_shown']<=48)
+show('edit time (last edited)',E,lambda q:q['edited'] is not None and (q['edited']-q['resolved']).total_seconds()<=172800)
+show('placeholders do not count',E,lambda q:ok(q) and q['id'] not in PLACE)
+show('drop outside-cause',[q for q in E if q['id'] not in OUT],ok)
+show('drop impact none',[q for q in E if q['impact']!='none'],ok)
+show('major+critical only',[q for q in E if sev(q)],ok)
+show('cause already explained in an update counts',E,lambda q:ok(q) or q['id'] in EXPL)
+show('2 business days end of day',E,lambda q:q['bd'])
+fl=lambda q:ok(q) or q['bd'] or q['id'] in EXPL
+show('FLOOR all: drop outside+none, explained, 2bd',[q for q in E if q['id'] not in OUT and q['impact']!='none'],fl)
+show('FLOOR major+critical',[q for q in E if q['id'] not in OUT and sev(q)],fl)
+show('FLOOR 48h strict all (no 2bd)',[q for q in E if q['id'] not in OUT and q['impact']!='none'],lambda q:ok(q) or q['id'] in EXPL)
+P=[q for q in E if q['pub']]; w=sorted(q['h'] for q in P)
+print('deciles days',[round(x/24,1) for x in S.quantiles(w,n=10)],'quartiles',[round(x/24,1) for x in S.quantiles(w,n=4)])
+b=[0,48,72,168,336,720,1e9]; print('bands',[sum(lo<x<=hi or (lo==0 and x==0) for x in w) for lo,hi in zip(b,b[1:])],'>60d',sum(x>1440 for x in w))
+print('within48 & after-the-fact (typed-shown>1h):',[(q['id'],round(q['h'],1)) for q in P if ok(q) and (q['typed']-q['shown']).total_seconds()>3600])
+print('placeholders outcome',C.Counter(next(q['outcome'] for q in E if q['id']==i) for i in PLACE),[(i,str(next(q['pub'] for q in E if q['id']==i))[:10]) for i in PLACE])
+print('batch days',C.Counter(str(q['pub'].astimezone(a.PT))[:10] for q in P).most_common(8))
+print('words median',S.median(len(q['body'].split()) for q in P),'<60 words',sum(len(q['body'].split())<60 for q in P))
+pre=[q for q in a.rows if not q['era']]; first=min(q['pub'] for q in pre if q['pub']);print('first RCA ever',first,'RCA share since that incident',C.Counter(bool(q['pub']) for q in a.rows if q['resolved']>=first))
+yr=[q for q in a.rows if a.p('2023-08-09T00:00:00-07:00')<=q['resolved']<a.POL]; show('12 months before first capture',yr,ok)

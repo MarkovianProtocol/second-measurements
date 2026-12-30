@@ -1,0 +1,20 @@
+main                                                                   28/259 = 10.8%
+displayed resolved time                                                20/259 = 7.7%
+edit time (last edited)                                                23/259 = 8.9%
+placeholders do not count                                              27/259 = 10.4%
+drop outside-cause                                                     25/231 = 10.8%
+drop impact none                                                       25/232 = 10.8%
+major+critical only                                                    9/63 = 14.3%
+cause already explained in an update counts                            45/259 = 17.4%
+2 business days end of day                                             51/259 = 19.7%
+FLOOR all: drop outside+none, explained, 2bd                           48/210 = 22.9%
+FLOOR major+critical                                                   18/57 = 31.6%
+FLOOR 48h strict all (no 2bd)                                          31/210 = 14.8%
+deciles days [1.4, 3.9, 5.6, 6.4, 7.7, 10.2, 12.3, 14.2, 25.2] quartiles [4.5, 7.7, 13.3]
+bands [28, 8, 75, 92, 35, 18] >60d 8
+within48 & after-the-fact (typed-shown>1h): [('2535xlnfjt4n', 0.0), ('4dvdj496y422', 45.5), ('yt3w7qwywljh', 0.0), ('nyf6r90mwyw9', 28.0), ('zwhmzr8s7h5l', 23.4), ('b688y7q8chtm', 0.2), ('zt6w50v9l6ky', 0.0), ('3tx4gfz0nxql', 0.0), ('2jkj4ryrktd8', 0.1), ('y0ggcqglf0cc', 0.4), ('r6kn1txbvt66', 0.0), ('nymqm377s82l', 0.0), ('j1tc4qrbwlp9', 0.0)]
+placeholders outcome Counter({'late': 8, 'within_48h': 1}) [('14wd7nkgxlh4', '2026-11-16'), ('96kl099bnr4f', '2026-11-16'), ('1jrlfkr6kdmq', '2026-10-12'), ('lzyf2l092dnb', '2026-06-23'), ('2xqkbbjy2rhn', '2026-06-23'), ('50xzg8kw6wyn', '2026-06-23'), ('1s3ysy1t054n', '2025-11-24'), ('2kz3bhyqq8kj', '2025-11-18'), ('20bc41tsx8rz', '2026-10-22')]
+batch days [('2025-03-11', 8), ('2026-06-23', 7), ('2025-04-23', 7), ('2026-05-19', 6), ('2026-03-02', 6), ('2025-12-09', 5), ('2026-11-10', 4), ('2026-10-02', 4)]
+words median 241.5 <60 words 20
+first RCA ever 2022-12-05 14:26:33.048000-08:00 RCA share since that incident Counter({True: 334, False: 8})
+12 months before first capture                                         27/60 = 45.0%

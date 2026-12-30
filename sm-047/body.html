@@ -1,0 +1,84 @@
+<main class="paper">
+<p class="id">SECOND MEASUREMENT SM-047</p>
+<h1>Harness says it publishes a root cause analysis within 48 hours of resolving an incident. Since August 2024 it did so for 28 of 259; the median wait was 7.7 days</h1>
+<p class="meta"><span>Markovian Protocol</span><span>Measured 2026-12-30</span><span>Status: <span style="color:var(--pend)">draft, not published</span></span><span>DOI: pending</span></p>
+<p class="plain">Software companies use Harness to build, test and release their code. When it breaks, their releases can stop. Harness says that after each incident it will publish a root cause analysis, an explanation of what went wrong, on its status page within 48 hours. We timed every unplanned incident on that page since the promise is known to have been there. Harness does publish something for almost every one: 256 of 259. But only about one in nine came within the 48 hours.</p>
+
+<div class="short"><b class="k">The short version</b><ul>
+<li>The page: &ldquo;Harness will publish a Root Cause Analysis (RCA) on the status page&rsquo;s postmortem section within 48 hours after resolving an incident.&rdquo; <a href="#r1">[1]</a></li>
+<li><b>Of 259 unplanned incidents resolved since 9 August 2024, 28 (10.8%) had one within 48 hours.</b> 228 came later and 3 had none on 30 December 2026.</li>
+<li>Half took more than 7.7 days. 18 took more than 30 days, and the longest 103.</li>
+<li>For the 63 incidents Harness marked major or critical, it was 9 (14.3%).</li>
+<li>Making several allowances for Harness together gives 48 of 212 (22.6%).</li>
+</ul></div>
+
+<h2>The promise, in their words</h2>
+<p>The sentence is on Harness&rsquo;s page about managing production incidents <a href="#r1">[1]</a>. The same page says: &ldquo;All production incidents with high blast radius or impact are posted on our status page&rdquo;. It gives the 48 hours no exception for smaller incidents, for faults at a supplier, or for a customer&rsquo;s plan. Harness could answer that it had only major incidents in mind, since the page says those are the ones it posts. For the 63 it marked major or critical, 9 (14.3%) made it. It could also point to its support tiers page, which lists &ldquo;Post-Incident Reports (RCA)&rdquo; for its top tier only <a href="#r7">[7]</a>. But the 48-hour sentence is about the public status page, which anyone can read. The earliest archived copy, from 9 August 2024, already has it, and so do eight later copies we could read, up to 9 August 2026 <a href="#r2">[2]</a>.</p>
+
+<h2>What we counted</h2>
+<p>Every unplanned incident on status.harness.io resolved from 9 August 2024 to 30 December 2026 <a href="#r3">[3]</a>. Planned maintenance is out. The clock starts when the incident was marked resolved. Some incidents were entered on the page after the fact; for those it starts when the entry was made, which is kinder to Harness. It stops at the publication time the status page prints on the RCA.</p>
+<div class="tw"><table>
+<tr><th>Impact, as Harness marked it</th><th class="n">Incidents</th><th class="n">RCA within 48 h</th><th class="n">Within 7 days</th><th class="n">None</th><th class="n">Median days</th></tr>
+<tr><td>Critical</td><td class="n">18</td><td class="n">2 (11.1%)</td><td class="n">10</td><td class="n">0</td><td class="n">6.9</td></tr>
+<tr><td>Major</td><td class="n">45</td><td class="n">7 (15.6%)</td><td class="n">20</td><td class="n">1</td><td class="n">7.3</td></tr>
+<tr><td>Minor</td><td class="n">169</td><td class="n">16 (9.5%)</td><td class="n">70</td><td class="n">1</td><td class="n">8.1</td></tr>
+<tr><td>No impact stated</td><td class="n">27</td><td class="n">3 (11.1%)</td><td class="n">11</td><td class="n">1</td><td class="n">8.2</td></tr>
+<tr><td><b>All</b></td><td class="n">259</td><td class="n">28 (10.8%)</td><td class="n">111</td><td class="n">3</td><td class="n">7.7</td></tr>
+</table></div>
+<p>The share inside 48 hours has not improved: 3 of 13 in 2024 (from August), 11 of 92 in 2025 and 14 of 154 in 2026. The median wait did get shorter, from 13.6 days in 2024 to 7.9 in 2025 and 7.4 in 2026, while the number of incidents posted grew.</p>
+<p>The three with none are from 16 August 2024, 7 December 2026 and 16 December 2026.</p>
+
+<h2>Three of the long waits</h2>
+<p>The two longest among incidents marked major, and the longest among those marked critical:</p>
+<ul>
+<li>83 days: custom dashboards would not load after a storage cleanup removed an index still in use (major) <a href="#r4">[4]</a>.</li>
+<li>42 days: pipelines failed after a deployment removed identities shared with the backup cluster (major) <a href="#r5">[5]</a>.</li>
+<li>27 days: deployments failed for customers running older agents after a release (critical) <a href="#r6">[6]</a>.</li>
+</ul>
+<p>The explanations are mostly real ones, about 230 words in the median case. Nine are only &ldquo;.&rdquo;, &ldquo;NA&rdquo; or &ldquo;N/A&rdquo;; eight of those also came late.</p>
+
+<h2>How sure we are</h2>
+<ul>
+<li>A second count, written without seeing ours, downloaded the page itself and found the same 259 incidents with the same waiting time for each.</li>
+<li>Counting two business days instead of 48 hours: 51 of 259 (19.7%).</li>
+<li>Several allowances for Harness together: incidents we judged to have a cause outside Harness and those marked as having no impact left out, two business days, and an incident whose cause was already given in an ordinary status update counted as met. <b>48 of 212 (22.6%)</b>; for major and critical, 18 of 57 (31.6%). Which incidents had an outside cause, and which updates already gave the cause, is our judgement; both lists are in the script.</li>
+<li>Some incidents share a cause. Merging those resolved within six hours of the one before leaves 220, and 27 of them (12.3%) had an RCA within 48 hours for at least one.</li>
+<li>Using the resolved time the page displays, less kind to Harness: 20 of 259 (7.7%).</li>
+</ul>
+
+<h2>What this can&rsquo;t see</h2>
+<p>Harness may send customers an explanation privately, and sooner. Its top support tier includes post-incident reports, with no deadline given <a href="#r7">[7]</a>. If a report was withdrawn and published again, we would see only the later time. We don&rsquo;t know whether the sentence was on the page before August 2024.</p>
+
+<h2>Earlier work</h2>
+<p>We found no earlier test of this promise. One site lists the share of Harness incidents in the last 90 days that have a postmortem, without the delay <a href="#r8">[8]</a>.</p>
+
+<h2>Questions for Harness</h2>
+<ol>
+<li>Which incidents does the 48 hours cover: every one on the status page, or only some?</li>
+<li>Do customers get the RCA another way first? If so, when, and does the status page record that time?</li>
+<li>Is 48 hours still the target? If not, what time should readers of the status page expect?</li>
+</ol>
+
+<h2>How this ends</h2>
+<p>It ends when RCAs arrive within the time the page gives, or when the page gives the time they take. We will count again 30 days after publication, using Harness&rsquo;s own scope if it gives one, and add a row.</p>
+<div class="tw"><table>
+<tr><th>Read</th><th class="n">Incidents since 9 Aug 2024</th><th class="n">Within 48 h</th><th class="n">None</th><th class="n">Median days</th></tr>
+<!--recount--><tr><td>30 Dec 2026</td><td class="n">259</td><td class="n">28 (10.8%)</td><td class="n">3</td><td class="n">7.7</td></tr><!--/recount-->
+</table></div>
+
+<h2>Run it yourself</h2>
+<p>Python 3.9 or later, standard library. <code>count.py</code> reads <code>incidents.json</code> and writes <code>rows.csv</code> and <code>summary.json</code>; <code>fetch.py</code> downloads the incidents again. Both counts and the review are in <a href="sm-047/">sm-047/</a>. We left out the text of the reports, because at least one names Harness staff; each is on the status page.</p>
+<pre>python3 -I count.py</pre>
+
+<h2>References</h2>
+<ol class="refs">
+<li id="r1">Harness, &ldquo;Production Incident Management&rdquo;, harness.io/support/harness-production-incident-management-process, read 30 December 2026.</li>
+<li id="r2">Internet Archive copies of [1], 9 August 2024 to 9 August 2026.</li>
+<li id="r3">status.harness.io, history pages and the public data for each incident, read 30 December 2026.</li>
+<li id="r4">status.harness.io/incidents/nqqh2khjyxry</li>
+<li id="r5">status.harness.io/incidents/ygyvjt1b9mg2</li>
+<li id="r6">status.harness.io/incidents/y2gcjf6qph7x</li>
+<li id="r7">Harness, &ldquo;Support Tiers and Definitions&rdquo;, harness.io/support/tiers-and-definitions, row &ldquo;Post-Incident Reports (RCA)&rdquo;; and &ldquo;Customer Success Terms&rdquo;, harness.io/legal/customer-success-terms, row &ldquo;Post Incident Reports&rdquo;. Both read 30 December 2026.</li>
+<li id="r8">sevanalysis.com/vendors/harness, &ldquo;With a postmortem on the status page: 88%&rdquo;, last 90 days, read 30 December 2026.</li>
+</ol>
+</main>
