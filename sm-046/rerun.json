@@ -1,0 +1,158 @@
+{
+ "paper": "sm-046",
+ "title": "Protein Data Bank one-year hold limit",
+ "page": "https://markovianprotocol.com/measurements/sm-046.html",
+ "archive": {
+  "doi": "10.5281/zenodo.25791528",
+  "zenodo_record": 25791529,
+  "name": "sm-046-data.zip",
+  "root": "sm-046",
+  "sha256": "d92d671b0b716717cc41cc63b8acbbc6c1e238810202c03dffcdbd8cc501787c",
+  "parts": [
+   {
+    "name": "sm-046-data.zip.part00",
+    "url": "https://zenodo.org/api/records/25791529/files/sm-046-data.zip.part00/content",
+    "size": 921600,
+    "sha256": "c0b464f985c559f90bad7fc3baeca25059646d724b330d19d25982ce2c113cd5"
+   },
+   {
+    "name": "sm-046-data.zip.part01",
+    "url": "https://zenodo.org/api/records/25791529/files/sm-046-data.zip.part01/content",
+    "size": 921600,
+    "sha256": "e7147ead94ede7d4e0358d0fa419d30830c15fb977196dbc37d47dbd24661c1b"
+   },
+   {
+    "name": "sm-046-data.zip.part02",
+    "url": "https://zenodo.org/api/records/25791529/files/sm-046-data.zip.part02/content",
+    "size": 921600,
+    "sha256": "a2c31b22f8fb79209674cdf7d00db80d6862b3eb0e53d8ebb39aa8ff65f6541e"
+   },
+   {
+    "name": "sm-046-data.zip.part03",
+    "url": "https://zenodo.org/api/records/25791529/files/sm-046-data.zip.part03/content",
+    "size": 116799,
+    "sha256": "d5c758a6408f29e2e04db692b6e22f47b039fefd1d44b04f1516cd89f524b801"
+   }
+  ]
+ },
+ "requires": {
+  "tools": [],
+  "python_packages": []
+ },
+ "run": [
+  [
+   "{python}",
+   "count.py"
+  ]
+ ],
+ "summary": "summary.json",
+ "outputs_to_clear": [
+  "rows.csv",
+  "summary.json"
+ ],
+ "derived_inputs": [],
+ "code": [
+  "count.py",
+  "extract.py"
+ ],
+ "headline": [
+  {
+   "label": "2026 list: entries followed",
+   "path": [
+    "cohorts",
+    "20260101",
+    "followed"
+   ],
+   "published": 10452
+  },
+  {
+   "label": "2026 list: past one year + 30 days",
+   "path": [
+    "cohorts",
+    "20260101",
+    "past_limit"
+   ],
+   "published": 1975
+  },
+  {
+   "label": "same, %",
+   "path": [
+    "cohorts",
+    "20260101",
+    "pct_of_followed"
+   ],
+   "published": 18.9
+  },
+  {
+   "label": "2008 list, %",
+   "path": [
+    "cohorts",
+    "20080107",
+    "pct_of_followed"
+   ],
+   "published": 4.2
+  },
+  {
+   "label": "2025 list: released at about 18 months",
+   "path": [
+    "cohorts",
+    "20250101",
+    "released_day_530_575"
+   ],
+   "published": 708
+  },
+  {
+   "label": "all lists, each entry once",
+   "path": [
+    "all_lists_each_entry_once",
+    "entries"
+   ],
+   "published": 99494
+  },
+  {
+   "label": "of those past the limit",
+   "path": [
+    "all_lists_each_entry_once",
+    "past_limit"
+   ],
+   "published": 13209
+  },
+  {
+   "label": "on hold on 26 Dec 2026",
+   "path": [
+    "stock",
+    "20261230",
+    "on_hold"
+   ],
+   "published": 13819
+  },
+  {
+   "label": "of those past the limit",
+   "path": [
+    "past_limit_today",
+    "entries"
+   ],
+   "published": 955
+  },
+  {
+   "label": "with a hold date still to come",
+   "path": [
+    "past_limit_today",
+    "hold_date_listed_and_not_yet_reached"
+   ],
+   "published": 758
+  },
+  {
+   "label": "hold dates about 18 months out",
+   "path": [
+    "published_hold_dates_now",
+    "about_18_months"
+   ],
+   "published": 1084
+  }
+ ],
+ "fresh": {
+  "supported": false,
+  "missing": "extract.py reads the original lists, which carry depositors' names and are not in the archive; they are public at the addresses in the README."
+ }
+}

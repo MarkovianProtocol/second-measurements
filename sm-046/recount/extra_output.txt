@@ -1,0 +1,21 @@
+all entries 13296/99481=13.4% groups any 5988/42854=14.0% mean grp 12.5% wdrn unknown 9330 if all those late 22626/99481=22.7%
+  late groups 5988 singletons 3486 top10 [73, 49, 49, 42, 40, 34, 31, 30, 28, 27] top1% share 1274/13296=9.6%
+  past 18mo+30d 818/92608=0.9%
+  FLOOR entries 4200/99481=4.2% groups 1731/42854=4.0%
+  FLOOR over all depositions 4200/255222=1.6% plain late over all depositions 15343/255222=6.0%
+dep2019-2025 entries 8452/53129=15.9% groups any 3288/20238=16.2% mean grp 14.4% wdrn unknown 4744 if all those late 13196/53129=24.8%
+  late groups 3288 singletons 1706 top10 [49, 49, 42, 40, 34, 31, 30, 28, 27, 27] top1% share 800/8452=9.5%
+  past 18mo+30d 549/46256=1.2%
+  FLOOR entries 3187/53129=6.0% groups 1149/20238=5.7%
+  FLOOR over all depositions 3187/115167=2.8% plain late over all depositions 9636/115167=8.4%
+dep>= 2004 released on/after anniversary 39845 by30 28295/39845=71.0% before anniv 48560
+  >30d: 170-214: 3106/11550=26.9% 80-120: 2000/11550=17.3% >214 726 median 109
+dep>= 2019 released on/after anniversary 23006 by30 16085/23006=69.9% before anniv 23848
+  >30d: 170-214: 2504/6921=36.2% 80-120: 1099/6921=15.9% >214 476 median 140
+today under one year with hold date already >1y+30d 365 of 12655 age days now [47, 293, 316, 320, 327, 336, 344, 351, 358, 365]
+today batches 313 top10 210 of 955 not covered by unexpired listed date 197
+distinct authors-title visible 955
+HPUB 12549/92777=13.5%
+HOLD 747/6704=11.1%
+released only, by processing site 2019+ {'RCSB': '2670/16555=16.1%', 'PDBE': '2201/14884=14.8%', 'PDBJ': '1424/10953=13.0%', 'PDBC': '589/4298=13.7%'}
+wdrn ids total now 18190 ever held 10961 proven past 30d 1103
