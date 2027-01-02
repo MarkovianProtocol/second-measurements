@@ -1,0 +1,151 @@
+{
+ "listed": 13964,
+ "statuses": {
+  "no stable release before disclosure": 5221,
+  "STILL": 1935,
+  "updated": 1337,
+  "not affected at disclosure": 5189,
+  "removed": 260,
+  "no graph before disclosure": 21,
+  "released since, no graph": 1
+ },
+ "all": {
+  "exposed": 3532,
+  "still": 1935,
+  "still_pct": 54.8,
+  "updated": 1337,
+  "removed": 260,
+  "released_since": 1655,
+  "released_since_fixed": 1582,
+  "released_since_fixed_pct": 95.6,
+  "still_no_release_since": 1862
+ },
+ "direct": {
+  "exposed": 3049,
+  "still": 1870,
+  "still_pct": 61.3,
+  "updated": 1007,
+  "removed": 172,
+  "released_since": 1233,
+  "released_since_fixed": 1167,
+  "released_since_fixed_pct": 94.6,
+  "still_no_release_since": 1804
+ },
+ "indirect": {
+  "exposed": 483,
+  "still": 65,
+  "still_pct": 13.5,
+  "updated": 330,
+  "removed": 88,
+  "released_since": 422,
+  "released_since_fixed": 415,
+  "released_since_fixed_pct": 98.3,
+  "still_no_release_since": 58
+ },
+ "use": {
+  "0-0": {
+   "exposed": 1731,
+   "still": 1199,
+   "still_pct": 69.3,
+   "updated": 424,
+   "removed": 108,
+   "released_since": 559,
+   "released_since_fixed": 526,
+   "released_since_fixed_pct": 94.1,
+   "still_no_release_since": 1166
+  },
+  "1-9": {
+   "exposed": 1289,
+   "still": 562,
+   "still_pct": 43.6,
+   "updated": 636,
+   "removed": 91,
+   "released_since": 755,
+   "released_since_fixed": 722,
+   "released_since_fixed_pct": 95.6,
+   "still_no_release_since": 529
+  },
+  "10-99": {
+   "exposed": 336,
+   "still": 120,
+   "still_pct": 35.7,
+   "updated": 173,
+   "removed": 43,
+   "released_since": 217,
+   "released_since_fixed": 212,
+   "released_since_fixed_pct": 97.7,
+   "still_no_release_since": 115
+  },
+  "100-1000000000": {
+   "exposed": 176,
+   "still": 54,
+   "still_pct": 30.7,
+   "updated": 104,
+   "removed": 18,
+   "released_since": 124,
+   "released_since_fixed": 122,
+   "released_since_fixed_pct": 98.4,
+   "still_no_release_since": 52
+  }
+ },
+ "top100": {
+  "exposed": 100,
+  "still": 17,
+  "still_pct": 17.0,
+  "updated": 71,
+  "removed": 12,
+  "released_since": 85,
+  "released_since_fixed": 83,
+  "released_since_fixed_pct": 97.6,
+  "still_no_release_since": 15
+ },
+ "still_soft": 211,
+ "without_soft": {
+  "exposed": 3169,
+  "still": 1724,
+  "still_pct": 54.4,
+  "updated": 1224,
+  "removed": 221,
+  "released_since": 1500,
+  "released_since_fixed": 1434,
+  "released_since_fixed_pct": 95.6,
+  "still_no_release_since": 1658
+ },
+ "released_in_year_before": {
+  "exposed": 1819,
+  "still": 383,
+  "still_pct": 21.1,
+  "updated": 1214,
+  "removed": 222,
+  "released_since": 1484,
+  "released_since_fixed": 1425,
+  "released_since_fixed_pct": 96.0,
+  "still_no_release_since": 324
+ },
+ "judged_on_older_release": 395,
+ "relocated_still": 21,
+ "still_only_2.15.0": 24,
+ "still_last_release_year": {
+  "2013": 3,
+  "2014": 22,
+  "2015": 69,
+  "2016": 202,
+  "2017": 240,
+  "2018": 402,
+  "2019": 286,
+  "2020": 322,
+  "2021": 318,
+  "2022": 33,
+  "2023": 10,
+  "2024": 12,
+  "2025": 6,
+  "2026": 10
+ },
+ "publishers": 1668,
+ "publishers_any_still": 1087,
+ "publisher_mean_pct": 61.2,
+ "bootstrap95_by_publisher": [
+  48.3,
+  60.7
+ ]
+}

@@ -1,0 +1,74 @@
+<main class="paper">
+<p class="id">SECOND MEASUREMENT SM-048</p>
+<h1>Five years after Log4Shell, about half of the Java packages we could trace to a vulnerable Log4j have never fixed it. Most of those were already abandoned; of the packages that released again, 96% did fix it</h1>
+<p class="meta"><span>Markovian Protocol</span><span>Measured 2027-01-02</span><span>Status: <span style="color:var(--pend)">draft, not published</span></span><span>DOI: pending</span></p>
+<p class="plain">Log4j is a piece of Java software that other programs use to write their logs. In December 2021 a flaw in it, Log4Shell, let attackers take over machines by getting them to log a line of text. Java developers share their code as packages on a site called Maven Central, and thousands of those packages pulled in the flawed Log4j. Google counted how many had been fixed: about 25% within ten days and about 40% by July 2022. Researchers then followed it to April 2023. This is a new count, of a smaller group: packages that name Log4j themselves. About half were never fixed, and nearly all of those have not released anything since.</p>
+
+<div class="short"><b class="k">The short version</b><ul>
+<li>We followed 3,532 packages whose last release before the flaw was announced used an affected Log4j. <b>In the newest release we could read, 1,935 (54.8%) still do.</b> 1,337 had updated Log4j and 260 had dropped it. Our list misses some packages that were fixed more often, so for all direct users &ldquo;about half&rdquo; is the safer reading.</li>
+<li><b>1,655 have released something since 18 December 2021, and 1,582 of those (95.6%) are fixed.</b></li>
+<li>Of the 1,935 unfixed, 1,862 have released nothing since, and 1,546 had made their last release before 2021 began, so they were abandoned before anyone knew of the flaw. <b>Among the 1,819 packages that had released in the year before it was announced, 383 (21.1%) are unfixed.</b></li>
+<li>The packages used most are in better shape: 17 of the top 100 are unfixed, against 69% of those no public repository is known to use.</li>
+</ul></div>
+
+<h2>Google&rsquo;s count</h2>
+<p>On 17 December 2021 Google&rsquo;s Open Source Insights team wrote that more than 17,000 Java packages were affected, around 3,500 of them by using Log4j directly, and that around 25% had been fixed. They wrote that &ldquo;we might be in for a long wait, likely years&rdquo;, though things looked promising for Log4j <a href="#r1">[1]</a>. In July 2022 they put it at around 40% <a href="#r2">[2]</a>.</p>
+<p>Our 45.2% fixed should not be read as the next point on that line. Google counted every package with Log4j anywhere beneath it. We follow packages that name Log4j in their own build file in at least one release, a smaller group that can fix the problem itself.</p>
+
+<h2>What we counted</h2>
+<p>We started from the 13,964 packages that ecosyste.ms lists as having used log4j-core in any release <a href="#r3">[3]</a>. For each we took the newest stable release before 10 December 2021 and asked Google&rsquo;s deps.dev which Log4j it brought in <a href="#r4">[4]</a>. In 3,532 it was a version open to Log4Shell or to the follow-up flaw found days later, CVE-2021-45046. We then looked at the newest stable release, by date, for which deps.dev can say what it brings in. A package is fixed if that release uses Log4j 2.16.0 or later, one of the repaired older versions, or no Log4j.</p>
+<div class="tw"><table>
+<tr><th>Public repositories using the package</th><th class="n">Exposed in Dec 2021</th><th class="n">Still unfixed</th><th class="n">Released since</th><th class="n">Of those, fixed</th></tr>
+<tr><td>None known</td><td class="n">1,731</td><td class="n">1,199 (69.3%)</td><td class="n">559</td><td class="n">526 (94.1%)</td></tr>
+<tr><td>1 to 9</td><td class="n">1,289</td><td class="n">562 (43.6%)</td><td class="n">755</td><td class="n">722 (95.6%)</td></tr>
+<tr><td>10 to 99</td><td class="n">336</td><td class="n">120 (35.7%)</td><td class="n">217</td><td class="n">212 (97.7%)</td></tr>
+<tr><td>100 or more</td><td class="n">176</td><td class="n">54 (30.7%)</td><td class="n">124</td><td class="n">122 (98.4%)</td></tr>
+<tr><td><b>All</b></td><td class="n">3,532</td><td class="n">1,935 (54.8%)</td><td class="n">1,655</td><td class="n">1,582 (95.6%)</td></tr>
+</table></div>
+
+<h2>What an unfixed package looks like</h2>
+<p>Most are old. <code>org.jasig.cas:cas-server-core</code>, part of a login server, made its last release in November 2016 with Log4j 2.3; the project carried on under another name, <code>org.apereo.cas</code>. <code>net.minecrell:terminalconsoleappender</code> made its last release in August 2021 with Log4j 2.8.1, and ecosyste.ms knows of 470 public repositories that use it.</p>
+<p>An application built on one of these can still be safe. Its developer can tell the build tool to use a newer Log4j whatever the package asks for. Nobody will do it for them, though: updating the package will not help, because there is no newer release to update to.</p>
+
+<h2>How sure we are</h2>
+<ul>
+<li>A second count, written without seeing ours, took 2,000 packages drawn at random from the list. It used the same list and the same Google data, so it tests our counting and not the source. It found 491 exposed and 259 of them unfixed (52.7%); 231 of the 241 that had released since were fixed (95.9%). On the same 2,000 we have 493 and 261. The two agree on all but three packages.</li>
+<li>That count also caught a mistake in ours. deps.dev sometimes returns an empty or failed answer, which we had read as &ldquo;no Log4j&rdquo;. We rechecked 998 such answers, using the packages&rsquo; own build files where there was no error but nothing listed; 57 changed and the unfixed share went from 54.7% to 54.8%. 22 packages have no usable answer and are left out.</li>
+<li>A package&rsquo;s own build file on Maven Central is a second source. In 1,922 packages both the build file and Google&rsquo;s answer give a Log4j version, and they match in 1,916. Most of the others inherit the version from a parent file or no longer name Log4j. For the 1,862 with no release since, we compared Maven Central&rsquo;s own release record. Three had a later date there; in all three the newest files are from January 2020 or earlier, and only the index had been touched.</li>
+<li>Some packages only mark Log4j as needed for testing, optional, or supplied by someone else, so they do not hand it to their users. Without those, fixed and unfixed alike, it is 1,724 of 3,169 (54.4%).</li>
+<li>Publishers often release many packages together, so a few large ones could tilt the result. Allowing for that gives a range of 48% to 61%.</li>
+<li><b>The list misses packages, and the share would be lower with them.</b> ecosyste.ms reads each package&rsquo;s own build file, so it misses those that inherit Log4j from a parent file. In 120 randomly chosen publisher groups we tested the other 2,775 packages on Maven Central and found at least 106 more with Log4j as a direct dependency. 36 were unfixed (34.0%), and all 70 that had released since were fixed. Scaled up, that would bring 54.8% down to about 49%, with a wide range (roughly 34% to 62%) because 64 of the 106 belong to one project, Alluxio. &ldquo;About half&rdquo; is as much as this supports for all direct users.</li>
+</ul>
+
+<h2>What this can&rsquo;t see</h2>
+<p>An unfixed package is not proof that anyone is exposed. We don&rsquo;t know who still runs these packages, or whether the flaw can be reached through them. Packages that carry a copy of Log4j inside their own file are missed. deps.dev announced it would stop working out dependencies for new releases on 14 December 2026 <a href="#r5">[5]</a>; the newest answer we could read is for a release of 10 November. For 395 packages we therefore judged an earlier release than the newest. Three of those count as unfixed, and the build files of all three newest releases no longer hand on Log4j themselves, so they may be fixed. A renamed package counts as unfixed under its old name.</p>
+
+<h2>Earlier work</h2>
+<p>Zhang and others followed Log4Shell through Maven, indirect users included, and found it took 308 days for half of the affected packages to be fixed <a href="#r6">[6]</a>. Our fixed share is lower, 45.2%, four years later. The groups and definitions differ, and we have not tested how much of the gap that explains. Tanaka and others reported in 2025 that 95% of packages updated within a year; that is a share of the 2,210 updates they found, so packages that never updated are outside it <a href="#r7">[7]</a>. Sonatype, which runs Maven Central, counts downloads: 10.3% of Log4j downloads in November 2026 were of vulnerable versions <a href="#r8">[8]</a>.</p>
+
+<h2>Questions for the Open Source Insights team</h2>
+<ol>
+<li>What does your own 2021 definition, covering indirect users too, give today?</li>
+<li>Would deps.dev show when a package&rsquo;s newest release depends on a version with a known critical flaw and nothing has been released since?</li>
+<li>When a project moves to a new package name, as CAS did, does your count follow it or leave the old name as unfixed?</li>
+</ol>
+
+<h2>How this ends</h2>
+<p>Abandoned packages will not fix themselves, so this number may never reach zero. What can change is whether the people using them are told. It ends when the tools that list a package also say that it is vulnerable and has had no release since the fix came out. We will look for that on deps.dev 30 days after publication and add what we find here.</p>
+
+<h2>Run it yourself</h2>
+<p>Python 3.9 or later, standard library. <code>count.py</code> reads the saved data and writes <code>exposed.csv</code>, one row per package, and <code>summary.json</code>. To download it all again, run <code>fetch.py</code>, <code>regraph.py</code>, <code>fixups.py</code> and <code>poms.py</code> in that order, which takes over an hour. <code>siblings_full.py</code> is the test for packages the list misses. Both counts and the review are in <a href="sm-048/">sm-048/</a>.</p>
+<pre>python3 -I count.py</pre>
+
+<h2>References</h2>
+<ol class="refs">
+<li id="r1">Google Open Source Insights, &ldquo;Understanding the Impact of Apache Log4j Vulnerability&rdquo;, blog.deps.dev/log4j, 17 December 2021.</li>
+<li id="r2">Google Open Source Insights, &ldquo;After the Advisory&rdquo;, blog.deps.dev/after-the-advisory, 18 July 2022.</li>
+<li id="r3">packages.ecosyste.ms, packages depending on org.apache.logging.log4j:log4j-core, including past releases, read 2 January 2027 (UTC).</li>
+<li id="r4">api.deps.dev, version 3, read 1 and 2 January 2027 (UTC).</li>
+<li id="r5">github.com/google/deps.dev, issue 427.</li>
+<li id="r6">Zhang et al., &ldquo;Mitigating Persistence of Open-Source Vulnerabilities in Maven Ecosystem&rdquo;, ASE 2023, arXiv 2308.03419.</li>
+<li id="r7">Tanaka et al., &ldquo;Mining for Lags in Updating Critical Security Threats: A Case Study of Log4j Library&rdquo;, MSR 2025, arXiv 2504.09834.</li>
+<li id="r8">Sonatype, &ldquo;Five Years Later: Known Log4Shell Downloads Persist&rdquo;, December 2026.</li>
+</ol>
+</main>

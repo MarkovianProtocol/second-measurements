@@ -1,0 +1,128 @@
+{
+ "paper": "sm-048",
+ "title": "Java packages and the vulnerable Log4j, five years on",
+ "page": "https://markovianprotocol.com/measurements/sm-048.html",
+ "archive": {
+  "doi": "10.5281/zenodo.25893168",
+  "zenodo_record": 25893169,
+  "name": "sm-048-data.zip",
+  "root": "sm-048",
+  "sha256": "f0830d811d3cfb2cdb1963c5edf0fe10d9915ec4438121d46ff6f9fa1572db4e",
+  "parts": [
+   {
+    "name": "sm-048-data.zip.part00",
+    "url": "https://zenodo.org/api/records/25893169/files/sm-048-data.zip.part00/content",
+    "size": 921600,
+    "sha256": "2f57da118829667711cca8e81106809b12dee000d4ad141fd48072101b6a8b54"
+   },
+   {
+    "name": "sm-048-data.zip.part01",
+    "url": "https://zenodo.org/api/records/25893169/files/sm-048-data.zip.part01/content",
+    "size": 595385,
+    "sha256": "cc5f0fe711b48fd7f0c964c70e895a9497787915fe120ed33a732bbaa01af925"
+   }
+  ]
+ },
+ "requires": {
+  "tools": [],
+  "python_packages": []
+ },
+ "run": [
+  [
+   "{python}",
+   "count.py"
+  ]
+ ],
+ "summary": "summary.json",
+ "outputs_to_clear": [
+  "exposed.csv",
+  "summary.json"
+ ],
+ "derived_inputs": [],
+ "code": [
+  "count.py",
+  "fetch.py",
+  "regraph.py",
+  "fixups.py",
+  "poms.py",
+  "siblings_full.py"
+ ],
+ "headline": [
+  {
+   "label": "exposed packages",
+   "path": [
+    "all",
+    "exposed"
+   ],
+   "published": 3532
+  },
+  {
+   "label": "still unfixed",
+   "path": [
+    "all",
+    "still"
+   ],
+   "published": 1935
+  },
+  {
+   "label": "same, %",
+   "path": [
+    "all",
+    "still_pct"
+   ],
+   "published": 54.8
+  },
+  {
+   "label": "released since",
+   "path": [
+    "all",
+    "released_since"
+   ],
+   "published": 1655
+  },
+  {
+   "label": "of those, fixed",
+   "path": [
+    "all",
+    "released_since_fixed"
+   ],
+   "published": 1582
+  },
+  {
+   "label": "same, %",
+   "path": [
+    "all",
+    "released_since_fixed_pct"
+   ],
+   "published": 95.6
+  },
+  {
+   "label": "active in the year before",
+   "path": [
+    "released_in_year_before",
+    "exposed"
+   ],
+   "published": 1819
+  },
+  {
+   "label": "of those, unfixed",
+   "path": [
+    "released_in_year_before",
+    "still"
+   ],
+   "published": 383
+  },
+  {
+   "label": "top 100, unfixed",
+   "path": [
+    "top100",
+    "still"
+   ],
+   "published": 17
+  }
+ ],
+ "fresh": {
+  "supported": false,
+  "note": "A fresh download takes over an hour; see sm-048/README.md."
+ }
+}

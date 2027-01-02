@@ -1,0 +1,458 @@
+[
+[
+"ca.nexapp:nexapp-aws-lambda",
+"removed",
+"updated",
+"2.13.2",
+"2.19.0",
+"2.1.0"
+],
+[
+"com.github.backtrace-labs.backtrace-log4j2:backtrace-log4j2",
+"removed",
+"updated",
+"2.13.1",
+"2.20.0",
+"0.9.7"
+],
+[
+"com.mizhousoft.bmc:bmc-account",
+"removed",
+"updated",
+"2.13.3",
+"2.24.3",
+"2.1.2"
+],
+[
+"com.teamscale:teamscale-simulink",
+"removed",
+"updated",
+"2.14.1",
+"2.26.1",
+"2026.7.5"
+],
+[
+"org.apache.openjpa:openjpa-lib",
+"removed",
+"updated",
+"2.14.1",
+"2.23.1",
+"4.1.1"
+],
+[
+"org.ibissource:ibis-adapterframework-core",
+"removed",
+"updated",
+"2.13.1",
+"2.22.0",
+"7.9.6"
+],
+[
+"org.opencms:opencms-core",
+"removed",
+"updated",
+"2.13.3",
+"2.25.5",
+"22.0"
+],
+[
+"org.wso2.carbon.extension.identity.oauth.addons:org.wso2.carbon.identity.oauth2.validators.xacml",
+"removed",
+"updated",
+"2.12.0",
+"2.24.3",
+"2.7.0"
+],
+[
+"org.apereo.cas:cas-server-support-shell",
+"removed",
+"updated",
+"2.14.1",
+"2.23.1",
+"7.1.6"
+],
+[
+"cn.navigational:startup-core",
+"not affected at disclosure",
+"STILL",
+"2.12.0",
+"2.12.0",
+"1.0-RELEASE"
+],
+[
+"com.ericsson.jenkinsci.hajp:hajp-api",
+"not affected at disclosure",
+"STILL",
+"2.1",
+"2.1",
+"1.0.14"
+],
+[
+"com.ericsson.jenkinsci.hajp:hajp-core",
+"not affected at disclosure",
+"STILL",
+"2.1",
+"2.1",
+"2.0.3"
+],
+[
+"com.garethahealy.poms:jboss-fuse-on-openshift-parent",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"com.github.liaomengge:base-common-utils",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"com.github.mmielimonka:wicket-chartist",
+"not affected at disclosure",
+"STILL",
+"2.2",
+"2.2",
+"0.0.1"
+],
+[
+"com.github.mujun0312:zxspace-booster-build",
+"not affected at disclosure",
+"STILL",
+"2.10.0",
+"2.10.0",
+"1.0.4.RELEASE"
+],
+[
+"com.intel.icecp.module:icecp-module-sample",
+"not affected at disclosure",
+"STILL",
+"2.5",
+"2.5",
+"0.2.1"
+],
+[
+"com.intel.icecp:icecp-module-sample",
+"not affected at disclosure",
+"STILL",
+"2.5",
+"2.5",
+"0.2.1"
+],
+[
+"com.intel.icecp:icecp-module-storage",
+"not affected at disclosure",
+"STILL",
+"2.5",
+"2.5",
+"0.10.6"
+],
+[
+"com.intel.icecp:icecp-node",
+"not affected at disclosure",
+"STILL",
+"2.5",
+"2.5",
+"0.13.0"
+],
+[
+"com.intel.icecp:icecp-rpc",
+"not affected at disclosure",
+"STILL",
+"2.5",
+"2.5",
+"0.2.0"
+],
+[
+"com.jeestack:pay-sdk-common",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"com.microfocus.octane.ciplugins:octane-gitlab-service",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"com.pingcap.tispark:tispark-core-internal",
+"not affected at disclosure",
+"updated",
+"2.13.2",
+"2.17.1",
+"2.5.3"
+],
+[
+"com.plumelog:plumelog_log4j2",
+"not affected at disclosure",
+"STILL",
+"2.11.0",
+"2.11.0",
+"2.0"
+],
+[
+"com.presidentio.but:unit-common",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"com.symphony.oss.fugue:fugue-launch",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"com.threatconnect.sdk.core:threatconnect-sdk",
+"not affected at disclosure",
+"STILL",
+"2.6.1",
+"2.6.1",
+"2.15.0"
+],
+[
+"com.wichell:wichell-common",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"com.wuyushuo:wuyu-plugin-wlog4j",
+"not affected at disclosure",
+"STILL",
+"2.3",
+"2.3",
+"1.0.0"
+],
+[
+"digital.toke:vault-java-driver",
+"not affected at disclosure",
+"STILL",
+"2.11.1",
+"2.11.1",
+"1.0.1"
+],
+[
+"io.github.zqrferrari:logi-log-log4j2",
+"not affected at disclosure",
+"STILL",
+"2.9.1",
+"2.9.1",
+"1.0.0"
+],
+[
+"io.inverno.tool:inverno-maven-plugin",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"io.rtdi.bigdata.connector:pipelinehttpserver",
+"not affected at disclosure",
+"STILL",
+"2.8.2",
+"2.8.2",
+"0.8.1"
+],
+[
+"org.apache.openwebbeans:openwebbeans-gradle",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"org.apache.wayang:wayang-basic",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"org.apache.wayang:wayang-core",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"org.directtruststandards:timplus-server-core",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"org.eclipse.steady:cli-scanner",
+"not affected at disclosure",
+"updated",
+"2.14.1",
+"2.18.0",
+"3.2.5"
+],
+[
+"org.eclipse.steady:lang-java-reach-soot",
+"not affected at disclosure",
+"updated",
+"2.14.1",
+"2.18.0",
+"3.2.5"
+],
+[
+"org.eclipse.steady:plugin-maven",
+"not affected at disclosure",
+"updated",
+"2.14.1",
+"2.18.0",
+"3.2.5"
+],
+[
+"org.fluentcodes.ihe:contracts-ebRS",
+"not affected at disclosure",
+"removed",
+"2.13.2",
+null,
+"3.0_"
+],
+[
+"org.radarbase:radar-output-restructure",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"org.restcomm.media:media-core",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"org.scitokens:scitokens-server",
+"not affected at disclosure",
+"STILL",
+"2.5",
+"2.5",
+"1.0"
+],
+[
+"com.huaweicloud:iot-device-sdk-java",
+"not affected at disclosure",
+"removed",
+"2.13.2",
+null,
+"1.2.2"
+],
+[
+"com.palantir.gradle.shadow-jar:gradle-shadow-jar",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"com.tencent.bk.devops.ci.common:common-environment-thirdpartyagent",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"com.tencent.bk.devops.ci.common:common-es",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"com.testvagrant.ekam:ekam",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"com.zxytech.jurest:jurest",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"org.opensearch.gradle:build-tools",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"org.sonarsource.sonarqube:sonar-testing-harness",
+"not affected at disclosure",
+"no graph before disclosure",
+"NA",
+null,
+null
+],
+[
+"za.co.absa.hyperdrive:parent-conf_2.12",
+"not affected at disclosure",
+"STILL",
+"2.13.3",
+"2.15.0",
+"4.5.2"
+],
+[
+"org.wso2.carbon.identity.framework:org.wso2.carbon.identity.application.authentication.framework",
+"released since, no graph",
+"updated",
+"2.12.0",
+"2.25.3",
+"7.11.265"
+],
+[
+"org.wso2.carbon.identity.framework:org.wso2.carbon.identity.testutil",
+"released since, no graph",
+"updated",
+"2.12.0",
+"2.25.3",
+"7.11.264"
+],
+[
+"org.wso2.carbon.identity.framework:org.wso2.carbon.identity.role.mgt.core",
+"released since, no graph",
+"updated",
+"2.12.0",
+"2.25.3",
+"7.11.264"
+]
+]
